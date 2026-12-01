@@ -84,6 +84,10 @@
       "cue_id": "lower-mat-su",
       "status": "approved"
     },
+    "big-river-lakes": {
+      "cue_id": "west-cook-inlet",
+      "status": "draft"
+    },
     "birchwood": {
       "cue_id": "knik-arm",
       "status": "approved"
@@ -207,6 +211,10 @@
     "lake-hood-seaplane-base-and-strip": {
       "cue_id": "anchorage-bowl",
       "status": "approved"
+    },
+    "lawing": {
+      "cue_id": "eastern-kenai",
+      "status": "draft"
     },
     "mackeys-lakes-seaplane": {
       "cue_id": "nw-kenai",

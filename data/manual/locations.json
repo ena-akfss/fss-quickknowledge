@@ -10,11 +10,81 @@
     },
     "display_name": null,
     "study_area": "AJ",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50009.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "akutan",
+    "input_row": 2,
+    "input": {
+      "name": "Akutan",
+      "lookup_code": "7AK",
+      "study_area": "AJ",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AJ",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50022.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "atka",
+    "input_row": 3,
+    "input": {
+      "name": "Atka",
+      "lookup_code": "AKA",
+      "study_area": "AJ",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AJ",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50040.5",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "bear-lake-johnsons-landing",
+    "input_row": 4,
+    "input": {
+      "name": "Bear Lake - Johnson’s Landing",
+      "lookup_code": "Z52",
+      "study_area": "AI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AI",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50057.4",
       "method": "auto",
       "proposed_on": "2026-12-01"
     },
@@ -32,6 +102,7 @@
     },
     "display_name": null,
     "study_area": "AJ",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -54,11 +125,35 @@
     },
     "display_name": null,
     "study_area": "AK",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50046.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "cold-bay",
+    "input_row": 7,
+    "input": {
+      "name": "Cold Bay",
+      "lookup_code": "CDB",
+      "study_area": "AI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AI",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50114.",
       "method": "auto",
       "proposed_on": "2026-12-01"
     },
@@ -76,11 +171,858 @@
     },
     "display_name": null,
     "study_area": "AK",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50699.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "false-pass",
+    "input_row": 9,
+    "input": {
+      "name": "False Pass",
+      "lookup_code": "KFP",
+      "study_area": "AI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AI",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50221.5",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "herendeen-bay",
+    "input_row": 10,
+    "input": {
+      "name": "Herendeen Bay",
+      "lookup_code": "AK33",
+      "study_area": "AI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AI",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50310.15",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "king-cove",
+    "input_row": 11,
+    "input": {
+      "name": "King Cove",
+      "lookup_code": "KVC",
+      "study_area": "AI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AI",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50414.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "nelson-lagoon",
+    "input_row": 12,
+    "input": {
+      "name": "Nelson Lagoon",
+      "lookup_code": "OUL",
+      "study_area": "AI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AI",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50523.35",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "nikolski-as",
+    "input_row": 13,
+    "input": {
+      "name": "Nikolski AS",
+      "lookup_code": "IKO",
+      "study_area": "AI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AI",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50530.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "perryville",
+    "input_row": 14,
+    "input": {
+      "name": "Perryville",
+      "lookup_code": "PEV",
+      "study_area": "AI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AI",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50588.61",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "port-moller",
+    "input_row": 15,
+    "input": {
+      "name": "Port Moller",
+      "lookup_code": "1AK3",
+      "study_area": "AI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AI",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50114.02",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "st-george",
+    "input_row": 16,
+    "input": {
+      "name": "St. George",
+      "lookup_code": "PBV",
+      "study_area": "AL",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AL",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50680.4",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "st-paul-island",
+    "input_row": 17,
+    "input": {
+      "name": "St. Paul Island",
+      "lookup_code": "SNP",
+      "study_area": "AL",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AL",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50682.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "sand-point",
+    "input_row": 18,
+    "input": {
+      "name": "Sand Point",
+      "lookup_code": "SDP",
+      "study_area": "AI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AI",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50684.4",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "squaw-harbor-seaplane",
+    "input_row": 19,
+    "input": {
+      "name": "Squaw Harbor Seaplane",
+      "lookup_code": "36H",
+      "study_area": "AI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AI",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50717.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "unalaska-dutch-harbor",
+    "input_row": 20,
+    "input": {
+      "name": "Unalaska/Dutch Harbor",
+      "lookup_code": "DUT",
+      "study_area": "AJ",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AJ",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50801.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "akiachak",
+    "input_row": 21,
+    "input": {
+      "name": "Akiachak",
+      "lookup_code": "Z13",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50017.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "akiachak-seaplane-base",
+    "input_row": 22,
+    "input": {
+      "name": "Akiachak Seaplane Base",
+      "lookup_code": "KKI",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50017.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "akiak",
+    "input_row": 23,
+    "input": {
+      "name": "Akiak",
+      "lookup_code": "AKI",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50020.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "alakanuk",
+    "input_row": 24,
+    "input": {
+      "name": "Alakanuk",
+      "lookup_code": "AUK",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50024.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "atmautluak",
+    "input_row": 25,
+    "input": {
+      "name": "Atmautluak",
+      "lookup_code": "4A2",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50044.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "bethel",
+    "input_row": 26,
+    "input": {
+      "name": "Bethel",
+      "lookup_code": "BET",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50061.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "bethel-seaplane",
+    "input_row": 27,
+    "input": {
+      "name": "Bethel Seaplane",
+      "lookup_code": "Z59",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50060.2",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "hangar-lake-seaplane",
+    "input_row": 28,
+    "input": {
+      "name": "Hangar Lake Seaplane",
+      "lookup_code": "Z58",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50060.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "cape-newenham-lrrs",
+    "input_row": 29,
+    "input": {
+      "name": "Cape Newenham LRRS",
+      "lookup_code": "EHM",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50084.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "cape-romanzof-lrrs",
+    "input_row": 30,
+    "input": {
+      "name": "Cape Romanzof LRRS",
+      "lookup_code": "CZF",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50088.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "chefornak",
+    "input_row": 31,
+    "input": {
+      "name": "Chefornak",
+      "lookup_code": "CFK",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50095.12",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "chevak",
+    "input_row": 32,
+    "input": {
+      "name": "Chevak",
+      "lookup_code": "VAK",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50096.22",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "eek",
+    "input_row": 33,
+    "input": {
+      "name": "Eek",
+      "lookup_code": "EEK",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50177.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "emmonak",
+    "input_row": 34,
+    "input": {
+      "name": "Emmonak",
+      "lookup_code": "ENM",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50198.61",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "goodnews",
+    "input_row": 35,
+    "input": {
+      "name": "Goodnews",
+      "lookup_code": "GNU",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50277.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "hooper-bay",
+    "input_row": 36,
+    "input": {
+      "name": "Hooper Bay",
+      "lookup_code": "HPB",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50322.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kalskag",
+    "input_row": 37,
+    "input": {
+      "name": "Kalskag",
+      "lookup_code": "KLG",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50397.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kasigluk",
+    "input_row": 38,
+    "input": {
+      "name": "Kasigluk",
+      "lookup_code": "Z09",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50405.5",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kipnuk",
+    "input_row": 39,
+    "input": {
+      "name": "Kipnuk",
+      "lookup_code": "IIK",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50416.31",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kongiganak",
+    "input_row": 40,
+    "input": {
+      "name": "Kongiganak",
+      "lookup_code": "DUY",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50426.6",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kotlik",
+    "input_row": 41,
+    "input": {
+      "name": "Kotlik",
+      "lookup_code": "2A9",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50427.61",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kwethluk",
+    "input_row": 42,
+    "input": {
+      "name": "Kwethluk",
+      "lookup_code": "KWT",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50438.5",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kwigillingok",
+    "input_row": 43,
+    "input": {
+      "name": "Kwigillingok",
+      "lookup_code": "GGV",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50438.61",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kwigillingok-seaplane",
+    "input_row": 44,
+    "input": {
+      "name": "Kwigillingok Seaplane",
+      "lookup_code": "KWK",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": null,
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "marshall-don-hunter-sr",
+    "input_row": 45,
+    "input": {
+      "name": "Marshall Don Hunter, Sr.",
+      "lookup_code": "MDM",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50480.01",
       "method": "auto",
       "proposed_on": "2026-12-01"
     },
@@ -98,11 +1040,145 @@
     },
     "display_name": null,
     "study_area": "AG",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50488.5",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "mountain-village",
+    "input_row": 47,
+    "input": {
+      "name": "Mountain Village",
+      "lookup_code": "MOU",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50502.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "napakiak",
+    "input_row": 48,
+    "input": {
+      "name": "Napakiak",
+      "lookup_code": "WNA",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50520.01",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "napaskiak-airport-and-seaplane",
+    "input_row": 49,
+    "input": {
+      "name": "Napaskiak Airport & Seaplane",
+      "lookup_code": "PKA",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50520.18",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "newtok",
+    "input_row": 50,
+    "input": {
+      "name": "Newtok",
+      "lookup_code": "EWU",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": null,
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "newtok-seaplane",
+    "input_row": 51,
+    "input": {
+      "name": "Newtok Seaplane",
+      "lookup_code": "WWT",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50529.01",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "nightmute",
+    "input_row": 52,
+    "input": {
+      "name": "Nightmute",
+      "lookup_code": "IGT",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50529.75",
       "method": "auto",
       "proposed_on": "2026-12-01"
     },
@@ -120,11 +1196,352 @@
     },
     "display_name": null,
     "study_area": "AG",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50552.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "pilot-station",
+    "input_row": 54,
+    "input": {
+      "name": "Pilot Station",
+      "lookup_code": "0AK",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50594.7",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "platinum",
+    "input_row": 55,
+    "input": {
+      "name": "Platinum",
+      "lookup_code": "PTU",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50598.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "quinhagak",
+    "input_row": 56,
+    "input": {
+      "name": "Quinhagak",
+      "lookup_code": "AQH",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50623.4",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "russian-mission-kako",
+    "input_row": 57,
+    "input": {
+      "name": "Russian Mission/Kako",
+      "lookup_code": "9AK2",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50672.01",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "russian-mission-and-seaplane",
+    "input_row": 58,
+    "input": {
+      "name": "Russian Mission & Seaplane",
+      "lookup_code": "RSH",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50672.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "st-marys",
+    "input_row": 59,
+    "input": {
+      "name": "St. Mary’s",
+      "lookup_code": "KSM",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50680.8",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "scammon-bay-and-seaplane",
+    "input_row": 60,
+    "input": {
+      "name": "Scammon Bay & Seaplane",
+      "lookup_code": "SCM",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50690.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "sheldon-point-and-seaplane",
+    "input_row": 61,
+    "input": {
+      "name": "Sheldon Point & Seaplane",
+      "lookup_code": "SXP",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": null,
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "toksook-bay",
+    "input_row": 62,
+    "input": {
+      "name": "Toksook Bay",
+      "lookup_code": "OOK",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50766.4",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "tuluksak",
+    "input_row": 63,
+    "input": {
+      "name": "Tuluksak",
+      "lookup_code": "TLT",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50771.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "tuntutuliak",
+    "input_row": 64,
+    "input": {
+      "name": "Tuntutuliak",
+      "lookup_code": "A61",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50772.6",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "tuntutuliak-seaplane",
+    "input_row": 65,
+    "input": {
+      "name": "Tuntutuliak Seaplane",
+      "lookup_code": "Z20",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50772.4",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "tununak",
+    "input_row": 66,
+    "input": {
+      "name": "Tununak",
+      "lookup_code": "4KA",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50773.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "mcgrath",
+    "input_row": 67,
+    "input": {
+      "name": "McGrath",
+      "lookup_code": "MCG",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "APT",
+      "key": "50467.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "mcgrath-seaplane",
+    "input_row": 68,
+    "input": {
+      "name": "McGrath Seaplane",
+      "lookup_code": "16Z",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "APT",
+      "key": "50467.1",
       "method": "auto",
       "proposed_on": "2026-12-01"
     },
@@ -142,11 +1559,697 @@
     },
     "display_name": null,
     "study_area": "AF",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50038.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "anvik",
+    "input_row": 70,
+    "input": {
+      "name": "Anvik",
+      "lookup_code": "ANV",
+      "study_area": "FF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50039.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "anvik-seaplane",
+    "input_row": 71,
+    "input": {
+      "name": "Anvik Seaplane",
+      "lookup_code": "K40",
+      "study_area": "FF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50039.11",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "chuathbaluk",
+    "input_row": 72,
+    "input": {
+      "name": "Chuathbaluk",
+      "lookup_code": "9A3",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50104.37",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "crooked-creek",
+    "input_row": 73,
+    "input": {
+      "name": "Crooked Creek",
+      "lookup_code": "CJX",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50132.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "farewell",
+    "input_row": 74,
+    "input": {
+      "name": "Farewell",
+      "lookup_code": "0AA4",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50222.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "farewell-lake-spb",
+    "input_row": 75,
+    "input": {
+      "name": "Farewell Lake SPB",
+      "lookup_code": "FKK",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50223.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "farewell-lake-tin-creek",
+    "input_row": 76,
+    "input": {
+      "name": "Farewell Lake/Tin Creek",
+      "lookup_code": "TNW",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50223.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "flat",
+    "input_row": 77,
+    "input": {
+      "name": "Flat",
+      "lookup_code": "FLT",
+      "study_area": "FF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50230.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "grayling",
+    "input_row": 78,
+    "input": {
+      "name": "Grayling",
+      "lookup_code": "KGX",
+      "study_area": "FF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50280.69",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "holy-cross",
+    "input_row": 79,
+    "input": {
+      "name": "Holy Cross",
+      "lookup_code": "HCA",
+      "study_area": "FF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50318.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "lime-village",
+    "input_row": 80,
+    "input": {
+      "name": "Lime Village",
+      "lookup_code": "2AK",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50449.5",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "nixon-fork-mine",
+    "input_row": 81,
+    "input": {
+      "name": "Nixon Fork Mine",
+      "lookup_code": "AK40",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50467.01",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "nikolai",
+    "input_row": 82,
+    "input": {
+      "name": "Nikolai",
+      "lookup_code": "FSP",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50529.9",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "ophir",
+    "input_row": 83,
+    "input": {
+      "name": "Ophir",
+      "lookup_code": "Z17",
+      "study_area": "FF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50575.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "red-devil",
+    "input_row": 84,
+    "input": {
+      "name": "Red Devil",
+      "lookup_code": "RDV",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50648.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "shageluk",
+    "input_row": 85,
+    "input": {
+      "name": "Shageluk (& Seaplane)",
+      "lookup_code": "SHX",
+      "study_area": "FF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50696.7",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "sleetmute",
+    "input_row": 86,
+    "input": {
+      "name": "Sleetmute",
+      "lookup_code": "SLQ",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50711.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "sparrevohn-lrrs",
+    "input_row": 87,
+    "input": {
+      "name": "Sparrevohn LRRS",
+      "lookup_code": "SVW",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50714.6",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "stony-river-2",
+    "input_row": 88,
+    "input": {
+      "name": "Stony River 2",
+      "lookup_code": "SRV",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50722.01",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "tatalina-lrrs",
+    "input_row": 89,
+    "input": {
+      "name": "Tatalina LRRS",
+      "lookup_code": "TLJ",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50736.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "tatitna",
+    "input_row": 90,
+    "input": {
+      "name": "Tatitna",
+      "lookup_code": "8KA",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50750.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "taylor-mountain-mine",
+    "input_row": 91,
+    "input": {
+      "name": "Taylor Mountain Mine",
+      "lookup_code": "AK64",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": null,
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "tazlina",
+    "input_row": 92,
+    "input": {
+      "name": "Tazlina",
+      "lookup_code": "Z14",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50754.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "tazlina-smokey-lake-seaplane",
+    "input_row": 93,
+    "input": {
+      "name": "Tazlina/Smokey Lake Seaplane",
+      "lookup_code": "5AK",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50754.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "telida",
+    "input_row": 94,
+    "input": {
+      "name": "Telida",
+      "lookup_code": "2K5",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50755.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "yankee-creek",
+    "input_row": 95,
+    "input": {
+      "name": "Yankee Creek",
+      "lookup_code": "A77",
+      "study_area": "FF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50925.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "aleknagik-mission-school",
+    "input_row": 96,
+    "input": {
+      "name": "Aleknagik Mission School",
+      "lookup_code": "4AK7",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50027.6",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "aleknagik-seaplane",
+    "input_row": 97,
+    "input": {
+      "name": "Aleknagik Seaplane",
+      "lookup_code": "Z33",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50027.52",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "aleknagik-new",
+    "input_row": 98,
+    "input": {
+      "name": "Aleknagik/New",
+      "lookup_code": "5A8",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50027.53",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "big-mountain",
+    "input_row": 99,
+    "input": {
+      "name": "Big Mountain",
+      "lookup_code": "37AK",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50068.7",
       "method": "auto",
       "proposed_on": "2026-12-01"
     },
@@ -164,11 +2267,265 @@
     },
     "display_name": null,
     "study_area": "AH",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50108.3",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "dillingham",
+    "input_row": 101,
+    "input": {
+      "name": "Dillingham",
+      "lookup_code": "DLG",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50153.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "egegik",
+    "input_row": 102,
+    "input": {
+      "name": "Egegik",
+      "lookup_code": "EII",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50178.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "ekuk",
+    "input_row": 103,
+    "input": {
+      "name": "Ekuk",
+      "lookup_code": "KKU",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50181.7",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "ekwok",
+    "input_row": 104,
+    "input": {
+      "name": "Ekwok",
+      "lookup_code": "KEK",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50182.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "fort-jensen",
+    "input_row": 105,
+    "input": {
+      "name": "Fort Jensen",
+      "lookup_code": "AK60",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50363.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "igiugig",
+    "input_row": 106,
+    "input": {
+      "name": "Igiugig",
+      "lookup_code": "IGG",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50338.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "iliamna",
+    "input_row": 107,
+    "input": {
+      "name": "Iliamna",
+      "lookup_code": "ILI",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50340.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "katmai-national-park-lake-brooks-seaplane",
+    "input_row": 108,
+    "input": {
+      "name": "Katmai National Park/Lake Brooks Seaplane",
+      "lookup_code": "5Z9",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50407.3",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "king-salmon-and-seaplane",
+    "input_row": 109,
+    "input": {
+      "name": "King Salmon & Seaplane",
+      "lookup_code": "AKN",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50416.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kokhanok",
+    "input_row": 110,
+    "input": {
+      "name": "Kokhanok",
+      "lookup_code": "9K2",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50426.25",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "koliganek",
+    "input_row": 111,
+    "input": {
+      "name": "Koliganek",
+      "lookup_code": "JZZ",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50426.4",
       "method": "auto",
       "proposed_on": "2026-12-01"
     },
@@ -186,11 +2543,825 @@
     },
     "display_name": null,
     "study_area": "AE",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50437.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kvichak",
+    "input_row": 113,
+    "input": {
+      "name": "Kvichak (Diamond J)",
+      "lookup_code": "9Z7",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": null,
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "levelock",
+    "input_row": 114,
+    "input": {
+      "name": "Levelock",
+      "lookup_code": "9Z8",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50449.01",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "manokotak",
+    "input_row": 115,
+    "input": {
+      "name": "Manokotak",
+      "lookup_code": "MBA",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50476.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "nakeen",
+    "input_row": 116,
+    "input": {
+      "name": "Nakeen",
+      "lookup_code": "76Z",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50516.7",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "naknek-and-seaplane",
+    "input_row": 117,
+    "input": {
+      "name": "Naknek & Seaplane",
+      "lookup_code": "5NK",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50517.4",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "new-stuyahok",
+    "input_row": 118,
+    "input": {
+      "name": "New Stuyahok",
+      "lookup_code": "KNW",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50528.7",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "nondalton",
+    "input_row": 119,
+    "input": {
+      "name": "Nondalton",
+      "lookup_code": "5NN",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50540.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "nushagak",
+    "input_row": 120,
+    "input": {
+      "name": "Nushagak",
+      "lookup_code": "AK21",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50153.01",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "pedro-bay",
+    "input_row": 121,
+    "input": {
+      "name": "Pedro Bay",
+      "lookup_code": "4K0",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50587.7",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "pilot-point",
+    "input_row": 122,
+    "input": {
+      "name": "Pilot Point",
+      "lookup_code": "PNP",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50593.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "port-alsworth-natwick",
+    "input_row": 123,
+    "input": {
+      "name": "Port Alsworth/Natwick",
+      "lookup_code": "AK51",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": null,
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "port-heiden",
+    "input_row": 124,
+    "input": {
+      "name": "Port Heiden",
+      "lookup_code": "PTH",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50615.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "portage-creek",
+    "input_row": 125,
+    "input": {
+      "name": "Portage Creek",
+      "lookup_code": "A14",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50609.31",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "shannons-pond-seaplane",
+    "input_row": 126,
+    "input": {
+      "name": "Shannons Pond Seaplane",
+      "lookup_code": "AA15",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50154.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "south-naknek-nr-2",
+    "input_row": 127,
+    "input": {
+      "name": "South Naknek Nr 2",
+      "lookup_code": "WSN",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50714.45",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "tibbetts",
+    "input_row": 128,
+    "input": {
+      "name": "Tibbetts (Naknek)",
+      "lookup_code": "4AK9",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50517.5",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "togiak-village",
+    "input_row": 129,
+    "input": {
+      "name": "Togiak Village",
+      "lookup_code": "TOG",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50764.4",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "twin-hills",
+    "input_row": 130,
+    "input": {
+      "name": "Twin Hills",
+      "lookup_code": "A63",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50776.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "ugashik-bay",
+    "input_row": 131,
+    "input": {
+      "name": "Ugashik Bay",
+      "lookup_code": "UGB",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50594.51",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "ugashik-new",
+    "input_row": 132,
+    "input": {
+      "name": "Ugashik/New",
+      "lookup_code": "9A8",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50790.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "chistochina",
+    "input_row": 133,
+    "input": {
+      "name": "Chistochina",
+      "lookup_code": "CZO",
+      "study_area": "AC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50101.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "chitina",
+    "input_row": 134,
+    "input": {
+      "name": "Chitina",
+      "lookup_code": "CXC",
+      "study_area": "AC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50103.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "clearwater",
+    "input_row": 135,
+    "input": {
+      "name": "Clearwater",
+      "lookup_code": "Z86",
+      "study_area": "AC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AC",
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": null,
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "copper-center-2",
+    "input_row": 136,
+    "input": {
+      "name": "Copper Center 2",
+      "lookup_code": "Z93",
+      "study_area": "AC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50122.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "eureka",
+    "input_row": 137,
+    "input": {
+      "name": "Eureka",
+      "lookup_code": "AZK",
+      "study_area": "AC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "AWOS",
+      "key": "AZK",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "glacier-creek",
+    "input_row": 138,
+    "input": {
+      "name": "Glacier Creek",
+      "lookup_code": "KGZ",
+      "study_area": "AC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50272.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "gulkana",
+    "input_row": 139,
+    "input": {
+      "name": "Gulkana",
+      "lookup_code": "GKN",
+      "study_area": "AC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50281.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "lake-louise",
+    "input_row": 140,
+    "input": {
+      "name": "Lake Louise",
+      "lookup_code": "Z55",
+      "study_area": "AC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50439.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "lake-louise-seaplane",
+    "input_row": 141,
+    "input": {
+      "name": "Lake Louise Seaplane",
+      "lookup_code": "13S",
+      "study_area": "AC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50439.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "may-creek",
+    "input_row": 142,
+    "input": {
+      "name": "May Creek",
+      "lookup_code": "MYK",
+      "study_area": "AC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50482.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "mccarthy-jakes-bar",
+    "input_row": 143,
+    "input": {
+      "name": "McCarthy Jakes Bar",
+      "lookup_code": "AK0",
+      "study_area": "AC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50465.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "mccarthy",
+    "input_row": 144,
+    "input": {
+      "name": "McCarthy",
+      "lookup_code": "15Z",
+      "study_area": "AC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50464.01",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "swift-creek",
+    "input_row": 145,
+    "input": {
+      "name": "Swift Creek (McCarthy area)",
+      "lookup_code": "AK31",
+      "study_area": "AC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50464.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "paxson",
+    "input_row": 146,
+    "input": {
+      "name": "Paxson",
+      "lookup_code": "PXK",
+      "study_area": "AC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50587.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "sheep-mountain",
+    "input_row": 147,
+    "input": {
+      "name": "Sheep Mountain",
+      "lookup_code": "SMU",
+      "study_area": "AC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50698.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "slana-duffys-tavern",
+    "input_row": 148,
+    "input": {
+      "name": "Slana/Duffys Tavern",
+      "lookup_code": "DDT",
+      "study_area": "FC|AC",
+      "review_note": "confirm study area"
+    },
+    "display_name": null,
+    "study_area": null,
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "APT",
+      "key": "50709.",
       "method": "auto",
       "proposed_on": "2026-12-01"
     },
@@ -208,11 +3379,58 @@
     },
     "display_name": null,
     "study_area": "AC",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
       "dataset": "COM",
       "key": "HNE:RCO",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "tolsona-lake-seaplane",
+    "input_row": 150,
+    "input": {
+      "name": "Tolsona Lake Seaplane",
+      "lookup_code": "58A",
+      "study_area": "AC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50767.3",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "whittier",
+    "input_row": 151,
+    "input": {
+      "name": "Whittier",
+      "lookup_code": "IEM",
+      "study_area": "AD",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AD",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50875.",
       "method": "auto",
       "proposed_on": "2026-12-01"
     },
@@ -230,6 +3448,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -252,6 +3471,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -267,13 +3487,14 @@
     "id": "bootleggers-cove",
     "input_row": 154,
     "input": {
-      "name": "Bootlegger\u2019s Cove",
+      "name": "Bootlegger’s Cove",
       "lookup_code": "2AK4",
       "study_area": "AB",
       "review_note": ""
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -296,6 +3517,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -318,6 +3540,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "excluded",
     "match": null,
@@ -337,6 +3560,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -359,6 +3583,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -381,6 +3606,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -403,6 +3629,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -425,6 +3652,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -446,7 +3674,8 @@
       "review_note": ""
     },
     "display_name": null,
-    "study_area": "AB",
+    "study_area": "AF",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -457,7 +3686,8 @@
     },
     "related": [],
     "review_notes": [
-      "2026-12-01: Owner: use AK53, STONY MOUNTAIN LODGE (Lime Village); the FAA name is shown."
+      "2026-12-01: Owner: use AK53, STONY MOUNTAIN LODGE (Lime Village); the FAA name is shown.",
+      "2026-12-01: Owner: study area AF (Stony Mountain Lodge, Lime Village)."
     ]
   },
   {
@@ -471,6 +3701,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -493,6 +3724,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -515,6 +3747,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -537,6 +3770,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -559,6 +3793,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -581,6 +3816,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -605,6 +3841,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -627,6 +3864,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -649,6 +3887,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -671,6 +3910,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -693,6 +3933,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -715,6 +3956,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -737,6 +3979,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -759,6 +4002,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -781,6 +4025,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -803,6 +4048,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -825,6 +4071,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -847,6 +4094,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -869,6 +4117,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -891,6 +4140,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -913,6 +4163,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -937,6 +4188,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -959,6 +4211,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -981,6 +4234,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1003,6 +4257,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1025,6 +4280,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1047,6 +4303,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1069,6 +4326,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1091,6 +4349,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1113,6 +4372,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1135,6 +4395,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1157,6 +4418,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1179,6 +4441,7 @@
     },
     "display_name": null,
     "study_area": "AC",
+    "tier": "primary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1204,6 +4467,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1226,6 +4490,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1248,6 +4513,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1270,6 +4536,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1292,11 +4559,35 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50584.21",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "rainy-pass-lodge",
+    "input_row": 201,
+    "input": {
+      "name": "Rainy Pass Lodge",
+      "lookup_code": "6AK",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50642.1",
       "method": "auto",
       "proposed_on": "2026-12-01"
     },
@@ -1314,6 +4605,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1336,6 +4628,7 @@
     },
     "display_name": null,
     "study_area": "AD",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1350,6 +4643,29 @@
     ]
   },
   {
+    "id": "lawing",
+    "input_row": 204,
+    "input": {
+      "name": "Lawing",
+      "lookup_code": "9Z9",
+      "study_area": "AD",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AD",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50447.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
     "id": "skwentna",
     "input_row": 205,
     "input": {
@@ -1360,6 +4676,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1382,6 +4699,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1404,6 +4722,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1426,6 +4745,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1448,6 +4768,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1470,6 +4791,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1492,6 +4814,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1514,6 +4837,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1536,6 +4860,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1558,6 +4883,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1580,6 +4906,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "excluded",
     "match": null,
@@ -1599,6 +4926,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1623,6 +4951,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "excluded",
     "match": null,
@@ -1642,6 +4971,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1664,6 +4994,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1688,6 +5019,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1710,6 +5042,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1732,6 +5065,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1754,6 +5088,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1776,6 +5111,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1791,13 +5127,14 @@
     "id": "wasilla-gannons-landing",
     "input_row": 225,
     "input": {
-      "name": "Wasilla/Gannon\u2019s Landing",
+      "name": "Wasilla/Gannon’s Landing",
       "lookup_code": "AK83",
       "study_area": "AB",
       "review_note": ""
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1820,6 +5157,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1835,13 +5173,14 @@
     "id": "wasilla-greens-strip",
     "input_row": 227,
     "input": {
-      "name": "Wasilla/Green\u2019s Strip",
+      "name": "Wasilla/Green’s Strip",
       "lookup_code": "AK65",
       "study_area": "AB",
       "review_note": ""
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1864,6 +5203,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1886,6 +5226,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1908,6 +5249,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1930,6 +5272,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1952,6 +5295,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1967,13 +5311,14 @@
     "id": "browns-homestead-big-lake",
     "input_row": 233,
     "input": {
-      "name": "Brown\u2019s Homestead, Big Lake",
+      "name": "Brown’s Homestead, Big Lake",
       "lookup_code": "95AK",
       "study_area": "AB",
       "review_note": ""
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1996,6 +5341,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -2018,6 +5364,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -2040,6 +5387,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -2062,6 +5410,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -2084,6 +5433,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -2106,6 +5456,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -2128,6 +5479,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -2150,6 +5502,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -2172,6 +5525,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -2194,6 +5548,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -2216,6 +5571,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -2238,6 +5594,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -2260,6 +5617,7 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -2282,11 +5640,449 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50877.01",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "akhiok",
+    "input_row": 248,
+    "input": {
+      "name": "Akhiok",
+      "lookup_code": "AKK",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50016.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "chignik",
+    "input_row": 249,
+    "input": {
+      "name": "Chignik",
+      "lookup_code": "AJC",
+      "study_area": "AE|AI",
+      "review_note": "confirm study area"
+    },
+    "display_name": null,
+    "study_area": null,
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "APT",
+      "key": "50097.53",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "chignik-bay-seaplane",
+    "input_row": 250,
+    "input": {
+      "name": "Chignik Bay Seaplane",
+      "lookup_code": "Z78",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50097.5",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "chignik-flats-lagoon",
+    "input_row": 251,
+    "input": {
+      "name": "Chignik Flats/Lagoon",
+      "lookup_code": "KCL",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50097.51",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "chignik-lake",
+    "input_row": 252,
+    "input": {
+      "name": "Chignik Lake",
+      "lookup_code": "A79",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50097.54",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "karluk",
+    "input_row": 253,
+    "input": {
+      "name": "Karluk",
+      "lookup_code": "KYK",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50399.7",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "karluk-lake-seaplane",
+    "input_row": 254,
+    "input": {
+      "name": "Karluk Lake Seaplane",
+      "lookup_code": "KKL",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50399.71",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kodiak",
+    "input_row": 255,
+    "input": {
+      "name": "Kodiak",
+      "lookup_code": "ADQ",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50425.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kodiak-seaplane",
+    "input_row": 256,
+    "input": {
+      "name": "Kodiak (Lily Lake) Seaplane",
+      "lookup_code": "9Z3",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "APT",
+      "key": "50424.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kodiak-muni",
+    "input_row": 257,
+    "input": {
+      "name": "Kodiak Muni",
+      "lookup_code": "KDK",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50423.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "trident-basin-seaplane",
+    "input_row": 258,
+    "input": {
+      "name": "Trident Basin Seaplane",
+      "lookup_code": "T44",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50425.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "larsen-bay",
+    "input_row": 259,
+    "input": {
+      "name": "Larsen Bay",
+      "lookup_code": "2A3",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50439.71",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "lazy-bay-alitak-seaplane",
+    "input_row": 260,
+    "input": {
+      "name": "Lazy Bay/Alitak Seaplane",
+      "lookup_code": "ALZ",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50448.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "moser-bay-seaplane",
+    "input_row": 261,
+    "input": {
+      "name": "Moser Bay Seaplane",
+      "lookup_code": "KMY",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50500.7",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "old-harbor",
+    "input_row": 262,
+    "input": {
+      "name": "Old Harbor",
+      "lookup_code": "6R7",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50558.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "ouzinkie",
+    "input_row": 263,
+    "input": {
+      "name": "Ouzinkie",
+      "lookup_code": "4K5",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50580.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "port-bailey-seaplane",
+    "input_row": 264,
+    "input": {
+      "name": "Port Bailey Seaplane",
+      "lookup_code": "KPY",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50612.3",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "port-lions",
+    "input_row": 265,
+    "input": {
+      "name": "Port Lions",
+      "lookup_code": "ORI",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50615.2",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "west-point-village-seaplane",
+    "input_row": 266,
+    "input": {
+      "name": "West Point Village Seaplane",
+      "lookup_code": "KWP",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50873.3",
       "method": "auto",
       "proposed_on": "2026-12-01"
     },
@@ -2304,11 +6100,541 @@
     },
     "display_name": null,
     "study_area": "JD",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50039.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "metlakatla",
+    "input_row": 268,
+    "input": {
+      "name": "Metlakatla",
+      "lookup_code": "MTM",
+      "study_area": "JD",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JD",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50489.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "ketchikan",
+    "input_row": 269,
+    "input": {
+      "name": "Ketchikan",
+      "lookup_code": "KTN",
+      "study_area": "JD",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JD",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50412.03",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "hydaburg",
+    "input_row": 270,
+    "input": {
+      "name": "Hydaburg",
+      "lookup_code": "HYG",
+      "study_area": "JD",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JD",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50335.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "klawock",
+    "input_row": 271,
+    "input": {
+      "name": "Klawock",
+      "lookup_code": "AKW",
+      "study_area": "JD",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JD",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50420.01",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wrangell",
+    "input_row": 272,
+    "input": {
+      "name": "Wrangell",
+      "lookup_code": "WRG",
+      "study_area": "JD",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JD",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50905.2",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "petersburg",
+    "input_row": 273,
+    "input": {
+      "name": "Petersburg",
+      "lookup_code": "PSG",
+      "study_area": "JC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50590.2",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kake",
+    "input_row": 274,
+    "input": {
+      "name": "Kake",
+      "lookup_code": "AFE",
+      "study_area": "JC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50393.01",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "angoon",
+    "input_row": 275,
+    "input": {
+      "name": "Angoon",
+      "lookup_code": "AGN",
+      "study_area": "JC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50037.6",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "hoonah",
+    "input_row": 276,
+    "input": {
+      "name": "Hoonah",
+      "lookup_code": "HNH",
+      "study_area": "JC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50321.01",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "hoonah-spb",
+    "input_row": 277,
+    "input": {
+      "name": "Hoonah SPB",
+      "lookup_code": "OOH",
+      "study_area": "JC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50321.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "juneau",
+    "input_row": 278,
+    "input": {
+      "name": "Juneau",
+      "lookup_code": "JNU",
+      "study_area": "JC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50385.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "sitka",
+    "input_row": 279,
+    "input": {
+      "name": "Sitka",
+      "lookup_code": "SIT",
+      "study_area": "JF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50703.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "port-alexander",
+    "input_row": 280,
+    "input": {
+      "name": "Port Alexander",
+      "lookup_code": "AHP",
+      "study_area": "JF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50610.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "biorka-island",
+    "input_row": 281,
+    "input": {
+      "name": "Biorka Island",
+      "lookup_code": "BKA",
+      "study_area": "JF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "NAV",
+      "key": "BKA:VORTAC",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "funter-bay",
+    "input_row": 282,
+    "input": {
+      "name": "Funter Bay",
+      "lookup_code": "FNR",
+      "study_area": "JB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JB",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50250.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "elfin-cove",
+    "input_row": 283,
+    "input": {
+      "name": "Elfin Cove",
+      "lookup_code": "ELV",
+      "study_area": "JB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JB",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50196.3",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "gustavus",
+    "input_row": 284,
+    "input": {
+      "name": "Gustavus",
+      "lookup_code": "GST",
+      "study_area": "JB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JB",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50284.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "haines",
+    "input_row": 285,
+    "input": {
+      "name": "Haines",
+      "lookup_code": "HNS",
+      "study_area": "JB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JB",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50296.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "skagway",
+    "input_row": 286,
+    "input": {
+      "name": "Skagway",
+      "lookup_code": "SGY",
+      "study_area": "JB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JB",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50704.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "yakutat",
+    "input_row": 287,
+    "input": {
+      "name": "Yakutat",
+      "lookup_code": "YAK",
+      "study_area": "JE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50920.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "cordova",
+    "input_row": 288,
+    "input": {
+      "name": "Cordova",
+      "lookup_code": "CDV",
+      "study_area": "AD",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AD",
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "APT",
+      "key": "50124.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "middleton-island",
+    "input_row": 289,
+    "input": {
+      "name": "Middleton Island",
+      "lookup_code": "MDO",
+      "study_area": "AD",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AD",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50492.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "valdez",
+    "input_row": 290,
+    "input": {
+      "name": "Valdez",
+      "lookup_code": "VDZ",
+      "study_area": "AD",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AD",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50825.1",
       "method": "auto",
       "proposed_on": "2026-12-01"
     },
@@ -2326,6 +6652,7 @@
     },
     "display_name": null,
     "study_area": "AD",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -2348,11 +6675,1456 @@
     },
     "display_name": null,
     "study_area": "AB",
+    "tier": "primary",
     "notes": "",
     "status": "approved",
     "match": {
       "dataset": "AWOS",
       "key": "IEC",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "port-alsworth",
+    "input_row": 293,
+    "input": {
+      "name": "Port Alsworth",
+      "lookup_code": "TPO",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50610.8",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "puntilla-lake",
+    "input_row": 294,
+    "input": {
+      "name": "Puntilla Lake",
+      "lookup_code": "PTI",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "AWOS",
+      "key": "PTI",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "gambell",
+    "input_row": 295,
+    "input": {
+      "name": "Gambell",
+      "lookup_code": "GAM",
+      "study_area": "FK",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FK",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50260.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "savoonga",
+    "input_row": 296,
+    "input": {
+      "name": "Savoonga",
+      "lookup_code": "SVA",
+      "study_area": "FK",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FK",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50687.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wales",
+    "input_row": 297,
+    "input": {
+      "name": "Wales",
+      "lookup_code": "IWK",
+      "study_area": "FK",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FK",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50860.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "tin-city-lrrs",
+    "input_row": 298,
+    "input": {
+      "name": "Tin City LRRS",
+      "lookup_code": "TNC",
+      "study_area": "FK",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FK",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50760.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "teller",
+    "input_row": 299,
+    "input": {
+      "name": "Teller",
+      "lookup_code": "TER",
+      "study_area": "FJ",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FJ",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50756.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "nome",
+    "input_row": 300,
+    "input": {
+      "name": "Nome",
+      "lookup_code": "OME",
+      "study_area": "FJ",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FJ",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50540.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "golovin",
+    "input_row": 301,
+    "input": {
+      "name": "Golovin",
+      "lookup_code": "GLV",
+      "study_area": "FJ",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FJ",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50275.01",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "koyuk",
+    "input_row": 302,
+    "input": {
+      "name": "Koyuk",
+      "lookup_code": "KKA",
+      "study_area": "FJ",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FJ",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50433.2",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "unalakleet",
+    "input_row": 303,
+    "input": {
+      "name": "Unalakleet",
+      "lookup_code": "UNK",
+      "study_area": "FJ",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FJ",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50799.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "st-michael",
+    "input_row": 304,
+    "input": {
+      "name": "St. Michael",
+      "lookup_code": "SMK",
+      "study_area": "FJ",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FJ",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50681.11",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kaltag",
+    "input_row": 305,
+    "input": {
+      "name": "Kaltag",
+      "lookup_code": "KAL",
+      "study_area": "FF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50398.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "nulato",
+    "input_row": 306,
+    "input": {
+      "name": "Nulato",
+      "lookup_code": "NUL",
+      "study_area": "FF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50550.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "galena",
+    "input_row": 307,
+    "input": {
+      "name": "Galena",
+      "lookup_code": "GAL",
+      "study_area": "FF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FF",
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "APT",
+      "key": "50258.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "ruby",
+    "input_row": 308,
+    "input": {
+      "name": "Ruby",
+      "lookup_code": "RBY",
+      "study_area": "FF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FF",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50670.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "nenana",
+    "input_row": 309,
+    "input": {
+      "name": "Nenana",
+      "lookup_code": "ENN",
+      "study_area": "FC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50524.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "mckinley-park",
+    "input_row": 310,
+    "input": {
+      "name": "McKinley Park",
+      "lookup_code": "INR",
+      "study_area": "FC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50470.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "fairbanks",
+    "input_row": 311,
+    "input": {
+      "name": "Fairbanks",
+      "lookup_code": "FAI",
+      "study_area": "FC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50219.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "ft-wainwright-ladd-aaf",
+    "input_row": 312,
+    "input": {
+      "name": "Ft. Wainwright/Ladd AAF",
+      "lookup_code": "FBK",
+      "study_area": "FC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50216.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "eielson-afb",
+    "input_row": 313,
+    "input": {
+      "name": "Eielson AFB",
+      "lookup_code": "EIL",
+      "study_area": "FC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50217.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "delta-junction-ft-greeley",
+    "input_row": 314,
+    "input": {
+      "name": "Delta Junction Ft. Greeley",
+      "lookup_code": "BIG",
+      "study_area": "FC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FC",
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "APT",
+      "key": "50146.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "northway",
+    "input_row": 315,
+    "input": {
+      "name": "Northway",
+      "lookup_code": "ORT",
+      "study_area": "FC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50544.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "manley-hot-springs",
+    "input_row": 316,
+    "input": {
+      "name": "Manley Hot Springs",
+      "lookup_code": "MLY",
+      "study_area": "FC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FC",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50475.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "tanana",
+    "input_row": 317,
+    "input": {
+      "name": "Tanana",
+      "lookup_code": "TAL",
+      "study_area": "FB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FB",
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "APT",
+      "key": "50746.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "eagle",
+    "input_row": 318,
+    "input": {
+      "name": "Eagle",
+      "lookup_code": "EAA",
+      "study_area": "FB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FB",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50175.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "fort-yukon",
+    "input_row": 319,
+    "input": {
+      "name": "Fort Yukon",
+      "lookup_code": "FYU",
+      "study_area": "FB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FB",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50235.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "arctic-village",
+    "input_row": 320,
+    "input": {
+      "name": "Arctic Village",
+      "lookup_code": "ARC",
+      "study_area": "FB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FB",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50039.8",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "central",
+    "input_row": 321,
+    "input": {
+      "name": "Central",
+      "lookup_code": "CEM",
+      "study_area": "FB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FB",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50090.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "ambler",
+    "input_row": 322,
+    "input": {
+      "name": "Ambler",
+      "lookup_code": "AFM",
+      "study_area": "FE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50029.61",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "shungnak",
+    "input_row": 323,
+    "input": {
+      "name": "Shungnak",
+      "lookup_code": "SHG",
+      "study_area": "FE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50702.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "huslia",
+    "input_row": 324,
+    "input": {
+      "name": "Huslia",
+      "lookup_code": "HLA",
+      "study_area": "FE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50330.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "indian-mountain-lrrs",
+    "input_row": 325,
+    "input": {
+      "name": "Indian Mountain LRRS",
+      "lookup_code": "UTO",
+      "study_area": "FE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50822.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "bettles",
+    "input_row": 326,
+    "input": {
+      "name": "Bettles",
+      "lookup_code": "BTT",
+      "study_area": "FE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50062.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "prospect-creek",
+    "input_row": 327,
+    "input": {
+      "name": "Prospect Creek",
+      "lookup_code": "PPC",
+      "study_area": "FE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FE",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50620.2",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "shishmaref",
+    "input_row": 328,
+    "input": {
+      "name": "Shishmaref",
+      "lookup_code": "SHH",
+      "study_area": "FI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FI",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50701.01",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "deering",
+    "input_row": 329,
+    "input": {
+      "name": "Deering",
+      "lookup_code": "DEE",
+      "study_area": "FI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FI",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50145.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "buckland",
+    "input_row": 330,
+    "input": {
+      "name": "Buckland",
+      "lookup_code": "BVK",
+      "study_area": "FI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FI",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50073.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "selawik",
+    "input_row": 331,
+    "input": {
+      "name": "Selawik",
+      "lookup_code": "WLK",
+      "study_area": "FI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FI",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50692.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kotzebue",
+    "input_row": 332,
+    "input": {
+      "name": "Kotzebue",
+      "lookup_code": "OTZ",
+      "study_area": "FI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FI",
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "APT",
+      "key": "50429.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "noatak",
+    "input_row": 333,
+    "input": {
+      "name": "Noatak",
+      "lookup_code": "WTK",
+      "study_area": "FI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FI",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50536.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kivalina",
+    "input_row": 334,
+    "input": {
+      "name": "Kivalina",
+      "lookup_code": "KVL",
+      "study_area": "FI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FI",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50417.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "red-dog",
+    "input_row": 335,
+    "input": {
+      "name": "Red Dog",
+      "lookup_code": "DGG",
+      "study_area": "FI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FI",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50651.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "point-hope",
+    "input_row": 336,
+    "input": {
+      "name": "Point Hope",
+      "lookup_code": "PHO",
+      "study_area": "FI",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FI",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50601.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "anaktuvuk-pass",
+    "input_row": 337,
+    "input": {
+      "name": "Anaktuvuk Pass",
+      "lookup_code": "AKP",
+      "study_area": "FH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50032.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "galbraith-lake",
+    "input_row": 338,
+    "input": {
+      "name": "Galbraith Lake",
+      "lookup_code": "GBH",
+      "study_area": "FH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FH",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50257.5",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "cape-lisburne",
+    "input_row": 339,
+    "input": {
+      "name": "Cape Lisburne",
+      "lookup_code": "LUR",
+      "study_area": "FG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50082.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "point-lay",
+    "input_row": 340,
+    "input": {
+      "name": "Point Lay",
+      "lookup_code": "PIZ",
+      "study_area": "FG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50601.3",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wainwright",
+    "input_row": 341,
+    "input": {
+      "name": "Wainwright",
+      "lookup_code": "AWI",
+      "study_area": "FG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50855.2",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "atqasuk",
+    "input_row": 342,
+    "input": {
+      "name": "Atqasuk",
+      "lookup_code": "ATK",
+      "study_area": "FG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50044.5",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "barrow",
+    "input_row": 343,
+    "input": {
+      "name": "Barrow",
+      "lookup_code": "BRW",
+      "study_area": "FG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FG",
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": null,
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "umiat",
+    "input_row": 344,
+    "input": {
+      "name": "Umiat",
+      "lookup_code": "UMT",
+      "study_area": "FG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50795.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "nuiqsut",
+    "input_row": 345,
+    "input": {
+      "name": "Nuiqsut",
+      "lookup_code": "AQT",
+      "study_area": "FG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50548.8",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "nuiqsut-2",
+    "input_row": 346,
+    "input": {
+      "name": "Nuiqsut",
+      "lookup_code": "AK15",
+      "study_area": "FG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FG",
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "APT",
+      "key": "50140.72",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kuparuk",
+    "input_row": 347,
+    "input": {
+      "name": "Kuparuk",
+      "lookup_code": "UBW",
+      "study_area": "FG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50437.51",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "deadhorse",
+    "input_row": 348,
+    "input": {
+      "name": "Deadhorse",
+      "lookup_code": "SCC",
+      "study_area": "FG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50140.7",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "barter-island-lrrs",
+    "input_row": 349,
+    "input": {
+      "name": "Barter Island LRRS",
+      "lookup_code": "BTI",
+      "study_area": "FG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "FG",
+    "tier": "primary",
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50055.5",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "healy-river",
+    "input_row": 350,
+    "input": {
+      "name": "Healy River",
+      "lookup_code": "HRR",
+      "study_area": "",
+      "review_note": "assign study area"
+    },
+    "display_name": null,
+    "study_area": null,
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "APT",
+      "key": "50308.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "minchumina",
+    "input_row": 351,
+    "input": {
+      "name": "Minchumina",
+      "lookup_code": "MHM",
+      "study_area": "",
+      "review_note": "assign study area"
+    },
+    "display_name": null,
+    "study_area": null,
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "APT",
+      "key": "50497.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "shaktoolik",
+    "input_row": 352,
+    "input": {
+      "name": "Shaktoolik",
+      "lookup_code": "2C7",
+      "study_area": "",
+      "review_note": "assign study area"
+    },
+    "display_name": null,
+    "study_area": null,
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "APT",
+      "key": "50697.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "white-mountain",
+    "input_row": 353,
+    "input": {
+      "name": "White Mountain",
+      "lookup_code": "WMO",
+      "study_area": "",
+      "review_note": "assign study area"
+    },
+    "display_name": null,
+    "study_area": null,
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "APT",
+      "key": "50874.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "big-river-lakes",
+    "input_row": 354,
+    "input": {
+      "name": "Big River Lakes",
+      "lookup_code": "LVR",
+      "study_area": "",
+      "review_note": "assign study area"
+    },
+    "display_name": null,
+    "study_area": null,
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "AWOS",
+      "key": "LVR",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "merrill-pass-west",
+    "input_row": 355,
+    "input": {
+      "name": "Merrill Pass West",
+      "lookup_code": "ERW",
+      "study_area": "",
+      "review_note": "assign study area"
+    },
+    "display_name": null,
+    "study_area": null,
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "AWOS",
+      "key": "ERW",
       "method": "auto",
       "proposed_on": "2026-12-01"
     },

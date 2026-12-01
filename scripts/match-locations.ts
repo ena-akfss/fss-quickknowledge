@@ -119,6 +119,7 @@ rows.forEach((r, i) => {
       input: { name: r.name, lookup_code: r.lookup_code, study_area: r.study_area, review_note: r.review_note },
       display_name: null,
       study_area: areas.length === 1 ? areas[0] : null,
+      tier: "primary",
       notes: "",
       status: "draft",
       match: null,
@@ -285,19 +286,21 @@ rows.forEach((r, i) => {
   if (rec.status === "draft" && flags.some((f) => f.blocking)) rec.status = "needs_review";
 });
 
-// Study-area sanity check: flag locations far from the rest of their area (median position).
+// Study-area sanity check: flag locations unusually far from the rest of their area,
+// relative to how spread out that area is (long areas like the Aleutians stretch far).
 const median = (xs: number[]) => { const v = [...xs].sort((a, b) => a - b); return v[Math.floor(v.length / 2)]; };
 for (const code of new Set(manual.map((m) => m.study_area).filter(Boolean) as string[])) {
-  const members = manual.filter((m) => m.study_area === code).map((m) => ({ m, f: faaOut.find((x) => x.id === m.id) })).filter((x) => x.f);
+  const members = manual.filter((m) => m.study_area === code && m.status !== "excluded").map((m) => ({ m, f: faaOut.find((x) => x.id === m.id) })).filter((x) => x.f);
   if (members.length < 5) continue;
   const cLat = median(members.map((x) => x.f!.lat)), cLon = median(members.map((x) => x.f!.lon));
-  for (const { m, f } of members) {
-    const d = distanceNm(cLat, cLon, f!.lat, f!.lon);
-    if (d > 150) report.find((r) => r.id === m.id)?.flags.push({
+  const dists = members.map(({ f }) => distanceNm(cLat, cLon, f!.lat, f!.lon));
+  const limit = Math.max(150, 3 * median(dists));
+  members.forEach(({ m }, i) => {
+    if (dists[i] > limit) report.find((r) => r.id === m.id)?.flags.push({
       code: "study_area_far", blocking: true,
-      detail: `${Math.round(d)} nm from the middle of the other ${code} locations. Confirm the study area.`,
+      detail: `${Math.round(dists[i])} nm from the middle of the other ${code} locations (most are within ${Math.round(median(dists))} nm). Confirm the study area.`,
     });
-  }
+  });
 }
 
 manual.sort((a, b) => a.input_row - b.input_row);

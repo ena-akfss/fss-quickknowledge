@@ -18,6 +18,8 @@ const STOP = new Set(["the", "and", "of", "at", "airport", "airstrip", "strip", 
 export function normalizeName(s: string): string {
   let t = s.toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "");
   t = t.replace(/[’'`]/g, "").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ");
+  t = t.replace(/\bmc ([a-z])/g, "mc$1"); // FAA writes "MC GRATH" for McGrath
+  t = t.replace(/l{2,}/g, "l");          // FAA spellings like LILLY vs Lily
   for (const [re, rep] of ABBREV) t = t.replace(re, rep);
   return t.replace(/\s+/g, " ").trim();
 }

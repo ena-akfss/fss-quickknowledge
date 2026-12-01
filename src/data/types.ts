@@ -22,6 +22,8 @@ export interface ManualLocation {
   input: { name: string; lookup_code: string; study_area: string; review_note: string };
   display_name: string | null;
   study_area: string | null;
+  /** Owner's choice; secondary locations are hidden by default. */
+  tier: "primary" | "secondary";
   notes: string;
   status: RecordStatus;
   match: { dataset: Dataset; key: string; method: "auto" | "manual"; proposed_on: string } | null;
@@ -114,6 +116,7 @@ export interface SiteLocation {
   icao_id: string | null;
   lat: number;
   lon: number;
+  tier: "primary" | "secondary";
   study_area: string | null;
   cue: string | null;
   status: Status;

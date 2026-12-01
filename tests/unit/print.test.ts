@@ -65,3 +65,22 @@ describe("water and mountain names on AB sheets", async () => {
     expect(names.some((n) => /ALASKA RANGE|CHUGACH/.test(n))).toBe(true);
   });
 });
+
+describe("every study area prints cleanly (all matched records)", () => {
+  const manual = load("data/manual/locations.json") as { id: string; study_area: string | null; status: string }[];
+  const faa = load("data/generated/locations-faa.json").records as { id: string; lat: number; lon: number }[];
+  const layouts = load("data/manual/print-layouts.json").areas;
+  const areas = [...new Set(manual.map((m) => m.study_area).filter(Boolean))] as string[];
+  for (const a of areas.sort()) {
+    it(`${a}: all labels placed without problems`, () => {
+      const locs = manual.filter((m) => m.study_area === a && m.status !== "excluded" && faa.some((f) => f.id === m.id))
+        .map((m) => ({ ...faa.find((f) => f.id === m.id)!, id: m.id, name: m.id, study_area: a })) as unknown as SiteLocation[];
+      for (const paper of ["letter", "tabloid"] as Paper[]) for (const version of ["blank", "numbered"] as Version[]) {
+        for (const s of planSheets(locs, layouts[a] ?? { insets: [], adjustments: {} }, paper, version)) {
+          expect(s.layout.unplaced, `${a} ${paper} ${version} ${s.id}`).toEqual([]);
+          expect(layoutProblems(s.points, s.layout, { frame: s.frame, label: s.label, obstacles: s.obstacles })).toEqual([]);
+        }
+      }
+    });
+  }
+});

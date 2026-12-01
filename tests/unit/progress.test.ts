@@ -53,4 +53,9 @@ describe("decks", () => {
     expect(deckLocations(all, ["AB"]).map((l) => l.id)).toEqual(["a", "c"]);
     expect(deckLocations(all, ["AB", "AJ"]).map((l) => l.id)).toEqual(["a", "c", "d"]);
   });
+  it("leaves secondary locations out unless included", () => {
+    const all = [{ ...loc("a", "ANC", "PANC"), tier: "primary" }, { ...loc("b", "16AK", null), tier: "secondary" }] as SiteLocation[];
+    expect(deckLocations(all, ["AB"]).map((l) => l.id)).toEqual(["a"]);
+    expect(deckLocations(all, ["AB"], true).map((l) => l.id)).toEqual(["a", "b"]);
+  });
 });

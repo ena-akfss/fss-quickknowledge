@@ -189,7 +189,9 @@ export function PrintSheets({ locations, meta, initialArea }: { locations: SiteL
   const [reliefs, setReliefs] = useState<Record<string, string | null>>({});
   useEffect(() => { import("../assets/basemap.json").then((m) => setLand(m.default as unknown as GeoJSON.FeatureCollection)); }, []);
 
-  const areaLocs = useMemo(() => locations.filter((l) => l.study_area === area), [locations, area]);
+  const [secondary, setSecondary] = useState(false);
+  const hasSecondary = locations.some((l) => l.study_area === area && l.tier === "secondary");
+  const areaLocs = useMemo(() => locations.filter((l) => l.study_area === area && (secondary || l.tier !== "secondary")), [locations, area, secondary]);
   const layout = (layouts.areas as unknown as Record<string, AreaLayout>)[area] ?? EMPTY_LAYOUT;
   const sheets = useMemo(() => (areaLocs.length ? planSheets(areaLocs, layout, paper, version) : []), [areaLocs, layout, paper, version]);
   const nums = useMemo(() => numbering(sheets), [sheets]);
@@ -243,6 +245,7 @@ export function PrintSheets({ locations, meta, initialArea }: { locations: SiteL
         </div>
         <div class="row">
           <label class="switch"><input type="checkbox" checked={showRelief} onChange={(e) => setShowRelief(e.currentTarget.checked)} />Shaded relief</label>
+          {hasSecondary && <label class="switch"><input type="checkbox" checked={secondary} onChange={(e) => setSecondary(e.currentTarget.checked)} />Include secondary locations</label>}
           <label class="switch"><input type="checkbox" checked={names} onChange={(e) => setNames(e.currentTarget.checked)} />Water and mountain names</label>
         </div>
         <div class="row">

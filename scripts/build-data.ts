@@ -49,6 +49,7 @@ for (const m of manual) {
     lon: f.lon,
     // Approving a record approves its study area assignment (the owner's grouping).
     study_area: m.study_area,
+    tier: m.tier,
     cue: cue?.text ?? null,
     status: m.status === "approved" && blocking.has(m.id) ? "needs_review" : m.status,
     chart: chart ? { path: `charts/${m.id}.pdf`, pages: chart.pages, edition: charts.edition.effective } : null,

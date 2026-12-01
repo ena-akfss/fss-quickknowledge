@@ -5,7 +5,7 @@
   "items": {
     "type": "object",
     "additionalProperties": false,
-    "required": ["id", "input_row", "input", "display_name", "study_area", "notes", "status", "match", "related", "review_notes"],
+    "required": ["id", "input_row", "input", "display_name", "study_area", "tier", "notes", "status", "match", "related", "review_notes"],
     "properties": {
       "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Permanent. Never change once approved." },
       "input_row": { "type": "integer", "minimum": 1 },
@@ -21,6 +21,7 @@
       },
       "display_name": { "type": ["string", "null"] },
       "study_area": { "type": ["string", "null"], "pattern": "^[A-Z]{2}$" },
+      "tier": { "enum": ["primary", "secondary"], "description": "Owner's choice. Secondary locations are hidden by default on the map, in practice and on printouts." },
       "notes": { "type": "string" },
       "status": { "enum": ["draft", "approved", "needs_review", "excluded"] },
       "match": {

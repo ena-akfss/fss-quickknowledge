@@ -52,6 +52,18 @@ function boxPolygon([w, s, e, n]: Inset["box"]): GeoJSON.Polygon {
   return { type: "Polygon", coordinates: [ring.reverse()] };
 }
 
+/** Points to fit the overview to; a tiny area (one location) gets a margin so the map has a sensible scale. */
+function spreadPoints(area: SiteLocation[]): GeoJSON.MultiPoint {
+  const pts = area.map((l) => [l.lon, l.lat]);
+  const lons = pts.map((p) => p[0]), lats = pts.map((p) => p[1]);
+  const span = Math.max(Math.max(...lons) - Math.min(...lons), (Math.max(...lats) - Math.min(...lats)) * 2);
+  if (span < 1) {
+    const cx = (Math.max(...lons) + Math.min(...lons)) / 2, cy = (Math.max(...lats) + Math.min(...lats)) / 2;
+    pts.push([cx - 1, cy - 0.5], [cx + 1, cy + 0.5]);
+  }
+  return { type: "MultiPoint", coordinates: pts };
+}
+
 /** Number every location once, sheet by sheet, north to south then west to east. */
 export function numbering(sheets: { locs: SiteLocation[] }[]): Map<string, number> {
   const m = new Map<string, number>();
@@ -92,7 +104,7 @@ export function planSheets(allInArea: SiteLocation[], layout: AreaLayout, paper:
     const frame = { x: MARGIN, y: MARGIN + HEADER, w: P.w - MARGIN * 2, h: P.h - MARGIN * 2 - HEADER - FOOTER - answerH };
     const fitGeo: GeoJSON.GeoJSON = g.box
       ? boxPolygon(g.box)
-      : { type: "MultiPoint", coordinates: area.map((l) => [l.lon, l.lat]) };
+      : spreadPoints(area);
     const projection = projectionFor(frame, fitGeo, g.box ? 8 : label.w * 0.55);
     const pts = g.locs.map((l) => { const [x, y] = projection([l.lon, l.lat])!; return { id: l.id, x, y }; });
     const context = i === 0 ? area.filter((l) => used.has(l.id)) : area.filter((l) => !g.locs.includes(l)).filter((l) => {

@@ -19,7 +19,9 @@ export function LocationPanel({ loc, meta, onClose }: { loc: SiteLocation; meta:
         </div>
         <button class="icon-btn" onClick={onClose} aria-label="Close details"><Icon name="x" /></button>
       </div>
-      {loc.status !== "approved" && <p style="margin-top:8px"><StatusBadge status={loc.status} /></p>}
+      {(loc.status !== "approved" || loc.tier === "secondary") && (
+        <p class="row" style="margin-top:8px;gap:6px"><StatusBadge status={loc.status} />{loc.tier === "secondary" && <span class="badge neutral">Secondary</span>}</p>
+      )}
       {(loc.faa_id || loc.icao_id) && (
         <div class="codes">
           {loc.faa_id && <div class="code-box"><span class="lbl">FAA ID</span><span class="val">{loc.faa_id}</span></div>}

@@ -55,6 +55,61 @@
         }
       ],
       "adjustments": {}
+    },
+    "AG": {
+      "insets": [
+        {
+          "id": "bethel",
+          "title": "Bethel and the lower Kuskokwim",
+          "box": [
+            -162.75,
+            60.55,
+            -160.85,
+            61.1
+          ]
+        }
+      ],
+      "adjustments": {}
+    },
+    "AH": {
+      "insets": [
+        {
+          "id": "naknek",
+          "title": "King Salmon and Naknek",
+          "box": [
+            -157.4,
+            58.55,
+            -156.3,
+            58.85
+          ]
+        },
+        {
+          "id": "dillingham",
+          "title": "Dillingham and Aleknagik",
+          "box": [
+            -158.95,
+            58.85,
+            -158.2,
+            59.4
+          ]
+        }
+      ],
+      "adjustments": {}
+    },
+    "AE": {
+      "insets": [
+        {
+          "id": "kodiak",
+          "title": "Kodiak",
+          "box": [
+            -152.65,
+            57.6,
+            -152.25,
+            57.9
+          ]
+        }
+      ],
+      "adjustments": {}
     }
   }
 }

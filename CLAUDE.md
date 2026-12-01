@@ -24,7 +24,10 @@ Review: Liam approves content. Statuses are `draft`, `approved` and `needs_revie
 - **Matching:** pinned by NASR site number (airports) or dataset key (AWOS, WXL, COM, NAV). ICAO codes come only from NASR `ICAO_ID`. Codes are never built from "PA" plus the FAA ID.
 - **Co-located facilities** ("X & Seaplane", "& Heliport") form one study location, per the owner.
 - **Cues** must not contain the full name or a code. Word overlap is allowed, per the owner. The shared list and per-location assignments live in `data/manual/cues.json`, and text and assignment are approved separately. Claude drafts them from map position (`data/manual/cue-regions.json`, `npm run cues:propose`). Liam approves them.
-- **Study areas:** approving a record approves its study-area assignment, so the public build shows the area code. Area names stay hidden publicly until they are checked against a public weather reference (`data/manual/study-areas.json` status). A location more than 150 nm from the middle of its area gets a blocking `study_area_far` flag.
+- **Study areas:** approving a record approves its study-area assignment, so the public build shows the area code. Area names stay hidden publicly until they are checked against a public weather reference (`data/manual/study-areas.json` status). A location unusually far from the rest of its area (more than max(150 nm, 3 × the area's median distance)) gets a blocking `study_area_far` flag.
+- **Tiers:** each location is `primary` or `secondary` (owner's list, `tier` in `data/manual/locations.json`). Secondary locations are hidden by default on the map, in flash cards and quizzes, and on printouts, with a switch to include them.
+- **Owner decisions:** a match the owner confirms is stored with `match.method: "manual"`, which resolves code and name questions. Locations the owner removes get `status: "excluded"`: the id is kept so it is never reused, and they are never published. Open questions for Liam live in `docs/OPEN_QUESTIONS.md`.
+- **Duplicate names:** when two locations share a display name, the site adds the town (`label`, e.g. "Island Lake (Kenai)").
 - **Practice:** flash cards use Leitner spaced repetition (`src/lib/progress.ts`). Missed cards return 3 cards later and are due again the same day. Progress lives in browser storage, with JSON export and import (merge keeps the most recently practised card). Keyboard: Space flips; 1, 2 and 3 rate.
 - **Printable maps:** D3 Alaska Albers projection, with an overview sheet plus inset sheets per area (`data/manual/print-layouts.json`, which also holds hand-set label offsets). Label placement (`src/print/layout.ts`) is greedy with retries and local repair. Tests assert no overlaps, crossings or unplaced labels for every AB sheet. Outliers more than 150 nm away are listed, not drawn. Shaded relief (`src/print/relief.ts`) is rendered in the browser from AWS Terrain Tiles (Terrarium PNG, CORS-enabled), reprojected per sheet with a pale tint and hillshade. Every sheet prints the required terrain attribution. Without tiles, sheets print plain. Water, lake, range and peak names (`src/assets/geo-labels.json`, built by `npm run data:geolabels` from Natural Earth) are placed after the location labels and never cover them. Natural Earth has no Kenai or Talkeetna Mountains: smaller features would need USGS GNIS.
 - **Map hover tag:** with a mouse, hovering near a pin shows its name and FAA ID at the cursor, and clicking opens the detail panel. The tag is extra only, because touch has no hover, and quiz maps never show it.
@@ -49,7 +52,7 @@ Data update (manual, from FAA downloads):
 
 ```bash
 npm run data:nasr -- --dir <unzipped NASR CSV folder>
-npm run data:match               # Phase 1 sample; add -- --all for every input row
+npm run data:match -- --all      # every input row (without --all: the Phase 1 sample only)
 npm run data:charts -- --pdf <CS_AK_YYYYMMDD.pdf> --split public/charts
 npm run validate && npm run report    # → reports/review-report.md / .html
 npm run approve -- --area AB     # after review; skips rows with open questions

@@ -1,7 +1,7 @@
 {
   "nasr_cycle": "2026-11-26",
   "generated_on": "2026-12-01",
-  "scope": "phase1-sample",
+  "scope": "all",
   "results": [
     {
       "id": "adak-island",
@@ -12,6 +12,11 @@
           "code": "name_differs",
           "blocking": false,
           "detail": "Input \"Adak Island\" vs FAA \"ADAK\" (ADAK ISLAND, airport)."
+        },
+        {
+          "code": "study_area_far",
+          "blocking": true,
+          "detail": "385 nm from the middle of the other AJ locations (most are within 70 nm). Confirm the study area."
         }
       ],
       "candidates": [
@@ -25,6 +30,75 @@
           "score": 1,
           "lat": 51.88358277,
           "lon": -176.64248222
+        }
+      ]
+    },
+    {
+      "id": "akutan",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50022.1",
+          "code": "7AK",
+          "name": "AKUTAN",
+          "city": "AKUTAN",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 54.14461111,
+          "lon": -165.60410833
+        }
+      ]
+    },
+    {
+      "id": "atka",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "study_area_far",
+          "blocking": true,
+          "detail": "294 nm from the middle of the other AJ locations (most are within 70 nm). Confirm the study area."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50040.5",
+          "code": "AKA",
+          "name": "ATKA",
+          "city": "ATKA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 52.22058333,
+          "lon": -174.20619444
+        }
+      ]
+    },
+    {
+      "id": "bear-lake-johnsons-landing",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Bear Lake - Johnson’s Landing\" vs FAA \"JOHNSONS LANDING\" (BEAR LAKE, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50057.4",
+          "code": "Z52",
+          "name": "JOHNSONS LANDING",
+          "city": "BEAR LAKE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 56.03668555,
+          "lon": -160.26620527
         }
       ]
     },
@@ -73,6 +147,25 @@
       ]
     },
     {
+      "id": "cold-bay",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50114.",
+          "code": "CDB",
+          "name": "COLD BAY",
+          "city": "COLD BAY",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 55.20591666,
+          "lon": -162.72625
+        }
+      ]
+    },
+    {
       "id": "eareckson-as-shemya",
       "result": "matched",
       "name_score": 1,
@@ -98,6 +191,739 @@
       ]
     },
     {
+      "id": "false-pass",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50221.5",
+          "code": "KFP",
+          "name": "FALSE PASS",
+          "city": "FALSE PASS",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 54.84786111,
+          "lon": -163.40711111
+        }
+      ]
+    },
+    {
+      "id": "herendeen-bay",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50310.15",
+          "code": "AK33",
+          "name": "HERENDEEN BAY",
+          "city": "HERENDEEN BAY",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 55.801395,
+          "lon": -160.89925444
+        }
+      ]
+    },
+    {
+      "id": "king-cove",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50414.1",
+          "code": "KVC",
+          "name": "KING COVE",
+          "city": "KING COVE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 55.11638416,
+          "lon": -162.26653555
+        }
+      ]
+    },
+    {
+      "id": "nelson-lagoon",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50523.35",
+          "code": "OUL",
+          "name": "NELSON LAGOON",
+          "city": "NELSON LAGOON",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 56.00753611,
+          "lon": -161.16036722
+        }
+      ]
+    },
+    {
+      "id": "nikolski-as",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "study_area_far",
+          "blocking": true,
+          "detail": "314 nm from the middle of the other AI locations (most are within 48 nm). Confirm the study area."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50530.",
+          "code": "IKO",
+          "name": "NIKOLSKI AS",
+          "city": "NIKOLSKI",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 52.94155555,
+          "lon": -168.84902777
+        }
+      ]
+    },
+    {
+      "id": "perryville",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50588.61",
+          "code": "PEV",
+          "name": "PERRYVILLE",
+          "city": "PERRYVILLE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 55.90672361,
+          "lon": -159.16082916
+        }
+      ]
+    },
+    {
+      "id": "port-moller",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50114.02",
+          "code": "1AK3",
+          "name": "PORT MOLLER",
+          "city": "COLD BAY",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 56.00598583,
+          "lon": -160.56079194
+        }
+      ]
+    },
+    {
+      "id": "st-george",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50680.4",
+          "code": "PBV",
+          "name": "ST GEORGE",
+          "city": "ST GEORGE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 56.57736111,
+          "lon": -169.66372222
+        }
+      ]
+    },
+    {
+      "id": "st-paul-island",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50682.",
+          "code": "SNP",
+          "name": "ST PAUL ISLAND",
+          "city": "ST PAUL ISLAND",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 57.16630555,
+          "lon": -170.22255555
+        }
+      ]
+    },
+    {
+      "id": "sand-point",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50684.4",
+          "code": "SDP",
+          "name": "SAND POINT",
+          "city": "SAND POINT",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 55.31369527,
+          "lon": -160.52142472
+        }
+      ]
+    },
+    {
+      "id": "squaw-harbor-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Squaw Harbor Seaplane\" vs FAA \"SQUAW HARBOR\" (SQUAW HARBOR, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50717.1",
+          "code": "36H",
+          "name": "SQUAW HARBOR",
+          "city": "SQUAW HARBOR",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 55.23333916,
+          "lon": -160.55202638
+        }
+      ]
+    },
+    {
+      "id": "unalaska-dutch-harbor",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Unalaska/Dutch Harbor\" vs FAA \"UNALASKA\" (UNALASKA, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50801.",
+          "code": "DUT",
+          "name": "UNALASKA",
+          "city": "UNALASKA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 53.89894444,
+          "lon": -166.54502777
+        }
+      ]
+    },
+    {
+      "id": "akiachak",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50017.",
+          "code": "Z13",
+          "name": "AKIACHAK",
+          "city": "AKIACHAK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 60.91380972,
+          "lon": -161.49332916
+        }
+      ]
+    },
+    {
+      "id": "akiachak-seaplane-base",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Akiachak Seaplane Base\" vs FAA \"AKIACHAK\" (AKIACHAK, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50017.1",
+          "code": "KKI",
+          "name": "AKIACHAK",
+          "city": "AKIACHAK",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 60.90786472,
+          "lon": -161.43507722
+        }
+      ]
+    },
+    {
+      "id": "akiak",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50020.",
+          "code": "AKI",
+          "name": "AKIAK",
+          "city": "AKIAK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 60.90289722,
+          "lon": -161.23058333
+        }
+      ]
+    },
+    {
+      "id": "alakanuk",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50024.1",
+          "code": "AUK",
+          "name": "ALAKANUK",
+          "city": "ALAKANUK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.68305555,
+          "lon": -164.72219444
+        }
+      ]
+    },
+    {
+      "id": "atmautluak",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50044.",
+          "code": "4A2",
+          "name": "ATMAUTLUAK",
+          "city": "ATMAUTLUAK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 60.86787472,
+          "lon": -162.274275
+        }
+      ]
+    },
+    {
+      "id": "bethel",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50061.1",
+          "code": "BET",
+          "name": "BETHEL",
+          "city": "BETHEL",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 60.77855777,
+          "lon": -161.83717666
+        }
+      ]
+    },
+    {
+      "id": "bethel-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Bethel Seaplane\" vs FAA \"BETHEL\" (BETHEL, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50060.2",
+          "code": "Z59",
+          "name": "BETHEL",
+          "city": "BETHEL",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 60.78202527,
+          "lon": -161.74312888
+        }
+      ]
+    },
+    {
+      "id": "hangar-lake-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Hangar Lake Seaplane\" vs FAA \"HANGAR LAKE\" (BETHEL, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50060.1",
+          "code": "Z58",
+          "name": "HANGAR LAKE",
+          "city": "BETHEL",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 60.80448611,
+          "lon": -161.72069444
+        }
+      ]
+    },
+    {
+      "id": "cape-newenham-lrrs",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50084.",
+          "code": "EHM",
+          "name": "CAPE NEWENHAM LRRS",
+          "city": "CAPE NEWENHAM",
+          "facility_type": "military_airfield",
+          "score": 1,
+          "lat": 58.64815,
+          "lon": -162.06380277
+        }
+      ]
+    },
+    {
+      "id": "cape-romanzof-lrrs",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50088.",
+          "code": "CZF",
+          "name": "CAPE ROMANZOF LRRS",
+          "city": "CAPE ROMANZOF",
+          "facility_type": "military_airfield",
+          "score": 1,
+          "lat": 61.78101436,
+          "lon": -166.03957541
+        }
+      ]
+    },
+    {
+      "id": "chefornak",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50095.12",
+          "code": "CFK",
+          "name": "CHEFORNAK",
+          "city": "CHEFORNAK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 60.13679638,
+          "lon": -164.27904861
+        }
+      ]
+    },
+    {
+      "id": "chevak",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50096.22",
+          "code": "VAK",
+          "name": "CHEVAK",
+          "city": "CHEVAK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.54083333,
+          "lon": -165.60088888
+        }
+      ]
+    },
+    {
+      "id": "eek",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50177.",
+          "code": "EEK",
+          "name": "EEK",
+          "city": "EEK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 60.21369444,
+          "lon": -162.04388888
+        }
+      ]
+    },
+    {
+      "id": "emmonak",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50198.61",
+          "code": "ENM",
+          "name": "EMMONAK",
+          "city": "EMMONAK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.78613888,
+          "lon": -164.49075
+        }
+      ]
+    },
+    {
+      "id": "goodnews",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50277.",
+          "code": "GNU",
+          "name": "GOODNEWS",
+          "city": "GOODNEWS",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.11786111,
+          "lon": -161.57366666
+        }
+      ]
+    },
+    {
+      "id": "hooper-bay",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50322.",
+          "code": "HPB",
+          "name": "HOOPER BAY",
+          "city": "HOOPER BAY",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.52387055,
+          "lon": -166.14662277
+        }
+      ]
+    },
+    {
+      "id": "kalskag",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50397.",
+          "code": "KLG",
+          "name": "KALSKAG",
+          "city": "KALSKAG",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.53597222,
+          "lon": -160.34558333
+        }
+      ]
+    },
+    {
+      "id": "kasigluk",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50405.5",
+          "code": "Z09",
+          "name": "KASIGLUK",
+          "city": "KASIGLUK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 60.87333333,
+          "lon": -162.52430555
+        }
+      ]
+    },
+    {
+      "id": "kipnuk",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50416.31",
+          "code": "IIK",
+          "name": "KIPNUK",
+          "city": "KIPNUK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.93161111,
+          "lon": -164.02811111
+        }
+      ]
+    },
+    {
+      "id": "kongiganak",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50426.6",
+          "code": "DUY",
+          "name": "KONGIGANAK",
+          "city": "KONGIGANAK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.96163055,
+          "lon": -162.88059305
+        }
+      ]
+    },
+    {
+      "id": "kotlik",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50427.61",
+          "code": "2A9",
+          "name": "KOTLIK",
+          "city": "KOTLIK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 63.03058333,
+          "lon": -163.53263888
+        }
+      ]
+    },
+    {
+      "id": "kwethluk",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50438.5",
+          "code": "KWT",
+          "name": "KWETHLUK",
+          "city": "KWETHLUK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 60.79033333,
+          "lon": -161.44369444
+        }
+      ]
+    },
+    {
+      "id": "kwigillingok",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50438.61",
+          "code": "GGV",
+          "name": "KWIGILLINGOK",
+          "city": "KWIGILLINGOK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.87568888,
+          "lon": -163.1680875
+        }
+      ]
+    },
+    {
+      "id": "kwigillingok-seaplane",
+      "result": "unmatched",
+      "name_score": null,
+      "flags": [
+        {
+          "code": "code_not_found",
+          "blocking": true,
+          "detail": "KWK is not in the current NASR airport, navaid, weather, communications or identifier data."
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "id": "marshall-don-hunter-sr",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50480.01",
+          "code": "MDM",
+          "name": "MARSHALL DON HUNTER SR",
+          "city": "MARSHALL",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.86416666,
+          "lon": -162.02611111
+        }
+      ]
+    },
+    {
       "id": "mekoryuk",
       "result": "matched",
       "name_score": 1,
@@ -113,6 +939,154 @@
           "score": 1,
           "lat": 60.37238888,
           "lon": -166.27019444
+        }
+      ]
+    },
+    {
+      "id": "mountain-village",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50502.",
+          "code": "MOU",
+          "name": "MOUNTAIN VILLAGE",
+          "city": "MOUNTAIN VILLAGE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.09477777,
+          "lon": -163.68286111
+        }
+      ]
+    },
+    {
+      "id": "napakiak",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50520.01",
+          "code": "WNA",
+          "name": "NAPAKIAK",
+          "city": "NAPAKIAK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 60.69033333,
+          "lon": -161.9785
+        }
+      ]
+    },
+    {
+      "id": "napaskiak-airport-and-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Napaskiak Airport & Seaplane\" vs FAA \"NAPASKIAK\" (NAPASKIAK, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50520.18",
+          "code": "PKA",
+          "name": "NAPASKIAK",
+          "city": "NAPASKIAK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 60.7029125,
+          "lon": -161.7783075
+        }
+      ]
+    },
+    {
+      "id": "newtok",
+      "result": "unmatched",
+      "name_score": 0,
+      "flags": [
+        {
+          "code": "code_name_mismatch",
+          "blocking": true,
+          "detail": "EWU is FAA \"MERTARVIK\" (MERTARVIK); input name is \"Newtok\"."
+        },
+        {
+          "code": "better_name_match",
+          "blocking": true,
+          "detail": "Name matches WWT \"NEWTOK\" better than EWU."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50488.76",
+          "code": "EWU",
+          "name": "MERTARVIK",
+          "city": "MERTARVIK",
+          "facility_type": "airport",
+          "score": 0,
+          "lat": 60.81040222,
+          "lon": -164.49943972
+        },
+        {
+          "dataset": "APT",
+          "key": "50529.01",
+          "code": "WWT",
+          "name": "NEWTOK",
+          "city": "NEWTOK",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 60.92365416,
+          "lon": -164.65621388
+        }
+      ]
+    },
+    {
+      "id": "newtok-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Newtok Seaplane\" vs FAA \"NEWTOK\" (NEWTOK, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50529.01",
+          "code": "WWT",
+          "name": "NEWTOK",
+          "city": "NEWTOK",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 60.92365416,
+          "lon": -164.65621388
+        }
+      ]
+    },
+    {
+      "id": "nightmute",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50529.75",
+          "code": "IGT",
+          "name": "NIGHTMUTE",
+          "city": "NIGHTMUTE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 60.46917083,
+          "lon": -164.7040375
         }
       ]
     },
@@ -142,6 +1116,327 @@
       ]
     },
     {
+      "id": "pilot-station",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50594.7",
+          "code": "0AK",
+          "name": "PILOT STATION",
+          "city": "PILOT STATION",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.96147697,
+          "lon": -162.94235461
+        }
+      ]
+    },
+    {
+      "id": "platinum",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50598.",
+          "code": "PTU",
+          "name": "PLATINUM",
+          "city": "PLATINUM",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.01783055,
+          "lon": -161.82719166
+        }
+      ]
+    },
+    {
+      "id": "quinhagak",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50623.4",
+          "code": "AQH",
+          "name": "QUINHAGAK",
+          "city": "QUINHAGAK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.75509305,
+          "lon": -161.84536555
+        }
+      ]
+    },
+    {
+      "id": "russian-mission-kako",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Russian Mission/Kako\" vs FAA \"KAKO\" (RUSSIAN MISSION, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50672.01",
+          "code": "9AK2",
+          "name": "KAKO",
+          "city": "RUSSIAN MISSION",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.899,
+          "lon": -161.43972222
+        }
+      ]
+    },
+    {
+      "id": "russian-mission-and-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Russian Mission & Seaplane\" vs FAA \"RUSSIAN MISSION\" (RUSSIAN MISSION, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50672.",
+          "code": "RSH",
+          "name": "RUSSIAN MISSION",
+          "city": "RUSSIAN MISSION",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.77489027,
+          "lon": -161.31939872
+        }
+      ]
+    },
+    {
+      "id": "st-marys",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50680.8",
+          "code": "KSM",
+          "name": "ST MARY'S",
+          "city": "ST MARY'S",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.06081527,
+          "lon": -163.30183916
+        }
+      ]
+    },
+    {
+      "id": "scammon-bay-and-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Scammon Bay & Seaplane\" vs FAA \"SCAMMON BAY\" (SCAMMON BAY, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50690.",
+          "code": "SCM",
+          "name": "SCAMMON BAY",
+          "city": "SCAMMON BAY",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.84454166,
+          "lon": -165.57375
+        }
+      ]
+    },
+    {
+      "id": "sheldon-point-and-seaplane",
+      "result": "unmatched",
+      "name_score": 0,
+      "flags": [
+        {
+          "code": "code_name_mismatch",
+          "blocking": true,
+          "detail": "SXP is FAA \"NUNAM IQUA\" (NUNAM IQUA); input name is \"Sheldon Point & Seaplane\"."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50698.71",
+          "code": "SXP",
+          "name": "NUNAM IQUA",
+          "city": "NUNAM IQUA",
+          "facility_type": "airport",
+          "score": 0,
+          "lat": 62.52041638,
+          "lon": -164.84764583
+        }
+      ]
+    },
+    {
+      "id": "toksook-bay",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50766.4",
+          "code": "OOK",
+          "name": "TOKSOOK BAY",
+          "city": "TOKSOOK BAY",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 60.54133638,
+          "lon": -165.08718388
+        }
+      ]
+    },
+    {
+      "id": "tuluksak",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50771.",
+          "code": "TLT",
+          "name": "TULUKSAK",
+          "city": "TULUKSAK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.08772777,
+          "lon": -160.92335277
+        }
+      ]
+    },
+    {
+      "id": "tuntutuliak",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50772.6",
+          "code": "A61",
+          "name": "TUNTUTULIAK",
+          "city": "TUNTUTULIAK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 60.35110833,
+          "lon": -162.65461111
+        }
+      ]
+    },
+    {
+      "id": "tuntutuliak-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Tuntutuliak Seaplane\" vs FAA \"TUNTUTULIAK\" (TUNTUTULIAK, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50772.4",
+          "code": "Z20",
+          "name": "TUNTUTULIAK",
+          "city": "TUNTUTULIAK",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 60.34145666,
+          "lon": -162.66562055
+        }
+      ]
+    },
+    {
+      "id": "tununak",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50773.",
+          "code": "4KA",
+          "name": "TUNUNAK",
+          "city": "TUNUNAK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 60.56952777,
+          "lon": -165.24627777
+        }
+      ]
+    },
+    {
+      "id": "mcgrath",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50467.",
+          "code": "MCG",
+          "name": "MC GRATH",
+          "city": "MC GRATH",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.952785,
+          "lon": -155.60705083
+        }
+      ]
+    },
+    {
+      "id": "mcgrath-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"McGrath Seaplane\" vs FAA \"MC GRATH\" (MC GRATH, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50467.1",
+          "code": "16Z",
+          "name": "MC GRATH",
+          "city": "MC GRATH",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 62.957985,
+          "lon": -155.59317916
+        }
+      ]
+    },
+    {
       "id": "aniak",
       "result": "matched",
       "name_score": 1,
@@ -157,6 +1452,651 @@
           "score": 1,
           "lat": 61.58140527,
           "lon": -159.54529805
+        }
+      ]
+    },
+    {
+      "id": "anvik",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50039.1",
+          "code": "ANV",
+          "name": "ANVIK",
+          "city": "ANVIK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.64733333,
+          "lon": -160.19005555
+        }
+      ]
+    },
+    {
+      "id": "anvik-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Anvik Seaplane\" vs FAA \"ANVIK\" (ANVIK, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50039.11",
+          "code": "K40",
+          "name": "ANVIK",
+          "city": "ANVIK",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 62.65622388,
+          "lon": -160.20544861
+        }
+      ]
+    },
+    {
+      "id": "chuathbaluk",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50104.37",
+          "code": "9A3",
+          "name": "CHUATHBALUK",
+          "city": "CHUATHBALUK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.57905555,
+          "lon": -159.21563888
+        }
+      ]
+    },
+    {
+      "id": "crooked-creek",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50132.1",
+          "code": "CJX",
+          "name": "CROOKED CREEK",
+          "city": "CROOKED CREEK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.87111861,
+          "lon": -158.13795638
+        }
+      ]
+    },
+    {
+      "id": "farewell",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50222.",
+          "code": "0AA4",
+          "name": "FAREWELL",
+          "city": "FAREWELL",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.50918333,
+          "lon": -153.89062638
+        }
+      ]
+    },
+    {
+      "id": "farewell-lake-spb",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Farewell Lake SPB\" vs FAA \"FAREWELL LAKE\" (FAREWELL LAKE, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50223.1",
+          "code": "FKK",
+          "name": "FAREWELL LAKE",
+          "city": "FAREWELL LAKE",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 62.54245388,
+          "lon": -153.62251
+        }
+      ]
+    },
+    {
+      "id": "farewell-lake-tin-creek",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Farewell Lake/Tin Creek\" vs FAA \"TIN CREEK\" (FAREWELL LAKE, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50223.",
+          "code": "TNW",
+          "name": "TIN CREEK",
+          "city": "FAREWELL LAKE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.53212222,
+          "lon": -153.61278888
+        }
+      ]
+    },
+    {
+      "id": "flat",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50230.",
+          "code": "FLT",
+          "name": "FLAT",
+          "city": "FLAT",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.45278055,
+          "lon": -157.98674722
+        }
+      ]
+    },
+    {
+      "id": "grayling",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50280.69",
+          "code": "KGX",
+          "name": "GRAYLING",
+          "city": "GRAYLING",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.8920853,
+          "lon": -160.06639688
+        }
+      ]
+    },
+    {
+      "id": "holy-cross",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50318.",
+          "code": "HCA",
+          "name": "HOLY CROSS",
+          "city": "HOLY CROSS",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.18830555,
+          "lon": -159.77494444
+        }
+      ]
+    },
+    {
+      "id": "lime-village",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50449.5",
+          "code": "2AK",
+          "name": "LIME VILLAGE",
+          "city": "LIME VILLAGE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.35913055,
+          "lon": -155.44038611
+        }
+      ]
+    },
+    {
+      "id": "nixon-fork-mine",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50467.01",
+          "code": "AK40",
+          "name": "NIXON FORK MINE",
+          "city": "MC GRATH",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 63.22918055,
+          "lon": -154.76033611
+        }
+      ]
+    },
+    {
+      "id": "nikolai",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50529.9",
+          "code": "FSP",
+          "name": "NIKOLAI",
+          "city": "NIKOLAI",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 63.01855888,
+          "lon": -154.35843805
+        }
+      ]
+    },
+    {
+      "id": "ophir",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50575.",
+          "code": "Z17",
+          "name": "OPHIR",
+          "city": "OPHIR",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 63.14591944,
+          "lon": -156.52890833
+        }
+      ]
+    },
+    {
+      "id": "red-devil",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50648.",
+          "code": "RDV",
+          "name": "RED DEVIL",
+          "city": "RED DEVIL",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.78805555,
+          "lon": -157.35025
+        }
+      ]
+    },
+    {
+      "id": "shageluk",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50696.7",
+          "code": "SHX",
+          "name": "SHAGELUK",
+          "city": "SHAGELUK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.69230555,
+          "lon": -159.56922222
+        }
+      ]
+    },
+    {
+      "id": "sleetmute",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50711.",
+          "code": "SLQ",
+          "name": "SLEETMUTE",
+          "city": "SLEETMUTE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.70050944,
+          "lon": -157.16584972
+        }
+      ]
+    },
+    {
+      "id": "sparrevohn-lrrs",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50714.6",
+          "code": "SVW",
+          "name": "SPARREVOHN LRRS",
+          "city": "SPARREVOHN",
+          "facility_type": "military_airfield",
+          "score": 1,
+          "lat": 61.09711388,
+          "lon": -155.57480833
+        }
+      ]
+    },
+    {
+      "id": "stony-river-2",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50722.01",
+          "code": "SRV",
+          "name": "STONY RIVER 2",
+          "city": "STONY RIVER",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.78975,
+          "lon": -156.58852777
+        }
+      ]
+    },
+    {
+      "id": "tatalina-lrrs",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50736.",
+          "code": "TLJ",
+          "name": "TATALINA LRRS",
+          "city": "TAKOTNA",
+          "facility_type": "military_airfield",
+          "score": 1,
+          "lat": 62.89491527,
+          "lon": -155.9780125
+        }
+      ]
+    },
+    {
+      "id": "tatitna",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50750.",
+          "code": "8KA",
+          "name": "TATITNA",
+          "city": "TATITNA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.29328694,
+          "lon": -153.36195305
+        }
+      ]
+    },
+    {
+      "id": "taylor-mountain-mine",
+      "result": "unmatched",
+      "name_score": 0,
+      "flags": [
+        {
+          "code": "code_name_mismatch",
+          "blocking": true,
+          "detail": "AK64 is FAA \"SCOOTERS\" (SKWENTNA); input name is \"Taylor Mountain Mine\"."
+        },
+        {
+          "code": "better_name_match",
+          "blocking": true,
+          "detail": "Name matches ATM \"TAYLOR MOUNTAIN\" better than AK64."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50708.06",
+          "code": "AK64",
+          "name": "SCOOTERS",
+          "city": "SKWENTNA",
+          "facility_type": "airport",
+          "score": 0,
+          "lat": 61.94842222,
+          "lon": -151.52418611
+        },
+        {
+          "dataset": "APT",
+          "key": "50753.",
+          "code": "ATM",
+          "name": "TAYLOR MOUNTAIN",
+          "city": "TAYLOR MOUNTAIN MINE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 60.86777777,
+          "lon": -157.39194444
+        }
+      ]
+    },
+    {
+      "id": "tazlina",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "study_area_far",
+          "blocking": true,
+          "detail": "233 nm from the middle of the other AF locations (most are within 58 nm). Confirm the study area."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50754.",
+          "code": "Z14",
+          "name": "TAZLINA",
+          "city": "TAZLINA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.06478861,
+          "lon": -146.46052194
+        }
+      ]
+    },
+    {
+      "id": "tazlina-smokey-lake-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Tazlina/Smokey Lake Seaplane\" vs FAA \"TAZLINA/SMOKEY LAKE\" (TAZLINA, seaplane base)."
+        },
+        {
+          "code": "study_area_far",
+          "blocking": true,
+          "detail": "234 nm from the middle of the other AF locations (most are within 58 nm). Confirm the study area."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50754.1",
+          "code": "5AK",
+          "name": "TAZLINA/SMOKEY LAKE",
+          "city": "TAZLINA",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 62.06344805,
+          "lon": -146.44946552
+        }
+      ]
+    },
+    {
+      "id": "telida",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50755.",
+          "code": "2K5",
+          "name": "TELIDA",
+          "city": "TELIDA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 63.37898472,
+          "lon": -153.28421527
+        }
+      ]
+    },
+    {
+      "id": "yankee-creek",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Yankee Creek\" vs FAA \"YANKEE CREEK 2\" (YANKEE CREEK, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50925.1",
+          "code": "A77",
+          "name": "YANKEE CREEK 2",
+          "city": "YANKEE CREEK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 63.00186805,
+          "lon": -156.36736027
+        }
+      ]
+    },
+    {
+      "id": "aleknagik-mission-school",
+      "result": "matched",
+      "name_score": 0.67,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Aleknagik Mission School\" vs FAA \"ALEKNAGIK MISSION STRIP\" (ALEKNAGIK, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50027.6",
+          "code": "4AK7",
+          "name": "ALEKNAGIK MISSION STRIP",
+          "city": "ALEKNAGIK",
+          "facility_type": "airport",
+          "score": 0.67,
+          "lat": 59.28092333,
+          "lon": -158.59720027
+        }
+      ]
+    },
+    {
+      "id": "aleknagik-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Aleknagik Seaplane\" vs FAA \"ALEKNAGIK\" (ALEKNAGIK, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50027.52",
+          "code": "Z33",
+          "name": "ALEKNAGIK",
+          "city": "ALEKNAGIK",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 59.27397805,
+          "lon": -158.62358916
+        }
+      ]
+    },
+    {
+      "id": "aleknagik-new",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50027.53",
+          "code": "5A8",
+          "name": "ALEKNAGIK /NEW",
+          "city": "ALEKNAGIK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.28255555,
+          "lon": -158.61786666
+        }
+      ]
+    },
+    {
+      "id": "big-mountain",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50068.7",
+          "code": "37AK",
+          "name": "BIG MOUNTAIN",
+          "city": "BIG MOUNTAIN",
+          "facility_type": "military_airfield",
+          "score": 1,
+          "lat": 59.36124666,
+          "lon": -155.25882138
         }
       ]
     },
@@ -180,6 +2120,232 @@
       ]
     },
     {
+      "id": "dillingham",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50153.",
+          "code": "DLG",
+          "name": "DILLINGHAM",
+          "city": "DILLINGHAM",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.04466666,
+          "lon": -158.5055
+        }
+      ]
+    },
+    {
+      "id": "egegik",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50178.1",
+          "code": "EII",
+          "name": "EGEGIK",
+          "city": "EGEGIK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 58.18549027,
+          "lon": -157.37542777
+        }
+      ]
+    },
+    {
+      "id": "ekuk",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50181.7",
+          "code": "KKU",
+          "name": "EKUK",
+          "city": "EKUK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 58.8111925,
+          "lon": -158.5588425
+        }
+      ]
+    },
+    {
+      "id": "ekwok",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50182.",
+          "code": "KEK",
+          "name": "EKWOK",
+          "city": "EKWOK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.35683944,
+          "lon": -157.47113861
+        }
+      ]
+    },
+    {
+      "id": "fort-jensen",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50363.",
+          "code": "AK60",
+          "name": "FORT JENSEN",
+          "city": "JENSENS",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 57.88509972,
+          "lon": -157.09682027
+        }
+      ]
+    },
+    {
+      "id": "igiugig",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50338.",
+          "code": "IGG",
+          "name": "IGIUGIG",
+          "city": "IGIUGIG",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.32404166,
+          "lon": -155.90177277
+        }
+      ]
+    },
+    {
+      "id": "iliamna",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50340.",
+          "code": "ILI",
+          "name": "ILIAMNA",
+          "city": "ILIAMNA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.75557811,
+          "lon": -154.91775225
+        }
+      ]
+    },
+    {
+      "id": "katmai-national-park-lake-brooks-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Katmai National Park/Lake Brooks Seaplane\" vs FAA \"LAKE BROOKS\" (KATMAI NATIONAL PARK, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50407.3",
+          "code": "5Z9",
+          "name": "LAKE BROOKS",
+          "city": "KATMAI NATIONAL PARK",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 58.55484305,
+          "lon": -155.7773875
+        }
+      ]
+    },
+    {
+      "id": "king-salmon-and-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"King Salmon & Seaplane\" vs FAA \"KING SALMON\" (KING SALMON, airport)."
+        },
+        {
+          "code": "colocated_candidates",
+          "blocking": false,
+          "detail": "Nearby in NASR: AK51 BIG CREEK (airport). Confirm which belong to this study location."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50416.",
+          "code": "AKN",
+          "name": "KING SALMON",
+          "city": "KING SALMON",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 58.676495,
+          "lon": -156.64869
+        }
+      ]
+    },
+    {
+      "id": "kokhanok",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50426.25",
+          "code": "9K2",
+          "name": "KOKHANOK",
+          "city": "KOKHANOK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.43328611,
+          "lon": -154.80259166
+        }
+      ]
+    },
+    {
+      "id": "koliganek",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50426.4",
+          "code": "JZZ",
+          "name": "KOLIGANEK",
+          "city": "KOLIGANEK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.72675,
+          "lon": -157.26025
+        }
+      ]
+    },
+    {
       "id": "kulik-lake",
       "result": "matched",
       "name_score": 1,
@@ -195,6 +2361,787 @@
           "score": 1,
           "lat": 58.96500555,
           "lon": -155.0956125
+        }
+      ]
+    },
+    {
+      "id": "kvichak",
+      "result": "unmatched",
+      "name_score": null,
+      "flags": [
+        {
+          "code": "code_not_found",
+          "blocking": true,
+          "detail": "9Z7 is not in the current NASR airport, navaid, weather, communications or identifier data."
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "id": "levelock",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50449.01",
+          "code": "9Z8",
+          "name": "LEVELOCK",
+          "city": "LEVELOCK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.12708333,
+          "lon": -156.85988888
+        }
+      ]
+    },
+    {
+      "id": "manokotak",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50476.",
+          "code": "MBA",
+          "name": "MANOKOTAK",
+          "city": "MANOKOTAK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 58.93205555,
+          "lon": -158.90188888
+        }
+      ]
+    },
+    {
+      "id": "nakeen",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50516.7",
+          "code": "76Z",
+          "name": "NAKEEN",
+          "city": "NAKEEN",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 58.927605,
+          "lon": -157.04715222
+        }
+      ]
+    },
+    {
+      "id": "naknek-and-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Naknek & Seaplane\" vs FAA \"NAKNEK\" (NAKNEK, airport)."
+        },
+        {
+          "code": "colocated_candidates",
+          "blocking": false,
+          "detail": "Nearby in NASR: 4AK9 TIBBETTS (airport). Confirm which belong to this study location."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50517.4",
+          "code": "5NK",
+          "name": "NAKNEK",
+          "city": "NAKNEK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 58.73466286,
+          "lon": -157.02521041
+        }
+      ]
+    },
+    {
+      "id": "new-stuyahok",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50528.7",
+          "code": "KNW",
+          "name": "NEW STUYAHOK",
+          "city": "NEW STUYAHOK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.45152777,
+          "lon": -157.37316666
+        }
+      ]
+    },
+    {
+      "id": "nondalton",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50540.1",
+          "code": "5NN",
+          "name": "NONDALTON",
+          "city": "NONDALTON",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.98023027,
+          "lon": -154.83917472
+        }
+      ]
+    },
+    {
+      "id": "nushagak",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50153.01",
+          "code": "AK21",
+          "name": "NUSHAGAK",
+          "city": "DILLINGHAM",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.13258333,
+          "lon": -157.77718055
+        }
+      ]
+    },
+    {
+      "id": "pedro-bay",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50587.7",
+          "code": "4K0",
+          "name": "PEDRO BAY",
+          "city": "PEDRO BAY",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.79694444,
+          "lon": -154.12997222
+        }
+      ]
+    },
+    {
+      "id": "pilot-point",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50593.",
+          "code": "PNP",
+          "name": "PILOT POINT",
+          "city": "PILOT POINT",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 57.58038055,
+          "lon": -157.57195694
+        }
+      ]
+    },
+    {
+      "id": "port-alsworth-natwick",
+      "result": "unmatched",
+      "name_score": 0,
+      "flags": [
+        {
+          "code": "code_name_mismatch",
+          "blocking": true,
+          "detail": "AK51 is FAA \"BIG CREEK\" (KING SALMON); input name is \"Port Alsworth/Natwick\"."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50416.24",
+          "code": "AK51",
+          "name": "BIG CREEK",
+          "city": "KING SALMON",
+          "facility_type": "airport",
+          "score": 0,
+          "lat": 58.64694036,
+          "lon": -156.57987013
+        }
+      ]
+    },
+    {
+      "id": "port-heiden",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50615.",
+          "code": "PTH",
+          "name": "PORT HEIDEN",
+          "city": "PORT HEIDEN",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 56.95910111,
+          "lon": -158.63336194
+        }
+      ]
+    },
+    {
+      "id": "portage-creek",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50609.31",
+          "code": "A14",
+          "name": "PORTAGE CREEK",
+          "city": "PORTAGE CREEK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 58.906525,
+          "lon": -157.71116666
+        }
+      ]
+    },
+    {
+      "id": "shannons-pond-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Shannons Pond Seaplane\" vs FAA \"SHANNONS POND\" (DILLINGHAM, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50154.",
+          "code": "AA15",
+          "name": "SHANNONS POND",
+          "city": "DILLINGHAM",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 59.05897555,
+          "lon": -158.57719
+        }
+      ]
+    },
+    {
+      "id": "south-naknek-nr-2",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50714.45",
+          "code": "WSN",
+          "name": "SOUTH NAKNEK NR 2",
+          "city": "SOUTH NAKNEK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 58.70208333,
+          "lon": -157.00258333
+        }
+      ]
+    },
+    {
+      "id": "tibbetts",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50517.5",
+          "code": "4AK9",
+          "name": "TIBBETTS",
+          "city": "NAKNEK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 58.73426972,
+          "lon": -157.00714194
+        }
+      ]
+    },
+    {
+      "id": "togiak-village",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Togiak Village\" vs FAA \"TOGIAK\" (TOGIAK VILLAGE, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50764.4",
+          "code": "TOG",
+          "name": "TOGIAK",
+          "city": "TOGIAK VILLAGE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.05355555,
+          "lon": -160.39677777
+        }
+      ]
+    },
+    {
+      "id": "twin-hills",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50776.",
+          "code": "A63",
+          "name": "TWIN HILLS",
+          "city": "TWIN HILLS",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.074525,
+          "lon": -160.27504166
+        }
+      ]
+    },
+    {
+      "id": "ugashik-bay",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50594.51",
+          "code": "UGB",
+          "name": "UGASHIK BAY",
+          "city": "PILOT POINT",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 57.42535805,
+          "lon": -157.73986555
+        }
+      ]
+    },
+    {
+      "id": "ugashik-new",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Ugashik/New\" vs FAA \"UGASHIK\" (UGASHIK, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50790.1",
+          "code": "9A8",
+          "name": "UGASHIK",
+          "city": "UGASHIK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 57.523425,
+          "lon": -157.39599444
+        }
+      ]
+    },
+    {
+      "id": "chistochina",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50101.",
+          "code": "CZO",
+          "name": "CHISTOCHINA",
+          "city": "CHISTOCHINA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.56233333,
+          "lon": -144.67244444
+        }
+      ]
+    },
+    {
+      "id": "chitina",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50103.",
+          "code": "CXC",
+          "name": "CHITINA",
+          "city": "CHITINA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.58320277,
+          "lon": -144.42980277
+        }
+      ]
+    },
+    {
+      "id": "clearwater",
+      "result": "unmatched",
+      "name_score": null,
+      "flags": [
+        {
+          "code": "code_not_found",
+          "blocking": true,
+          "detail": "Z86 is not in the current NASR airport, navaid, weather, communications or identifier data."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50109.01",
+          "code": "Z84",
+          "name": "CLEAR",
+          "city": "CLEAR",
+          "facility_type": "airport",
+          "score": 0.75,
+          "lat": 64.30038888,
+          "lon": -149.11652777
+        },
+        {
+          "dataset": "APT",
+          "key": "50216.31",
+          "code": "2AK2",
+          "name": "CLEAR CREEK",
+          "city": "FAIRBANKS /FT WAINWRIGHT/",
+          "facility_type": "military_airfield",
+          "score": 0.75,
+          "lat": 64.45345861,
+          "lon": -147.56349194
+        }
+      ]
+    },
+    {
+      "id": "copper-center-2",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50122.1",
+          "code": "Z93",
+          "name": "COPPER CENTER 2",
+          "city": "COPPER CENTER",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.94119,
+          "lon": -145.29408083
+        }
+      ]
+    },
+    {
+      "id": "eureka",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "non_airport",
+          "blocking": false,
+          "detail": "Not in the airport dataset. NASR lists AZK as: AWOS-3P; WXL."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "AWOS",
+          "key": "AZK",
+          "code": "AZK",
+          "name": "AWOS-3P EUREKA",
+          "city": "EUREKA",
+          "facility_type": "weather_station",
+          "score": 1,
+          "lat": 61.93699583,
+          "lon": -147.168865
+        },
+        {
+          "dataset": "APT",
+          "key": "50200.19",
+          "code": "3AK1",
+          "name": "SKELTON",
+          "city": "EUREKA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.93798333,
+          "lon": -147.17008055
+        },
+        {
+          "dataset": "APT",
+          "key": "50202.",
+          "code": "2Z2",
+          "name": "EUREKA CREEK",
+          "city": "EUREKA CREEK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 65.17591138,
+          "lon": -150.22053861
+        }
+      ]
+    },
+    {
+      "id": "glacier-creek",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50272.",
+          "code": "KGZ",
+          "name": "GLACIER CREEK",
+          "city": "GLACIER CREEK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.45513444,
+          "lon": -142.38095083
+        }
+      ]
+    },
+    {
+      "id": "gulkana",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50281.",
+          "code": "GKN",
+          "name": "GULKANA",
+          "city": "GULKANA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.15433472,
+          "lon": -145.45529166
+        }
+      ]
+    },
+    {
+      "id": "lake-louise",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50439.",
+          "code": "Z55",
+          "name": "LAKE LOUISE",
+          "city": "LAKE LOUISE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.29161805,
+          "lon": -146.57735
+        }
+      ]
+    },
+    {
+      "id": "lake-louise-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Lake Louise Seaplane\" vs FAA \"LAKE LOUISE\" (LAKE LOUISE, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50439.1",
+          "code": "13S",
+          "name": "LAKE LOUISE",
+          "city": "LAKE LOUISE",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 62.28285527,
+          "lon": -146.51886694
+        }
+      ]
+    },
+    {
+      "id": "may-creek",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50482.",
+          "code": "MYK",
+          "name": "MAY CREEK",
+          "city": "MAY CREEK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.33616111,
+          "lon": -142.68588611
+        }
+      ]
+    },
+    {
+      "id": "mccarthy-jakes-bar",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"McCarthy Jakes Bar\" vs FAA \"JAKES BAR\" (MCCARTHY, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50465.",
+          "code": "AK0",
+          "name": "JAKES BAR",
+          "city": "MCCARTHY",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.21887222,
+          "lon": -142.89121111
+        }
+      ]
+    },
+    {
+      "id": "mccarthy",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50464.01",
+          "code": "15Z",
+          "name": "MCCARTHY",
+          "city": "MCCARTHY",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.43781908,
+          "lon": -142.902503
+        }
+      ]
+    },
+    {
+      "id": "swift-creek",
+      "result": "matched",
+      "name_score": 0.75,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50464.1",
+          "code": "AK31",
+          "name": "SWIFT CREEK",
+          "city": "MCCARTHY",
+          "facility_type": "airport",
+          "score": 0.75,
+          "lat": 61.41122444,
+          "lon": -143.001235
+        }
+      ]
+    },
+    {
+      "id": "paxson",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50587.",
+          "code": "PXK",
+          "name": "PAXSON",
+          "city": "PAXSON",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 63.02458,
+          "lon": -145.50055083
+        }
+      ]
+    },
+    {
+      "id": "sheep-mountain",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50698.",
+          "code": "SMU",
+          "name": "SHEEP MOUNTAIN",
+          "city": "SHEEP MOUNTAIN",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.81128055,
+          "lon": -147.50905138
+        }
+      ]
+    },
+    {
+      "id": "slana-duffys-tavern",
+      "result": "matched_with_notes",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "study_area_conflict",
+          "blocking": true,
+          "detail": "Input lists FC or AC."
+        },
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Slana/Duffys Tavern\" vs FAA \"DUFFYS TAVERN\" (SLANA, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50709.",
+          "code": "DDT",
+          "name": "DUFFYS TAVERN",
+          "city": "SLANA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.72461194,
+          "lon": -143.92051444
         }
       ]
     },
@@ -220,6 +3167,50 @@
           "score": 1,
           "lat": 61.83256111,
           "lon": -147.32786944
+        }
+      ]
+    },
+    {
+      "id": "tolsona-lake-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Tolsona Lake Seaplane\" vs FAA \"TOLSONA LAKE\" (TOLSONA LAKE, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50767.3",
+          "code": "58A",
+          "name": "TOLSONA LAKE",
+          "city": "TOLSONA LAKE",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 62.11341138,
+          "lon": -146.04106666
+        }
+      ]
+    },
+    {
+      "id": "whittier",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50875.",
+          "code": "IEM",
+          "name": "WHITTIER",
+          "city": "WHITTIER",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 60.77716944,
+          "lon": -148.71965277
         }
       ]
     },
@@ -1299,6 +4290,25 @@
       ]
     },
     {
+      "id": "rainy-pass-lodge",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50642.1",
+          "code": "6AK",
+          "name": "RAINY PASS LODGE",
+          "city": "RAINY PASS",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.08414194,
+          "lon": -152.71752472
+        }
+      ]
+    },
+    {
       "id": "providence-seward-med-ctr-heliport",
       "result": "matched",
       "name_score": 1,
@@ -1339,6 +4349,25 @@
           "score": 1,
           "lat": 60.12988586,
           "lon": -149.41662944
+        }
+      ]
+    },
+    {
+      "id": "lawing",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50447.",
+          "code": "9Z9",
+          "name": "LAWING",
+          "city": "LAWING",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 60.41188472,
+          "lon": -149.36934166
         }
       ]
     },
@@ -2319,6 +5348,443 @@
       ]
     },
     {
+      "id": "akhiok",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50016.1",
+          "code": "AKK",
+          "name": "AKHIOK",
+          "city": "AKHIOK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 56.93869083,
+          "lon": -154.18255555
+        }
+      ]
+    },
+    {
+      "id": "chignik",
+      "result": "matched_with_notes",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "study_area_conflict",
+          "blocking": true,
+          "detail": "Input lists AE or AI."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50097.53",
+          "code": "AJC",
+          "name": "CHIGNIK",
+          "city": "CHIGNIK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 56.31146263,
+          "lon": -158.37323819
+        }
+      ]
+    },
+    {
+      "id": "chignik-bay-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Chignik Bay Seaplane\" vs FAA \"CHIGNIK BAY\" (CHIGNIK, seaplane base)."
+        },
+        {
+          "code": "study_area_far",
+          "blocking": true,
+          "detail": "169 nm from the middle of the other AE locations (most are within 50 nm). Confirm the study area."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50097.5",
+          "code": "Z78",
+          "name": "CHIGNIK BAY",
+          "city": "CHIGNIK",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 56.29561055,
+          "lon": -158.40147972
+        }
+      ]
+    },
+    {
+      "id": "chignik-flats-lagoon",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Chignik Flats/Lagoon\" vs FAA \"CHIGNIK LAGOON\" (CHIGNIK LAGOON, airport)."
+        },
+        {
+          "code": "study_area_far",
+          "blocking": true,
+          "detail": "172 nm from the middle of the other AE locations (most are within 50 nm). Confirm the study area."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50097.51",
+          "code": "KCL",
+          "name": "CHIGNIK LAGOON",
+          "city": "CHIGNIK LAGOON",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 56.31096666,
+          "lon": -158.53448611
+        }
+      ]
+    },
+    {
+      "id": "chignik-lake",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "study_area_far",
+          "blocking": true,
+          "detail": "181 nm from the middle of the other AE locations (most are within 50 nm). Confirm the study area."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50097.54",
+          "code": "A79",
+          "name": "CHIGNIK LAKE",
+          "city": "CHIGNIK LAKE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 56.25545694,
+          "lon": -158.77783194
+        }
+      ]
+    },
+    {
+      "id": "karluk",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50399.7",
+          "code": "KYK",
+          "name": "KARLUK",
+          "city": "KARLUK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 57.56605555,
+          "lon": -154.45380555
+        }
+      ]
+    },
+    {
+      "id": "karluk-lake-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Karluk Lake Seaplane\" vs FAA \"KARLUK LAKE\" (KARLUK LAKE, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50399.71",
+          "code": "KKL",
+          "name": "KARLUK LAKE",
+          "city": "KARLUK LAKE",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 57.36703583,
+          "lon": -154.02759111
+        }
+      ]
+    },
+    {
+      "id": "kodiak",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50425.",
+          "code": "ADQ",
+          "name": "KODIAK",
+          "city": "KODIAK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 57.74979388,
+          "lon": -152.49394361
+        }
+      ]
+    },
+    {
+      "id": "kodiak-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Kodiak (Lily Lake) Seaplane\" vs FAA \"KODIAK/LILLY LAKE\" (KODIAK, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50424.",
+          "code": "9Z3",
+          "name": "KODIAK/LILLY LAKE",
+          "city": "KODIAK",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 57.80258388,
+          "lon": -152.38273166
+        }
+      ]
+    },
+    {
+      "id": "kodiak-muni",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50423.",
+          "code": "KDK",
+          "name": "KODIAK MUNI",
+          "city": "KODIAK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 57.8059175,
+          "lon": -152.37384138
+        }
+      ]
+    },
+    {
+      "id": "trident-basin-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Trident Basin Seaplane\" vs FAA \"TRIDENT BASIN\" (KODIAK, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50425.1",
+          "code": "T44",
+          "name": "TRIDENT BASIN",
+          "city": "KODIAK",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 57.78083333,
+          "lon": -152.39138888
+        }
+      ]
+    },
+    {
+      "id": "larsen-bay",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50439.71",
+          "code": "2A3",
+          "name": "LARSEN BAY",
+          "city": "LARSEN BAY",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 57.53508333,
+          "lon": -153.97666666
+        }
+      ]
+    },
+    {
+      "id": "lazy-bay-alitak-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Lazy Bay/Alitak Seaplane\" vs FAA \"ALITAK\" (LAZY BAY, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50448.",
+          "code": "ALZ",
+          "name": "ALITAK",
+          "city": "LAZY BAY",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 56.89621386,
+          "lon": -154.24685761
+        }
+      ]
+    },
+    {
+      "id": "moser-bay-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Moser Bay Seaplane\" vs FAA \"MOSER BAY\" (MOSER BAY, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50500.7",
+          "code": "KMY",
+          "name": "MOSER BAY",
+          "city": "MOSER BAY",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 57.02558555,
+          "lon": -154.14591861
+        }
+      ]
+    },
+    {
+      "id": "old-harbor",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50558.1",
+          "code": "6R7",
+          "name": "OLD HARBOR",
+          "city": "OLD HARBOR",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 57.21830555,
+          "lon": -153.26983194
+        }
+      ]
+    },
+    {
+      "id": "ouzinkie",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50580.1",
+          "code": "4K5",
+          "name": "OUZINKIE",
+          "city": "OUZINKIE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 57.94215516,
+          "lon": -152.46499305
+        }
+      ]
+    },
+    {
+      "id": "port-bailey-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Port Bailey Seaplane\" vs FAA \"PORT BAILEY\" (PORT BAILEY, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50612.3",
+          "code": "KPY",
+          "name": "PORT BAILEY",
+          "city": "PORT BAILEY",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 57.93011111,
+          "lon": -153.04055916
+        }
+      ]
+    },
+    {
+      "id": "port-lions",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50615.2",
+          "code": "ORI",
+          "name": "PORT LIONS",
+          "city": "PORT LIONS",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 57.884925,
+          "lon": -152.84757222
+        }
+      ]
+    },
+    {
+      "id": "west-point-village-seaplane",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"West Point Village Seaplane\" vs FAA \"WEST POINT VILLAGE\" (WEST POINT, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50873.3",
+          "code": "KWP",
+          "name": "WEST POINT VILLAGE",
+          "city": "WEST POINT",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 57.77010944,
+          "lon": -153.54894805
+        }
+      ]
+    },
+    {
       "id": "annette",
       "result": "matched",
       "name_score": 1,
@@ -2340,6 +5806,491 @@
           "score": 1,
           "lat": 55.04229358,
           "lon": -131.57089936
+        }
+      ]
+    },
+    {
+      "id": "metlakatla",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50489.",
+          "code": "MTM",
+          "name": "METLAKATLA",
+          "city": "METLAKATLA",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 55.130775,
+          "lon": -131.57430555
+        }
+      ]
+    },
+    {
+      "id": "ketchikan",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Ketchikan\" vs FAA \"KETCHIKAN INTL\" (KETCHIKAN, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50412.03",
+          "code": "KTN",
+          "name": "KETCHIKAN INTL",
+          "city": "KETCHIKAN",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 55.35408333,
+          "lon": -131.71122222
+        }
+      ]
+    },
+    {
+      "id": "hydaburg",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50335.",
+          "code": "HYG",
+          "name": "HYDABURG",
+          "city": "HYDABURG",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 55.20631611,
+          "lon": -132.82831305
+        }
+      ]
+    },
+    {
+      "id": "klawock",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50420.01",
+          "code": "AKW",
+          "name": "KLAWOCK",
+          "city": "KLAWOCK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 55.57922222,
+          "lon": -133.076
+        }
+      ]
+    },
+    {
+      "id": "wrangell",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50905.2",
+          "code": "WRG",
+          "name": "WRANGELL",
+          "city": "WRANGELL",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 56.48433333,
+          "lon": -132.36983333
+        }
+      ]
+    },
+    {
+      "id": "petersburg",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Petersburg\" vs FAA \"PETERSBURG JAMES A JOHNSON\" (PETERSBURG, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50590.2",
+          "code": "PSG",
+          "name": "PETERSBURG JAMES A JOHNSON",
+          "city": "PETERSBURG",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 56.80147222,
+          "lon": -132.94622222
+        }
+      ]
+    },
+    {
+      "id": "kake",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50393.01",
+          "code": "AFE",
+          "name": "KAKE",
+          "city": "KAKE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 56.9613625,
+          "lon": -133.91026111
+        }
+      ]
+    },
+    {
+      "id": "angoon",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50037.6",
+          "code": "AGN",
+          "name": "ANGOON",
+          "city": "ANGOON",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 57.50355527,
+          "lon": -134.58509388
+        }
+      ]
+    },
+    {
+      "id": "hoonah",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50321.01",
+          "code": "HNH",
+          "name": "HOONAH",
+          "city": "HOONAH",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 58.09619916,
+          "lon": -135.40875625
+        }
+      ]
+    },
+    {
+      "id": "hoonah-spb",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Hoonah SPB\" vs FAA \"HOONAH\" (HOONAH, seaplane base)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50321.",
+          "code": "OOH",
+          "name": "HOONAH",
+          "city": "HOONAH",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 58.11215944,
+          "lon": -135.451805
+        }
+      ]
+    },
+    {
+      "id": "juneau",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Juneau\" vs FAA \"JUNEAU INTL\" (JUNEAU, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50385.",
+          "code": "JNU",
+          "name": "JUNEAU INTL",
+          "city": "JUNEAU",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 58.3547118,
+          "lon": -134.57847052
+        }
+      ]
+    },
+    {
+      "id": "sitka",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Sitka\" vs FAA \"SITKA ROCKY GUTIERREZ\" (SITKA, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50703.",
+          "code": "SIT",
+          "name": "SITKA ROCKY GUTIERREZ",
+          "city": "SITKA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 57.04683436,
+          "lon": -135.36106869
+        }
+      ]
+    },
+    {
+      "id": "port-alexander",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50610.",
+          "code": "AHP",
+          "name": "PORT ALEXANDER",
+          "city": "PORT ALEXANDER",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 56.24684222,
+          "lon": -134.64815388
+        }
+      ]
+    },
+    {
+      "id": "biorka-island",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "non_airport",
+          "blocking": false,
+          "detail": "Not in the airport dataset. NASR lists BKA as: RCO (BIORKA ISLAND); VORTAC (BIORKA ISLAND)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "NAV",
+          "key": "BKA:VORTAC",
+          "code": "BKA",
+          "name": "BIORKA ISLAND VORTAC",
+          "city": "SITKA",
+          "facility_type": "navaid",
+          "score": 1,
+          "lat": 56.85940944,
+          "lon": -135.55131222
+        }
+      ]
+    },
+    {
+      "id": "funter-bay",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50250.",
+          "code": "FNR",
+          "name": "FUNTER BAY",
+          "city": "FUNTER BAY",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 58.25438583,
+          "lon": -134.89790666
+        }
+      ]
+    },
+    {
+      "id": "elfin-cove",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50196.3",
+          "code": "ELV",
+          "name": "ELFIN COVE",
+          "city": "ELFIN COVE",
+          "facility_type": "seaplane_base",
+          "score": 1,
+          "lat": 58.19518416,
+          "lon": -136.34739277
+        }
+      ]
+    },
+    {
+      "id": "gustavus",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50284.",
+          "code": "GST",
+          "name": "GUSTAVUS",
+          "city": "GUSTAVUS",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 58.42527777,
+          "lon": -135.70741666
+        }
+      ]
+    },
+    {
+      "id": "haines",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50296.",
+          "code": "HNS",
+          "name": "HAINES",
+          "city": "HAINES",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.24383111,
+          "lon": -135.52353666
+        }
+      ]
+    },
+    {
+      "id": "skagway",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50704.",
+          "code": "SGY",
+          "name": "SKAGWAY",
+          "city": "SKAGWAY",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.4602,
+          "lon": -135.31685972
+        }
+      ]
+    },
+    {
+      "id": "yakutat",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50920.",
+          "code": "YAK",
+          "name": "YAKUTAT",
+          "city": "YAKUTAT",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.50332333,
+          "lon": -139.66026805
+        }
+      ]
+    },
+    {
+      "id": "cordova",
+      "result": "matched_with_notes",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": true,
+          "detail": "Input \"Cordova\" vs FAA \"MERLE K (MUDHOLE) SMITH\" (CORDOVA, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50124.",
+          "code": "CDV",
+          "name": "MERLE K (MUDHOLE) SMITH",
+          "city": "CORDOVA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 60.49163972,
+          "lon": -145.47755777
+        }
+      ]
+    },
+    {
+      "id": "middleton-island",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50492.",
+          "code": "MDO",
+          "name": "MIDDLETON ISLAND",
+          "city": "MIDDLETON ISLAND",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 59.44994361,
+          "lon": -146.30724055
+        }
+      ]
+    },
+    {
+      "id": "valdez",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Valdez\" vs FAA \"VALDEZ PIONEER FLD\" (VALDEZ, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50825.1",
+          "code": "VDZ",
+          "name": "VALDEZ PIONEER FLD",
+          "city": "VALDEZ",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.13422194,
+          "lon": -146.24476805
         }
       ]
     },
@@ -2401,6 +6352,1351 @@
           "score": 1,
           "lat": 62.56755277,
           "lon": -150.23588333
+        }
+      ]
+    },
+    {
+      "id": "port-alsworth",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50610.8",
+          "code": "TPO",
+          "name": "PORT ALSWORTH",
+          "city": "PORT ALSWORTH",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 60.20433333,
+          "lon": -154.31887277
+        }
+      ]
+    },
+    {
+      "id": "puntilla-lake",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "non_airport",
+          "blocking": false,
+          "detail": "Not in the airport dataset. NASR lists PTI as: WEATHER STATION (PUNTILLA AWRS); WXL."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "AWOS",
+          "key": "PTI",
+          "code": "PTI",
+          "name": "PUNTILLA LAKE weather reporting location",
+          "city": "PUNTILLA LAKE",
+          "facility_type": "weather_station",
+          "score": 1,
+          "lat": 62.07330555,
+          "lon": -152.73308333
+        }
+      ]
+    },
+    {
+      "id": "gambell",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50260.",
+          "code": "GAM",
+          "name": "GAMBELL",
+          "city": "GAMBELL",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 63.76661638,
+          "lon": -171.73278388
+        }
+      ]
+    },
+    {
+      "id": "savoonga",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50687.",
+          "code": "SVA",
+          "name": "SAVOONGA",
+          "city": "SAVOONGA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 63.68627777,
+          "lon": -170.49316666
+        }
+      ]
+    },
+    {
+      "id": "wales",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50860.",
+          "code": "IWK",
+          "name": "WALES",
+          "city": "WALES",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 65.62255555,
+          "lon": -168.09497222
+        }
+      ]
+    },
+    {
+      "id": "tin-city-lrrs",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50760.",
+          "code": "TNC",
+          "name": "TIN CITY LRRS",
+          "city": "TIN CITY",
+          "facility_type": "military_airfield",
+          "score": 1,
+          "lat": 65.56403333,
+          "lon": -167.92245833
+        }
+      ]
+    },
+    {
+      "id": "teller",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50756.1",
+          "code": "TER",
+          "name": "TELLER",
+          "city": "TELLER",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 65.24038888,
+          "lon": -166.33938888
+        }
+      ]
+    },
+    {
+      "id": "nome",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50540.",
+          "code": "OME",
+          "name": "NOME",
+          "city": "NOME",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 64.512555,
+          "lon": -165.44439388
+        }
+      ]
+    },
+    {
+      "id": "golovin",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50275.01",
+          "code": "GLV",
+          "name": "GOLOVIN",
+          "city": "GOLOVIN",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 64.55045861,
+          "lon": -163.00717194
+        }
+      ]
+    },
+    {
+      "id": "koyuk",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Koyuk\" vs FAA \"KOYUK ALFRED ADAMS\" (KOYUK, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50433.2",
+          "code": "KKA",
+          "name": "KOYUK ALFRED ADAMS",
+          "city": "KOYUK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 64.93952777,
+          "lon": -161.15427777
+        }
+      ]
+    },
+    {
+      "id": "unalakleet",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50799.",
+          "code": "UNK",
+          "name": "UNALAKLEET",
+          "city": "UNALAKLEET",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 63.8885,
+          "lon": -160.79911111
+        }
+      ]
+    },
+    {
+      "id": "st-michael",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50681.11",
+          "code": "SMK",
+          "name": "ST MICHAEL",
+          "city": "ST MICHAEL",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 63.49005555,
+          "lon": -162.11038888
+        }
+      ]
+    },
+    {
+      "id": "kaltag",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50398.",
+          "code": "KAL",
+          "name": "KALTAG",
+          "city": "KALTAG",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 64.31898,
+          "lon": -158.74130583
+        }
+      ]
+    },
+    {
+      "id": "nulato",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50550.",
+          "code": "NUL",
+          "name": "NULATO",
+          "city": "NULATO",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 64.72933333,
+          "lon": -158.07422222
+        }
+      ]
+    },
+    {
+      "id": "galena",
+      "result": "matched_with_notes",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": true,
+          "detail": "Input \"Galena\" vs FAA \"EDWARD G PITKA SR\" (GALENA, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50258.",
+          "code": "GAL",
+          "name": "EDWARD G PITKA SR",
+          "city": "GALENA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 64.73618972,
+          "lon": -156.93455472
+        }
+      ]
+    },
+    {
+      "id": "ruby",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50670.",
+          "code": "RBY",
+          "name": "RUBY",
+          "city": "RUBY",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 64.72722222,
+          "lon": -155.46988888
+        }
+      ]
+    },
+    {
+      "id": "nenana",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Nenana\" vs FAA \"NENANA MUNI\" (NENANA, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50524.",
+          "code": "ENN",
+          "name": "NENANA MUNI",
+          "city": "NENANA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 64.5473,
+          "lon": -149.073925
+        }
+      ]
+    },
+    {
+      "id": "mckinley-park",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"McKinley Park\" vs FAA \"MC KINLEY NTL PARK\" (MCKINLEY PARK, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50470.",
+          "code": "INR",
+          "name": "MC KINLEY NTL PARK",
+          "city": "MCKINLEY PARK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 63.73259833,
+          "lon": -148.91063833
+        }
+      ]
+    },
+    {
+      "id": "fairbanks",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Fairbanks\" vs FAA \"FAIRBANKS INTL\" (FAIRBANKS, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50219.",
+          "code": "FAI",
+          "name": "FAIRBANKS INTL",
+          "city": "FAIRBANKS",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 64.81535555,
+          "lon": -147.85666666
+        }
+      ]
+    },
+    {
+      "id": "ft-wainwright-ladd-aaf",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Ft. Wainwright/Ladd AAF\" vs FAA \"LADD AAF\" (FAIRBANKS/FT WAINWRIGHT, military airfield)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50216.",
+          "code": "FBK",
+          "name": "LADD AAF",
+          "city": "FAIRBANKS/FT WAINWRIGHT",
+          "facility_type": "military_airfield",
+          "score": 1,
+          "lat": 64.83761222,
+          "lon": -147.61449194
+        }
+      ]
+    },
+    {
+      "id": "eielson-afb",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50217.",
+          "code": "EIL",
+          "name": "EIELSON AFB",
+          "city": "FAIRBANKS",
+          "facility_type": "military_airfield",
+          "score": 1,
+          "lat": 64.66563972,
+          "lon": -147.10143027
+        }
+      ]
+    },
+    {
+      "id": "delta-junction-ft-greeley",
+      "result": "matched_with_notes",
+      "name_score": 0.75,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": true,
+          "detail": "Input \"Delta Junction Ft. Greeley\" vs FAA \"ALLEN AAF\" (DELTA JUNCTION FT GREELY, military airfield)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50146.",
+          "code": "BIG",
+          "name": "ALLEN AAF",
+          "city": "DELTA JUNCTION FT GREELY",
+          "facility_type": "military_airfield",
+          "score": 0.75,
+          "lat": 63.99516388,
+          "lon": -145.72003694
+        }
+      ]
+    },
+    {
+      "id": "northway",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50544.",
+          "code": "ORT",
+          "name": "NORTHWAY",
+          "city": "NORTHWAY",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.96116666,
+          "lon": -141.92808333
+        }
+      ]
+    },
+    {
+      "id": "manley-hot-springs",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50475.",
+          "code": "MLY",
+          "name": "MANLEY HOT SPRINGS",
+          "city": "MANLEY HOT SPRINGS",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 64.98794444,
+          "lon": -150.64758333
+        }
+      ]
+    },
+    {
+      "id": "tanana",
+      "result": "matched_with_notes",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": true,
+          "detail": "Input \"Tanana\" vs FAA \"RALPH M CALHOUN MEML\" (TANANA, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50746.",
+          "code": "TAL",
+          "name": "RALPH M CALHOUN MEML",
+          "city": "TANANA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 65.17438888,
+          "lon": -152.10811111
+        }
+      ]
+    },
+    {
+      "id": "eagle",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50175.",
+          "code": "EAA",
+          "name": "EAGLE",
+          "city": "EAGLE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 64.77808333,
+          "lon": -141.14961111
+        }
+      ]
+    },
+    {
+      "id": "fort-yukon",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50235.",
+          "code": "FYU",
+          "name": "FORT YUKON",
+          "city": "FORT YUKON",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 66.57241666,
+          "lon": -145.24633333
+        }
+      ]
+    },
+    {
+      "id": "arctic-village",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50039.8",
+          "code": "ARC",
+          "name": "ARCTIC VILLAGE",
+          "city": "ARCTIC VILLAGE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 68.11466944,
+          "lon": -145.57941527
+        }
+      ]
+    },
+    {
+      "id": "central",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50090.",
+          "code": "CEM",
+          "name": "CENTRAL",
+          "city": "CENTRAL",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 65.57394444,
+          "lon": -144.78088888
+        }
+      ]
+    },
+    {
+      "id": "ambler",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50029.61",
+          "code": "AFM",
+          "name": "AMBLER",
+          "city": "AMBLER",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 67.10620055,
+          "lon": -157.85715583
+        }
+      ]
+    },
+    {
+      "id": "shungnak",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50702.1",
+          "code": "SHG",
+          "name": "SHUNGNAK",
+          "city": "SHUNGNAK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 66.88808333,
+          "lon": -157.16241666
+        }
+      ]
+    },
+    {
+      "id": "huslia",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50330.1",
+          "code": "HLA",
+          "name": "HUSLIA",
+          "city": "HUSLIA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 65.69786111,
+          "lon": -156.35138888
+        }
+      ]
+    },
+    {
+      "id": "indian-mountain-lrrs",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50822.",
+          "code": "UTO",
+          "name": "INDIAN MOUNTAIN LRRS",
+          "city": "UTOPIA CREEK",
+          "facility_type": "military_airfield",
+          "score": 1,
+          "lat": 65.99277222,
+          "lon": -153.70348888
+        }
+      ]
+    },
+    {
+      "id": "bettles",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50062.",
+          "code": "BTT",
+          "name": "BETTLES",
+          "city": "BETTLES",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 66.91394444,
+          "lon": -151.52905555
+        }
+      ]
+    },
+    {
+      "id": "prospect-creek",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50620.2",
+          "code": "PPC",
+          "name": "PROSPECT CREEK",
+          "city": "PROSPECT CREEK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 66.81405555,
+          "lon": -150.64361111
+        }
+      ]
+    },
+    {
+      "id": "shishmaref",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50701.01",
+          "code": "SHH",
+          "name": "SHISHMAREF",
+          "city": "SHISHMAREF",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 66.24958333,
+          "lon": -166.08936111
+        }
+      ]
+    },
+    {
+      "id": "deering",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50145.1",
+          "code": "DEE",
+          "name": "DEERING",
+          "city": "DEERING",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 66.06911111,
+          "lon": -162.76705555
+        }
+      ]
+    },
+    {
+      "id": "buckland",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50073.1",
+          "code": "BVK",
+          "name": "BUCKLAND",
+          "city": "BUCKLAND",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 65.98155555,
+          "lon": -161.14913888
+        }
+      ]
+    },
+    {
+      "id": "selawik",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50692.",
+          "code": "WLK",
+          "name": "SELAWIK",
+          "city": "SELAWIK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 66.60013888,
+          "lon": -159.98575
+        }
+      ]
+    },
+    {
+      "id": "kotzebue",
+      "result": "matched_with_notes",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": true,
+          "detail": "Input \"Kotzebue\" vs FAA \"RALPH WIEN MEML\" (KOTZEBUE, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50429.",
+          "code": "OTZ",
+          "name": "RALPH WIEN MEML",
+          "city": "KOTZEBUE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 66.88480555,
+          "lon": -162.59813888
+        }
+      ]
+    },
+    {
+      "id": "noatak",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50536.1",
+          "code": "WTK",
+          "name": "NOATAK",
+          "city": "NOATAK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 67.56116666,
+          "lon": -162.98041666
+        }
+      ]
+    },
+    {
+      "id": "kivalina",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50417.",
+          "code": "KVL",
+          "name": "KIVALINA",
+          "city": "KIVALINA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 67.73613888,
+          "lon": -164.5635
+        }
+      ]
+    },
+    {
+      "id": "red-dog",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50651.",
+          "code": "DGG",
+          "name": "RED DOG",
+          "city": "RED DOG",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 68.03211111,
+          "lon": -162.89919444
+        }
+      ]
+    },
+    {
+      "id": "point-hope",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50601.",
+          "code": "PHO",
+          "name": "POINT HOPE",
+          "city": "POINT HOPE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 68.34812944,
+          "lon": -166.79912916
+        }
+      ]
+    },
+    {
+      "id": "anaktuvuk-pass",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50032.",
+          "code": "AKP",
+          "name": "ANAKTUVUK PASS",
+          "city": "ANAKTUVUK PASS",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 68.13361111,
+          "lon": -151.74333333
+        }
+      ]
+    },
+    {
+      "id": "galbraith-lake",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50257.5",
+          "code": "GBH",
+          "name": "GALBRAITH LAKE",
+          "city": "GALBRAITH LAKE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 68.47966666,
+          "lon": -149.48991666
+        }
+      ]
+    },
+    {
+      "id": "cape-lisburne",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Cape Lisburne\" vs FAA \"CAPE LISBURNE LRRS\" (CAPE LISBURNE, military airfield)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50082.",
+          "code": "LUR",
+          "name": "CAPE LISBURNE LRRS",
+          "city": "CAPE LISBURNE",
+          "facility_type": "military_airfield",
+          "score": 1,
+          "lat": 68.87512777,
+          "lon": -166.11108194
+        }
+      ]
+    },
+    {
+      "id": "point-lay",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Point Lay\" vs FAA \"POINT LAY LRRS\" (POINT LAY, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50601.3",
+          "code": "PIZ",
+          "name": "POINT LAY LRRS",
+          "city": "POINT LAY",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 69.73288888,
+          "lon": -163.00533333
+        }
+      ]
+    },
+    {
+      "id": "wainwright",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50855.2",
+          "code": "AWI",
+          "name": "WAINWRIGHT",
+          "city": "WAINWRIGHT",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 70.638,
+          "lon": -159.99475
+        }
+      ]
+    },
+    {
+      "id": "atqasuk",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Atqasuk\" vs FAA \"ATQASUK EDWARD BURNELL SR MEML\" (ATQASUK, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50044.5",
+          "code": "ATK",
+          "name": "ATQASUK EDWARD BURNELL SR MEML",
+          "city": "ATQASUK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 70.46711111,
+          "lon": -157.43566666
+        }
+      ]
+    },
+    {
+      "id": "barrow",
+      "result": "unmatched",
+      "name_score": 0,
+      "flags": [
+        {
+          "code": "code_name_mismatch",
+          "blocking": true,
+          "detail": "BRW is FAA \"WILEY POST-WILL ROGERS MEML\" (UTQIAGVIK); input name is \"Barrow\"."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50054.3",
+          "code": "BRW",
+          "name": "WILEY POST-WILL ROGERS MEML",
+          "city": "UTQIAGVIK",
+          "facility_type": "airport",
+          "score": 0,
+          "lat": 71.28486111,
+          "lon": -156.76858333
+        }
+      ]
+    },
+    {
+      "id": "umiat",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50795.",
+          "code": "UMT",
+          "name": "UMIAT",
+          "city": "UMIAT",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 69.37111266,
+          "lon": -152.13498266
+        }
+      ]
+    },
+    {
+      "id": "nuiqsut",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50548.8",
+          "code": "AQT",
+          "name": "NUIQSUT",
+          "city": "NUIQSUT",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 70.20983333,
+          "lon": -151.00647222
+        }
+      ]
+    },
+    {
+      "id": "nuiqsut-2",
+      "result": "matched_with_notes",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": true,
+          "detail": "Input \"Nuiqsut\" vs FAA \"ALPINE AIRSTRIP\" (NUIQSUT, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50140.72",
+          "code": "AK15",
+          "name": "ALPINE AIRSTRIP",
+          "city": "NUIQSUT",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 70.34427777,
+          "lon": -150.94475
+        }
+      ]
+    },
+    {
+      "id": "kuparuk",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Kuparuk\" vs FAA \"UGNU-KUPARUK\" (KUPARUK, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50437.51",
+          "code": "UBW",
+          "name": "UGNU-KUPARUK",
+          "city": "KUPARUK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 70.33066666,
+          "lon": -149.59805555
+        }
+      ]
+    },
+    {
+      "id": "deadhorse",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50140.7",
+          "code": "SCC",
+          "name": "DEADHORSE",
+          "city": "DEADHORSE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 70.19475411,
+          "lon": -148.46516486
+        }
+      ]
+    },
+    {
+      "id": "barter-island-lrrs",
+      "result": "matched",
+      "name_score": 0.67,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Barter Island LRRS\" vs FAA \"BARTER ISLAND\" (BARTER ISLAND, airport)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50055.5",
+          "code": "BTI",
+          "name": "BARTER ISLAND",
+          "city": "BARTER ISLAND",
+          "facility_type": "airport",
+          "score": 0.67,
+          "lat": 70.11311111,
+          "lon": -143.65361111
+        }
+      ]
+    },
+    {
+      "id": "healy-river",
+      "result": "matched_with_notes",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "study_area_unassigned",
+          "blocking": true,
+          "detail": "No study area in input list."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50308.",
+          "code": "HRR",
+          "name": "HEALY RIVER",
+          "city": "HEALY",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 63.86758333,
+          "lon": -148.96883333
+        }
+      ]
+    },
+    {
+      "id": "minchumina",
+      "result": "matched_with_notes",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "study_area_unassigned",
+          "blocking": true,
+          "detail": "No study area in input list."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50497.",
+          "code": "MHM",
+          "name": "MINCHUMINA",
+          "city": "MINCHUMINA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 63.88597222,
+          "lon": -152.30183333
+        }
+      ]
+    },
+    {
+      "id": "shaktoolik",
+      "result": "matched_with_notes",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "study_area_unassigned",
+          "blocking": true,
+          "detail": "No study area in input list."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50697.",
+          "code": "2C7",
+          "name": "SHAKTOOLIK",
+          "city": "SHAKTOOLIK",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 64.37108333,
+          "lon": -161.22397222
+        }
+      ]
+    },
+    {
+      "id": "white-mountain",
+      "result": "matched_with_notes",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "study_area_unassigned",
+          "blocking": true,
+          "detail": "No study area in input list."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50874.",
+          "code": "WMO",
+          "name": "WHITE MOUNTAIN",
+          "city": "WHITE MOUNTAIN",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 64.68919444,
+          "lon": -163.41275
+        }
+      ]
+    },
+    {
+      "id": "big-river-lakes",
+      "result": "matched_with_notes",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "study_area_unassigned",
+          "blocking": true,
+          "detail": "No study area in input list."
+        },
+        {
+          "code": "non_airport",
+          "blocking": false,
+          "detail": "Not in the airport dataset. NASR lists LVR as: WEATHER STATION (AWRS); WXL."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "AWOS",
+          "key": "LVR",
+          "code": "LVR",
+          "name": "BIG RIVER LAKES weather reporting location",
+          "city": "BIG RIVER LAKES",
+          "facility_type": "weather_station",
+          "score": 1,
+          "lat": 60.81608333,
+          "lon": -152.30222222
+        }
+      ]
+    },
+    {
+      "id": "merrill-pass-west",
+      "result": "matched_with_notes",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "study_area_unassigned",
+          "blocking": true,
+          "detail": "No study area in input list."
+        },
+        {
+          "code": "non_airport",
+          "blocking": false,
+          "detail": "Not in the airport dataset. NASR lists ERW as: WEATHER STATION (WOS); WXL."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "AWOS",
+          "key": "ERW",
+          "code": "ERW",
+          "name": "MERRILL PASS WEST weather reporting location",
+          "city": "MERRILL PASS WEST",
+          "facility_type": "weather_station",
+          "score": 1,
+          "lat": 61.266,
+          "lon": -153.81894444
         }
       ]
     }

@@ -35,10 +35,10 @@ export function Home() {
           {data && (() => {
             const settings = loadSettings();
             const progress = loadProgress();
-            const keys = deckLocations(data.locations, settings.areas).flatMap((l) => [cardKey(l.id, "forward"), cardKey(l.id, "reverse")]);
+            const keys = deckLocations(data.locations, settings.areas, settings.secondary).flatMap((l) => [cardKey(l.id, "forward"), cardKey(l.id, "reverse")]);
             const m = mastery(keys, progress);
             const areaCodes = [...new Set(data.locations.map((l) => l.study_area).filter(Boolean) as string[])].sort();
-            const practised = areaCodes.map((a) => ({ a, m: mastery(deckLocations(data.locations, [a]).flatMap((l) => [cardKey(l.id, "forward"), cardKey(l.id, "reverse")]), progress) })).filter((x) => x.m.seen > 0);
+            const practised = areaCodes.map((a) => ({ a, m: mastery(deckLocations(data.locations, [a], settings.secondary).flatMap((l) => [cardKey(l.id, "forward"), cardKey(l.id, "reverse")]), progress) })).filter((x) => x.m.seen > 0);
             return (
               <>
                 <p class="muted">{m.seen ? `${settings.areas.join(", ")}: ${m.known} of ${m.total} cards known.` : "Start with a short flash card session."}</p>

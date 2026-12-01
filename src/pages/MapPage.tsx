@@ -5,6 +5,7 @@ import type { SiteLocation } from "../data/types.ts";
 import { FACILITY_LABEL, loadData, type SiteMeta } from "../lib/data.ts";
 import { continuousLon } from "../lib/rules.ts";
 import { effectiveTheme } from "../lib/theme.ts";
+import { storage } from "../lib/storage.ts";
 import { Icon } from "../components/Icon.tsx";
 import { LocationPanel } from "../components/LocationPanel.tsx";
 import { PIN_GROUP, PIN_STYLE, shapePath, type PinGroup } from "../components/pins.ts";
@@ -25,15 +26,20 @@ export function MapPage() {
   const [areas, setAreas] = useState<Set<string>>(new Set());
   const [groups, setGroups] = useState<Set<PinGroup>>(new Set());
   const [globe, setGlobe] = useState(false);
+  const [showSecondary, setShowSecondary] = useState(() => storage.get("map.secondary") === "1");
+  useEffect(() => storage.set("map.secondary", showSecondary ? "1" : "0"), [showSecondary]);
 
   useEffect(() => { loadData().then(setData, (e) => setError(String(e))); }, []);
 
   const visible = useMemo(() => {
     if (!data) return [];
     return data.locations.filter((l) =>
-      (areas.size === 0 || (l.study_area && areas.has(l.study_area))) &&
-      (groups.size === 0 || groups.has(PIN_GROUP[l.facility_type])));
-  }, [data, areas, groups]);
+      l.id === selected || ( // a location picked from search always shows
+        (showSecondary || l.tier !== "secondary") &&
+        (areas.size === 0 || (l.study_area && areas.has(l.study_area))) &&
+        (groups.size === 0 || groups.has(PIN_GROUP[l.facility_type]))));
+  }, [data, areas, groups, showSecondary, selected]);
+  const secondaryCount = useMemo(() => (data?.locations ?? []).filter((l) => l.tier === "secondary").length, [data]);
 
   const results = useMemo(() => {
     const q = query.trim().toUpperCase();
@@ -144,6 +150,9 @@ export function MapPage() {
                   <label class="chip" key={g}><input type="checkbox" checked={groups.has(g)} onChange={() => setGroups(toggle(groups, g))} />{PIN_STYLE[g].label}</label>
                 ))}
               </fieldset>
+              {secondaryCount > 0 && (
+                <label class="switch"><input type="checkbox" checked={showSecondary} onChange={(e) => setShowSecondary(e.currentTarget.checked)} />Show secondary locations ({secondaryCount})</label>
+              )}
               <p class="muted" style="margin:0;font-size:13px">{visible.length} of {data?.locations.length ?? 0} shown</p>
             </div>
           )}

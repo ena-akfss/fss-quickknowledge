@@ -16,8 +16,8 @@ const TABS: { id: Tab; label: string; icon: "cards" | "target" | "printer" }[] =
   { id: "print", label: "Printable maps", icon: "printer" },
 ];
 
-export interface PracticeSettings { areas: string[]; direction: Direction; showCue: boolean; size: number; quiz: QuizMode; quizCount: number }
-const DEFAULTS: PracticeSettings = { areas: ["AB"], direction: "forward", showCue: false, size: 10, quiz: "find", quizCount: 10 };
+export interface PracticeSettings { areas: string[]; direction: Direction; showCue: boolean; size: number; quiz: QuizMode; quizCount: number; secondary: boolean }
+const DEFAULTS: PracticeSettings = { areas: ["AB"], direction: "forward", showCue: false, size: 10, quiz: "find", quizCount: 10, secondary: false };
 
 export function loadSettings(): PracticeSettings {
   try { return { ...DEFAULTS, ...JSON.parse(storage.get("practice") ?? "{}") }; } catch { return DEFAULTS; }
@@ -46,8 +46,9 @@ export function Practice() {
 
   const areaCodes = useMemo(() => [...new Set((data?.locations ?? []).map((l) => l.study_area).filter(Boolean) as string[])].sort(), [data]);
   const areaName = (c: string) => data?.meta.study_areas.find((a) => a.code === c)?.name;
-  const deck = useMemo(() => (data ? deckLocations(data.locations, s.areas) : []), [data, s.areas]);
-  const quizLocs = useMemo(() => (data ? locationsInAreas(data.locations, s.areas) : []), [data, s.areas]);
+  const deck = useMemo(() => (data ? deckLocations(data.locations, s.areas, s.secondary) : []), [data, s.areas, s.secondary]);
+  const quizLocs = useMemo(() => (data ? locationsInAreas(data.locations, s.areas, s.secondary) : []), [data, s.areas, s.secondary]);
+  const hasSecondary = (data?.locations ?? []).some((l) => l.tier === "secondary" && l.study_area && s.areas.includes(l.study_area));
   const cuesAvailable = deck.some((l) => l.cue);
   const m = mastery(deck.map((l) => cardKey(l.id, s.direction)), progress);
 
@@ -84,6 +85,12 @@ export function Practice() {
       ))}
     </fieldset>
   );
+  const secondarySwitch = hasSecondary && (
+    <label class="switch">
+      <input type="checkbox" checked={s.secondary} onChange={(e) => setS({ ...s, secondary: e.currentTarget.checked })} />
+      <span>Include secondary locations</span>
+    </label>
+  );
 
   let body;
   if (!data) body = <div class="page"><p class="muted">Loading…</p></div>;
@@ -94,6 +101,7 @@ export function Practice() {
     <div class="page">
       <div class="setup card">
         {areaPicker}
+        {secondarySwitch}
         {tab === "cards" ? (
           <>
             <fieldset>

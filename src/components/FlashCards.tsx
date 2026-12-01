@@ -27,7 +27,7 @@ function Codes({ loc }: { loc: SiteLocation }) {
 function NameSide({ loc, showCue }: { loc: SiteLocation; showCue: boolean }) {
   return (
     <>
-      <div class="name">{loc.name}</div>
+      <div class="name">{loc.label}</div>
       <div class="muted">{FACILITY_LABEL[loc.facility_type]}</div>
       {showCue && loc.cue && <div class="cue">{loc.cue}</div>}
     </>

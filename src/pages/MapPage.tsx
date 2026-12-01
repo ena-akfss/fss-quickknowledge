@@ -39,7 +39,7 @@ export function MapPage() {
     const q = query.trim().toUpperCase();
     if (!data || q.length < 2) return [];
     return data.locations
-      .filter((l) => l.name.toUpperCase().includes(q) || l.faa_id?.startsWith(q) || l.icao_id?.startsWith(q))
+      .filter((l) => l.label.toUpperCase().includes(q) || l.faa_id?.startsWith(q) || l.icao_id?.startsWith(q))
       .slice(0, 8);
   }, [data, query]);
 
@@ -57,7 +57,7 @@ export function MapPage() {
       am.onPick((id) => { if (id) setSelected(id); });
       am.enableHoverTags((id) => {
         const l = data.locations.find((x) => x.id === id);
-        return l ? { name: l.name, code: l.faa_id ?? l.icao_id } : null;
+        return l ? { name: l.label, code: l.faa_id ?? l.icao_id } : null;
       });
       setReady((n) => n + 1);
     });
@@ -115,7 +115,7 @@ export function MapPage() {
                 {results.map((r) => (
                   <li key={r.id}>
                     <button role="option" aria-selected="false" onClick={() => { setSelected(r.id); setQuery(""); }}>
-                      <span style="flex:1">{r.name}<span class="muted" style="display:block;font-size:12px">{FACILITY_LABEL[r.facility_type]}</span></span>
+                      <span style="flex:1">{r.label}<span class="muted" style="display:block;font-size:12px">{FACILITY_LABEL[r.facility_type]}</span></span>
                       <span class="mono">{r.faa_id}</span>
                     </button>
                   </li>

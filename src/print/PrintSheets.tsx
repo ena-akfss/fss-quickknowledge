@@ -119,7 +119,7 @@ function Sheet({ plan, index, count, paper, version, nums, land, title, meta, re
               <rect x={r.x} y={r.y} width={r.w} height={r.h} rx="2" fill="#fff" stroke="#222" stroke-width="0.7" />
               {version === "key" && (
                 <>
-                  <Fit x={r.x + 3} y={r.y + 10} w={r.w - 6} size={7.5}>{l.name}</Fit>
+                  <Fit x={r.x + 3} y={r.y + 10} w={r.w - 6} size={7.5}>{l.label}</Fit>
                   <Fit x={r.x + 3} y={r.y + 21} w={r.w - 6} size={7} mono>{[l.faa_id && `FAA ${l.faa_id}`, l.icao_id && `ICAO ${l.icao_id}`].filter(Boolean).join("  ") || "No identifier"}</Fit>
                 </>
               )}
@@ -253,7 +253,7 @@ export function PrintSheets({ locations, meta, initialArea }: { locations: SiteL
         {reliefFailed && <p class="muted" style="margin:0">Shaded relief could not be loaded (terrain tiles unreachable). Sheets print without it.</p>}
         {unplaced.length > 0 && <p role="alert" style="color:var(--bad);margin:0">Some labels did not fit: {unplaced.join(", ")}. Add a hand-set offset in data/manual/print-layouts.json.</p>}
         {areaLocs.length === 0 && <p class="muted" style="margin:0">No approved locations in this area yet.</p>}
-        {far.length > 0 && <p class="muted" style="margin:0">Not on these sheets, because they are far from the rest of {area}: {far.map((l) => l.name).join(", ")}.</p>}
+        {far.length > 0 && <p class="muted" style="margin:0">Not on these sheets, because they are far from the rest of {area}: {far.map((l) => l.label).join(", ")}.</p>}
       </div>
       <div class="sheets" data-testid="print-sheets">
         {sheets.map((s, i) => <Sheet key={`${s.id}-${version}-${paper}`} plan={s} index={i} count={sheets.length} paper={paper} version={version} nums={nums} land={land} title={title} meta={meta}

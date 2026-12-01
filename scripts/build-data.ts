@@ -39,6 +39,8 @@ for (const m of manual) {
   out.push({
     id: m.id,
     name: m.display_name ?? displayCase(f.faa_name),
+    label: "", // filled in below
+    city: displayCase(f.city),
     faa_name: f.faa_name,
     facility_type: f.facility_type,
     faa_id: f.faa_id,
@@ -58,6 +60,10 @@ for (const m of manual) {
   });
 }
 
+// Same display name twice (e.g. two "Island Lake" seaplane bases): add the town so prompts are unambiguous.
+const counts = new Map<string, number>();
+for (const l of out) counts.set(l.name, (counts.get(l.name) ?? 0) + 1);
+for (const l of out) l.label = (counts.get(l.name) ?? 0) > 1 ? `${l.name} (${l.city})` : l.name;
 writeJson(p("public/data/locations.json"), out);
 writeJson(p("public/data/meta.json"), {
   build: mode,

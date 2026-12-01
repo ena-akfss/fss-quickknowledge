@@ -105,6 +105,9 @@ export interface MatchResult {
 export interface SiteLocation {
   id: string;
   name: string;
+  /** Name to show: the display name, plus the town when another location has the same name. */
+  label: string;
+  city: string;
   faa_name: string;
   facility_type: FacilityType;
   faa_id: string | null;

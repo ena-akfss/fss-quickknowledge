@@ -21,7 +21,7 @@ interface Props {
 /** Three nearest other locations: plausible wrong answers for "Name it". */
 export function distractors(target: SiteLocation, pool: SiteLocation[], n = 3): SiteLocation[] {
   return pool
-    .filter((l) => l.id !== target.id && l.name !== target.name)
+    .filter((l) => l.id !== target.id && l.label !== target.label)
     .map((l) => ({ l, d: distanceNm(target.lat, target.lon, l.lat, l.lon) }))
     .sort((a, b) => a.d - b.d)
     .slice(0, n)
@@ -113,7 +113,7 @@ export function MapQuiz({ locations, mode, count, onRate, onExit }: Props) {
           <button class="icon-btn" onClick={onExit} aria-label="End quiz"><Icon name="x" /></button>
         </div>
         {mode === "find" ? (
-          <div class="prompt">Tap {target.name} <span class="muted" style="font-weight:400;font-size:.9rem">({FACILITY_LABEL[target.facility_type]})</span></div>
+          <div class="prompt" data-target={target.id}>Tap {target.label} <span class="muted" style="font-weight:400;font-size:.9rem">({FACILITY_LABEL[target.facility_type]})</span></div>
         ) : (
           <>
             <div class="prompt">Name the circled location</div>
@@ -121,7 +121,7 @@ export function MapQuiz({ locations, mode, count, onRate, onExit }: Props) {
               {options.map((o) => (
                 <button key={o.id} class={`btn${result && o.id === target.id ? " good" : result?.picked?.id === o.id ? " bad" : ""}`}
                   disabled={!!result} onClick={() => record(o.id === target.id, o)}>
-                  {o.name} <span class="muted" style="font-size:13px">· {FACILITY_LABEL[o.facility_type]}</span>
+                  {o.label} <span class="muted" style="font-size:13px">· {FACILITY_LABEL[o.facility_type]}</span>
                 </button>
               ))}
             </div>
@@ -132,8 +132,8 @@ export function MapQuiz({ locations, mode, count, onRate, onExit }: Props) {
             <Icon name={result.ok ? "check" : "x"} />
             <span>
               {result.ok ? "Correct." : mode === "find"
-                ? <>Not quite{result.picked ? <>: that was {result.picked.name}</> : ""}. {target.name} is circled.</>
-                : <>It was {target.name}.</>}
+                ? <>Not quite{result.picked ? <>: that was {result.picked.label}</> : ""}. {target.label} is circled.</>
+                : <>It was {target.label}.</>}
             </span>
           </div>
         )}

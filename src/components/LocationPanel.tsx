@@ -14,7 +14,7 @@ export function LocationPanel({ loc, meta, onClose }: { loc: SiteLocation; meta:
       <div class="sheet-handle" aria-hidden="true" />
       <div class="panel-head">
         <div>
-          <h2 id="panel-title">{loc.name}</h2>
+          <h2 id="panel-title">{loc.label}</h2>
           <div class="muted">{FACILITY_LABEL[loc.facility_type]}</div>
         </div>
         <button class="icon-btn" onClick={onClose} aria-label="Close details"><Icon name="x" /></button>

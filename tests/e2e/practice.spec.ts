@@ -77,9 +77,11 @@ test("map quiz Find it: tapping the right pin is marked correct", async ({ page 
   await page.goto("#/practice?tab=map");
   await page.getByRole("button", { name: "Start" }).click();
   await waitMap(page);
-  const name = (await page.locator(".quiz-card .prompt").textContent())!.replace(/^Tap /, "").replace(/\s*\(.*\)$/, "").trim();
+  const prompt = page.locator(".quiz-card .prompt");
+  const name = (await prompt.textContent())!;
+  const id = await prompt.getAttribute("data-target");
   const data = await page.evaluate(() => fetch("data/locations.json").then((r) => r.json()));
-  const target = (data as { name: string; lat: number; lon: number }[]).find((l) => l.name === name)!;
+  const target = (data as { id: string; lat: number; lon: number }[]).find((l) => l.id === id)!;
   // Zoom right in on the target so neighbouring pins cannot be hit instead.
   await page.evaluate(([lon, lat]) => (window as unknown as { __qk: { map: { jumpTo(o: unknown): void } } }).__qk.map.jumpTo({ center: [lon, lat], zoom: 12 }), [target.lon, target.lat]);
   await page.waitForTimeout(500);
@@ -88,7 +90,7 @@ test("map quiz Find it: tapping the right pin is marked correct", async ({ page 
   await page.mouse.click(box!.x + pt.x, box!.y + pt.y);
   await expect(page.locator(".feedback")).toHaveText(/Correct/);
   await page.getByRole("button", { name: "Next" }).click();
-  await expect(page.locator(".quiz-card .prompt")).not.toHaveText(`Tap ${name}`);
+  await expect(prompt).not.toHaveText(name);
 });
 
 test("map quiz Name it: shows four choices and marks the answer", async ({ page }) => {

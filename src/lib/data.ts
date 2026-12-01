@@ -5,7 +5,7 @@ export interface SiteMeta {
   generated_on: string;
   nasr: { cycle: string; source_url: string; checked_on: string };
   chart_supplement: { effective: string; expires: string; source_url: string; checked_on: string; source_file: string };
-  study_areas: { code: string; name: string }[];
+  study_areas: { code: string; name: string | null }[];
   study_areas_status: string;
   suggested_order: string[];
 }

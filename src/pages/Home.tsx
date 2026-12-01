@@ -38,7 +38,7 @@ export function Home() {
           <ol class="area-list">
             {order.map((code, i) => {
               const a = data?.meta.study_areas.find((x) => x.code === code);
-              return <li key={code}><span class="muted">{i + 1}.</span><span><span class="mono">{code}</span>{a ? ` ${a.name}` : ""}</span></li>;
+              return <li key={code}><span class="muted">{i + 1}.</span><span><span class="mono">{code}</span>{a?.name ? ` ${a.name}` : ""}</span></li>;
             })}
           </ol>
           <p class="muted" style="margin:8px 0 0;font-size:13px">You can study any area in any order.</p>

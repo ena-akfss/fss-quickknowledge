@@ -28,7 +28,7 @@ export function LocationPanel({ loc, meta, onClose }: { loc: SiteLocation; meta:
       )}
       <dl class="kv">
         <dt>Study area</dt>
-        <dd>{loc.study_area ? <><span class="mono">{loc.study_area}</span>{area ? ` · ${area.name}` : ""}</> : <span class="muted">Not assigned yet</span>}</dd>
+        <dd>{loc.study_area ? <><span class="mono">{loc.study_area}</span>{area?.name ? ` · ${area.name}` : ""}</> : <span class="muted">Not assigned yet</span>}</dd>
         {loc.cue && <><dt>Approximate location</dt><dd>{loc.cue}</dd></>}
       </dl>
       <section>

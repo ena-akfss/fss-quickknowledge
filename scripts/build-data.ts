@@ -32,7 +32,6 @@ for (const m of manual) {
   if (mode === "public" && !approved) continue;
   const cue = cues.find((c) => c.id === m.cue_id && (mode === "preview" || c.status === "approved"));
   const chart = charts.entries[m.id];
-  const areaOk = mode === "preview" || areas.status === "approved";
   out.push({
     id: m.id,
     name: m.display_name ?? displayCase(f.faa_name),
@@ -42,7 +41,8 @@ for (const m of manual) {
     icao_id: f.icao_id,
     lat: f.lat,
     lon: f.lon,
-    study_area: areaOk ? m.study_area : null,
+    // Approving a record approves its study area assignment (the owner's grouping).
+    study_area: m.study_area,
     cue: cue?.text ?? null,
     status: m.status === "approved" && blocking.has(m.id) ? "needs_review" : m.status,
     chart: chart ? { path: `charts/${m.id}.pdf`, pages: chart.pages, edition: charts.edition.effective } : null,
@@ -60,9 +60,9 @@ writeJson(p("public/data/meta.json"), {
   generated_on: today(),
   nasr: { cycle: nasrMeta.cycle, source_url: nasrMeta.source_url, checked_on: nasrMeta.checked_on },
   chart_supplement: charts.edition,
-  study_areas: areaOk() ? areas.areas : areas.areas.filter(() => mode === "preview"),
+  // Area names are unverified against a public weather reference until approved: codes only in the public build.
+  study_areas: areas.areas.map((a) => ({ code: a.code, name: mode === "preview" || areas.status === "approved" ? a.name : null })),
   study_areas_status: areas.status,
   suggested_order: areas.suggested_order,
 });
-function areaOk() { return areas.status === "approved"; }
 console.log(`Built ${mode} data: ${out.length} locations${withheld.length ? `, ${withheld.length} withheld (unmatched)` : ""}.`);

@@ -12,7 +12,7 @@
     "study_area": "AJ",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50009.",
@@ -35,7 +35,7 @@
     "study_area": "AJ",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50088.3",
@@ -58,7 +58,7 @@
     "study_area": "AK",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50046.",
@@ -81,7 +81,7 @@
     "study_area": "AK",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50699.",
@@ -104,7 +104,7 @@
     "study_area": "AG",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50488.5",
@@ -127,7 +127,7 @@
     "study_area": "AG",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50552.1",
@@ -150,7 +150,7 @@
     "study_area": "AF",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50038.",
@@ -173,7 +173,7 @@
     "study_area": "AH",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50108.3",
@@ -196,7 +196,7 @@
     "study_area": "AE",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50437.",
@@ -219,7 +219,7 @@
     "study_area": "AC",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "COM",
       "key": "HNE:RCO",
@@ -242,7 +242,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50320.",
@@ -265,7 +265,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50320.1",
@@ -288,7 +288,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50320.14",
@@ -311,7 +311,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50360.",
@@ -352,7 +352,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50519.8",
@@ -375,7 +375,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50533.",
@@ -398,7 +398,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50614.",
@@ -421,7 +421,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50693.",
@@ -444,7 +444,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50585.14",
@@ -485,7 +485,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50585.12",
@@ -508,7 +508,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50584.",
@@ -531,7 +531,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50584.14",
@@ -554,7 +554,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50738.",
@@ -577,7 +577,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50738.07",
@@ -618,7 +618,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50033.5",
@@ -641,7 +641,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50033.",
@@ -664,7 +664,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50033.4",
@@ -687,7 +687,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50037.",
@@ -710,7 +710,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50035.",
@@ -733,7 +733,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50033.01",
@@ -756,7 +756,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50034.",
@@ -779,7 +779,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50059.95",
@@ -802,7 +802,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50068.6",
@@ -825,7 +825,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50068.65",
@@ -848,7 +848,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50068.69",
@@ -871,7 +871,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50068.67",
@@ -894,7 +894,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50069.",
@@ -917,7 +917,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50036.5",
@@ -963,7 +963,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50121.5",
@@ -986,7 +986,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50176.03",
@@ -1009,7 +1009,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50036.",
@@ -1032,7 +1032,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50036.01",
@@ -1055,7 +1055,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50270.1",
@@ -1078,7 +1078,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50278.6",
@@ -1101,7 +1101,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50324.",
@@ -1124,7 +1124,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50406.",
@@ -1147,7 +1147,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50410.11",
@@ -1170,7 +1170,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50410.13",
@@ -1193,7 +1193,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50410.",
@@ -1216,7 +1216,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50474.",
@@ -1239,7 +1239,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50500.07",
@@ -1262,7 +1262,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50548.",
@@ -1285,7 +1285,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50584.24",
@@ -1308,7 +1308,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50585.",
@@ -1331,7 +1331,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50584.21",
@@ -1354,7 +1354,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50696.01",
@@ -1400,7 +1400,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50708.",
@@ -1423,7 +1423,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50713.1",
@@ -1446,7 +1446,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50713.21",
@@ -1469,7 +1469,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50713.2",
@@ -1492,7 +1492,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50713.19",
@@ -1515,7 +1515,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50720.06",
@@ -1538,7 +1538,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50720.",
@@ -1561,7 +1561,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50720.04",
@@ -1584,7 +1584,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50720.01",
@@ -1607,7 +1607,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50725.",
@@ -1689,7 +1689,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50738.02",
@@ -1735,7 +1735,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50788.1",
@@ -1758,7 +1758,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50788.",
@@ -1781,7 +1781,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.24",
@@ -1804,7 +1804,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.6",
@@ -1827,7 +1827,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.25",
@@ -1850,7 +1850,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.11",
@@ -1873,7 +1873,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.26",
@@ -1896,7 +1896,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.28",
@@ -1919,7 +1919,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.29",
@@ -1942,7 +1942,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.67",
@@ -1965,7 +1965,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.58",
@@ -1988,7 +1988,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.49",
@@ -2011,7 +2011,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.27",
@@ -2034,7 +2034,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50068.681",
@@ -2057,7 +2057,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.64",
@@ -2080,7 +2080,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.13",
@@ -2103,7 +2103,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.47",
@@ -2126,7 +2126,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.31",
@@ -2149,7 +2149,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.62",
@@ -2172,7 +2172,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.54",
@@ -2195,7 +2195,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.18",
@@ -2218,7 +2218,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.3",
@@ -2241,7 +2241,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50870.2",
@@ -2264,7 +2264,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50877.27",
@@ -2287,7 +2287,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50877.24",
@@ -2310,7 +2310,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50877.32",
@@ -2333,7 +2333,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50878.",
@@ -2356,7 +2356,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50877.01",
@@ -2379,7 +2379,7 @@
     "study_area": "JD",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50039.",
@@ -2402,7 +2402,7 @@
     "study_area": "AD",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "AWOS",
       "key": "POR",
@@ -2425,7 +2425,7 @@
     "study_area": "AB",
     "cue_id": null,
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "AWOS",
       "key": "IEC",

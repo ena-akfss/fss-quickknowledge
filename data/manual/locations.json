@@ -319,10 +319,12 @@
     "display_name": null,
     "study_area": "AB",
     "notes": "",
-    "status": "needs_review",
+    "status": "excluded",
     "match": null,
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-01: Owner: removed from the core list (5Z7 not in current FAA data)."
+    ]
   },
   {
     "id": "nanwalek-english-bay",
@@ -446,10 +448,17 @@
     "display_name": null,
     "study_area": "AB",
     "notes": "",
-    "status": "needs_review",
-    "match": null,
+    "status": "approved",
+    "match": {
+      "dataset": "APT",
+      "key": "50449.6",
+      "method": "manual",
+      "proposed_on": "2026-12-01"
+    },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-01: Owner: use AK53, STONY MOUNTAIN LODGE (Lime Village); the FAA name is shown."
+    ]
   },
   {
     "id": "finger-lake-seaplane",
@@ -573,10 +582,17 @@
     "display_name": null,
     "study_area": "AB",
     "notes": "",
-    "status": "needs_review",
-    "match": null,
+    "status": "approved",
+    "match": {
+      "dataset": "APT",
+      "key": "50033.1",
+      "method": "manual",
+      "proposed_on": "2026-12-01"
+    },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-01: Owner: use FAA 2OK (letter O), ALASKA RGNL HOSPITAL. The input list's 20K is Quail Creek."
+    ]
   },
   {
     "id": "bold",
@@ -896,9 +912,9 @@
       "review_note": "confirm study area"
     },
     "display_name": null,
-    "study_area": null,
+    "study_area": "AB",
     "notes": "",
-    "status": "needs_review",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50078.",
@@ -906,7 +922,9 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-01: Owner: study area AB (input listed AB|FC)."
+    ]
   },
   {
     "id": "cooper-landing-quartz-creek",
@@ -1160,9 +1178,9 @@
       "review_note": ""
     },
     "display_name": null,
-    "study_area": "AB",
+    "study_area": "AC",
     "notes": "",
-    "status": "needs_review",
+    "status": "draft",
     "match": {
       "dataset": "APT",
       "key": "50474.",
@@ -1171,7 +1189,8 @@
     },
     "related": [],
     "review_notes": [
-      "2026-12-01: withdrawn from approval: FAA position is 173 nm from the rest of AB (study_area_far). Confirm the study area."
+      "2026-12-01: withdrawn from approval: FAA position is 173 nm from the rest of AB (study_area_far). Confirm the study area.",
+      "2026-12-01: Owner: study area AC (input listed AB). Approve with the AC set in Phase 3."
     ]
   },
   {
@@ -1316,9 +1335,9 @@
       "review_note": "confirm study area"
     },
     "display_name": null,
-    "study_area": null,
+    "study_area": "AD",
     "notes": "",
-    "status": "needs_review",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50696.",
@@ -1326,7 +1345,9 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-01: Owner: study area AD (input listed AB|AD)."
+    ]
   },
   {
     "id": "skwentna",
@@ -1560,10 +1581,12 @@
     "display_name": null,
     "study_area": "AB",
     "notes": "",
-    "status": "needs_review",
+    "status": "excluded",
     "match": null,
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-01: Owner: removed from the core list (JVM not in current FAA data)."
+    ]
   },
   {
     "id": "sutton-chickaloon",
@@ -1577,15 +1600,17 @@
     "display_name": null,
     "study_area": "AB",
     "notes": "",
-    "status": "needs_review",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50096.9",
-      "method": "auto",
+      "method": "manual",
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-01: Owner: accept 48AK, CASTLE MOUNTAIN AIRSTRIP (Chickaloon)."
+    ]
   },
   {
     "id": "talkeetna-bald-mountain",
@@ -1599,10 +1624,12 @@
     "display_name": null,
     "study_area": "AB",
     "notes": "",
-    "status": "needs_review",
+    "status": "excluded",
     "match": null,
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-01: Owner: removed from the core list (2AK7 is HELIO (Big Lake); no Bald Mountain facility found)."
+    ]
   },
   {
     "id": "songlo-vista",
@@ -1638,15 +1665,17 @@
     "display_name": null,
     "study_area": "AB",
     "notes": "",
-    "status": "needs_review",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50769.9",
-      "method": "auto",
+      "method": "manual",
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-01: Owner: accept 61AK, ERA CHULITNA RIVER heliport (Trapper Creek)."
+    ]
   },
   {
     "id": "tyonek-nikolai-creek",

@@ -4,425 +4,429 @@
     {
       "id": "anchorage-bowl",
       "text": "In the Anchorage Bowl",
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "knik-arm",
       "text": "Along Knik Arm, north of Anchorage",
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "lower-mat-su",
       "text": "In the lower Mat-Su Valley",
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "upper-matanuska",
       "text": "In the upper Matanuska Valley",
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "susitna-valley",
       "text": "In the Susitna Valley, along the Parks Highway",
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "west-susitna",
       "text": "West of the Susitna River",
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "parks-hwy-north",
       "text": "Along the Parks Highway, north of Talkeetna",
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "broad-pass",
       "text": "Near Broad Pass",
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "west-cook-inlet",
       "text": "On the west side of Cook Inlet",
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "turnagain-arm",
       "text": "Along Turnagain Arm",
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "nw-kenai",
       "text": "On the northwest Kenai Peninsula",
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "eastern-kenai",
       "text": "On the eastern Kenai Peninsula",
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "southern-kenai",
       "text": "On the southern Kenai Peninsula",
-      "status": "draft"
+      "status": "approved"
     }
   ],
   "assignments": {
+    "alaska-regional-hospital-heliport": {
+      "cue_id": "anchorage-bowl",
+      "status": "approved"
+    },
     "beaver-lake-seaplane": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "beluga": {
       "cue_id": "west-cook-inlet",
-      "status": "draft"
+      "status": "approved"
     },
     "big-lake": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "birchwood": {
       "cue_id": "knik-arm",
-      "status": "draft"
+      "status": "approved"
     },
     "bold": {
       "cue_id": "knik-arm",
-      "status": "draft"
+      "status": "approved"
     },
     "bootleggers-cove": {
       "cue_id": "southern-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "brocker-lake-seaplane": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "browns-homestead-big-lake": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "bryant-aaf": {
       "cue_id": "anchorage-bowl",
-      "status": "draft"
+      "status": "approved"
     },
     "buddy-woods-palmer-muni": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "butte-muni": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "campbell-airstrip": {
       "cue_id": "anchorage-bowl",
-      "status": "draft"
+      "status": "approved"
     },
     "cantwell": {
       "cue_id": "broad-pass",
-      "status": "draft"
+      "status": "approved"
     },
     "christiansen-lake-seaplane": {
       "cue_id": "susitna-valley",
-      "status": "draft"
+      "status": "approved"
     },
     "chulitna": {
       "cue_id": "parks-hwy-north",
-      "status": "draft"
+      "status": "approved"
     },
     "cooper-landing-quartz-creek": {
       "cue_id": "eastern-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "drift-river-and-heliport": {
       "cue_id": "west-cook-inlet",
-      "status": "draft"
+      "status": "approved"
     },
     "eagle-river-d-and-c-fire-lake-flying-club-seaplane": {
       "cue_id": "knik-arm",
-      "status": "draft"
+      "status": "approved"
     },
     "elmendorf-afb": {
       "cue_id": "anchorage-bowl",
-      "status": "draft"
+      "status": "approved"
     },
     "elmendorf-hospital-heliport": {
       "cue_id": "anchorage-bowl",
-      "status": "draft"
+      "status": "approved"
     },
     "finger-lake-seaplane": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "flying-crown": {
       "cue_id": "anchorage-bowl",
-      "status": "draft"
+      "status": "approved"
     },
     "girdwood": {
       "cue_id": "turnagain-arm",
-      "status": "draft"
+      "status": "approved"
     },
     "goose-bay": {
       "cue_id": "knik-arm",
-      "status": "draft"
+      "status": "approved"
     },
     "grouse-ridge": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "homer": {
       "cue_id": "southern-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "homer-beluga-lake-seaplane": {
       "cue_id": "southern-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "hope": {
       "cue_id": "turnagain-arm",
-      "status": "draft"
+      "status": "approved"
     },
     "island-lake-seaplane": {
       "cue_id": "west-cook-inlet",
-      "status": "draft"
+      "status": "approved"
     },
     "jakolof-bay": {
       "cue_id": "southern-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "jones-landing-seaplane": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "kasilof": {
       "cue_id": "nw-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "kenai-muni-and-seaplane": {
       "cue_id": "west-cook-inlet",
-      "status": "draft"
+      "status": "approved"
     },
     "lake-hood-seaplane-base-and-strip": {
       "cue_id": "anchorage-bowl",
-      "status": "draft"
+      "status": "approved"
     },
     "mackeys-lakes-seaplane": {
       "cue_id": "nw-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "merrill-field": {
       "cue_id": "anchorage-bowl",
-      "status": "draft"
+      "status": "approved"
     },
     "moose-pass-summit-lake-seaplane": {
       "cue_id": "eastern-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "nanwalek-english-bay": {
       "cue_id": "southern-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "ninilchik": {
       "cue_id": "southern-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "nugget-bench": {
       "cue_id": "west-susitna",
-      "status": "draft"
+      "status": "approved"
     },
     "port-graham": {
       "cue_id": "southern-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "providence-hospital-heliport": {
       "cue_id": "anchorage-bowl",
-      "status": "draft"
+      "status": "approved"
     },
     "providence-seward-med-ctr-heliport": {
       "cue_id": "eastern-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "seldovia-and-seaplane": {
       "cue_id": "southern-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "seward": {
       "cue_id": "eastern-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "skwentna": {
       "cue_id": "west-susitna",
-      "status": "draft"
+      "status": "approved"
     },
     "sky-ranch-at-pioneer-peak": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "soldotna": {
       "cue_id": "nw-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "soldotna-hospital-heliport": {
       "cue_id": "nw-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "soldotna-kenai-river-airpark": {
       "cue_id": "nw-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "songlo-vista": {
       "cue_id": "susitna-valley",
-      "status": "draft"
+      "status": "approved"
     },
     "sterling-air-park": {
       "cue_id": "nw-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "sterling-breeden": {
       "cue_id": "nw-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "sterling-dutch-landing-strip": {
       "cue_id": "nw-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "sterling-lakewood-airstrip": {
       "cue_id": "nw-kenai",
-      "status": "draft"
+      "status": "approved"
     },
     "summit": {
       "cue_id": "broad-pass",
-      "status": "draft"
+      "status": "approved"
     },
     "sutton-chickaloon": {
       "cue_id": "upper-matanuska",
-      "status": "draft"
+      "status": "approved"
     },
     "talkeetna-and-heliport": {
       "cue_id": "susitna-valley",
-      "status": "draft"
+      "status": "approved"
     },
     "ted-stevens-anchorage-international": {
       "cue_id": "anchorage-bowl",
-      "status": "draft"
+      "status": "approved"
     },
     "trapper-creek-talkeetna": {
       "cue_id": "susitna-valley",
-      "status": "draft"
+      "status": "approved"
     },
     "tyonek": {
       "cue_id": "west-cook-inlet",
-      "status": "draft"
+      "status": "approved"
     },
     "tyonek-nikolai-creek": {
       "cue_id": "west-cook-inlet",
-      "status": "draft"
+      "status": "approved"
     },
     "upper-wasilla-lake-seaplane": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla-anderson-lake-and-seaplane": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla-blodget-lake-seaplane": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla-buff-park-farm": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla-creek-airpark": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla-gannons-landing": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla-gattis-strip": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla-greens-strip": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla-hunt-strip": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla-island-lake-seaplane": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla-lake-lucille-seaplane": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla-lake-seaplane": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla-lawrence-airstrip": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla-lincoln-village-airpark": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla-niklason-lake-seaplane": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla-piper-landing": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla-seymour-lake-seaplane-base": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla-soloy-strip": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla-valley-flying-crown": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "wasilla-visnaw-lake-seaplane": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     },
     "willow": {
       "cue_id": "susitna-valley",
-      "status": "draft"
+      "status": "approved"
     },
     "willow-honeybee-lake-aero-park": {
       "cue_id": "susitna-valley",
-      "status": "draft"
+      "status": "approved"
     },
     "willow-kashwitna-lake-seaplane": {
       "cue_id": "susitna-valley",
-      "status": "draft"
+      "status": "approved"
     },
     "willow-minuteman-lake-seaplane": {
       "cue_id": "susitna-valley",
-      "status": "draft"
+      "status": "approved"
     },
     "willow-seaplane": {
       "cue_id": "susitna-valley",
-      "status": "draft"
+      "status": "approved"
     },
     "wolf-lake": {
       "cue_id": "lower-mat-su",
-      "status": "draft"
+      "status": "approved"
     }
   }
 }

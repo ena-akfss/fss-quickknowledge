@@ -23,9 +23,9 @@ describe("generated FAA fields", () => {
       for (const s of f.sources) { expect(s.url).toMatch(/^https:\/\//); expect(s.checked_on).toMatch(/^\d{4}-\d{2}-\d{2}$/); }
     }
   });
-  it("does not accept the appendix code 20K for Alaska Regional Hospital Heliport", () => {
+  it("uses FAA 2OK (letter O), not the appendix's 20K, for Alaska Regional Hospital Heliport", () => {
     const m = manual.find((x) => x.input.lookup_code === "20K")!;
-    expect(faa.find((f) => f.id === m.id)).toBeUndefined();
+    expect(faa.find((f) => f.id === m.id)?.faa_id).toBe("2OK");
   });
   it("keeps every manual id unique", () => {
     expect(new Set(manual.map((m) => m.id)).size).toBe(manual.length);

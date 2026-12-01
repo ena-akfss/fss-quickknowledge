@@ -306,19 +306,6 @@
       ]
     },
     {
-      "id": "kasitsna-bay",
-      "result": "unmatched",
-      "name_score": null,
-      "flags": [
-        {
-          "code": "code_not_found",
-          "blocking": true,
-          "detail": "5Z7 is not in the current NASR airport, navaid, weather, communications or identifier data."
-        }
-      ],
-      "candidates": []
-    },
-    {
       "id": "nanwalek-english-bay",
       "result": "matched",
       "name_score": 1,
@@ -432,13 +419,13 @@
     },
     {
       "id": "downwind-landing",
-      "result": "unmatched",
+      "result": "matched",
       "name_score": 0,
       "flags": [
         {
-          "code": "code_name_mismatch",
-          "blocking": true,
-          "detail": "AK53 is FAA \"STONY MOUNTAIN LODGE\" (LIME VILLAGE); input name is \"Downwind Landing\"."
+          "code": "owner_confirmed",
+          "blocking": false,
+          "detail": "Match confirmed by the owner on 2026-12-01."
         }
       ],
       "candidates": [
@@ -581,18 +568,13 @@
     },
     {
       "id": "alaska-regional-hospital-heliport",
-      "result": "unmatched",
+      "result": "matched",
       "name_score": 0,
       "flags": [
         {
-          "code": "code_name_mismatch",
-          "blocking": true,
-          "detail": "20K is FAA \"QUAIL CREEK\" (QUAIL CREEK); input name is \"Alaska Regional Hospital Heliport\"."
-        },
-        {
-          "code": "better_name_match",
-          "blocking": true,
-          "detail": "Name matches 2OK \"ALASKA RGNL HOSPITAL\" better than 20K."
+          "code": "owner_confirmed",
+          "blocking": false,
+          "detail": "Match confirmed by the owner on 2026-12-01."
         }
       ],
       "candidates": [
@@ -929,15 +911,9 @@
     },
     {
       "id": "cantwell",
-      "result": "matched_with_notes",
+      "result": "matched",
       "name_score": 1,
-      "flags": [
-        {
-          "code": "study_area_conflict",
-          "blocking": true,
-          "detail": "Input lists AB or FC."
-        }
-      ],
+      "flags": [],
       "candidates": [
         {
           "dataset": "APT",
@@ -1206,13 +1182,7 @@
       "id": "mankomen-lake",
       "result": "matched",
       "name_score": 1,
-      "flags": [
-        {
-          "code": "study_area_far",
-          "blocking": true,
-          "detail": "173 nm from the middle of the other AB locations. Confirm the study area."
-        }
-      ],
+      "flags": [],
       "candidates": [
         {
           "dataset": "APT",
@@ -1355,15 +1325,9 @@
     },
     {
       "id": "seward",
-      "result": "matched_with_notes",
+      "result": "matched",
       "name_score": 1,
-      "flags": [
-        {
-          "code": "study_area_conflict",
-          "blocking": true,
-          "detail": "Input lists AB or AD."
-        }
-      ],
+      "flags": [],
       "candidates": [
         {
           "dataset": "APT",
@@ -1605,27 +1569,14 @@
       ]
     },
     {
-      "id": "jonesville-mine",
-      "result": "unmatched",
-      "name_score": null,
-      "flags": [
-        {
-          "code": "code_not_found",
-          "blocking": true,
-          "detail": "JVM is not in the current NASR airport, navaid, weather, communications or identifier data."
-        }
-      ],
-      "candidates": []
-    },
-    {
       "id": "sutton-chickaloon",
-      "result": "matched_with_notes",
+      "result": "matched",
       "name_score": 1,
       "flags": [
         {
-          "code": "name_differs",
-          "blocking": true,
-          "detail": "Input \"Sutton/Chickaloon\" vs FAA \"CASTLE MOUNTAIN AIRSTRIP\" (CHICKALOON, airport)."
+          "code": "owner_confirmed",
+          "blocking": false,
+          "detail": "Match confirmed by the owner on 2026-12-01."
         }
       ],
       "candidates": [
@@ -1639,31 +1590,6 @@
           "score": 1,
           "lat": 61.79308888,
           "lon": -148.49249611
-        }
-      ]
-    },
-    {
-      "id": "talkeetna-bald-mountain",
-      "result": "unmatched",
-      "name_score": 0,
-      "flags": [
-        {
-          "code": "code_name_mismatch",
-          "blocking": true,
-          "detail": "2AK7 is FAA \"HELIO\" (BIG LAKE); input name is \"Talkeetna/Bald Mountain\"."
-        }
-      ],
-      "candidates": [
-        {
-          "dataset": "APT",
-          "key": "50068.74",
-          "code": "2AK7",
-          "name": "HELIO",
-          "city": "BIG LAKE",
-          "facility_type": "airport",
-          "score": 0,
-          "lat": 61.53891888,
-          "lon": -149.97281125
         }
       ]
     },
@@ -1688,13 +1614,13 @@
     },
     {
       "id": "trapper-creek-talkeetna",
-      "result": "matched_with_notes",
+      "result": "matched",
       "name_score": 1,
       "flags": [
         {
-          "code": "name_differs",
-          "blocking": true,
-          "detail": "Input \"Trapper Creek/Talkeetna\" vs FAA \"ERA CHULITNA RIVER\" (TRAPPER CREEK/TALKEETNA, heliport)."
+          "code": "owner_confirmed",
+          "blocking": false,
+          "detail": "Match confirmed by the owner on 2026-12-01."
         }
       ],
       "candidates": [

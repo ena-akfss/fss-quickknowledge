@@ -1,6 +1,8 @@
 /** Shared data types for the build scripts and the site. */
 
 export type Status = "draft" | "approved" | "needs_review";
+/** Location records can also be excluded by the owner (kept so the id is never reused). */
+export type RecordStatus = Status | "excluded";
 export type Dataset = "APT" | "NAV" | "AWOS" | "COM";
 
 export type FacilityType =
@@ -21,7 +23,7 @@ export interface ManualLocation {
   display_name: string | null;
   study_area: string | null;
   notes: string;
-  status: Status;
+  status: RecordStatus;
   match: { dataset: Dataset; key: string; method: "auto" | "manual"; proposed_on: string } | null;
   related: { dataset: Dataset; key: string }[];
   review_notes: string[];
@@ -70,7 +72,8 @@ export type FlagCode =
   | "chart_missing"
   | "chart_coords_differ"
   | "chart_multi_page_check"
-  | "study_area_far";
+  | "study_area_far"
+  | "owner_confirmed";
 
 export interface Flag {
   code: FlagCode;

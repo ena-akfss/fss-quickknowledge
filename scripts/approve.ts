@@ -38,6 +38,7 @@ if (cuesMode) {
   process.exit(0);
 }
 for (const m of manual) {
+  if (m.status === "excluded") continue;
   if (!allClean && (area ? m.study_area !== area : !idList!.includes(m.id))) continue;
   const open = report.find((r) => r.id === m.id)?.flags.filter((f) => f.blocking) ?? [];
   if (!m.match || open.length) { skipped.push(`${m.id}: ${open.map((f) => f.code).join(", ") || "no match"}`); continue; }

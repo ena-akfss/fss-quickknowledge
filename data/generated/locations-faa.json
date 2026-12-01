@@ -388,6 +388,26 @@
       "checked_on": "2026-12-01"
     },
     {
+      "id": "downwind-landing",
+      "faa_id": "AK53",
+      "icao_id": null,
+      "faa_name": "STONY MOUNTAIN LODGE",
+      "city": "LIME VILLAGE",
+      "facility_type": "airport",
+      "lat": 61.25708916,
+      "lon": -153.79788305,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50449.6)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
       "id": "finger-lake-seaplane",
       "faa_id": "99Z",
       "icao_id": null,
@@ -497,6 +517,47 @@
       "sources": [
         {
           "title": "FAA NASR 2026-11-26, APT_BASE (site 50738.07)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "alaska-regional-hospital-heliport",
+      "faa_id": "2OK",
+      "icao_id": null,
+      "faa_name": "ALASKA RGNL HOSPITAL",
+      "city": "ANCHORAGE",
+      "facility_type": "heliport",
+      "lat": 61.21270277,
+      "lon": -149.82658333,
+      "related": [
+        {
+          "faa_id": "AK38",
+          "faa_name": "PROVIDENCE HOSPITAL",
+          "facility_type": "heliport"
+        },
+        {
+          "faa_id": "AA04",
+          "faa_name": "VIKING",
+          "facility_type": "heliport"
+        },
+        {
+          "faa_id": "99AA",
+          "faa_name": "AVIATOR HOTEL ANCHORAGE",
+          "facility_type": "heliport"
+        },
+        {
+          "faa_id": "AK91",
+          "faa_name": "ELMENDORF HOSPITAL",
+          "facility_type": "heliport"
+        }
+      ],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50033.1)",
           "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
           "checked_on": "2026-12-01"
         }

@@ -22,7 +22,7 @@
       "display_name": { "type": ["string", "null"] },
       "study_area": { "type": ["string", "null"], "pattern": "^[A-Z]{2}$" },
       "notes": { "type": "string" },
-      "status": { "enum": ["draft", "approved", "needs_review"] },
+      "status": { "enum": ["draft", "approved", "needs_review", "excluded"] },
       "match": {
         "oneOf": [
           { "type": "null" },

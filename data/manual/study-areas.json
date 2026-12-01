@@ -1,32 +1,115 @@
 {
-  "_note": "Codes and names come from the owner's brief appendix. They are unverified until checked against a current public aviation weather reference (see review report).",
-  "status": "needs_review",
-  "suggested_order": ["AB"],
+  "_note": "Study area codes and names are the owner's groupings, matching the Alaska Aviation Weather Unit's area names (owner confirmed). weather.gov was not reachable from the development sandbox, so Claude has not re-checked the names.",
+  "status": "approved",
+  "suggested_order": [
+    "AB"
+  ],
   "areas": [
-    { "code": "JD", "name": "South Southeastern Alaska" },
-    { "code": "JC", "name": "Central Southeastern Alaska" },
-    { "code": "JF", "name": "Southeast Coastal Waters" },
-    { "code": "JB", "name": "Lynn Canal and Glacier Bay" },
-    { "code": "JE", "name": "Eastern Gulf Coast" },
-    { "code": "AD", "name": "Central Gulf Coast" },
-    { "code": "AB", "name": "Cook Inlet and Susitna Valley" },
-    { "code": "AC", "name": "Copper River Basin" },
-    { "code": "AE", "name": "Kodiak Island" },
-    { "code": "AI", "name": "Alaska Peninsula, Port Heiden to Unimak Pass" },
-    { "code": "AJ", "name": "Unimak Pass to Adak" },
-    { "code": "AK", "name": "Adak to Attu" },
-    { "code": "AL", "name": "Pribilof Islands and Southeastern Bering Sea" },
-    { "code": "AH", "name": "Bristol Bay" },
-    { "code": "AF", "name": "Kuskokwim Valley" },
-    { "code": "AG", "name": "Yukon-Kuskokwim Delta" },
-    { "code": "FK", "name": "St. Lawrence Island and West Norton Sound" },
-    { "code": "FJ", "name": "Seward Peninsula and Eastern Norton Sound" },
-    { "code": "FF", "name": "Lower Yukon Valley" },
-    { "code": "FC", "name": "Tanana Valley" },
-    { "code": "FB", "name": "Upper Yukon Valley" },
-    { "code": "FE", "name": "Koyukuk and Upper Kobuk Valley" },
-    { "code": "FI", "name": "Northern Seward Peninsula and Lower Kobuk Valley" },
-    { "code": "FH", "name": "North Slope of the Brooks Range" },
-    { "code": "FG", "name": "Arctic Slope, Coastal" }
-  ]
+    {
+      "code": "JD",
+      "name": "South Southeastern Alaska"
+    },
+    {
+      "code": "JC",
+      "name": "Central Southeastern Alaska"
+    },
+    {
+      "code": "JF",
+      "name": "Southeast Coastal Waters"
+    },
+    {
+      "code": "JB",
+      "name": "Lynn Canal and Glacier Bay"
+    },
+    {
+      "code": "JE",
+      "name": "Eastern Gulf Coast"
+    },
+    {
+      "code": "AD",
+      "name": "Central Gulf Coast"
+    },
+    {
+      "code": "AB",
+      "name": "Cook Inlet and Susitna Valley"
+    },
+    {
+      "code": "AC",
+      "name": "Copper River Basin"
+    },
+    {
+      "code": "AE",
+      "name": "Kodiak Island"
+    },
+    {
+      "code": "AI",
+      "name": "Alaska Peninsula, Port Heiden to Unimak Pass"
+    },
+    {
+      "code": "AJ",
+      "name": "Unimak Pass to Adak"
+    },
+    {
+      "code": "AK",
+      "name": "Adak to Attu"
+    },
+    {
+      "code": "AL",
+      "name": "Pribilof Islands and Southeastern Bering Sea"
+    },
+    {
+      "code": "AH",
+      "name": "Bristol Bay"
+    },
+    {
+      "code": "AF",
+      "name": "Kuskokwim Valley"
+    },
+    {
+      "code": "AG",
+      "name": "Yukon-Kuskokwim Delta"
+    },
+    {
+      "code": "FK",
+      "name": "St. Lawrence Island and West Norton Sound"
+    },
+    {
+      "code": "FJ",
+      "name": "Seward Peninsula and Eastern Norton Sound"
+    },
+    {
+      "code": "FF",
+      "name": "Lower Yukon Valley"
+    },
+    {
+      "code": "FC",
+      "name": "Tanana Valley"
+    },
+    {
+      "code": "FB",
+      "name": "Upper Yukon Valley"
+    },
+    {
+      "code": "FE",
+      "name": "Koyukuk and Upper Kobuk Valley"
+    },
+    {
+      "code": "FI",
+      "name": "Northern Seward Peninsula and Lower Kobuk Valley"
+    },
+    {
+      "code": "FH",
+      "name": "North Slope of the Brooks Range"
+    },
+    {
+      "code": "FG",
+      "name": "Arctic Slope, Coastal"
+    }
+  ],
+  "source": {
+    "title": "Alaska Aviation Weather Unit (NWS)",
+    "url": "https://www.weather.gov/aawu/",
+    "checked_on": "2026-12-01",
+    "checked_by": "owner"
+  }
 }

@@ -28,7 +28,8 @@ const esc = (s: string) => s.replace(/\|/g, "\\|");
 const fmt = (n: number) => n.toFixed(5);
 
 interface Row { m: ManualLocation; f?: FaaLocation; r?: MatchResult; blocking: boolean }
-const rows: Row[] = manual.map((m) => {
+const excluded = manual.filter((m) => m.status === "excluded");
+const rows: Row[] = manual.filter((m) => m.status !== "excluded").map((m) => {
   const r = match.results.find((x) => x.id === m.id);
   return { m, f: faa.find((x) => x.id === m.id), r, blocking: !!r?.flags.some((x) => x.blocking) };
 });
@@ -113,6 +114,8 @@ for (const [code, list] of [...byArea].sort((a, b) => b[1].length - a[1].length)
   }
   md.push(``);
 }
+md.push(`## Excluded by the owner`, ``);
+md.push(excluded.length ? excluded.map((m) => `- ${m.input.name} (${m.input.lookup_code}): ${m.review_notes.at(-1) ?? "removed"}`).join("\n") : "None.", ``);
 md.push(`## Not yet processed`, ``, `${inputRows - manual.length} input rows are outside the Phase 1 sample and will be matched in Phase 3.`, ``);
 
 mkdirSync(p("reports"), { recursive: true });

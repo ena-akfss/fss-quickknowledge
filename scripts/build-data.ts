@@ -18,7 +18,7 @@ const charts = readJson<{ edition: { effective: string; expires: string; source_
   p("data/generated/chart-supplement/index.json"),
 );
 const cueFile = readJson<CueFile>(p("data/manual/cues.json"));
-const areas = readJson<{ status: string; suggested_order: string[]; areas: { code: string; name: string }[] }>(p("data/manual/study-areas.json"));
+const areas = readJson<{ status: string; suggested_order: string[]; areas: { code: string; name: string }[]; source?: { title: string; url: string; checked_on: string } }>(p("data/manual/study-areas.json"));
 const nasrMeta = readJson<{ cycle: string; source_url: string; checked_on: string }>(p("data/generated/nasr/meta.json"));
 
 const blocking = new Set(report.results.filter((r) => r.flags.some((f) => f.blocking)).map((r) => r.id));
@@ -26,6 +26,7 @@ const out: SiteLocation[] = [];
 const withheld: string[] = [];
 
 for (const m of manual) {
+  if (m.status === "excluded") continue;
   const f = faa.records.find((x) => x.id === m.id);
   if (!f) { if (mode === "preview") withheld.push(`${m.id} (no FAA match yet)`); continue; }
   const approved = m.status === "approved" && !blocking.has(m.id);
@@ -66,6 +67,7 @@ writeJson(p("public/data/meta.json"), {
   // Area names are unverified against a public weather reference until approved: codes only in the public build.
   study_areas: areas.areas.map((a) => ({ code: a.code, name: mode === "preview" || areas.status === "approved" ? a.name : null })),
   study_areas_status: areas.status,
+  study_areas_source: areas.status === "approved" ? areas.source ?? null : null,
   suggested_order: areas.suggested_order,
 });
 console.log(`Built ${mode} data: ${out.length} locations${withheld.length ? `, ${withheld.length} withheld (unmatched)` : ""}.`);

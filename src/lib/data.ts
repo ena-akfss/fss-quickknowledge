@@ -7,6 +7,7 @@ export interface SiteMeta {
   chart_supplement: { effective: string; expires: string; source_url: string; checked_on: string; source_file: string };
   study_areas: { code: string; name: string | null }[];
   study_areas_status: string;
+  study_areas_source: { title: string; url: string; checked_on: string } | null;
   suggested_order: string[];
 }
 

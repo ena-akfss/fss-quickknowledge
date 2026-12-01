@@ -129,13 +129,15 @@ rows.forEach((r, i) => {
     byRow.set(rowNo, rec);
   }
 
+  if (rec.status === "excluded") return; // removed by the owner; id kept so it is never reused
   const flags: Flag[] = [];
   const candidates: Candidate[] = [];
   const code = r.lookup_code.trim().toUpperCase();
   const hint = r.name;
 
-  // Study area hints
-  if (r.study_area.includes("|"))
+  // Study area hints (a study area set by hand resolves the input's conflict)
+  if (rec.study_area && (r.study_area.includes("|") || !r.study_area)) { /* resolved in data/manual */ }
+  else if (r.study_area.includes("|"))
     flags.push({ code: "study_area_conflict", blocking: true, detail: `Input lists ${r.study_area.replace("|", " or ")}.` });
   else if (!r.study_area)
     flags.push({ code: "study_area_unassigned", blocking: true, detail: "No study area in input list." });
@@ -215,6 +217,12 @@ rows.forEach((r, i) => {
 
   // Keep an existing manual match; otherwise record the proposal.
   if (!rec.match && chosen) rec.match = { ...chosen, method: "auto", proposed_on: checked };
+  // A match the owner confirmed by hand resolves code and name questions.
+  if (rec.match?.method === "manual") {
+    for (let i = flags.length - 1; i >= 0; i--)
+      if (["code_not_found", "code_name_mismatch", "better_name_match", "name_differs"].includes(flags[i].code)) flags.splice(i, 1);
+    flags.push({ code: "owner_confirmed", blocking: false, detail: `Match confirmed by the owner on ${rec.match.proposed_on}.` });
+  }
   if (!rec.match) {
     report.push({ id: rec.id, result: "unmatched", name_score: nameScoreVal, flags, candidates });
     if (rec.status === "draft") rec.status = "needs_review";

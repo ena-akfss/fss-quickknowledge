@@ -15,6 +15,7 @@ export function Reference() {
           <ul style="margin:0;padding-left:18px">
             <li><a href={meta.nasr.source_url} target="_blank" rel="noopener">FAA NASR 28-day subscription</a>, cycle {meta.nasr.cycle}, checked {meta.nasr.checked_on}. Identifiers, names, facility types and coordinates.</li>
             <li><a href={meta.chart_supplement.source_url} target="_blank" rel="noopener">FAA Chart Supplement Alaska</a>, effective {meta.chart_supplement.effective} to {meta.chart_supplement.expires}, checked {meta.chart_supplement.checked_on}. Location pages are republished unmodified.</li>
+            {meta.study_areas_source && <li>Study area names: <a href={meta.study_areas_source.url} target="_blank" rel="noopener">{meta.study_areas_source.title}</a> area names, used as study groupings (not official forecast zone boundaries), checked {meta.study_areas_source.checked_on}.</li>}
             <li>Basemap, water body, lake, mountain range and peak names: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> 1:10m (public domain).</li>
             <li>Shaded relief on printable maps: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">AWS Terrain Tiles</a>. {TERRAIN_ATTRIBUTION.replace(/^Elevation: AWS Terrain Tiles\. /, "")}</li>
           </ul>

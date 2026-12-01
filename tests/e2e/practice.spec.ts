@@ -131,7 +131,9 @@ test("printable maps: shaded relief loads and its attribution is printed", async
   await expect(page.locator("svg.sheet").first()).toContainText("courtesy of the U.S. Geological Survey");
   await expect(page.locator("svg.sheet").first()).toContainText("Natural Earth");
   // Names can be switched off.
-  await expect(page.locator("svg.sheet").first()).toContainText("Prince William Sound");
+  const geoNames = page.locator("svg.sheet text[data-geo]");
+  expect(await geoNames.count()).toBeGreaterThan(3);
+  await expect(page.locator("svg.sheet").first()).toContainText("Cook Inlet");
   await page.getByText("Water and mountain names").click();
-  await expect(page.locator("svg.sheet").first()).not.toContainText("Prince William Sound");
+  await expect(geoNames).toHaveCount(0);
 });

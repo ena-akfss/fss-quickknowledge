@@ -85,9 +85,9 @@ function Sheet({ plan, index, count, paper, version, nums, land, title, meta, re
         {geo.lakes.map((l) => <path key={`lake-${l.name}`} d={l.d} fill="#d3e3ef" stroke="#7d97ab" stroke-width="0.4" />)}
         <g font-family="system-ui, sans-serif" paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round">
           {geo.labels.map((g) => g.kind === "peak" ? (
-            <text key={`g-${g.name}`} x={g.x} y={g.y} font-size={g.size} fill="#5e4630">{g.name}</text>
+            <text key={`g-${g.name}`} data-geo={g.kind} x={g.x} y={g.y} font-size={g.size} fill="#5e4630">{g.name}</text>
           ) : (
-            <text key={`g-${g.name}`} x={g.x} y={g.y} font-size={g.size} text-anchor="middle"
+            <text key={`g-${g.name}`} data-geo={g.kind} x={g.x} y={g.y} font-size={g.size} text-anchor="middle"
               fill={g.kind === "range" ? "#7a5a3a" : "#33658f"} font-style={g.kind === "range" ? "normal" : "italic"}
               letter-spacing={g.kind === "range" ? 1.6 : 0}>{g.name}</text>
           ))}

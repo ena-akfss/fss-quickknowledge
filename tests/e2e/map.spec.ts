@@ -69,3 +69,21 @@ test("map gestures do not scroll the page", async ({ page }) => {
   await page.waitForTimeout(300);
   expect(await page.evaluate(() => document.scrollingElement!.scrollTop)).toBe(before);
 });
+
+test("hovering a pin shows a name tag near the cursor; clicking opens the panel", async ({ page }, info) => {
+  test.skip(!!info.project.use.hasTouch, "hover needs a mouse");
+  await page.goto("#/map");
+  await waitForPins(page);
+  await page.evaluate(() => (window as unknown as { __qk: { map: { jumpTo(o: unknown): void } } }).__qk.map.jumpTo({ center: [-149.9, 61.2], zoom: 9 }));
+  await page.waitForTimeout(800);
+  const box = (await page.locator(".map-wrap .map").boundingBox())!;
+  const pt = await page.evaluate(() => (window as unknown as QkWindow).__qk!.map.project([-149.84505, 61.21437]));
+  await page.mouse.move(box.x + pt.x, box.y + pt.y);
+  const tag = page.locator(".map-tag");
+  await expect(tag).toBeVisible();
+  await expect(tag).toContainText("MRI");
+  await page.mouse.click(box.x + pt.x, box.y + pt.y);
+  await expect(page.locator(".panel .code-box", { hasText: "FAA ID" }).locator(".val")).toHaveText("MRI");
+  await page.mouse.move(box.x + 5, box.y + box.height - 5);
+  await expect(tag).toBeHidden();
+});

@@ -13,7 +13,7 @@ export const PAPER: Record<Paper, { w: number; h: number; label: string }> = {
 /** Label boxes: about 1.45 × 0.36 in, big enough to write a name and code by hand. */
 export const LABEL = { w: 104, h: 26 };
 export const BADGE = { w: 18, h: 14 };
-export const MARGIN = 30, HEADER = 40, FOOTER = 30, ANSWER_ROW = 19;
+export const MARGIN = 24, HEADER = 40, FOOTER = 54, ANSWER_ROW = 19;
 
 export interface Inset { id: string; title: string; box: [number, number, number, number] }
 export interface AreaLayout { insets: Inset[]; adjustments: Record<string, [number, number]> }

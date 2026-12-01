@@ -21,6 +21,8 @@ export interface AlaskaMap {
   fit(locs: SiteLocation[], padding?: number | { top: number; bottom: number; left: number; right: number }): void;
   /** Nearest pin within `tolerance` px of a click, or null. */
   onPick(cb: (id: string | null, e: MapMouseEvent) => void, tolerance?: number): void;
+  /** Show a small tag next to the cursor over a pin (mouse only; never used in quizzes). */
+  enableHoverTags(label: (id: string) => { name: string; code: string | null } | null): void;
   destroy(): void;
 }
 
@@ -61,6 +63,19 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
   map.on("mouseenter", "pins", () => (map.getCanvas().style.cursor = "pointer"));
   map.on("mouseleave", "pins", () => (map.getCanvas().style.cursor = ""));
 
+  /** Nearest pin within `tolerance` px of a screen point. */
+  const nearest = (x: number, y: number, tolerance: number): string | null => {
+    const hits = map.queryRenderedFeatures([[x - tolerance, y - tolerance], [x + tolerance, y + tolerance]], { layers: ["pins"] });
+    let best: { id: string; d: number } | null = null;
+    for (const h of hits) {
+      const [lon, lat] = (h.geometry as GeoJSON.Point).coordinates;
+      const p = map.project([lon, lat]);
+      const d = Math.hypot(p.x - x, p.y - y);
+      if (!best || d < best.d) best = { id: String(h.properties?.id), d };
+    }
+    return best?.id ?? null;
+  };
+
   let ringTone: "accent" | "good" | "bad" = "accent";
   const restyle = () => {
     if (!map.getLayer("land")) return;
@@ -96,18 +111,35 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
       map.fitBounds([[Math.min(...xs), Math.min(...ys)], [Math.max(...xs), Math.max(...ys)]], { padding, maxZoom: 9, duration: 0 });
     },
     onPick(cb, tolerance = 14) {
-      map.on("click", (e) => {
-        const { x, y } = e.point;
-        const hits = map.queryRenderedFeatures([[x - tolerance, y - tolerance], [x + tolerance, y + tolerance]], { layers: ["pins"] });
-        let best: { id: string; d: number } | null = null;
-        for (const h of hits) {
-          const [lon, lat] = (h.geometry as GeoJSON.Point).coordinates;
-          const p = map.project([lon, lat]);
-          const d = Math.hypot(p.x - x, p.y - y);
-          if (!best || d < best.d) best = { id: String(h.properties?.id), d };
+      map.on("click", (e) => cb(nearest(e.point.x, e.point.y, tolerance), e));
+    },
+    enableHoverTags(label) {
+      const tag = document.createElement("div");
+      tag.className = "map-tag";
+      tag.setAttribute("aria-hidden", "true"); // the same information is in the detail panel
+      tag.hidden = true;
+      map.getContainer().appendChild(tag);
+      let current: string | null = null;
+      map.on("mousemove", (e) => {
+        const id = nearest(e.point.x, e.point.y, 12);
+        const info = id ? label(id) : null;
+        map.getCanvas().style.cursor = info ? "pointer" : "";
+        if (!info) { tag.hidden = true; current = null; return; }
+        if (id !== current) {
+          tag.replaceChildren(Object.assign(document.createElement("span"), { textContent: info.name }));
+          if (info.code) tag.append(Object.assign(document.createElement("span"), { className: "mono", textContent: info.code }));
+          current = id;
         }
-        cb(best?.id ?? null, e);
+        tag.hidden = false;
+        const box = map.getContainer().getBoundingClientRect();
+        const w = tag.offsetWidth, h = tag.offsetHeight;
+        const left = e.point.x + 14 + w > box.width ? e.point.x - 14 - w : e.point.x + 14;
+        const top = e.point.y + 14 + h > box.height ? e.point.y - 10 - h : e.point.y + 14;
+        tag.style.transform = `translate(${Math.round(left)}px, ${Math.round(top)}px)`;
       });
+      const hide = () => { tag.hidden = true; current = null; };
+      map.getCanvas().addEventListener("mouseleave", hide);
+      map.on("movestart", hide);
     },
     destroy() { obs.disconnect(); mq.removeEventListener?.("change", restyle); map.remove(); },
   };

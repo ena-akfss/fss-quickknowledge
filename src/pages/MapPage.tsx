@@ -55,6 +55,10 @@ export function MapPage() {
       amRef.current = am;
       mapRef.current = am.map;
       am.onPick((id) => { if (id) setSelected(id); });
+      am.enableHoverTags((id) => {
+        const l = data.locations.find((x) => x.id === id);
+        return l ? { name: l.name, code: l.faa_id ?? l.icao_id } : null;
+      });
       setReady((n) => n + 1);
     });
     return () => { cancelled = true; };

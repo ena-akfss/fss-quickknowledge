@@ -1,5 +1,6 @@
 import { useEffect, useState } from "preact/hooks";
 import { loadData, type SiteMeta } from "../lib/data.ts";
+import { TERRAIN_ATTRIBUTION } from "../print/relief.ts";
 
 export function Reference() {
   const [meta, setMeta] = useState<SiteMeta | null>(null);
@@ -14,7 +15,8 @@ export function Reference() {
           <ul style="margin:0;padding-left:18px">
             <li><a href={meta.nasr.source_url} target="_blank" rel="noopener">FAA NASR 28-day subscription</a>, cycle {meta.nasr.cycle}, checked {meta.nasr.checked_on}. Identifiers, names, facility types and coordinates.</li>
             <li><a href={meta.chart_supplement.source_url} target="_blank" rel="noopener">FAA Chart Supplement Alaska</a>, effective {meta.chart_supplement.effective} to {meta.chart_supplement.expires}, checked {meta.chart_supplement.checked_on}. Location pages are republished unmodified.</li>
-            <li>Basemap: Natural Earth (public domain).</li>
+            <li>Basemap, water body, lake, mountain range and peak names: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> 1:10m (public domain).</li>
+            <li>Shaded relief on printable maps: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">AWS Terrain Tiles</a>. {TERRAIN_ATTRIBUTION.replace(/^Elevation: AWS Terrain Tiles\. /, "")}</li>
           </ul>
         ) : <p class="muted">Data not built yet.</p>}
         <p class="muted" style="margin:12px 0 0;font-size:13px">Radio frequencies are not study items. Look them up in the current Chart Supplement.</p>

@@ -119,3 +119,19 @@ test("printable maps: every version lays out without problems and prints one pag
   const pages = (pdf.toString("latin1").match(/\/Type\s*\/Page[^s]/g) ?? []).length;
   expect(pages).toBe(6);
 });
+
+test("printable maps: shaded relief loads and its attribution is printed", async ({ page }, info) => {
+  test.skip(info.project.name !== "desktop", "checked once");
+  await page.goto("#/practice?tab=print");
+  await expect(page.locator("svg.sheet").first()).toBeVisible();
+  await expect(page.getByText("Preparing shaded relief")).toHaveCount(0, { timeout: 60_000 });
+  const failed = await page.getByText("could not be loaded").count();
+  test.skip(failed > 0, "terrain tiles unreachable from this network");
+  expect(await page.evaluate(() => document.querySelectorAll("svg.sheet image").length)).toBe(6);
+  await expect(page.locator("svg.sheet").first()).toContainText("courtesy of the U.S. Geological Survey");
+  await expect(page.locator("svg.sheet").first()).toContainText("Natural Earth");
+  // Names can be switched off.
+  await expect(page.locator("svg.sheet").first()).toContainText("Prince William Sound");
+  await page.getByText("Water and mountain names").click();
+  await expect(page.locator("svg.sheet").first()).not.toContainText("Prince William Sound");
+});

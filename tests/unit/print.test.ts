@@ -41,3 +41,27 @@ describe("AB printable sheets (committed data)", () => {
     });
   }
 });
+
+describe("water and mountain names on AB sheets", async () => {
+  const { placeGeoLabels } = await import("../../src/print/geoLabels.ts");
+  const { rectsOverlap } = await import("../../src/print/layout.ts");
+  const geo = load("src/assets/geo-labels.json");
+  const manual = load("data/manual/locations.json") as { id: string; study_area: string; status: string }[];
+  const faa = load("data/generated/locations-faa.json").records as { id: string; lat: number; lon: number }[];
+  const ab = manual.filter((m) => m.study_area === "AB" && m.status === "approved")
+    .map((m) => ({ ...faa.find((f) => f.id === m.id)!, id: m.id, name: m.id, study_area: "AB", facility_type: "airport" })) as unknown as SiteLocation[];
+  it("never cover location labels, leaders or pins, and name Cook Inlet", () => {
+    const sheets = planSheets(ab, load("data/manual/print-layouts.json").areas.AB, "letter", "key");
+    const names: string[] = [];
+    for (const s of sheets) {
+      const labels = placeGeoLabels(geo.features, s.projection, s.frame, { placed: s.layout.placed, pins: [...s.points, ...s.obstacles] });
+      for (const g of labels) {
+        names.push(g.name);
+        for (const p of s.layout.placed) expect(rectsOverlap(g.box, p.rect), `${g.name} vs ${p.id}`).toBe(false);
+        for (const q of [...s.points, ...s.obstacles]) expect(q.x > g.box.x && q.x < g.box.x + g.box.w && q.y > g.box.y && q.y < g.box.y + g.box.h, `${g.name} covers ${q.id}`).toBe(false);
+      }
+    }
+    expect(names).toContain("Cook Inlet");
+    expect(names.some((n) => /ALASKA RANGE|CHUGACH/.test(n))).toBe(true);
+  });
+});

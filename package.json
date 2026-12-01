@@ -21,7 +21,8 @@
     "data:basemap": "tsx scripts/build-basemap.ts",
     "data:fetch": "tsx scripts/fetch-faa.ts",
     "charts:simulate": "tsx scripts/simulate-edition-change.ts",
-    "cues:propose": "tsx scripts/propose-cues.ts"
+    "cues:propose": "tsx scripts/propose-cues.ts",
+    "data:geolabels": "tsx scripts/build-geo-labels.ts"
   },
   "dependencies": {
     "@fontsource/ibm-plex-mono": "5.3.0",

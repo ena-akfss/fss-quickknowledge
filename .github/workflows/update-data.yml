@@ -1,0 +1,46 @@
+# Scheduled FAA data update. Proposes changes as a pull request for review;
+# it never publishes. If any step fails, nothing is committed and the site
+# keeps the last good data (pages show the data dates and a stale warning).
+name: Update FAA data
+on:
+  schedule:
+    - cron: "17 14 * * 4" # Thursdays (NASR cycles start on Thursdays)
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: { group: update-data, cancel-in-progress: false }
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils unzip
+      - run: npm ci
+      - name: Download current NASR and Chart Supplement
+        run: npx tsx scripts/fetch-faa.ts --out "$RUNNER_TEMP/faa"
+      - name: Extract and match
+        run: |
+          mkdir -p "$RUNNER_TEMP/nasr" && unzip -q -o "$RUNNER_TEMP/faa/nasr.zip" -d "$RUNNER_TEMP/nasr"
+          npm run data:nasr -- --dir "$RUNNER_TEMP/nasr" --source-url "$(jq -r .nasr_page "$RUNNER_TEMP/faa/fetch.json")"
+          npm run data:match
+          npm run data:charts -- --pdf "$RUNNER_TEMP/faa/cs_ak.pdf" --source-url "$(jq -r .cs_url "$RUNNER_TEMP/faa/fetch.json")" --split "$RUNNER_TEMP/charts"
+          npm run validate
+          npm run report
+      - name: Open a pull request if anything changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then echo "No changes."; exit 0; fi
+          BRANCH="data/faa-$(date -u +%Y%m%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add data reports
+          git commit -m "Update FAA data ($(jq -r '.nasr_cycle + ", CS " + .cs_date' "$RUNNER_TEMP/faa/fetch.json"))"
+          git push -u origin "$BRANCH"
+          gh api "repos/${{ github.repository }}/pulls" -f title="FAA data update $(date -u +%Y-%m-%d)" \
+            -f head="$BRANCH" -f base="${{ github.event.repository.default_branch }}" \
+            -f body="Automated FAA data update. Review reports/review-report.md before merging."

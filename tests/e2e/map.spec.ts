@@ -1,0 +1,71 @@
+import { expect, test } from "@playwright/test";
+
+type QkWindow = { __qk?: { map: { loaded(): boolean; queryRenderedFeatures(o: unknown): { properties: { id: string } }[]; project(c: [number, number]): { x: number; y: number }; jumpTo(o: unknown): void } } };
+
+async function waitForPins(page: import("@playwright/test").Page) {
+  await page.waitForFunction(() => {
+    const m = (window as unknown as QkWindow).__qk?.map;
+    return !!m && m.loaded() && m.queryRenderedFeatures({ layers: ["pins"] }).length > 0;
+  }, null, { timeout: 20_000 });
+}
+
+test("search by code opens the detail panel with labelled codes and a stable chart link", async ({ page, request }) => {
+  await page.goto("#/map");
+  await waitForPins(page);
+  await page.getByLabel("Search by name, FAA ID or ICAO ID").fill("PANC");
+  await page.getByRole("option").first().click();
+  const panel = page.locator(".panel");
+  await expect(panel.getByRole("heading", { name: "Ted Stevens Anchorage Intl" })).toBeVisible();
+  await expect(panel.getByText("FAA ID")).toBeVisible();
+  await expect(panel.locator(".code-box", { hasText: "FAA ID" }).locator(".val")).toHaveText("ANC");
+  await expect(panel.locator(".code-box", { hasText: "ICAO ID" }).locator(".val")).toHaveText("PANC");
+  const link = panel.getByRole("link", { name: /^Chart Supplement page/ });
+  await expect(link).toHaveAttribute("href", "./charts/ted-stevens-anchorage-international.pdf");
+  // Chart PDFs are built from the FAA download, which CI does not have.
+  if ((await request.get("charts/edition.json")).ok()) {
+    const res = await request.get("charts/ted-stevens-anchorage-international.pdf");
+    expect(res.status()).toBe(200);
+    expect(res.headers()["content-type"]).toBe("application/pdf");
+  }
+  await expect(page).toHaveURL(/#\/map\?loc=ted-stevens-anchorage-international/);
+  await expect(panel).toBeInViewport();
+});
+
+test("a location with no ICAO code shows only its FAA ID, with no placeholder", async ({ page }) => {
+  await page.goto("#/map?loc=tahneta-pass-rco");
+  await waitForPins(page);
+  const panel = page.locator(".panel");
+  await expect(panel.locator(".code-box")).toHaveCount(1);
+  await expect(panel.getByText("ICAO ID")).toHaveCount(0);
+  await expect(panel.getByText("No Chart Supplement entry for this location.")).toBeVisible();
+});
+
+test("Aleutian locations either side of 180° render together, in order", async ({ page }) => {
+  await page.goto("#/map");
+  await waitForPins(page);
+  for (const projection of ["Flat", "Globe"]) {
+    if (projection === "Globe") { await page.getByRole("button", { name: "Globe" }).click(); await page.waitForTimeout(800); }
+    await page.evaluate(() => (window as unknown as QkWindow).__qk!.map.jumpTo({ center: [-182, 52.3], zoom: 4.2 }));
+    await page.waitForTimeout(800);
+    const r = await page.evaluate(() => {
+      const m = (window as unknown as QkWindow).__qk!.map;
+      const ids = m.queryRenderedFeatures({ layers: ["pins"] }).map((f) => f.properties.id);
+      const x = (lon: number, lat: number) => m.project([lon, lat]).x;
+      return { ids, atu: x(173.1756 - 360, 52.8325), sya: x(174.1136 - 360, 52.7123), adk: x(-176.6425, 51.8836) };
+    });
+    for (const id of ["attu-casco-cove-cgs", "eareckson-as-shemya", "adak-island"]) expect(r.ids, projection).toContain(id);
+    expect(r.atu).toBeLessThan(r.sya);
+    expect(r.sya).toBeLessThan(r.adk);
+    expect(r.adk - r.atu).toBeLessThan(400); // neighbours on screen, not wrapped to the far side of the world
+  }
+});
+
+test("map gestures do not scroll the page", async ({ page }) => {
+  await page.goto("#/map");
+  await waitForPins(page);
+  const before = await page.evaluate(() => document.scrollingElement!.scrollTop);
+  await page.mouse.move(400, 400);
+  await page.mouse.wheel(0, 600);
+  await page.waitForTimeout(300);
+  expect(await page.evaluate(() => document.scrollingElement!.scrollTop)).toBe(before);
+});

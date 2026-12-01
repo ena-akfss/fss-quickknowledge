@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Unofficial study aid for Alaska locations, terrain and bush aircraft. Not for operational use." />
+    <title>Quick Knowledge</title>
+    <script>
+      // Apply a saved theme before first paint (storage may be unavailable).
+      try { var t = localStorage.getItem("qk.theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>Quick Knowledge needs JavaScript. Unofficial study aid. Not for operational use.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

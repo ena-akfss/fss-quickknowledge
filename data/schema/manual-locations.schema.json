@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Hand-maintained location records (data/manual/locations.json)",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "input_row", "input", "display_name", "study_area", "cue_id", "notes", "status", "match", "related", "review_notes"],
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Permanent. Never change once approved." },
+      "input_row": { "type": "integer", "minimum": 1 },
+      "input": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "lookup_code", "study_area", "review_note"],
+        "properties": {
+          "name": { "type": "string" }, "lookup_code": { "type": "string" },
+          "study_area": { "type": "string" }, "review_note": { "type": "string" }
+        },
+        "description": "Unverified hints copied from the input list. Never published."
+      },
+      "display_name": { "type": ["string", "null"] },
+      "study_area": { "type": ["string", "null"], "pattern": "^[A-Z]{2}$" },
+      "cue_id": { "type": ["string", "null"] },
+      "notes": { "type": "string" },
+      "status": { "enum": ["draft", "approved", "needs_review"] },
+      "match": {
+        "oneOf": [
+          { "type": "null" },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["dataset", "key", "method", "proposed_on"],
+            "properties": {
+              "dataset": { "enum": ["APT", "NAV", "AWOS", "COM"] },
+              "key": { "type": "string", "minLength": 1 },
+              "method": { "enum": ["auto", "manual"] },
+              "proposed_on": { "type": "string", "format": "date" }
+            }
+          }
+        ]
+      },
+      "related": {
+        "type": "array",
+        "items": {
+          "type": "object", "additionalProperties": false, "required": ["dataset", "key"],
+          "properties": { "dataset": { "enum": ["APT", "NAV", "AWOS", "COM"] }, "key": { "type": "string" } }
+        }
+      },
+      "review_notes": { "type": "array", "items": { "type": "string" } }
+    }
+  }
+}

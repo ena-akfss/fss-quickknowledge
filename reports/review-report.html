@@ -1,0 +1,208 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review report</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#2F2E2B;--line:#E6E4DF;--muted:#F7F6F3}
+@media (prefers-color-scheme:dark){:root{--bg:#191919;--fg:#E8E6E1;--line:#373737;--muted:#232323}}
+body{margin:0 auto;max-width:1200px;padding:16px;background:var(--bg);color:var(--fg);font:14px/1.5 system-ui,sans-serif}
+.t{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:8px 0 16px}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:6px 8px;border-bottom:1px solid var(--line)}
+th{background:var(--muted);position:sticky;top:0}code{font-family:"IBM Plex Mono",ui-monospace,monospace}
+a{color:#3B6EA8}
+</style><h1>Quick Knowledge review report</h1>
+<p>Generated 2026-12-01. Unofficial study aid. Not for operational use.</p>
+<div class=t><table><thead><tr><th>Data</th><th>Version</th></tr></thead><tbody>
+<tr><td>FAA NASR</td><td>Cycle 2026-11-26 (<a href="https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26">source</a>)</td></tr>
+<tr><td>Chart Supplement Alaska</td><td>2026-10-29 to 2026-12-24, 533 pages, 497 directory entries</td></tr>
+<tr><td>Scope</td><td>Phase 1 sample: 107 of 355 input rows</td></tr>
+</tbody></table></div>
+<p><strong>Status:</strong> 0 approved, 98 draft, 9 needs review. Study area names: needs_review.</p>
+<h2>How to approve</h2>
+<ol>
+<li>Read an area's table below. Rows marked <strong>Needs review</strong> have an open question listed under "Review list".</li>
+<li>Approve a whole area: <code>npm run approve -- --area AB</code>. Rows with blocking questions are skipped and listed.</li>
+<li>Or approve single records: <code>npm run approve -- --ids homer,kenai-muni-and-seaplane</code>.</li>
+<li>To resolve a question, edit <code>data/manual/locations.json</code> (for example set <code>match</code>, <code>study_area</code> or <code>display_name</code>), then run <code>npm run data:match &amp;&amp; npm run report</code>.</li>
+</ol>
+<h2>Review list (blocking)</h2>
+<div class=t><table><thead><tr><th>Input hint</th><th>Question</th><th>Candidates from NASR</th></tr></thead><tbody>
+<tr><td>Kasitsna Bay (5Z7)</td><td>5Z7 is not in the current NASR airport, navaid, weather, communications or identifier data.</td><td>none</td></tr>
+<tr><td>Downwind Landing (AK53)</td><td>AK53 is FAA "STONY MOUNTAIN LODGE" (LIME VILLAGE); input name is "Downwind Landing".</td><td>AK53 STONY MOUNTAIN LODGE (LIME VILLAGE, airport, score 0)</td></tr>
+<tr><td>Alaska Regional Hospital Heliport (20K)</td><td>20K is FAA "QUAIL CREEK" (QUAIL CREEK); input name is "Alaska Regional Hospital Heliport". Name matches 2OK "ALASKA RGNL HOSPITAL" better than 20K.</td><td>20K QUAIL CREEK (QUAIL CREEK, airport, score 0); 2OK ALASKA RGNL HOSPITAL (ANCHORAGE, heliport, score 1)</td></tr>
+<tr><td>Cantwell (TTW)</td><td>Input lists AB or FC.</td><td>TTW CANTWELL (CANTWELL, airport, score 1)</td></tr>
+<tr><td>Seward (SWD)</td><td>Input lists AB or AD.</td><td>SWD SEWARD (SEWARD, airport, score 1)</td></tr>
+<tr><td>Jonesville Mine (JVM)</td><td>JVM is not in the current NASR airport, navaid, weather, communications or identifier data.</td><td>none</td></tr>
+<tr><td>Sutton/Chickaloon (48AK)</td><td>Input "Sutton/Chickaloon" vs FAA "CASTLE MOUNTAIN AIRSTRIP" (CHICKALOON, airport).</td><td>48AK CASTLE MOUNTAIN AIRSTRIP (CHICKALOON, airport, score 1)</td></tr>
+<tr><td>Talkeetna/Bald Mountain (2AK7)</td><td>2AK7 is FAA "HELIO" (BIG LAKE); input name is "Talkeetna/Bald Mountain".</td><td>2AK7 HELIO (BIG LAKE, airport, score 0)</td></tr>
+<tr><td>Trapper Creek/Talkeetna (61AK)</td><td>Input "Trapper Creek/Talkeetna" vs FAA "ERA CHULITNA RIVER" (TRAPPER CREEK/TALKEETNA, heliport).</td><td>61AK ERA CHULITNA RIVER (TRAPPER CREEK/TALKEETNA, heliport, score 1)</td></tr>
+</tbody></table></div>
+<h2>Edge cases requested for Phase 1</h2>
+<div class=t><table><thead><tr><th>Hint</th><th>FAA name</th><th>FAA ID</th><th>ICAO</th><th>Type</th><th>Chart Supplement</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Cape Sarichef (26AK)</td><td>CAPE SARICHEF</td><td>26AK</td><td>PACS</td><td>airport</td><td>p. 82</td><td>none</td></tr>
+<tr><td>Annette (ANN)</td><td>ANNETTE ISLAND</td><td>ANN</td><td>PANT</td><td>airport</td><td>p. 57–58</td><td>name differs</td></tr>
+<tr><td>Clarks Point (CLP)</td><td>CLARKS POINT</td><td>CLP</td><td>PFCL</td><td>airport</td><td>p. 92</td><td>none</td></tr>
+<tr><td>Nunapitchuk &amp; Seaplane (16A)</td><td>NUNAPITCHUK</td><td>16A</td><td>PPIT</td><td>airport</td><td>p. 205</td><td>name differs</td></tr>
+<tr><td>Aniak (ANI)</td><td>ANIAK</td><td>ANI</td><td>PANI</td><td>airport</td><td>p. 57</td><td>none</td></tr>
+<tr><td>Tahneta Pass RCO (HNE)</td><td>TAHNETA PASS RCO</td><td>HNE</td><td>—</td><td>comm outlet</td><td>no entry</td><td>non airport</td></tr>
+<tr><td>Kulik Lake (LKK)</td><td>KULIK LAKE</td><td>LKK</td><td>PAKL</td><td>airport</td><td>p. 170</td><td>none</td></tr>
+<tr><td>Seward (SWD)</td><td>SEWARD</td><td>SWD</td><td>PAWD</td><td>airport</td><td>p. 237</td><td>study area conflict (blocking)</td></tr>
+<tr><td>Cantwell (TTW)</td><td>CANTWELL</td><td>TTW</td><td>PATW</td><td>airport</td><td>p. 78</td><td>study area conflict (blocking)</td></tr>
+<tr><td>Mekoryuk (MYU)</td><td>MEKORYUK</td><td>MYU</td><td>PAMY</td><td>airport</td><td>p. 185</td><td>none</td></tr>
+<tr><td>Portage Glacier (POR)</td><td>ASOS PORTAGE GLACIER - PORTAGE VISITOR CENTER</td><td>POR</td><td>—</td><td>weather station</td><td>no entry</td><td>non airport</td></tr>
+<tr><td>Adak Island (ADK)</td><td>ADAK</td><td>ADK</td><td>PADK</td><td>airport</td><td>p. 36</td><td>name differs</td></tr>
+<tr><td>Attu/Casco Cove CGS (ATU)</td><td>CASCO COVE CGS</td><td>ATU</td><td>PAAT</td><td>military airfield</td><td>p. 82</td><td>name differs</td></tr>
+<tr><td>Eareckson AS, Shemya (SYA)</td><td>EARECKSON AS</td><td>SYA</td><td>PASY</td><td>military airfield</td><td>p. 106</td><td>name differs</td></tr>
+</tbody></table></div>
+<h2>Chart Supplement</h2>
+<p>Each location's pages are published at <code>charts/&lt;location id>.pdf</code>. The path stays the same across editions.</p>
+<ul>
+<li>Multi-page entries in the sample: homer (2), campbell-airstrip (2), lake-hood-seaplane-base-and-strip (2), merrill-field (2), ted-stevens-anchorage-international (2), beluga (2), bryant-aaf (2), elmendorf-afb (2), moose-pass-summit-lake-seaplane (2), tyonek-nikolai-creek (2), annette (2).</li>
+<li>Page-range cross-check (continuation markers vs next header) disagreed for 0 entries.</li>
+<li>Coordinates differing from NASR by more than 0.1 nm: none.</li>
+<li>No directory entry: tahneta-pass-rco (HNE): HNE has no airport-directory entry in this edition; kasitsna-bay: No accepted FAA match yet; downwind-landing: No accepted FAA match yet; alaska-regional-hospital-heliport: No accepted FAA match yet; mankomen-lake (4AK5): 4AK5 has no airport-directory entry in this edition; jonesville-mine: No accepted FAA match yet; talkeetna-bald-mountain: No accepted FAA match yet; browns-homestead-big-lake (95AK): 95AK has no airport-directory entry in this edition; portage-glacier (POR): POR has no airport-directory entry in this edition; chulitna (IEC): IEC has no airport-directory entry in this edition.</li>
+</ul>
+<h2>Locations by study area</h2>
+<h3>AB: Cook Inlet and Susitna Valley (93)</h3>
+<div class=t><table><thead><tr><th>Status</th><th>Input hint</th><th>FAA name → display</th><th>FAA ID</th><th>ICAO</th><th>Type</th><th>Lat, Lon</th><th>Chart pages</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Draft</td><td>Homer (HOM)</td><td>HOMER → Homer</td><td>HOM</td><td>PAHO</td><td>airport</td><td>59.64555, -151.47659</td><td>135–136</td><td></td></tr>
+<tr><td>Draft</td><td>Homer-Beluga Lake Seaplane (5BL)</td><td>HOMER-BELUGA LAKE → Homer-Beluga Lake</td><td>5BL</td><td>—</td><td>seaplane base</td><td>59.64156, -151.52113</td><td>136</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Bootlegger’s Cove (2AK4)</td><td>BOOTLEGGERS COVE → Bootleggers Cove</td><td>2AK4</td><td>—</td><td>airport</td><td>59.47000, -151.51250</td><td>135</td><td></td></tr>
+<tr><td>Draft</td><td>Jakolof Bay (4Z9)</td><td>JAKOLOF BAY → Jakolof Bay</td><td>4Z9</td><td>—</td><td>airport</td><td>59.45216, -151.52238</td><td>145</td><td></td></tr>
+<tr><td><strong>Needs review</strong></td><td>Kasitsna Bay (5Z7)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><strong>code not found</strong></td></tr>
+<tr><td>Draft</td><td>Nanwalek/English Bay (KEB)</td><td>NANWALEK → Nanwalek</td><td>KEB</td><td>PAAW</td><td>airport</td><td>59.35215, -151.92516</td><td>192</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Ninilchik (NIN)</td><td>NINILCHIK → Ninilchik</td><td>NIN</td><td>—</td><td>airport</td><td>60.02023, -151.58942</td><td>198</td><td></td></tr>
+<tr><td>Draft</td><td>Port Graham (PGM)</td><td>PORT GRAHAM → Port Graham</td><td>PGM</td><td>—</td><td>airport</td><td>59.34848, -151.83032</td><td>221</td><td></td></tr>
+<tr><td>Draft</td><td>Seldovia &amp; Seaplane (SOV)</td><td>SELDOVIA → Seldovia</td><td>SOV</td><td>PASO</td><td>airport</td><td>59.44391, -151.70504</td><td>235</td><td>name differs, colocated candidates</td></tr>
+<tr><td>Draft</td><td>Butte Muni (AK1)</td><td>BUTTE MUNI → Butte Muni</td><td>AK1</td><td>—</td><td>airport</td><td>61.53032, -149.01764</td><td>208</td><td></td></tr>
+<tr><td><strong>Needs review</strong></td><td>Downwind Landing (AK53)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><strong>code name mismatch</strong></td></tr>
+<tr><td>Draft</td><td>Finger Lake Seaplane (99Z)</td><td>FINGER LAKE → Finger Lake</td><td>99Z</td><td>—</td><td>seaplane base</td><td>61.60924, -149.26354</td><td>209</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Buddy Woods Palmer Muni (PAQ)</td><td>WARREN "BUD" WOODS PALMER MUNI → Warren "Bud" Woods Palmer Muni</td><td>PAQ</td><td>PAAQ</td><td>airport</td><td>61.59492, -149.08872</td><td>210</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Wasilla Creek Airpark (05AK)</td><td>WASILLA CREEK AIRPARK → Wasilla Creek Airpark</td><td>05AK</td><td>—</td><td>airport</td><td>61.66865, -149.18733</td><td>211</td><td></td></tr>
+<tr><td>Draft</td><td>Talkeetna &amp; Heliport (TKA)</td><td>TALKEETNA → Talkeetna</td><td>TKA</td><td>PATK</td><td>airport</td><td>62.32137, -150.09272</td><td>254</td><td>name differs, colocated candidates</td></tr>
+<tr><td>Draft</td><td>Christiansen Lake Seaplane (AK8)</td><td>CHRISTIANSEN LAKE → Christiansen Lake</td><td>AK8</td><td>—</td><td>seaplane base</td><td>62.31341, -150.06935</td><td>253</td><td>name differs</td></tr>
+<tr><td><strong>Needs review</strong></td><td>Alaska Regional Hospital Heliport (20K)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><strong>code name mismatch</strong>, <strong>better name match</strong></td></tr>
+<tr><td>Draft</td><td>Bold (Anchorage) (A13)</td><td>BOLD → Bold</td><td>A13</td><td>—</td><td>airport</td><td>61.34134, -148.99888</td><td>45</td><td></td></tr>
+<tr><td>Draft</td><td>Campbell Airstrip (CSR)</td><td>CAMPBELL AIRSTRIP → Campbell Airstrip</td><td>CSR</td><td>—</td><td>airport</td><td>61.15870, -149.78061</td><td>45–46</td><td></td></tr>
+<tr><td>Draft</td><td>Flying Crown (Anchorage) (AK12)</td><td>FLYING CROWN → Flying Crown</td><td>AK12</td><td>—</td><td>airport</td><td>61.10598, -149.86379</td><td>47</td><td></td></tr>
+<tr><td>Draft</td><td>Lake Hood Seaplane Base and Strip (Anchorage) (LHD)</td><td>LAKE HOOD → Lake Hood</td><td>LHD</td><td>PALH</td><td>airport</td><td>61.18664, -149.96539</td><td>48–49</td><td>name differs, colocated candidates</td></tr>
+<tr><td>Draft</td><td>Merrill Field (Anchorage) (MRI)</td><td>MERRILL FLD → Merrill Fld</td><td>MRI</td><td>PAMR</td><td>airport</td><td>61.21355, -149.84471</td><td>50–51</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Providence Hospital Heliport (AK38)</td><td>PROVIDENCE HOSPITAL → Providence Hospital</td><td>AK38</td><td>—</td><td>heliport</td><td>61.18903, -149.82183</td><td>52</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Ted Stevens Anchorage International (ANC)</td><td>TED STEVENS ANCHORAGE INTL → Ted Stevens Anchorage Intl</td><td>ANC</td><td>PANC</td><td>airport</td><td>61.17408, -149.99814</td><td>53–54</td><td></td></tr>
+<tr><td>Draft</td><td>Beluga (BLG)</td><td>BELUGA → Beluga</td><td>BLG</td><td>PABG</td><td>airport</td><td>61.17296, -151.04542</td><td>66–67</td><td></td></tr>
+<tr><td>Draft</td><td>Big Lake (BGQ)</td><td>BIG LAKE → Big Lake</td><td>BGQ</td><td>PAGQ</td><td>airport</td><td>61.53468, -149.81255</td><td>70</td><td></td></tr>
+<tr><td>Draft</td><td>Beaver Lake Seaplane (D71)</td><td>BEAVER LAKE → Beaver Lake</td><td>D71</td><td>—</td><td>seaplane base</td><td>61.57514, -149.84767</td><td>70</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Brocker Lake Seaplane (6A7)</td><td>BROCKER LAKE → Brocker Lake</td><td>6A7</td><td>—</td><td>seaplane base</td><td>61.48184, -149.77324</td><td>70</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Jones Landing Seaplane (L95)</td><td>JONES LANDING → Jones Landing</td><td>L95</td><td>—</td><td>seaplane base</td><td>61.55477, -149.93934</td><td>71</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Birchwood (BCV)</td><td>BIRCHWOOD → Birchwood</td><td>BCV</td><td>PABV</td><td>airport</td><td>61.41609, -149.50831</td><td>73</td><td></td></tr>
+<tr><td>Draft</td><td>Bryant AAF (FRN)</td><td>BRYANT AAF → Bryant AAF</td><td>FRN</td><td>PAFR</td><td>military airfield</td><td>61.26590, -149.65331</td><td>75–76</td><td></td></tr>
+<tr><td>Draft</td><td>Cooper Landing/Quartz Creek (JLA)</td><td>QUARTZ CREEK → Quartz Creek</td><td>JLA</td><td>—</td><td>airport</td><td>60.48426, -149.72290</td><td>95</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Eagle River/D&amp;C Fire Lake Flying Club Seaplane (D72)</td><td>D&amp;C FIRE LAKE FLYING CLUB → D&amp;C Fire Lake Flying Club</td><td>D72</td><td>—</td><td>seaplane base</td><td>61.35252, -149.54635</td><td>105</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Elmendorf AFB (EDF)</td><td>ELMENDORF AFB → Elmendorf AFB</td><td>EDF</td><td>PAED</td><td>military airfield</td><td>61.25135, -149.80653</td><td>111–112</td><td></td></tr>
+<tr><td>Draft</td><td>Elmendorf Hospital Heliport (AK91)</td><td>ELMENDORF HOSPITAL → Elmendorf Hospital</td><td>AK91</td><td>—</td><td>heliport</td><td>61.23538, -149.74928</td><td>113</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Girdwood (AQY)</td><td>GIRDWOOD → Girdwood</td><td>AQY</td><td>—</td><td>airport</td><td>60.96902, -149.11935</td><td>125</td><td></td></tr>
+<tr><td>Draft</td><td>Goose Bay (Z40)</td><td>GOOSE BAY → Goose Bay</td><td>Z40</td><td>—</td><td>airport</td><td>61.39465, -149.84227</td><td>127</td><td></td></tr>
+<tr><td>Draft</td><td>Hope (5HO)</td><td>HOPE → Hope</td><td>5HO</td><td>—</td><td>airport</td><td>60.90725, -149.62281</td><td>139</td><td></td></tr>
+<tr><td>Draft</td><td>Kasilof (5KS)</td><td>KASILOF → Kasilof</td><td>5KS</td><td>—</td><td>airport</td><td>60.35052, -151.26286</td><td>153</td><td></td></tr>
+<tr><td>Draft</td><td>Drift River &amp; Heliport (3AK5)</td><td>DRIFT RIVER → Drift River</td><td>3AK5</td><td>—</td><td>airport</td><td>60.58887, -152.16198</td><td>154</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Island Lake Seaplane (2R3)</td><td>ISLAND LAKE → Island Lake</td><td>2R3</td><td>—</td><td>seaplane base</td><td>60.70444, -151.31140</td><td>154</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Kenai Muni &amp; Seaplane (ENA)</td><td>KENAI MUNI → Kenai Muni</td><td>ENA</td><td>PAEN</td><td>airport</td><td>60.57328, -151.24483</td><td>155</td><td>name differs, colocated candidates</td></tr>
+<tr><td>Draft</td><td>Mankomen Lake (4AK5)</td><td>MANKOMEN LAKE → Mankomen Lake</td><td>4AK5</td><td>—</td><td>airport</td><td>62.98988, -144.48000</td><td>—</td><td></td></tr>
+<tr><td>Draft</td><td>Moose Pass/Summit Lake Seaplane (52Z)</td><td>SUMMIT LAKE → Summit Lake</td><td>52Z</td><td>—</td><td>seaplane base</td><td>60.64108, -149.49713</td><td>188–189</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Nugget Bench (33AK)</td><td>NUGGET BENCH → Nugget Bench</td><td>33AK</td><td>—</td><td>airport</td><td>62.51726, -150.94534</td><td>203</td><td></td></tr>
+<tr><td>Draft</td><td>Grouse Ridge (AK93)</td><td>GROUSE RIDGE → Grouse Ridge</td><td>AK93</td><td>—</td><td>airport</td><td>61.65518, -149.27349</td><td>209</td><td></td></tr>
+<tr><td>Draft</td><td>Sky Ranch At Pioneer Peak (AK50)</td><td>SKY RANCH AT PIONEER PEAK → Sky Ranch At Pioneer Peak</td><td>AK50</td><td>—</td><td>airport</td><td>61.55463, -149.14151</td><td>210</td><td></td></tr>
+<tr><td>Draft</td><td>Wolf Lake (4AK6)</td><td>WOLF LAKE → Wolf Lake</td><td>4AK6</td><td>—</td><td>airport</td><td>61.63938, -149.28395</td><td>211</td><td></td></tr>
+<tr><td>Draft</td><td>Providence Seward Med. Ctr. Heliport (01AK)</td><td>PROVIDENCE SEWARD MEDICAL CENTER → Providence Seward Medical Center</td><td>01AK</td><td>—</td><td>heliport</td><td>60.10579, -149.44626</td><td>236</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Skwentna (SKW)</td><td>SKWENTNA → Skwentna</td><td>SKW</td><td>PASW</td><td>airport</td><td>61.96611, -151.19539</td><td>244</td><td></td></tr>
+<tr><td>Draft</td><td>Soldotna/Kenai River Airpark (1AK4)</td><td>KENAI RIVER AIRPARK → Kenai River Airpark</td><td>1AK4</td><td>—</td><td>airport</td><td>60.52415, -150.75221</td><td>245</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Mackeys Lakes Seaplane (L85)</td><td>MACKEYS LAKES → Mackeys Lakes</td><td>L85</td><td>—</td><td>seaplane base</td><td>60.53361, -150.99556</td><td>245</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Soldotna (SXQ)</td><td>SOLDOTNA → Soldotna</td><td>SXQ</td><td>PASX</td><td>airport</td><td>60.47514, -151.03964</td><td>246</td><td></td></tr>
+<tr><td>Draft</td><td>Soldotna Hospital Heliport (SD1)</td><td>SOLDOTNA HOSPITAL → Soldotna Hospital</td><td>SD1</td><td>—</td><td>heliport</td><td>60.49265, -151.07894</td><td>246</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Sterling/Breeden (AK05)</td><td>BREEDEN → Breeden</td><td>AK05</td><td>—</td><td>airport</td><td>60.54105, -150.59922</td><td>249</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Sterling/Dutch Landing Strip (88AK)</td><td>DUTCH LANDING STRIP → Dutch Landing Strip</td><td>88AK</td><td>—</td><td>airport</td><td>60.54028, -150.86806</td><td>249</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Sterling/Lakewood Airstrip (53AK)</td><td>LAKEWOOD AIRSTRIP → Lakewood Airstrip</td><td>53AK</td><td>—</td><td>airport</td><td>60.53386, -150.85646</td><td>249</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Sterling Air Park (40AK)</td><td>STERLING AIR PARK → Sterling Air Park</td><td>40AK</td><td>—</td><td>airport</td><td>60.55742, -150.84349</td><td>250</td><td></td></tr>
+<tr><td>Draft</td><td>Summit (UMM)</td><td>SUMMIT → Summit</td><td>UMM</td><td>PAST</td><td>airport</td><td>63.33104, -149.12884</td><td>251</td><td></td></tr>
+<tr><td><strong>Needs review</strong></td><td>Jonesville Mine (JVM)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><strong>code not found</strong></td></tr>
+<tr><td><strong>Needs review</strong></td><td>Sutton/Chickaloon (48AK)</td><td>CASTLE MOUNTAIN AIRSTRIP → Castle Mountain Airstrip</td><td>48AK</td><td>—</td><td>airport</td><td>61.79309, -148.49250</td><td>87</td><td><strong>name differs</strong></td></tr>
+<tr><td><strong>Needs review</strong></td><td>Talkeetna/Bald Mountain (2AK7)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><strong>code name mismatch</strong></td></tr>
+<tr><td>Draft</td><td>Songlo Vista (3AK3)</td><td>SONGLO VISTA → Songlo Vista</td><td>3AK3</td><td>—</td><td>airport</td><td>62.56377, -150.22050</td><td>253</td><td></td></tr>
+<tr><td><strong>Needs review</strong></td><td>Trapper Creek/Talkeetna (61AK)</td><td>ERA CHULITNA RIVER → Era Chulitna River</td><td>61AK</td><td>—</td><td>heliport</td><td>62.56755, -150.23588</td><td>266</td><td><strong>name differs</strong></td></tr>
+<tr><td>Draft</td><td>Tyonek/Nikolai Creek (9AK3)</td><td>NIKOLAI CREEK → Nikolai Creek</td><td>9AK3</td><td>—</td><td>airport</td><td>61.01388, -151.44891</td><td>269–270</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Tyonek (TYE)</td><td>TYONEK → Tyonek</td><td>TYE</td><td>—</td><td>airport</td><td>61.07666, -151.13807</td><td>270</td><td></td></tr>
+<tr><td>Draft</td><td>Wasilla/Anderson Lake &amp; Seaplane (0AK1)</td><td>ANDERSON LAKE → Anderson Lake</td><td>0AK1</td><td>—</td><td>airport</td><td>61.61688, -149.32154</td><td>277</td><td>name differs, colocated candidates</td></tr>
+<tr><td>Draft</td><td>Wasilla/Blodget Lake Seaplane (D75)</td><td>BLODGETT LAKE → Blodgett Lake</td><td>D75</td><td>—</td><td>seaplane base</td><td>61.57608, -149.67557</td><td>277</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Wasilla/Buff Park Farm (71AK)</td><td>BLUFF PARK FARM → Bluff Park Farm</td><td>71AK</td><td>—</td><td>airport</td><td>61.52764, -149.49631</td><td>278</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Wasilla/Gannon’s Landing (AK83)</td><td>GANNON'S LANDING → Gannon's Landing</td><td>AK83</td><td>—</td><td>airport</td><td>61.62725, -149.60933</td><td>278</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Wasilla/Gattis Strip (16AK)</td><td>GATTIS STRIP → Gattis Strip</td><td>16AK</td><td>—</td><td>airport</td><td>61.59917, -149.34694</td><td>278</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Wasilla/Green’s Strip (AK65)</td><td>GREEN'S STRIP → Green's Strip</td><td>AK65</td><td>—</td><td>airport</td><td>61.59795, -149.35051</td><td>278</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Wasilla/Hunt Strip (10AK)</td><td>HUNT STRIP → Hunt Strip</td><td>10AK</td><td>—</td><td>airport</td><td>61.59188, -149.67791</td><td>279</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Wasilla/Island Lake Seaplane (29A)</td><td>ISLAND LAKE → Island Lake</td><td>29A</td><td>—</td><td>seaplane base</td><td>61.62890, -149.61784</td><td>279</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Wasilla/Lake Lucille Seaplane (4A3)</td><td>LAKE LUCILLE → Lake Lucille</td><td>4A3</td><td>—</td><td>seaplane base</td><td>61.57503, -149.47561</td><td>279</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Wasilla/Lawrence Airstrip (55AK)</td><td>LAWRENCE AIRSTRIP → Lawrence Airstrip</td><td>55AK</td><td>—</td><td>airport</td><td>61.49578, -149.69932</td><td>279</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Wasilla/Lincoln Village Airpark (89AK)</td><td>LINCOLN VILLAGE AIRPARK → Lincoln Village Airpark</td><td>89AK</td><td>—</td><td>airport</td><td>61.55939, -149.70547</td><td>279</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Brown’s Homestead, Big Lake (95AK)</td><td>BROWN'S HOMESTEAD → Brown's Homestead</td><td>95AK</td><td>—</td><td>airport</td><td>61.47262, -149.98247</td><td>—</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Wasilla/Niklason Lake Seaplane (4AK0)</td><td>NIKLASON LAKE → Niklason Lake</td><td>4AK0</td><td>—</td><td>seaplane base</td><td>61.62920, -149.27108</td><td>279</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Wasilla/Piper Landing (AK25)</td><td>PIPER LANDING → Piper Landing</td><td>AK25</td><td>—</td><td>airport</td><td>61.61750, -149.61474</td><td>279</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Wasilla/Seymour Lake Seaplane Base (3A3)</td><td>SEYMOUR LAKE → Seymour Lake</td><td>3A3</td><td>—</td><td>seaplane base</td><td>61.61346, -149.66557</td><td>280</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Wasilla/Soloy Strip (87AK)</td><td>SOLOY STRIP → Soloy Strip</td><td>87AK</td><td>—</td><td>airport</td><td>61.65153, -149.28848</td><td>280</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Upper Wasilla Lake Seaplane (3K9)</td><td>UPPER WASILLA LAKE → Upper Wasilla Lake</td><td>3K9</td><td>—</td><td>seaplane base</td><td>61.58875, -149.38506</td><td>280</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Wasilla/Valley Flying Crown (AK27)</td><td>VALLEY FLYING CROWN → Valley Flying Crown</td><td>AK27</td><td>—</td><td>airport</td><td>61.64258, -149.62445</td><td>280</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Wasilla/Visnaw Lake Seaplane (T66)</td><td>VISNAW LAKE → Visnaw Lake</td><td>T66</td><td>—</td><td>seaplane base</td><td>61.61901, -149.67856</td><td>281</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Wasilla (IYS)</td><td>WASILLA → Wasilla</td><td>IYS</td><td>PAWS</td><td>airport</td><td>61.57199, -149.53956</td><td>281</td><td></td></tr>
+<tr><td>Draft</td><td>Wasilla Lake Seaplane (5L6)</td><td>WASILLA LAKE → Wasilla Lake</td><td>5L6</td><td>—</td><td>seaplane base</td><td>61.58641, -149.40750</td><td>282</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Willow/Honeybee Lake Aero Park (25AK)</td><td>HONEYBEE LAKE AERO PARK → Honeybee Lake Aero Park</td><td>25AK</td><td>—</td><td>airport</td><td>61.71224, -150.06333</td><td>285</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Willow/Kashwitna Lake Seaplane (AK34)</td><td>KASHWITNA LAKE → Kashwitna Lake</td><td>AK34</td><td>—</td><td>seaplane base</td><td>61.83530, -150.07974</td><td>285</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Willow/Minuteman Lake Seaplane (MFN)</td><td>MINUTEMAN LAKE → Minuteman Lake</td><td>MFN</td><td>—</td><td>seaplane base</td><td>61.72131, -150.04687</td><td>286</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Willow (UUO)</td><td>WILLOW → Willow</td><td>UUO</td><td>PAUO</td><td>airport</td><td>61.75419, -150.05174</td><td>286</td><td></td></tr>
+<tr><td>Draft</td><td>Willow Seaplane (2X2)</td><td>WILLOW SPB → Willow SPB</td><td>2X2</td><td>—</td><td>seaplane base</td><td>61.74344, -150.05969</td><td>286</td><td></td></tr>
+<tr><td>Draft</td><td>Chulitna (IEC)</td><td>CHULITNA weather reporting location → Chulitna Weather Reporting Location</td><td>IEC</td><td>—</td><td>weather station</td><td>62.88286, -149.60228</td><td>—</td><td>non airport</td></tr>
+</tbody></table></div>
+<h3>AJ: Unimak Pass to Adak (2)</h3>
+<div class=t><table><thead><tr><th>Status</th><th>Input hint</th><th>FAA name → display</th><th>FAA ID</th><th>ICAO</th><th>Type</th><th>Lat, Lon</th><th>Chart pages</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Draft</td><td>Adak Island (ADK)</td><td>ADAK → Adak</td><td>ADK</td><td>PADK</td><td>airport</td><td>51.88358, -176.64248</td><td>36</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Cape Sarichef (26AK)</td><td>CAPE SARICHEF → Cape Sarichef</td><td>26AK</td><td>PACS</td><td>airport</td><td>54.58243, -164.91448</td><td>82</td><td></td></tr>
+</tbody></table></div>
+<h3>AK: Adak to Attu (2)</h3>
+<div class=t><table><thead><tr><th>Status</th><th>Input hint</th><th>FAA name → display</th><th>FAA ID</th><th>ICAO</th><th>Type</th><th>Lat, Lon</th><th>Chart pages</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Draft</td><td>Attu/Casco Cove CGS (ATU)</td><td>CASCO COVE CGS → Casco Cove CGS</td><td>ATU</td><td>PAAT</td><td>military airfield</td><td>52.83254, 173.17555</td><td>82</td><td>name differs</td></tr>
+<tr><td>Draft</td><td>Eareckson AS, Shemya (SYA)</td><td>EARECKSON AS → Eareckson AS</td><td>SYA</td><td>PASY</td><td>military airfield</td><td>52.71226, 174.11359</td><td>106</td><td>name differs</td></tr>
+</tbody></table></div>
+<h3>AG: Yukon-Kuskokwim Delta (2)</h3>
+<div class=t><table><thead><tr><th>Status</th><th>Input hint</th><th>FAA name → display</th><th>FAA ID</th><th>ICAO</th><th>Type</th><th>Lat, Lon</th><th>Chart pages</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Draft</td><td>Mekoryuk (MYU)</td><td>MEKORYUK → Mekoryuk</td><td>MYU</td><td>PAMY</td><td>airport</td><td>60.37239, -166.27019</td><td>185</td><td></td></tr>
+<tr><td>Draft</td><td>Nunapitchuk &amp; Seaplane (16A)</td><td>NUNAPITCHUK → Nunapitchuk</td><td>16A</td><td>PPIT</td><td>airport</td><td>60.90600, -162.44058</td><td>205</td><td>name differs</td></tr>
+</tbody></table></div>
+<h3>AF: Kuskokwim Valley (1)</h3>
+<div class=t><table><thead><tr><th>Status</th><th>Input hint</th><th>FAA name → display</th><th>FAA ID</th><th>ICAO</th><th>Type</th><th>Lat, Lon</th><th>Chart pages</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Draft</td><td>Aniak (ANI)</td><td>ANIAK → Aniak</td><td>ANI</td><td>PANI</td><td>airport</td><td>61.58141, -159.54530</td><td>57</td><td></td></tr>
+</tbody></table></div>
+<h3>AH: Bristol Bay (1)</h3>
+<div class=t><table><thead><tr><th>Status</th><th>Input hint</th><th>FAA name → display</th><th>FAA ID</th><th>ICAO</th><th>Type</th><th>Lat, Lon</th><th>Chart pages</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Draft</td><td>Clarks Point (CLP)</td><td>CLARKS POINT → Clarks Point</td><td>CLP</td><td>PFCL</td><td>airport</td><td>58.83369, -158.52939</td><td>92</td><td></td></tr>
+</tbody></table></div>
+<h3>AE: Kodiak Island (1)</h3>
+<div class=t><table><thead><tr><th>Status</th><th>Input hint</th><th>FAA name → display</th><th>FAA ID</th><th>ICAO</th><th>Type</th><th>Lat, Lon</th><th>Chart pages</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Draft</td><td>Kulik Lake (LKK)</td><td>KULIK LAKE → Kulik Lake</td><td>LKK</td><td>PAKL</td><td>airport</td><td>58.96501, -155.09561</td><td>170</td><td></td></tr>
+</tbody></table></div>
+<h3>AC: Copper River Basin (1)</h3>
+<div class=t><table><thead><tr><th>Status</th><th>Input hint</th><th>FAA name → display</th><th>FAA ID</th><th>ICAO</th><th>Type</th><th>Lat, Lon</th><th>Chart pages</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Draft</td><td>Tahneta Pass RCO (HNE)</td><td>TAHNETA PASS RCO → Tahneta Pass RCO</td><td>HNE</td><td>—</td><td>comm outlet</td><td>61.83256, -147.32787</td><td>—</td><td>non airport</td></tr>
+</tbody></table></div>
+<h3>AB|FC: Conflicting area (1)</h3>
+<div class=t><table><thead><tr><th>Status</th><th>Input hint</th><th>FAA name → display</th><th>FAA ID</th><th>ICAO</th><th>Type</th><th>Lat, Lon</th><th>Chart pages</th><th>Notes</th></tr></thead><tbody>
+<tr><td><strong>Needs review</strong></td><td>Cantwell (TTW)</td><td>CANTWELL → Cantwell</td><td>TTW</td><td>PATW</td><td>airport</td><td>63.39120, -148.95562</td><td>78</td><td><strong>study area conflict</strong></td></tr>
+</tbody></table></div>
+<h3>AB|AD: Conflicting area (1)</h3>
+<div class=t><table><thead><tr><th>Status</th><th>Input hint</th><th>FAA name → display</th><th>FAA ID</th><th>ICAO</th><th>Type</th><th>Lat, Lon</th><th>Chart pages</th><th>Notes</th></tr></thead><tbody>
+<tr><td><strong>Needs review</strong></td><td>Seward (SWD)</td><td>SEWARD → Seward</td><td>SWD</td><td>PAWD</td><td>airport</td><td>60.12989, -149.41663</td><td>237</td><td><strong>study area conflict</strong></td></tr>
+</tbody></table></div>
+<h3>JD: South Southeastern Alaska (1)</h3>
+<div class=t><table><thead><tr><th>Status</th><th>Input hint</th><th>FAA name → display</th><th>FAA ID</th><th>ICAO</th><th>Type</th><th>Lat, Lon</th><th>Chart pages</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Draft</td><td>Annette (ANN)</td><td>ANNETTE ISLAND → Annette Island</td><td>ANN</td><td>PANT</td><td>airport</td><td>55.04229, -131.57090</td><td>57–58</td><td>name differs</td></tr>
+</tbody></table></div>
+<h3>AD: Central Gulf Coast (1)</h3>
+<div class=t><table><thead><tr><th>Status</th><th>Input hint</th><th>FAA name → display</th><th>FAA ID</th><th>ICAO</th><th>Type</th><th>Lat, Lon</th><th>Chart pages</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Draft</td><td>Portage Glacier (POR)</td><td>ASOS PORTAGE GLACIER - PORTAGE VISITOR CENTER → ASOS Portage Glacier - Portage Visitor Center</td><td>POR</td><td>—</td><td>weather station</td><td>60.78444, -148.84111</td><td>—</td><td>non airport</td></tr>
+</tbody></table></div>
+<h2>Not yet processed</h2>
+<p>248 input rows are outside the Phase 1 sample and will be matched in Phase 3.</p></html>

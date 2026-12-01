@@ -1,0 +1,68 @@
+/**
+ * Merge hand-maintained and generated data into the site's data file.
+ *
+ *   QK_BUILD=public  (default) only approved records with no blocking flags
+ *   QK_BUILD=preview          every record, with its status (drafts get a badge)
+ *
+ * The input list (data/input) is never read here: it is not a source.
+ */
+import { p, readJson, today, writeJson } from "./lib/paths.ts";
+import { displayCase } from "../src/lib/rules.ts";
+import type { FaaLocation, ManualLocation, MatchResult, SiteLocation } from "../src/data/types.ts";
+
+const mode = process.env.QK_BUILD === "preview" ? "preview" : "public";
+const manual = readJson<ManualLocation[]>(p("data/manual/locations.json"));
+const faa = readJson<{ nasr_cycle: string; records: FaaLocation[] }>(p("data/generated/locations-faa.json"));
+const report = readJson<{ results: MatchResult[] }>(p("data/generated/match-report.json"));
+const charts = readJson<{ edition: { effective: string; expires: string; source_url: string; checked_on: string }; entries: Record<string, { pages: number }> }>(
+  p("data/generated/chart-supplement/index.json"),
+);
+const cues = readJson<{ cues: { id: string; text: string; status: string }[] }>(p("data/manual/cues.json")).cues;
+const areas = readJson<{ status: string; suggested_order: string[]; areas: { code: string; name: string }[] }>(p("data/manual/study-areas.json"));
+const nasrMeta = readJson<{ cycle: string; source_url: string; checked_on: string }>(p("data/generated/nasr/meta.json"));
+
+const blocking = new Set(report.results.filter((r) => r.flags.some((f) => f.blocking)).map((r) => r.id));
+const out: SiteLocation[] = [];
+const withheld: string[] = [];
+
+for (const m of manual) {
+  const f = faa.records.find((x) => x.id === m.id);
+  if (!f) { if (mode === "preview") withheld.push(`${m.id} (no FAA match yet)`); continue; }
+  const approved = m.status === "approved" && !blocking.has(m.id);
+  if (mode === "public" && !approved) continue;
+  const cue = cues.find((c) => c.id === m.cue_id && (mode === "preview" || c.status === "approved"));
+  const chart = charts.entries[m.id];
+  const areaOk = mode === "preview" || areas.status === "approved";
+  out.push({
+    id: m.id,
+    name: m.display_name ?? displayCase(f.faa_name),
+    faa_name: f.faa_name,
+    facility_type: f.facility_type,
+    faa_id: f.faa_id,
+    icao_id: f.icao_id,
+    lat: f.lat,
+    lon: f.lon,
+    study_area: areaOk ? m.study_area : null,
+    cue: cue?.text ?? null,
+    status: m.status === "approved" && blocking.has(m.id) ? "needs_review" : m.status,
+    chart: chart ? { path: `charts/${m.id}.pdf`, pages: chart.pages, edition: charts.edition.effective } : null,
+    sources: [
+      ...f.sources,
+      ...(chart ? [{ title: `FAA Chart Supplement Alaska, effective ${charts.edition.effective}`, url: charts.edition.source_url, checked_on: charts.edition.checked_on }] : []),
+    ],
+    checked_on: f.checked_on,
+  });
+}
+
+writeJson(p("public/data/locations.json"), out);
+writeJson(p("public/data/meta.json"), {
+  build: mode,
+  generated_on: today(),
+  nasr: { cycle: nasrMeta.cycle, source_url: nasrMeta.source_url, checked_on: nasrMeta.checked_on },
+  chart_supplement: charts.edition,
+  study_areas: areaOk() ? areas.areas : areas.areas.filter(() => mode === "preview"),
+  study_areas_status: areas.status,
+  suggested_order: areas.suggested_order,
+});
+function areaOk() { return areas.status === "approved"; }
+console.log(`Built ${mode} data: ${out.length} locations${withheld.length ? `, ${withheld.length} withheld (unmatched)` : ""}.`);

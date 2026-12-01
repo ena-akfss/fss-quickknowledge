@@ -1,0 +1,60 @@
+import type { SiteLocation } from "../data/types.ts";
+import { assetUrl, FACILITY_LABEL, type SiteMeta } from "../lib/data.ts";
+import { chartState } from "../lib/rules.ts";
+import { Icon } from "./Icon.tsx";
+import { StatusBadge } from "./StatusBadge.tsx";
+
+/** Detail panel: name, codes, area and cue first, then the Chart Supplement link. */
+export function LocationPanel({ loc, meta, onClose }: { loc: SiteLocation; meta: SiteMeta; onClose: () => void }) {
+  const area = meta.study_areas.find((a) => a.code === loc.study_area);
+  const today = new Date().toISOString().slice(0, 10);
+  const state = loc.chart ? chartState(meta.chart_supplement, today) : null;
+  return (
+    <aside class="panel" aria-labelledby="panel-title" onKeyDown={(e) => e.key === "Escape" && onClose()}>
+      <div class="sheet-handle" aria-hidden="true" />
+      <div class="panel-head">
+        <div>
+          <h2 id="panel-title">{loc.name}</h2>
+          <div class="muted">{FACILITY_LABEL[loc.facility_type]}</div>
+        </div>
+        <button class="icon-btn" onClick={onClose} aria-label="Close details"><Icon name="x" /></button>
+      </div>
+      {loc.status !== "approved" && <p style="margin-top:8px"><StatusBadge status={loc.status} /></p>}
+      {(loc.faa_id || loc.icao_id) && (
+        <div class="codes">
+          {loc.faa_id && <div class="code-box"><span class="lbl">FAA ID</span><span class="val">{loc.faa_id}</span></div>}
+          {loc.icao_id && <div class="code-box"><span class="lbl">ICAO ID</span><span class="val">{loc.icao_id}</span></div>}
+        </div>
+      )}
+      <dl class="kv">
+        <dt>Study area</dt>
+        <dd>{loc.study_area ? <><span class="mono">{loc.study_area}</span>{area ? ` · ${area.name}` : ""}</> : <span class="muted">Not assigned yet</span>}</dd>
+        {loc.cue && <><dt>Approximate location</dt><dd>{loc.cue}</dd></>}
+      </dl>
+      <section>
+        <h3 class="sr-only">Chart Supplement</h3>
+        {loc.chart ? (
+          <>
+            <a class="btn" href={assetUrl(loc.chart.path)} target="_blank" rel="noopener">
+              <Icon name="fileText" /> Chart Supplement page{loc.chart.pages > 1 ? `s (${loc.chart.pages})` : ""}
+            </a>
+            <p class="muted" style="margin-top:6px;font-size:13px">
+              Edition effective {meta.chart_supplement.effective}, expires {meta.chart_supplement.expires}.
+              {state === "expired" && <strong> This edition has expired; the update is pending.</strong>}
+              {state === "expiring" && " A new edition is due soon."}
+            </p>
+          </>
+        ) : (
+          <p class="muted">No Chart Supplement entry for this location.</p>
+        )}
+      </section>
+      <section>
+        <h3 style="font-size:13px;margin:0" class="muted">Sources</h3>
+        <ul class="sources">
+          {loc.sources.map((s) => <li key={s.title}><a href={s.url} target="_blank" rel="noopener">{s.title}</a>, checked {s.checked_on}</li>)}
+        </ul>
+        {loc.name.toUpperCase() !== loc.faa_name && <p class="muted" style="font-size:13px;margin-top:6px">FAA name: {loc.faa_name}</p>}
+      </section>
+    </aside>
+  );
+}

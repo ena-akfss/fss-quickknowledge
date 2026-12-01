@@ -1,0 +1,47 @@
+{
+  "name": "quick-knowledge",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run data:build && vite build",
+    "build:preview": "QK_BUILD=preview npm run build",
+    "preview": "vite preview",
+    "data:nasr": "tsx scripts/nasr-extract.ts",
+    "data:match": "tsx scripts/match-locations.ts",
+    "data:charts": "tsx scripts/chart-supplement.ts",
+    "data:build": "tsx scripts/build-data.ts",
+    "validate": "tsx scripts/validate.ts",
+    "report": "tsx scripts/review-report.ts",
+    "test": "vitest run",
+    "test:e2e": "playwright test --trace off",
+    "typecheck": "tsc --noEmit",
+    "approve": "tsx scripts/approve.ts",
+    "data:basemap": "tsx scripts/build-basemap.ts",
+    "data:fetch": "tsx scripts/fetch-faa.ts",
+    "charts:simulate": "tsx scripts/simulate-edition-change.ts"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "5.3.0",
+    "maplibre-gl": "6.20.0",
+    "preact": "11.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@preact/preset-vite": "2.10.6",
+    "@tabler/icons": "3.55.0",
+    "@types/node": "26.6.11",
+    "@types/topojson-client": "3.1.5",
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "pdf-lib": "1.17.1",
+    "topojson-client": "3.1.0",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "us-atlas": "3.0.1",
+    "vite": "8.4.0",
+    "vitest": "5.1.2",
+    "world-atlas": "2.0.2"
+  }
+}

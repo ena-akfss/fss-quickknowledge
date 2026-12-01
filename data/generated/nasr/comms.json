@@ -1,0 +1,1554 @@
+[
+  {
+    "comm_id": "1CC",
+    "comm_type": "RCO",
+    "name": "THOMPSON PASS",
+    "city": "THOMPSON PASS",
+    "lat": 61.03863888,
+    "lon": -145.98230555
+  },
+  {
+    "comm_id": "1CG",
+    "comm_type": "RCO",
+    "name": "ALSEK",
+    "city": "YAKUTAT",
+    "lat": 59.32583333,
+    "lon": -138.88505555
+  },
+  {
+    "comm_id": "2AE",
+    "comm_type": "RCO",
+    "name": "YUKON RIVER BRIDGE",
+    "city": "FAIRBANKS",
+    "lat": 66.00916666,
+    "lon": -149.80861111
+  },
+  {
+    "comm_id": "2EA",
+    "comm_type": "RCO",
+    "name": "CANTWELL",
+    "city": "CANTWELL",
+    "lat": 63.40063888,
+    "lon": -148.94005555
+  },
+  {
+    "comm_id": "3AF",
+    "comm_type": "RCO",
+    "name": "ATIGUN",
+    "city": "ATIGUN",
+    "lat": 68.15016666,
+    "lon": -149.40641666
+  },
+  {
+    "comm_id": "3AH",
+    "comm_type": "RCO",
+    "name": "MOUNT EYAK",
+    "city": "MOUNT EYAK",
+    "lat": 60.54975,
+    "lon": -145.74169444
+  },
+  {
+    "comm_id": "3EE",
+    "comm_type": "RCO",
+    "name": "KAARUK",
+    "city": "KAARUK",
+    "lat": 67.66736111,
+    "lon": -149.82497222
+  },
+  {
+    "comm_id": "3HH",
+    "comm_type": "RCO",
+    "name": "FINGER MOUNTAIN",
+    "city": "SITKA",
+    "lat": 57.68630555,
+    "lon": -135.52844444
+  },
+  {
+    "comm_id": "48AK",
+    "comm_type": "RCO",
+    "name": "CHICKALOON",
+    "city": "CHICKALOON",
+    "lat": 61.80729722,
+    "lon": -148.48486111
+  },
+  {
+    "comm_id": "49D",
+    "comm_type": "RCO",
+    "name": "GUNNUK MOUNTAIN",
+    "city": "GUNNUK MT",
+    "lat": 56.98111111,
+    "lon": -133.80583333
+  },
+  {
+    "comm_id": "4AR",
+    "comm_type": "RCO",
+    "name": "LENA POINT",
+    "city": "LENA POINT",
+    "lat": 58.38827777,
+    "lon": -134.76205555
+  },
+  {
+    "comm_id": "4RC",
+    "comm_type": "RCO",
+    "name": "STUCK",
+    "city": "STUCK",
+    "lat": 61.78294444,
+    "lon": -145.25216666
+  },
+  {
+    "comm_id": "4RT",
+    "comm_type": "RCO",
+    "name": "KUIU",
+    "city": "KUIU",
+    "lat": 56.61630555,
+    "lon": -134.05175
+  },
+  {
+    "comm_id": "4ST",
+    "comm_type": "RCO",
+    "name": "MURPHY DOME",
+    "city": "MURPHY DOME",
+    "lat": 64.94955555,
+    "lon": -148.35244444
+  },
+  {
+    "comm_id": "5BK",
+    "comm_type": "RCO",
+    "name": "BLACK RAPIDS",
+    "city": "BLACK RAPIDS",
+    "lat": 63.53291666,
+    "lon": -145.86894444
+  },
+  {
+    "comm_id": "5FR",
+    "comm_type": "RCO",
+    "name": "SUNNY HAY MOUNTAIN",
+    "city": "SUNNY HAY MOUNTAIN",
+    "lat": 55.46216666,
+    "lon": -133.08083333
+  },
+  {
+    "comm_id": "5MN",
+    "comm_type": "RCO",
+    "name": "HIGH MOUNTAIN",
+    "city": "HIGH MOUNTAIN",
+    "lat": 55.35797222,
+    "lon": -131.79558333
+  },
+  {
+    "comm_id": "5ST",
+    "comm_type": "RCO",
+    "name": "POTATO POINT",
+    "city": "POTATO POINT",
+    "lat": 61.06336111,
+    "lon": -146.70202777
+  },
+  {
+    "comm_id": "6AR",
+    "comm_type": "RCO",
+    "name": "ROBERT BARRON",
+    "city": "ROBERT BARRON",
+    "lat": 58.223,
+    "lon": -134.83847222
+  },
+  {
+    "comm_id": "6BT",
+    "comm_type": "RCO",
+    "name": "FISH",
+    "city": "FISH",
+    "lat": 66.52733333,
+    "lon": -150.42319444
+  },
+  {
+    "comm_id": "6CL",
+    "comm_type": "RCO",
+    "name": "PILLAR MOUNTAIN",
+    "city": "PILLAR MOUNTAIN",
+    "lat": 57.78063888,
+    "lon": -152.43441666
+  },
+  {
+    "comm_id": "6PP",
+    "comm_type": "RCO",
+    "name": "NIKISHKA",
+    "city": "NIKISHKA",
+    "lat": 60.71972222,
+    "lon": -151.36641666
+  },
+  {
+    "comm_id": "6SR",
+    "comm_type": "RCO",
+    "name": "BOCA DE QUADRA",
+    "city": "BOCA DE QUADRA",
+    "lat": 55.25772222,
+    "lon": -131.20780555
+  },
+  {
+    "comm_id": "8NT",
+    "comm_type": "RCO",
+    "name": "NEWTON PEAK",
+    "city": "NOME",
+    "lat": 64.55647222,
+    "lon": -165.31927777
+  },
+  {
+    "comm_id": "ADQ",
+    "comm_type": "RCO",
+    "name": "KODIAK",
+    "city": "KODIAK",
+    "lat": 57.75,
+    "lon": -152.49383333
+  },
+  {
+    "comm_id": "AFE",
+    "comm_type": "RCO",
+    "name": "KAKE",
+    "city": "KAKE",
+    "lat": 56.96391666,
+    "lon": -133.91188888
+  },
+  {
+    "comm_id": "AFM",
+    "comm_type": "RCO",
+    "name": "AMBLER",
+    "city": "AMBLER",
+    "lat": 67.08722222,
+    "lon": -157.85277777
+  },
+  {
+    "comm_id": "AGN",
+    "comm_type": "RCO",
+    "name": "ANGOON",
+    "city": "ANGOON",
+    "lat": 57.49966666,
+    "lon": -134.58508333
+  },
+  {
+    "comm_id": "AJC",
+    "comm_type": "RCO",
+    "name": "CHIGNIK",
+    "city": "CHIGNIK",
+    "lat": 56.30934722,
+    "lon": -158.37815833
+  },
+  {
+    "comm_id": "AKK",
+    "comm_type": "RCO",
+    "name": "AKHIOK",
+    "city": "AKHIOK",
+    "lat": 56.93252777,
+    "lon": -154.18563888
+  },
+  {
+    "comm_id": "AKN",
+    "comm_type": "RCO",
+    "name": "KING SALMON",
+    "city": "KING SALMON",
+    "lat": 58.67788333,
+    "lon": -156.64935555
+  },
+  {
+    "comm_id": "AKP",
+    "comm_type": "RCO",
+    "name": "ANAKTUVUK PASS",
+    "city": "ANAKTUVUK PASS",
+    "lat": 68.13333333,
+    "lon": -151.73333333
+  },
+  {
+    "comm_id": "AKW",
+    "comm_type": "RCO",
+    "name": "KLAWOCK",
+    "city": "KLAWOCK",
+    "lat": 55.56863888,
+    "lon": -133.07933333
+  },
+  {
+    "comm_id": "AN5",
+    "comm_type": "RCO",
+    "name": "KEMUK MOUNTAIN",
+    "city": "KEMUK MOUNTAIN",
+    "lat": 59.68944444,
+    "lon": -158.01111111
+  },
+  {
+    "comm_id": "ANC",
+    "comm_type": "RCO",
+    "name": "ANCHORAGE",
+    "city": "ANCHORAGE",
+    "lat": 61.2,
+    "lon": -150.01666666
+  },
+  {
+    "comm_id": "ANI",
+    "comm_type": "RCO",
+    "name": "ANIAK",
+    "city": "ANIAK",
+    "lat": 61.58344444,
+    "lon": -159.55979722
+  },
+  {
+    "comm_id": "ANN",
+    "comm_type": "RCO",
+    "name": "ANNETTE ISLAND",
+    "city": "ANNETTE",
+    "lat": 55.04966666,
+    "lon": -131.56833333
+  },
+  {
+    "comm_id": "ANV",
+    "comm_type": "RCO",
+    "name": "ANVIK",
+    "city": "ANVIK",
+    "lat": 62.6465,
+    "lon": -160.19072222
+  },
+  {
+    "comm_id": "AQH",
+    "comm_type": "RCO",
+    "name": "QUINHAGAK",
+    "city": "QUINHAGAK",
+    "lat": 59.75144444,
+    "lon": -161.89030555
+  },
+  {
+    "comm_id": "AQT",
+    "comm_type": "RCO",
+    "name": "NUIQSUT",
+    "city": "NUIQSUT",
+    "lat": 70.208,
+    "lon": -150.84083333
+  },
+  {
+    "comm_id": "AQY",
+    "comm_type": "RCO",
+    "name": "GIRDWOOD",
+    "city": "GIRDWOOD",
+    "lat": 60.92926388,
+    "lon": -149.36886666
+  },
+  {
+    "comm_id": "AWI",
+    "comm_type": "RCO",
+    "name": "WAINWRIGHT",
+    "city": "WAINWRIGHT",
+    "lat": 70.63812388,
+    "lon": -160.01785722
+  },
+  {
+    "comm_id": "BCV",
+    "comm_type": "RCO",
+    "name": "BIRCHWOOD",
+    "city": "BIRCHWOOD",
+    "lat": 61.25833333,
+    "lon": -149.53333333
+  },
+  {
+    "comm_id": "BET",
+    "comm_type": "RCO",
+    "name": "BETHEL",
+    "city": "BETHEL",
+    "lat": 60.77952222,
+    "lon": -161.83535
+  },
+  {
+    "comm_id": "BIG",
+    "comm_type": "RCO",
+    "name": "BIG DELTA",
+    "city": "DELTA JUNCTION FT GREELY",
+    "lat": 64.00446111,
+    "lon": -145.71724722
+  },
+  {
+    "comm_id": "BKA",
+    "comm_type": "RCO",
+    "name": "BIORKA ISLAND",
+    "city": "SITKA",
+    "lat": 56.85940944,
+    "lon": -135.55131222
+  },
+  {
+    "comm_id": "BRW",
+    "comm_type": "RCO",
+    "name": "BARROW",
+    "city": "UTQIAGVIK",
+    "lat": 71.2875,
+    "lon": -156.78527777
+  },
+  {
+    "comm_id": "BTI",
+    "comm_type": "RCO",
+    "name": "BARTER ISLAND",
+    "city": "BARTER ISLAND",
+    "lat": 70.13316666,
+    "lon": -143.58611111
+  },
+  {
+    "comm_id": "BTT",
+    "comm_type": "RCO",
+    "name": "BETTLES",
+    "city": "BETTLES",
+    "lat": 66.91528666,
+    "lon": -151.52805555
+  },
+  {
+    "comm_id": "BVK",
+    "comm_type": "RCO",
+    "name": "BUCKLAND",
+    "city": "BUCKLAND",
+    "lat": 65.966,
+    "lon": -161.11936111
+  },
+  {
+    "comm_id": "CDB",
+    "comm_type": "RCO",
+    "name": "COLD BAY",
+    "city": "COLD BAY",
+    "lat": 55.20368055,
+    "lon": -162.72381666
+  },
+  {
+    "comm_id": "CDV",
+    "comm_type": "RCO",
+    "name": "CORDOVA",
+    "city": "CORDOVA",
+    "lat": 60.49183388,
+    "lon": -145.47765027
+  },
+  {
+    "comm_id": "CKX",
+    "comm_type": "RCO",
+    "name": "TAYLOR MOUNTAIN",
+    "city": "CHICKEN",
+    "lat": 64.02586666,
+    "lon": -142.31536666
+  },
+  {
+    "comm_id": "CLD",
+    "comm_type": "RCO",
+    "name": "LAKE CLARK PASS EAST",
+    "city": "LAKE CITY PASS WEST",
+    "lat": 60.85719444,
+    "lon": -152.64388888
+  },
+  {
+    "comm_id": "CSJ",
+    "comm_type": "RCO",
+    "name": "KNOB RIDGE",
+    "city": "KNOB RIDGE",
+    "lat": 63.64963888,
+    "lon": -144.06894444
+  },
+  {
+    "comm_id": "CSP",
+    "comm_type": "RCO",
+    "name": "CAPE SPENCER",
+    "city": "CAPE SPENCER",
+    "lat": 58.19961111,
+    "lon": -136.64019444
+  },
+  {
+    "comm_id": "CXF",
+    "comm_type": "RCO",
+    "name": "COLDFOOT",
+    "city": "COLDFOOT",
+    "lat": 67.27288888,
+    "lon": -150.26827777
+  },
+  {
+    "comm_id": "CYT",
+    "comm_type": "RCO",
+    "name": "YAKATAGA",
+    "city": "YAKATAGA",
+    "lat": 60.07341666,
+    "lon": -142.41402777
+  },
+  {
+    "comm_id": "CZF",
+    "comm_type": "RCO",
+    "name": "CAPE ROMANZOF",
+    "city": "CAPE ROMANZOF",
+    "lat": 61.78252777,
+    "lon": -166.03569444
+  },
+  {
+    "comm_id": "DEE",
+    "comm_type": "RCO",
+    "name": "DEERING",
+    "city": "DEERING",
+    "lat": 66.07666666,
+    "lon": -162.72888888
+  },
+  {
+    "comm_id": "DLG",
+    "comm_type": "RCO",
+    "name": "DILLINGHAM",
+    "city": "DILLINGHAM",
+    "lat": 59.04397222,
+    "lon": -158.51163888
+  },
+  {
+    "comm_id": "DUN",
+    "comm_type": "RCO",
+    "name": "DUNCAN CANAL",
+    "city": "DUNCAN CANAL",
+    "lat": 56.7555,
+    "lon": -133.17422222
+  },
+  {
+    "comm_id": "DUT",
+    "comm_type": "RCO",
+    "name": "UNALASKA",
+    "city": "UNALASKA",
+    "lat": 53.87747222,
+    "lon": -166.53938888
+  },
+  {
+    "comm_id": "EAA",
+    "comm_type": "RCO",
+    "name": "EAGLE",
+    "city": "EAGLE",
+    "lat": 64.7775,
+    "lon": -141.13869444
+  },
+  {
+    "comm_id": "EHM",
+    "comm_type": "RCO",
+    "name": "CAPE NEWENHAM",
+    "city": "CAPE NEWENHAM",
+    "lat": 58.64919444,
+    "lon": -162.06888888
+  },
+  {
+    "comm_id": "ELI",
+    "comm_type": "RCO",
+    "name": "ELIM",
+    "city": "ELIM",
+    "lat": 64.61638888,
+    "lon": -162.27166666
+  },
+  {
+    "comm_id": "ENM",
+    "comm_type": "RCO",
+    "name": "EMMONAK",
+    "city": "EMMONAK",
+    "lat": 62.78458847,
+    "lon": -164.48753397
+  },
+  {
+    "comm_id": "ENN",
+    "comm_type": "RCO",
+    "name": "NENANA",
+    "city": "NENANA",
+    "lat": 64.59000691,
+    "lon": -149.07285783
+  },
+  {
+    "comm_id": "FKB",
+    "comm_type": "RCO",
+    "name": "FRANKLIN BLUFFS",
+    "city": "FAIRBANKS",
+    "lat": 69.78969444,
+    "lon": -148.49251111
+  },
+  {
+    "comm_id": "FRP",
+    "comm_type": "RCO",
+    "name": "FROZEN CALF",
+    "city": "FROZEN CALF",
+    "lat": 66.79136111,
+    "lon": -143.00541666
+  },
+  {
+    "comm_id": "FXW",
+    "comm_type": "RCO",
+    "name": "FAREWELL",
+    "city": "FAREWELL LAKE",
+    "lat": 62.50933333,
+    "lon": -153.889
+  },
+  {
+    "comm_id": "FYU",
+    "comm_type": "RCO",
+    "name": "FORT YUKON",
+    "city": "FORT YUKON",
+    "lat": 66.57383333,
+    "lon": -145.21372222
+  },
+  {
+    "comm_id": "GAL",
+    "comm_type": "RCO",
+    "name": "GALENA",
+    "city": "GALENA",
+    "lat": 64.73713888,
+    "lon": -156.95469444
+  },
+  {
+    "comm_id": "GAM",
+    "comm_type": "RCO",
+    "name": "GAMBELL",
+    "city": "GAMBELL",
+    "lat": 63.76621,
+    "lon": -171.73254583
+  },
+  {
+    "comm_id": "GKN",
+    "comm_type": "RCO",
+    "name": "GULKANA",
+    "city": "GULKANA",
+    "lat": 62.15375305,
+    "lon": -145.44736494
+  },
+  {
+    "comm_id": "GLV",
+    "comm_type": "RCO",
+    "name": "GOLOVIN",
+    "city": "GOLOVIN",
+    "lat": 64.54416666,
+    "lon": -163.03416666
+  },
+  {
+    "comm_id": "GST",
+    "comm_type": "RCO",
+    "name": "GUSTAVUS",
+    "city": "GUSTAVUS",
+    "lat": 58.42438888,
+    "lon": -135.70433333
+  },
+  {
+    "comm_id": "HNE",
+    "comm_type": "RCO",
+    "name": "TAHNETA PASS",
+    "city": "TAHNETA PASS LODGE",
+    "lat": 61.83256111,
+    "lon": -147.32786944
+  },
+  {
+    "comm_id": "HNH",
+    "comm_type": "RCO",
+    "name": "HOONAH",
+    "city": "HOONAH",
+    "lat": 58.11633333,
+    "lon": -135.41847222
+  },
+  {
+    "comm_id": "HNS",
+    "comm_type": "RCO",
+    "name": "HAINES",
+    "city": "HAINES",
+    "lat": 59.21861111,
+    "lon": -135.43277777
+  },
+  {
+    "comm_id": "HOM",
+    "comm_type": "RCO",
+    "name": "HOMER",
+    "city": "HOMER",
+    "lat": 59.70942916,
+    "lon": -151.45659894
+  },
+  {
+    "comm_id": "HPB",
+    "comm_type": "RCO",
+    "name": "HOOPER BAY",
+    "city": "HOOPER BAY",
+    "lat": 61.51434738,
+    "lon": -166.13448055
+  },
+  {
+    "comm_id": "HRR",
+    "comm_type": "RCO",
+    "name": "HEALY",
+    "city": "HEALY",
+    "lat": 63.83286111,
+    "lon": -149.00230555
+  },
+  {
+    "comm_id": "HSL",
+    "comm_type": "RCO",
+    "name": "HUSLIA",
+    "city": "HUSLIA",
+    "lat": 65.70787619,
+    "lon": -156.36308652
+  },
+  {
+    "comm_id": "IIK",
+    "comm_type": "RCO",
+    "name": "KIPNUK",
+    "city": "KIPNUK",
+    "lat": 59.94282,
+    "lon": -164.03436527
+  },
+  {
+    "comm_id": "ILI",
+    "comm_type": "RCO",
+    "name": "ILIAMNA",
+    "city": "ILIAMNA",
+    "lat": 59.74807711,
+    "lon": -154.90963925
+  },
+  {
+    "comm_id": "INR",
+    "comm_type": "RCO",
+    "name": "MCKINLEY PARK",
+    "city": "MCKINLEY PARK",
+    "lat": 63.7265,
+    "lon": -148.91063833
+  },
+  {
+    "comm_id": "ISL",
+    "comm_type": "RCO",
+    "name": "NAKED ISLAND",
+    "city": "NAKED ISLAND",
+    "lat": 60.64633694,
+    "lon": -147.34530944
+  },
+  {
+    "comm_id": "JNU",
+    "comm_type": "RCO",
+    "name": "JUNEAU DOWNTOWN",
+    "city": "JUNEAU",
+    "lat": 58.30133333,
+    "lon": -134.42066666
+  },
+  {
+    "comm_id": "JOH",
+    "comm_type": "RCO",
+    "name": "JOHNSTONE POINT",
+    "city": "JOHNSTONE POINT",
+    "lat": 60.48095222,
+    "lon": -146.59933527
+  },
+  {
+    "comm_id": "KKA",
+    "comm_type": "RCO",
+    "name": "KOYUK",
+    "city": "KOYUK",
+    "lat": 64.93541666,
+    "lon": -161.14647222
+  },
+  {
+    "comm_id": "KTN",
+    "comm_type": "RCO",
+    "name": "KETCHIKAN",
+    "city": "KETCHIKAN",
+    "lat": 55.35694444,
+    "lon": -131.70944444
+  },
+  {
+    "comm_id": "KTS",
+    "comm_type": "RCO",
+    "name": "BREVIG MISSION",
+    "city": "BREVIG MISSION",
+    "lat": 65.32972222,
+    "lon": -166.47027777
+  },
+  {
+    "comm_id": "KVC",
+    "comm_type": "RCO",
+    "name": "KING COVE",
+    "city": "KING COVE",
+    "lat": 55.1163475,
+    "lon": -162.26622722
+  },
+  {
+    "comm_id": "KVL",
+    "comm_type": "RCO",
+    "name": "KIVALINA",
+    "city": "KIVALINA",
+    "lat": 67.73111111,
+    "lon": -164.55111111
+  },
+  {
+    "comm_id": "LCW",
+    "comm_type": "RCO",
+    "name": "LAKE CLARK PASS WEST",
+    "city": "LAKE CLARK PASS WEST",
+    "lat": 60.12488888,
+    "lon": -154.74525
+  },
+  {
+    "comm_id": "LUR",
+    "comm_type": "RCO",
+    "name": "CAPE LISBURNE",
+    "city": "CAPE LISBURNE",
+    "lat": 68.88263888,
+    "lon": -166.13641666
+  },
+  {
+    "comm_id": "LVD",
+    "comm_type": "RCO",
+    "name": "LEVEL ISLAND",
+    "city": "LEVEL ISLAND",
+    "lat": 56.46770888,
+    "lon": -133.08311361
+  },
+  {
+    "comm_id": "MCG",
+    "comm_type": "RCO",
+    "name": "MCGRATH",
+    "city": "MC GRATH",
+    "lat": 62.95287361,
+    "lon": -155.6057625
+  },
+  {
+    "comm_id": "MDO",
+    "comm_type": "RCO",
+    "name": "MIDDLETON ISLAND",
+    "city": "MIDDLETON ISLAND",
+    "lat": 59.42941666,
+    "lon": -146.33930555
+  },
+  {
+    "comm_id": "MET",
+    "comm_type": "RCO",
+    "name": "MENTASTA",
+    "city": "MENTASTA",
+    "lat": 62.88019444,
+    "lon": -143.59219444
+  },
+  {
+    "comm_id": "MHM",
+    "comm_type": "RCO",
+    "name": "MINCHUMINA",
+    "city": "MINCHUMINA",
+    "lat": 63.88388602,
+    "lon": -152.31618266
+  },
+  {
+    "comm_id": "MYU",
+    "comm_type": "RCO",
+    "name": "MEKORYUK",
+    "city": "MEKORYUK",
+    "lat": 60.385,
+    "lon": -166.215
+  },
+  {
+    "comm_id": "OLB",
+    "comm_type": "RCO",
+    "name": "OLD HARBOR",
+    "city": "OLD HARBOR",
+    "lat": 57.20255555,
+    "lon": -153.27141666
+  },
+  {
+    "comm_id": "OME",
+    "comm_type": "RCO",
+    "name": "NOME",
+    "city": "NOME",
+    "lat": 64.51166666,
+    "lon": -165.43583333
+  },
+  {
+    "comm_id": "OQK",
+    "comm_type": "RCO",
+    "name": "NOATAK",
+    "city": "NOATAK",
+    "lat": 67.57011188,
+    "lon": -162.97262566
+  },
+  {
+    "comm_id": "ORT",
+    "comm_type": "RCO",
+    "name": "NORTHWAY",
+    "city": "NORTHWAY",
+    "lat": 62.96166666,
+    "lon": -141.935
+  },
+  {
+    "comm_id": "OTZ",
+    "comm_type": "RCO",
+    "name": "KOTZEBUE",
+    "city": "KOTZEBUE",
+    "lat": 66.8875,
+    "lon": -162.61055555
+  },
+  {
+    "comm_id": "PAQ",
+    "comm_type": "RCO",
+    "name": "PALMER",
+    "city": "PALMER",
+    "lat": 61.60252777,
+    "lon": -149.10444444
+  },
+  {
+    "comm_id": "PBV",
+    "comm_type": "RCO",
+    "name": "PRIBILOF",
+    "city": "ST GEORGE",
+    "lat": 56.579375,
+    "lon": -169.66405527
+  },
+  {
+    "comm_id": "PBW",
+    "comm_type": "RCO",
+    "name": "PAXSON",
+    "city": "PAXSON",
+    "lat": 63.03291666,
+    "lon": -145.50222222
+  },
+  {
+    "comm_id": "PHO",
+    "comm_type": "RCO",
+    "name": "POINT HOPE",
+    "city": "POINT HOPE",
+    "lat": 68.34677777,
+    "lon": -166.74077777
+  },
+  {
+    "comm_id": "PIZ",
+    "comm_type": "RCO",
+    "name": "POINT LAY",
+    "city": "POINT LAY",
+    "lat": 69.73272222,
+    "lon": -163.01988888
+  },
+  {
+    "comm_id": "PSG",
+    "comm_type": "RCO",
+    "name": "PETERSBURG",
+    "city": "PETERSBURG",
+    "lat": 56.80075,
+    "lon": -132.92866666
+  },
+  {
+    "comm_id": "PTH",
+    "comm_type": "RCO",
+    "name": "PORT HEIDEN",
+    "city": "PORT HEIDEN",
+    "lat": 56.95402777,
+    "lon": -158.64886111
+  },
+  {
+    "comm_id": "PTU",
+    "comm_type": "RCO",
+    "name": "PLATINUM",
+    "city": "PLATINUM",
+    "lat": 59.01965833,
+    "lon": -161.82711083
+  },
+  {
+    "comm_id": "RAM",
+    "comm_type": "RCO",
+    "name": "RATZ MOUNTAIN",
+    "city": "KETCHIKAN",
+    "lat": 55.81611111,
+    "lon": -132.68611111
+  },
+  {
+    "comm_id": "RBY",
+    "comm_type": "RCO",
+    "name": "RUBY",
+    "city": "RUBY",
+    "lat": 64.72716666,
+    "lon": -155.46983333
+  },
+  {
+    "comm_id": "RUZ",
+    "comm_type": "RCO",
+    "name": "KRUZOF",
+    "city": "KRUZOF",
+    "lat": 57.28325,
+    "lon": -135.72927777
+  },
+  {
+    "comm_id": "RWO",
+    "comm_type": "RCO",
+    "name": "WOODY ISLAND",
+    "city": "KODIAK",
+    "lat": 57.77425,
+    "lon": -152.323
+  },
+  {
+    "comm_id": "SCC",
+    "comm_type": "RCO",
+    "name": "DEADHORSE",
+    "city": "DEADHORSE",
+    "lat": 70.1975,
+    "lon": -148.47027777
+  },
+  {
+    "comm_id": "SDP",
+    "comm_type": "RCO",
+    "name": "SAND POINT",
+    "city": "SAND POINT",
+    "lat": 55.31944444,
+    "lon": -160.51925
+  },
+  {
+    "comm_id": "SGY",
+    "comm_type": "RCO",
+    "name": "SKAGWAY",
+    "city": "SKAGWAY",
+    "lat": 59.46633333,
+    "lon": -135.3185
+  },
+  {
+    "comm_id": "SHH",
+    "comm_type": "RCO",
+    "name": "SHISHMAREF",
+    "city": "SHISHMAREF",
+    "lat": 66.25808516,
+    "lon": -166.05238883
+  },
+  {
+    "comm_id": "SIT",
+    "comm_type": "RCO",
+    "name": "SITKA",
+    "city": "SITKA",
+    "lat": 57.04722222,
+    "lon": -135.36611111
+  },
+  {
+    "comm_id": "SMA",
+    "comm_type": "RCO",
+    "name": "ST MARYS",
+    "city": "ST MARY'S",
+    "lat": 62.05938677,
+    "lon": -163.28190269
+  },
+  {
+    "comm_id": "SPY",
+    "comm_type": "RCO",
+    "name": "ST PAUL ISLAND",
+    "city": "ST PAUL ISLAND",
+    "lat": 57.15699908,
+    "lon": -170.23299205
+  },
+  {
+    "comm_id": "SVW",
+    "comm_type": "RCO",
+    "name": "SPARREVOHN",
+    "city": "SPARREVOHN",
+    "lat": 61.09930555,
+    "lon": -155.58561111
+  },
+  {
+    "comm_id": "SWD",
+    "comm_type": "RCO",
+    "name": "SEWARD",
+    "city": "SEWARD",
+    "lat": 60.105,
+    "lon": -149.43888888
+  },
+  {
+    "comm_id": "SXQ",
+    "comm_type": "RCO",
+    "name": "SOLDOTNA",
+    "city": "SOLDOTNA",
+    "lat": 60.48275,
+    "lon": -151.03555555
+  },
+  {
+    "comm_id": "TAL",
+    "comm_type": "RCO",
+    "name": "TANANA",
+    "city": "TANANA",
+    "lat": 65.17714388,
+    "lon": -152.17755527
+  },
+  {
+    "comm_id": "TGO",
+    "comm_type": "RCO",
+    "name": "TOK",
+    "city": "TOK",
+    "lat": 63.33630555,
+    "lon": -142.98666666
+  },
+  {
+    "comm_id": "TKA",
+    "comm_type": "RCO",
+    "name": "TALKEETNA",
+    "city": "TALKEETNA",
+    "lat": 62.32005555,
+    "lon": -150.09697222
+  },
+  {
+    "comm_id": "TLJ",
+    "comm_type": "RCO",
+    "name": "TATALINA",
+    "city": "TAKOTNA",
+    "lat": 62.89936111,
+    "lon": -155.96902777
+  },
+  {
+    "comm_id": "TNC",
+    "comm_type": "RCO",
+    "name": "TIN CITY",
+    "city": "TIN CITY",
+    "lat": 65.56588888,
+    "lon": -167.91944444
+  },
+  {
+    "comm_id": "TOG",
+    "comm_type": "RCO",
+    "name": "TOGIAK",
+    "city": "TOGIAK VILLAGE",
+    "lat": 59.06387519,
+    "lon": -160.37566725
+  },
+  {
+    "comm_id": "ULL",
+    "comm_type": "RCO",
+    "name": "SAVOONGA",
+    "city": "SAVOONGA",
+    "lat": 63.69231111,
+    "lon": -170.47002555
+  },
+  {
+    "comm_id": "UNK",
+    "comm_type": "RCO",
+    "name": "UNALAKLEET",
+    "city": "UNALAKLEET",
+    "lat": 63.87372222,
+    "lon": -160.79747222
+  },
+  {
+    "comm_id": "UTO",
+    "comm_type": "RCO",
+    "name": "INDIAN MOUNTAIN",
+    "city": "UTOPIA CREEK",
+    "lat": 65.99197222,
+    "lon": -153.72122222
+  },
+  {
+    "comm_id": "VDZ",
+    "comm_type": "RCO",
+    "name": "VALDEZ",
+    "city": "VALDEZ",
+    "lat": 61.14916666,
+    "lon": -146.22805555
+  },
+  {
+    "comm_id": "WLK",
+    "comm_type": "RCO",
+    "name": "SELAWIK",
+    "city": "SELAWIK",
+    "lat": 66.59947608,
+    "lon": -159.99082841
+  },
+  {
+    "comm_id": "WRG",
+    "comm_type": "RCO",
+    "name": "WRANGELL",
+    "city": "WRANGELL",
+    "lat": 56.48522222,
+    "lon": -132.37975
+  },
+  {
+    "comm_id": "YAK",
+    "comm_type": "RCO",
+    "name": "YAKUTAT",
+    "city": "YAKUTAT",
+    "lat": 59.51083105,
+    "lon": -139.64812733
+  },
+  {
+    "comm_id": "Z73",
+    "comm_type": "RCO",
+    "name": "NELSON LAGOON",
+    "city": "NELSON LAGOON",
+    "lat": 56.00111111,
+    "lon": -161.204
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "ADAK",
+    "city": "",
+    "lat": 51.87028611,
+    "lon": -176.66914166
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "ANIAK",
+    "city": "",
+    "lat": 61.58336111,
+    "lon": -159.55979722
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "ANNETTE ISLAND",
+    "city": "",
+    "lat": 55.06993333,
+    "lon": -131.59834166
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "BARROW",
+    "city": "",
+    "lat": 71.27346944,
+    "lon": -156.79236111
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "BARTER ISLAND",
+    "city": "",
+    "lat": 70.12871944,
+    "lon": -143.64556111
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "BETHEL",
+    "city": "",
+    "lat": 60.78535555,
+    "lon": -161.84590555
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "BETTLES",
+    "city": "",
+    "lat": 66.88675555,
+    "lon": -151.55796944
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "BIG DELTA",
+    "city": "",
+    "lat": 64.02460277,
+    "lon": -145.69954444
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "BIG LAKE",
+    "city": "",
+    "lat": 61.55056666,
+    "lon": -149.81973055
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "BIORKA ISLAND",
+    "city": "",
+    "lat": 56.8525,
+    "lon": -135.55222222
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "CAPE LISBURNE",
+    "city": "",
+    "lat": 68.87055555,
+    "lon": -166.15111111
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "CAPE NEWENHAM",
+    "city": "",
+    "lat": 58.65531666,
+    "lon": -162.07472222
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "CAPE ROMANZOF",
+    "city": "",
+    "lat": 61.78029777,
+    "lon": -166.03874611
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "COLD BAY",
+    "city": "",
+    "lat": 55.21606944,
+    "lon": -162.72728888
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "DEADHORSE",
+    "city": "",
+    "lat": 70.19861388,
+    "lon": -148.46885555
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "DILLINGHAM",
+    "city": "",
+    "lat": 59.00083333,
+    "lon": -158.54805555
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "DUTCH HARBOR",
+    "city": "",
+    "lat": 53.92107777,
+    "lon": -166.50939444
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "FORT YUKON",
+    "city": "",
+    "lat": 66.57382222,
+    "lon": -145.21371944
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "GALBRAITH",
+    "city": "",
+    "lat": 68.50711666,
+    "lon": -149.67863888
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "GALENA",
+    "city": "",
+    "lat": 64.73048888,
+    "lon": -156.68803055
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "GAMBELL",
+    "city": "",
+    "lat": 63.782875,
+    "lon": -171.73754444
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "GULKANA",
+    "city": "",
+    "lat": 62.19953611,
+    "lon": -145.46882222
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "GUNNUK MOUNTAIN",
+    "city": "",
+    "lat": 56.98111111,
+    "lon": -133.80583333
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "GUSTAVUS",
+    "city": "",
+    "lat": 58.42438055,
+    "lon": -135.704325
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "HILL 3265",
+    "city": "",
+    "lat": 64.67583333,
+    "lon": -146.17972222
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "HOMER",
+    "city": "",
+    "lat": 59.51077222,
+    "lon": -151.58766666
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "ILIAMNA",
+    "city": "",
+    "lat": 59.75431388,
+    "lon": -154.909675
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "JOHNSTONE POINT",
+    "city": "",
+    "lat": 60.48095,
+    "lon": -146.59933333
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "KENAI",
+    "city": "",
+    "lat": 60.55442777,
+    "lon": -151.24195
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "KING SALMON",
+    "city": "",
+    "lat": 58.68260555,
+    "lon": -156.68546666
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "KODIAK",
+    "city": "",
+    "lat": 57.782025,
+    "lon": -152.33939444
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "KOTZEBUE",
+    "city": "",
+    "lat": 66.84933055,
+    "lon": -162.63612777
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "LEVEL ISLAND",
+    "city": "",
+    "lat": 56.46770833,
+    "lon": -133.08311111
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "MC GRATH",
+    "city": "",
+    "lat": 62.95687222,
+    "lon": -155.61178888
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "MIDDLETON ISLAND",
+    "city": "",
+    "lat": 59.46191111,
+    "lon": -146.30654444
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "MOUNT ROBERT BARRON",
+    "city": "",
+    "lat": 58.22305555,
+    "lon": -134.83861111
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "MURPHY DOME",
+    "city": "",
+    "lat": 64.95288888,
+    "lon": -148.35577777
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "NIKOLSKI",
+    "city": "",
+    "lat": 52.94158333,
+    "lon": -168.84899983
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "NOME",
+    "city": "",
+    "lat": 64.49923333,
+    "lon": -165.31926388
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "NORTHWAY",
+    "city": "",
+    "lat": 63.06161111,
+    "lon": -141.82775555
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "NUIQSUT",
+    "city": "",
+    "lat": 70.21333333,
+    "lon": -150.99583333
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "PORT HEIDEN",
+    "city": "",
+    "lat": 56.94923888,
+    "lon": -158.60209444
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "SAINT MARYS",
+    "city": "",
+    "lat": 62.05840277,
+    "lon": -163.29155555
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "SAINT PAUL ISLAND",
+    "city": "",
+    "lat": 57.14899166,
+    "lon": -170.22617777
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "SAND POINT",
+    "city": "",
+    "lat": 55.31677777,
+    "lon": -160.52394444
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "SHEMYA",
+    "city": "",
+    "lat": 52.7154,
+    "lon": 174.11468333
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "SPARREVOHN",
+    "city": "",
+    "lat": 61.09931388,
+    "lon": -155.55228333
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "TALKEETNA",
+    "city": "",
+    "lat": 62.29861111,
+    "lon": -150.10555555
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "UNALAKLEET",
+    "city": "",
+    "lat": 63.89261944,
+    "lon": -160.68414166
+  },
+  {
+    "comm_id": "",
+    "comm_type": "RCAG",
+    "name": "YAKUTAT",
+    "city": "",
+    "lat": 59.50219166,
+    "lon": -139.68806111
+  }
+]

@@ -1,0 +1,1234 @@
+[
+  {
+    "wx_id": "05K",
+    "wx_type": "AWOS-3P",
+    "city": "PORT ALSWORTH",
+    "site_no": "50610.82",
+    "lat": 60.19716666,
+    "lon": -154.32413888
+  },
+  {
+    "wx_id": "16A",
+    "wx_type": "AWOS-3P",
+    "city": "NUNAPITCHUK",
+    "site_no": "50552.1",
+    "lat": 60.90370747,
+    "lon": -162.44476572
+  },
+  {
+    "wx_id": "2A9",
+    "wx_type": "AWOS-3P",
+    "city": "KOTLIK",
+    "site_no": "50427.61",
+    "lat": 63.03336944,
+    "lon": -163.53229166
+  },
+  {
+    "wx_id": "2C7",
+    "wx_type": "AWOS-3P",
+    "city": "SHAKTOOLIK",
+    "site_no": "50697.",
+    "lat": 64.37108333,
+    "lon": -161.22397222
+  },
+  {
+    "wx_id": "4KA",
+    "wx_type": "AWOS-3P",
+    "city": "TUNUNAK",
+    "site_no": "50773.",
+    "lat": 60.56886111,
+    "lon": -165.24847222
+  },
+  {
+    "wx_id": "6K8",
+    "wx_type": "AWOS-3P",
+    "city": "TOK",
+    "site_no": "50764.72",
+    "lat": 63.32783888,
+    "lon": -142.94969166
+  },
+  {
+    "wx_id": "7AK",
+    "wx_type": "AWOS-3PT",
+    "city": "AKUTAN",
+    "site_no": "50022.1",
+    "lat": 54.146675,
+    "lon": -165.60908888
+  },
+  {
+    "wx_id": "ADK",
+    "wx_type": "AWOS-3P",
+    "city": "ADAK ISLAND",
+    "site_no": "50009.",
+    "lat": 51.88847538,
+    "lon": -176.63180188
+  },
+  {
+    "wx_id": "ADQ",
+    "wx_type": "ASOS",
+    "city": "KODIAK",
+    "site_no": "50425.",
+    "lat": 57.75072347,
+    "lon": -152.48767675
+  },
+  {
+    "wx_id": "AFE",
+    "wx_type": "AWOS-3P",
+    "city": "KAKE",
+    "site_no": "50393.01",
+    "lat": 56.9613625,
+    "lon": -133.91026111
+  },
+  {
+    "wx_id": "AFM",
+    "wx_type": "AWOS-3P",
+    "city": "AMBLER",
+    "site_no": "50029.61",
+    "lat": 67.10594108,
+    "lon": -157.85808644
+  },
+  {
+    "wx_id": "AGN",
+    "wx_type": "AWOS-3P",
+    "city": "ANGOON",
+    "site_no": "50037.6",
+    "lat": 57.50355527,
+    "lon": -134.58509388
+  },
+  {
+    "wx_id": "AJC",
+    "wx_type": "AWOS-3P",
+    "city": "CHIGNIK",
+    "site_no": "50097.53",
+    "lat": 56.3114625,
+    "lon": -158.37323694
+  },
+  {
+    "wx_id": "AKA",
+    "wx_type": "AWOS-3P",
+    "city": "ATKA",
+    "site_no": "50040.5",
+    "lat": 52.218875,
+    "lon": -174.20751472
+  },
+  {
+    "wx_id": "AKK",
+    "wx_type": "AWOS-3P",
+    "city": "AKHIOK",
+    "site_no": "50016.1",
+    "lat": 56.94120833,
+    "lon": -154.17900277
+  },
+  {
+    "wx_id": "AKN",
+    "wx_type": "ASOS",
+    "city": "KING SALMON",
+    "site_no": "50416.",
+    "lat": 58.68296705,
+    "lon": -156.6562625
+  },
+  {
+    "wx_id": "AKP",
+    "wx_type": "AWOS-3P",
+    "city": "ANAKTUVUK PASS",
+    "site_no": "50032.",
+    "lat": 68.13361111,
+    "lon": -151.74333333
+  },
+  {
+    "wx_id": "AKW",
+    "wx_type": "ASOS",
+    "city": "KLAWOCK",
+    "site_no": "50420.01",
+    "lat": 55.57916666,
+    "lon": -133.07611111
+  },
+  {
+    "wx_id": "ANC",
+    "wx_type": "ASOS",
+    "city": "ANCHORAGE",
+    "site_no": "50034.",
+    "lat": 61.19618536,
+    "lon": -150.01503836
+  },
+  {
+    "wx_id": "ANI",
+    "wx_type": "AWOS-3P",
+    "city": "ANIAK",
+    "site_no": "50038.",
+    "lat": 61.57737083,
+    "lon": -159.531467
+  },
+  {
+    "wx_id": "ANV",
+    "wx_type": "AWOS-3P",
+    "city": "ANVIK",
+    "site_no": "50039.1",
+    "lat": 62.64733333,
+    "lon": -160.19005555
+  },
+  {
+    "wx_id": "AQH",
+    "wx_type": "AWOS-3P",
+    "city": "QUINHAGAK",
+    "site_no": "50623.4",
+    "lat": 59.75070744,
+    "lon": -161.84369775
+  },
+  {
+    "wx_id": "AQT",
+    "wx_type": "ASOS",
+    "city": "NUIQSUT",
+    "site_no": "50548.8",
+    "lat": 70.20983333,
+    "lon": -151.00647222
+  },
+  {
+    "wx_id": "ARC",
+    "wx_type": "AWOS-3P",
+    "city": "ARCTIC VILLAGE",
+    "site_no": "50039.8",
+    "lat": 68.11466944,
+    "lon": -145.57941527
+  },
+  {
+    "wx_id": "ATK",
+    "wx_type": "AWOS-3P",
+    "city": "ATQASUK",
+    "site_no": "50044.5",
+    "lat": 70.46711111,
+    "lon": -157.43566666
+  },
+  {
+    "wx_id": "AWI",
+    "wx_type": "ASOS",
+    "city": "WAINWRIGHT",
+    "site_no": "50855.2",
+    "lat": 70.638,
+    "lon": -159.99475
+  },
+  {
+    "wx_id": "AZK",
+    "wx_type": "AWOS-3P",
+    "city": "EUREKA",
+    "site_no": null,
+    "lat": 61.93699583,
+    "lon": -147.168865
+  },
+  {
+    "wx_id": "BCV",
+    "wx_type": "AWOS-3P",
+    "city": "BIRCHWOOD",
+    "site_no": "50069.",
+    "lat": 61.41623863,
+    "lon": -149.51172677
+  },
+  {
+    "wx_id": "BET",
+    "wx_type": "ASOS",
+    "city": "BETHEL",
+    "site_no": "50061.1",
+    "lat": 60.78503611,
+    "lon": -161.82926388
+  },
+  {
+    "wx_id": "BIG",
+    "wx_type": "ASOS",
+    "city": "DELTA JUNCTION FT GREELY",
+    "site_no": "50146.",
+    "lat": 63.99314444,
+    "lon": -145.72137777
+  },
+  {
+    "wx_id": "BRW",
+    "wx_type": "ASOS",
+    "city": "UTQIAGVIK",
+    "site_no": "50054.3",
+    "lat": 71.28488888,
+    "lon": -156.76858333
+  },
+  {
+    "wx_id": "BTI",
+    "wx_type": "AWOS-3P",
+    "city": "BARTER ISLAND",
+    "site_no": "50055.5",
+    "lat": 70.11110333,
+    "lon": -143.63225402
+  },
+  {
+    "wx_id": "BTT",
+    "wx_type": "ASOS",
+    "city": "BETTLES",
+    "site_no": "50062.",
+    "lat": 66.91767813,
+    "lon": -151.51891336
+  },
+  {
+    "wx_id": "BVK",
+    "wx_type": "AWOS-3P",
+    "city": "BUCKLAND",
+    "site_no": "50073.1",
+    "lat": 65.98155555,
+    "lon": -161.14913888
+  },
+  {
+    "wx_id": "C05",
+    "wx_type": "AWOS-3P",
+    "city": "CHENEGA",
+    "site_no": "50095.7",
+    "lat": 60.08222222,
+    "lon": -147.99568888
+  },
+  {
+    "wx_id": "CDB",
+    "wx_type": "ASOS",
+    "city": "COLD BAY",
+    "site_no": "50114.",
+    "lat": 55.22071625,
+    "lon": -162.73229602
+  },
+  {
+    "wx_id": "CDV",
+    "wx_type": "ASOS",
+    "city": "CORDOVA",
+    "site_no": "50124.",
+    "lat": 60.48605572,
+    "lon": -145.44445769
+  },
+  {
+    "wx_id": "CJX",
+    "wx_type": "AWOS-3PT",
+    "city": "CROOKED CREEK",
+    "site_no": "50132.1",
+    "lat": 61.87073055,
+    "lon": -158.13475555
+  },
+  {
+    "wx_id": "CLP",
+    "wx_type": "AWOS-3P",
+    "city": "CLARKS POINT",
+    "site_no": "50108.3",
+    "lat": 58.83369444,
+    "lon": -158.52938888
+  },
+  {
+    "wx_id": "CXF",
+    "wx_type": "AWOS-3P",
+    "city": "COLDFOOT",
+    "site_no": "50114.35",
+    "lat": 67.251425,
+    "lon": -150.20093055
+  },
+  {
+    "wx_id": "CZF",
+    "wx_type": "AWOS-3",
+    "city": "CAPE ROMANZOF",
+    "site_no": "50088.",
+    "lat": 61.78180847,
+    "lon": -166.03696541
+  },
+  {
+    "wx_id": "D76",
+    "wx_type": "AWOS-3P",
+    "city": "NOORVIK",
+    "site_no": "50541.",
+    "lat": 66.818575,
+    "lon": -161.02380277
+  },
+  {
+    "wx_id": "DEE",
+    "wx_type": "ASOS",
+    "city": "DEERING",
+    "site_no": "50145.1",
+    "lat": 66.06953333,
+    "lon": -162.76136111
+  },
+  {
+    "wx_id": "DGG",
+    "wx_type": "AWOS-3P",
+    "city": "RED DOG",
+    "site_no": "50651.",
+    "lat": 68.02867633,
+    "lon": -162.91202313
+  },
+  {
+    "wx_id": "DLG",
+    "wx_type": "AWOS-3P",
+    "city": "DILLINGHAM",
+    "site_no": "50153.",
+    "lat": 59.04466666,
+    "lon": -158.5055
+  },
+  {
+    "wx_id": "DUT",
+    "wx_type": "AWOS-3P",
+    "city": "UNALASKA",
+    "site_no": "50801.",
+    "lat": 53.89653805,
+    "lon": -166.54352972
+  },
+  {
+    "wx_id": "EAA",
+    "wx_type": "ASOS",
+    "city": "EAGLE",
+    "site_no": "50175.",
+    "lat": 64.77616102,
+    "lon": -141.16352386
+  },
+  {
+    "wx_id": "EHM",
+    "wx_type": "AWOS-3",
+    "city": "CAPE NEWENHAM",
+    "site_no": "50084.",
+    "lat": 58.64642888,
+    "lon": -162.0627775
+  },
+  {
+    "wx_id": "EII",
+    "wx_type": "AWOS-3P",
+    "city": "EGEGIK",
+    "site_no": "50178.1",
+    "lat": 58.18549027,
+    "lon": -157.37542777
+  },
+  {
+    "wx_id": "ELI",
+    "wx_type": "AWOS-3P",
+    "city": "ELIM",
+    "site_no": "50197.",
+    "lat": 64.61497222,
+    "lon": -162.27052777
+  },
+  {
+    "wx_id": "ENA",
+    "wx_type": "ASOS",
+    "city": "KENAI",
+    "site_no": "50410.",
+    "lat": 60.57330677,
+    "lon": -151.24477777
+  },
+  {
+    "wx_id": "ENM",
+    "wx_type": "AWOS-3P",
+    "city": "EMMONAK",
+    "site_no": "50198.61",
+    "lat": 62.78613888,
+    "lon": -164.49075
+  },
+  {
+    "wx_id": "ENN",
+    "wx_type": "ASOS",
+    "city": "NENANA",
+    "site_no": "50524.",
+    "lat": 64.54727869,
+    "lon": -149.08717797
+  },
+  {
+    "wx_id": "FAI",
+    "wx_type": "ASOS",
+    "city": "FAIRBANKS",
+    "site_no": "50219.",
+    "lat": 64.81535555,
+    "lon": -147.85666666
+  },
+  {
+    "wx_id": "FRN",
+    "wx_type": "ASOS",
+    "city": "FORT RICHARDSON (ANCHORAGE)",
+    "site_no": "50036.5",
+    "lat": 61.2658993,
+    "lon": -149.65330763
+  },
+  {
+    "wx_id": "FSP",
+    "wx_type": "AWOS-3P",
+    "city": "NIKOLAI",
+    "site_no": "50529.9",
+    "lat": 63.01547383,
+    "lon": -154.36672608
+  },
+  {
+    "wx_id": "FYU",
+    "wx_type": "AWOS-3P",
+    "city": "FORT YUKON",
+    "site_no": "50235.",
+    "lat": 66.57241666,
+    "lon": -145.24633333
+  },
+  {
+    "wx_id": "GAL",
+    "wx_type": "AWOS-3P",
+    "city": "GALENA",
+    "site_no": "50258.",
+    "lat": 64.73769905,
+    "lon": -156.92313586
+  },
+  {
+    "wx_id": "GAM",
+    "wx_type": "AWOS-3P",
+    "city": "GAMBELL",
+    "site_no": "50260.",
+    "lat": 63.77033352,
+    "lon": -171.73146738
+  },
+  {
+    "wx_id": "GKN",
+    "wx_type": "ASOS",
+    "city": "GULKANA",
+    "site_no": "50281.",
+    "lat": 62.15494444,
+    "lon": -145.45433333
+  },
+  {
+    "wx_id": "GLV",
+    "wx_type": "AWOS-3P",
+    "city": "GOLOVIN",
+    "site_no": "50275.01",
+    "lat": 64.547848,
+    "lon": -163.01542433
+  },
+  {
+    "wx_id": "GST",
+    "wx_type": "AWOS-3P",
+    "city": "GUSTAVUS",
+    "site_no": "50284.",
+    "lat": 58.42523941,
+    "lon": -135.70659769
+  },
+  {
+    "wx_id": "HCA",
+    "wx_type": "AWOS-3P",
+    "city": "HOLY CROSS",
+    "site_no": "50318.",
+    "lat": 62.19049722,
+    "lon": -159.77484166
+  },
+  {
+    "wx_id": "HLA",
+    "wx_type": "AWOS-3P",
+    "city": "HUSLIA",
+    "site_no": "50330.1",
+    "lat": 65.69786111,
+    "lon": -156.35138888
+  },
+  {
+    "wx_id": "HNH",
+    "wx_type": "AWOS-3P",
+    "city": "HOONAH",
+    "site_no": "50321.01",
+    "lat": 58.09609138,
+    "lon": -135.4096975
+  },
+  {
+    "wx_id": "HNS",
+    "wx_type": "ASOS",
+    "city": "HAINES",
+    "site_no": "50296.",
+    "lat": 59.2428855,
+    "lon": -135.51142555
+  },
+  {
+    "wx_id": "HOM",
+    "wx_type": "ASOS",
+    "city": "HOMER",
+    "site_no": "50320.",
+    "lat": 59.64555555,
+    "lon": -151.47658333
+  },
+  {
+    "wx_id": "HPB",
+    "wx_type": "AWOS-3P",
+    "city": "HOOPER BAY",
+    "site_no": "50322.",
+    "lat": 61.51920075,
+    "lon": -166.13803883
+  },
+  {
+    "wx_id": "HYG",
+    "wx_type": "AWOS-3P",
+    "city": "HYDABURG",
+    "site_no": "50335.",
+    "lat": 55.20631611,
+    "lon": -132.82831305
+  },
+  {
+    "wx_id": "IAN",
+    "wx_type": "AWOS-3P",
+    "city": "KIANA",
+    "site_no": "50412.9",
+    "lat": 66.975053,
+    "lon": -160.43741191
+  },
+  {
+    "wx_id": "IGG",
+    "wx_type": "AWOS-3P",
+    "city": "IGIUGIG",
+    "site_no": "50338.",
+    "lat": 59.32404166,
+    "lon": -155.90177277
+  },
+  {
+    "wx_id": "IIK",
+    "wx_type": "AWOS-3P",
+    "city": "KIPNUK",
+    "site_no": "50416.31",
+    "lat": 59.93413236,
+    "lon": -164.03115886
+  },
+  {
+    "wx_id": "ILI",
+    "wx_type": "ASOS",
+    "city": "ILIAMNA",
+    "site_no": "50340.",
+    "lat": 59.75557811,
+    "lon": -154.91775225
+  },
+  {
+    "wx_id": "INR",
+    "wx_type": "AWOS-3P",
+    "city": "MCKINLEY PARK",
+    "site_no": "50470.",
+    "lat": 63.73259833,
+    "lon": -148.91063833
+  },
+  {
+    "wx_id": "IWK",
+    "wx_type": "AWOS-3P",
+    "city": "WALES",
+    "site_no": "50860.",
+    "lat": 65.62255555,
+    "lon": -168.09497222
+  },
+  {
+    "wx_id": "IYS",
+    "wx_type": "AWOS-3P",
+    "city": "WASILLA",
+    "site_no": "50870.3",
+    "lat": 61.57165944,
+    "lon": -149.54029472
+  },
+  {
+    "wx_id": "JNU",
+    "wx_type": "ASOS",
+    "city": "JUNEAU",
+    "site_no": "50385.",
+    "lat": 58.355,
+    "lon": -134.57638888
+  },
+  {
+    "wx_id": "JZZ",
+    "wx_type": "AWOS-3P",
+    "city": "KOLIGANEK",
+    "site_no": "50426.4",
+    "lat": 59.72664194,
+    "lon": -157.25947222
+  },
+  {
+    "wx_id": "KAL",
+    "wx_type": "ASOS",
+    "city": "KALTAG",
+    "site_no": "50398.",
+    "lat": 64.31898,
+    "lon": -158.74130583
+  },
+  {
+    "wx_id": "KFP",
+    "wx_type": "AWOS-3P",
+    "city": "FALSE PASS",
+    "site_no": "50221.5",
+    "lat": 54.85022008,
+    "lon": -163.41250413
+  },
+  {
+    "wx_id": "KKA",
+    "wx_type": "AWOS-3P",
+    "city": "KOYUK",
+    "site_no": "50433.2",
+    "lat": 64.93948944,
+    "lon": -161.15426555
+  },
+  {
+    "wx_id": "KLG",
+    "wx_type": "AWOS-3P",
+    "city": "KALSKAG",
+    "site_no": "50397.",
+    "lat": 61.53784722,
+    "lon": -160.33272777
+  },
+  {
+    "wx_id": "KNW",
+    "wx_type": "AWOS-3P",
+    "city": "NEW STUYAHOK",
+    "site_no": "50528.7",
+    "lat": 59.45616702,
+    "lon": -157.36899816
+  },
+  {
+    "wx_id": "KSM",
+    "wx_type": "AWOS-3P",
+    "city": "ST MARY'S",
+    "site_no": "50680.8",
+    "lat": 62.06782316,
+    "lon": -163.29853875
+  },
+  {
+    "wx_id": "KTN",
+    "wx_type": "ASOS",
+    "city": "KETCHIKAN",
+    "site_no": "50412.03",
+    "lat": 55.35408333,
+    "lon": -131.71122222
+  },
+  {
+    "wx_id": "KTS",
+    "wx_type": "AWOS-3P",
+    "city": "BREVIG MISSION",
+    "site_no": "50072.5",
+    "lat": 65.33133333,
+    "lon": -166.46572222
+  },
+  {
+    "wx_id": "KVC",
+    "wx_type": "AWOS-3P",
+    "city": "KING COVE",
+    "site_no": "50414.1",
+    "lat": 55.11451052,
+    "lon": -162.27081447
+  },
+  {
+    "wx_id": "KVL",
+    "wx_type": "ASOS",
+    "city": "KIVALINA",
+    "site_no": "50417.",
+    "lat": 67.73613888,
+    "lon": -164.5635
+  },
+  {
+    "wx_id": "KWT",
+    "wx_type": "AWOS-3P",
+    "city": "KWETHLUK",
+    "site_no": "50438.5",
+    "lat": 60.79033333,
+    "lon": -161.44369444
+  },
+  {
+    "wx_id": "LHD",
+    "wx_type": "ASOS",
+    "city": "ANCHORAGE",
+    "site_no": "50037.",
+    "lat": 61.18,
+    "lon": -149.97194444
+  },
+  {
+    "wx_id": "LUR",
+    "wx_type": "AWOS-3",
+    "city": "CAPE LISBURNE",
+    "site_no": "50082.",
+    "lat": 68.87512777,
+    "lon": -166.11108194
+  },
+  {
+    "wx_id": "MBA",
+    "wx_type": "AWOS-3P",
+    "city": "MANOKOTAK",
+    "site_no": "50476.",
+    "lat": 58.93205833,
+    "lon": -158.90189722
+  },
+  {
+    "wx_id": "MCG",
+    "wx_type": "ASOS",
+    "city": "MC GRATH",
+    "site_no": "50467.",
+    "lat": 62.952785,
+    "lon": -155.60705083
+  },
+  {
+    "wx_id": "MDM",
+    "wx_type": "AWOS-3P",
+    "city": "MARSHALL",
+    "site_no": "50480.01",
+    "lat": 61.86416666,
+    "lon": -162.02611111
+  },
+  {
+    "wx_id": "MDO",
+    "wx_type": "AWOS-3P",
+    "city": "MIDDLETON ISLAND",
+    "site_no": "50492.",
+    "lat": 59.43166666,
+    "lon": -146.33777777
+  },
+  {
+    "wx_id": "MHM",
+    "wx_type": "AWOS-3P",
+    "city": "MINCHUMINA",
+    "site_no": "50497.",
+    "lat": 63.88597222,
+    "lon": -152.30183333
+  },
+  {
+    "wx_id": "MOU",
+    "wx_type": "AWOS-3P",
+    "city": "MOUNTAIN VILLAGE",
+    "site_no": "50502.",
+    "lat": 62.09477777,
+    "lon": -163.68286111
+  },
+  {
+    "wx_id": "MRI",
+    "wx_type": "ASOS",
+    "city": "ANCHORAGE",
+    "site_no": "50035.",
+    "lat": 61.21532202,
+    "lon": -149.85043611
+  },
+  {
+    "wx_id": "MTM",
+    "wx_type": "AWOS-3P",
+    "city": "METLAKATLA",
+    "site_no": "50489.",
+    "lat": 55.13104527,
+    "lon": -131.5780675
+  },
+  {
+    "wx_id": "MYU",
+    "wx_type": "AWOS-3P",
+    "city": "MEKORYUK",
+    "site_no": "50488.5",
+    "lat": 60.37142,
+    "lon": -166.27060833
+  },
+  {
+    "wx_id": "NUL",
+    "wx_type": "AWOS-3P",
+    "city": "NULATO",
+    "site_no": "50550.",
+    "lat": 64.73041111,
+    "lon": -158.07517222
+  },
+  {
+    "wx_id": "OME",
+    "wx_type": "ASOS",
+    "city": "NOME",
+    "site_no": "50540.",
+    "lat": 64.51116202,
+    "lon": -165.44001455
+  },
+  {
+    "wx_id": "OOH",
+    "wx_type": "AWOS-3",
+    "city": "HOONAH",
+    "site_no": "50321.",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "wx_id": "OOK",
+    "wx_type": "AWOS-3P",
+    "city": "TOKSOOK BAY",
+    "site_no": "50766.4",
+    "lat": 60.53675569,
+    "lon": -165.08866952
+  },
+  {
+    "wx_id": "ORT",
+    "wx_type": "ASOS",
+    "city": "NORTHWAY",
+    "site_no": "50544.",
+    "lat": 62.96116666,
+    "lon": -141.92808333
+  },
+  {
+    "wx_id": "OTZ",
+    "wx_type": "ASOS",
+    "city": "KOTZEBUE",
+    "site_no": "50429.",
+    "lat": 66.88469444,
+    "lon": -162.5985
+  },
+  {
+    "wx_id": "OUL",
+    "wx_type": "AWOS-3P",
+    "city": "NELSON LAGOON",
+    "site_no": "50523.35",
+    "lat": 56.00753611,
+    "lon": -161.16036722
+  },
+  {
+    "wx_id": "PAQ",
+    "wx_type": "ASOS",
+    "city": "PALMER",
+    "site_no": "50584.",
+    "lat": 61.59503888,
+    "lon": -149.09179166
+  },
+  {
+    "wx_id": "PBV",
+    "wx_type": "ASOS",
+    "city": "ST GEORGE",
+    "site_no": "50680.4",
+    "lat": 56.57483888,
+    "lon": -169.66257222
+  },
+  {
+    "wx_id": "PEV",
+    "wx_type": "AWOS-3P",
+    "city": "PERRYVILLE",
+    "site_no": "50588.61",
+    "lat": 55.90955555,
+    "lon": -159.15952777
+  },
+  {
+    "wx_id": "PHO",
+    "wx_type": "AWOS-3P",
+    "city": "POINT HOPE",
+    "site_no": "50601.",
+    "lat": 68.344425,
+    "lon": -166.79989722
+  },
+  {
+    "wx_id": "PIZ",
+    "wx_type": "AWOS-3P",
+    "city": "POINT LAY",
+    "site_no": "50601.3",
+    "lat": 69.732875,
+    "lon": -163.00534166
+  },
+  {
+    "wx_id": "PNP",
+    "wx_type": "AWOS-3P",
+    "city": "PILOT POINT",
+    "site_no": "50593.",
+    "lat": 57.58038055,
+    "lon": -157.57195694
+  },
+  {
+    "wx_id": "POR",
+    "wx_type": "ASOS",
+    "city": "PORTAGE GLACIER - PORTAGE VISITOR CENTER",
+    "site_no": null,
+    "lat": 60.78444444,
+    "lon": -148.84111111
+  },
+  {
+    "wx_id": "PSG",
+    "wx_type": "AWOS-3P",
+    "city": "PETERSBURG",
+    "site_no": "50590.2",
+    "lat": 56.80165194,
+    "lon": -132.94527805
+  },
+  {
+    "wx_id": "PTH",
+    "wx_type": "AWOS-3P",
+    "city": "PORT HEIDEN",
+    "site_no": "50615.",
+    "lat": 56.95910111,
+    "lon": -158.63336194
+  },
+  {
+    "wx_id": "PTU",
+    "wx_type": "AWOS-3P",
+    "city": "PLATINUM",
+    "site_no": "50598.",
+    "lat": 59.01573611,
+    "lon": -161.82521111
+  },
+  {
+    "wx_id": "PTZ",
+    "wx_type": "AWOS-3P",
+    "city": "DEADHORSE",
+    "site_no": null,
+    "lat": 70.13936388,
+    "lon": -146.27768055
+  },
+  {
+    "wx_id": "RBY",
+    "wx_type": "AWOS-3P",
+    "city": "RUBY",
+    "site_no": "50670.",
+    "lat": 64.73080833,
+    "lon": -155.46257222
+  },
+  {
+    "wx_id": "RSH",
+    "wx_type": "AWOS-3P",
+    "city": "RUSSIAN MISSION",
+    "site_no": "50672.",
+    "lat": 61.77488888,
+    "lon": -161.31938888
+  },
+  {
+    "wx_id": "SCC",
+    "wx_type": "ASOS",
+    "city": "DEADHORSE",
+    "site_no": "50140.7",
+    "lat": 70.19554586,
+    "lon": -148.46579011
+  },
+  {
+    "wx_id": "SCM",
+    "wx_type": "AWOS-3P",
+    "city": "SCAMMON BAY",
+    "site_no": "50690.",
+    "lat": 61.84461808,
+    "lon": -165.58098819
+  },
+  {
+    "wx_id": "SDP",
+    "wx_type": "AWOS-3P",
+    "city": "SAND POINT",
+    "site_no": "50684.4",
+    "lat": 55.31369444,
+    "lon": -160.52141666
+  },
+  {
+    "wx_id": "SGY",
+    "wx_type": "ASOS",
+    "city": "SKAGWAY",
+    "site_no": "50704.",
+    "lat": 59.46,
+    "lon": -135.31555555
+  },
+  {
+    "wx_id": "SHG",
+    "wx_type": "AWOS-3P",
+    "city": "SHUNGNAK",
+    "site_no": "50702.1",
+    "lat": 66.88808333,
+    "lon": -157.16241666
+  },
+  {
+    "wx_id": "SHH",
+    "wx_type": "AWOS-3P",
+    "city": "SHISHMAREF",
+    "site_no": "50701.01",
+    "lat": 66.25206111,
+    "lon": -166.08119444
+  },
+  {
+    "wx_id": "SHX",
+    "wx_type": "AWOS-3P",
+    "city": "SHAGELUK",
+    "site_no": "50696.7",
+    "lat": 62.68829722,
+    "lon": -159.56673055
+  },
+  {
+    "wx_id": "SIT",
+    "wx_type": "ASOS",
+    "city": "SITKA",
+    "site_no": "50703.",
+    "lat": 57.04713888,
+    "lon": -135.36158333
+  },
+  {
+    "wx_id": "SLQ",
+    "wx_type": "AWOS-3P",
+    "city": "SLEETMUTE",
+    "site_no": "50711.",
+    "lat": 61.70180166,
+    "lon": -157.16820305
+  },
+  {
+    "wx_id": "SMK",
+    "wx_type": "AWOS-3P",
+    "city": "ST MICHAEL",
+    "site_no": "50681.11",
+    "lat": 63.49005555,
+    "lon": -162.11038888
+  },
+  {
+    "wx_id": "SNP",
+    "wx_type": "ASOS",
+    "city": "ST PAUL ISLAND",
+    "site_no": "50682.",
+    "lat": 57.16630555,
+    "lon": -170.22255555
+  },
+  {
+    "wx_id": "SOV",
+    "wx_type": "ASOS",
+    "city": "SELDOVIA",
+    "site_no": "50693.",
+    "lat": 59.44390555,
+    "lon": -151.70504166
+  },
+  {
+    "wx_id": "SVA",
+    "wx_type": "AWOS-3P",
+    "city": "SAVOONGA",
+    "site_no": "50687.",
+    "lat": 63.68627777,
+    "lon": -170.49316666
+  },
+  {
+    "wx_id": "SVW",
+    "wx_type": "AWOS-3",
+    "city": "SPARREVOHN",
+    "site_no": "50714.6",
+    "lat": 61.09711388,
+    "lon": -155.57480833
+  },
+  {
+    "wx_id": "SWD",
+    "wx_type": "ASOS",
+    "city": "SEWARD",
+    "site_no": "50696.",
+    "lat": 60.13008055,
+    "lon": -149.41684444
+  },
+  {
+    "wx_id": "SXQ",
+    "wx_type": "AWOS-3P",
+    "city": "SOLDOTNA",
+    "site_no": "50713.2",
+    "lat": 60.47631388,
+    "lon": -151.02623611
+  },
+  {
+    "wx_id": "TAL",
+    "wx_type": "ASOS",
+    "city": "TANANA",
+    "site_no": "50746.",
+    "lat": 65.17438888,
+    "lon": -152.10811111
+  },
+  {
+    "wx_id": "TER",
+    "wx_type": "AWOS-3P",
+    "city": "TELLER",
+    "site_no": "50756.1",
+    "lat": 65.24177175,
+    "lon": -166.34446177
+  },
+  {
+    "wx_id": "TKA",
+    "wx_type": "ASOS",
+    "city": "TALKEETNA",
+    "site_no": "50738.",
+    "lat": 62.31981944,
+    "lon": -150.09741327
+  },
+  {
+    "wx_id": "TLJ",
+    "wx_type": "AWOS-3",
+    "city": "TAKOTNA",
+    "site_no": "50736.",
+    "lat": 62.89491527,
+    "lon": -155.9780125
+  },
+  {
+    "wx_id": "TNC",
+    "wx_type": "AWOS-3",
+    "city": "TIN CITY",
+    "site_no": "50760.",
+    "lat": 65.56305555,
+    "lon": -167.92166666
+  },
+  {
+    "wx_id": "TOG",
+    "wx_type": "AWOS-3P",
+    "city": "TOGIAK VILLAGE",
+    "site_no": "50764.4",
+    "lat": 59.05362611,
+    "lon": -160.39692416
+  },
+  {
+    "wx_id": "UNK",
+    "wx_type": "AWOS-3P",
+    "city": "UNALAKLEET",
+    "site_no": "50799.",
+    "lat": 63.8885,
+    "lon": -160.79911111
+  },
+  {
+    "wx_id": "UTO",
+    "wx_type": "AWOS-3",
+    "city": "UTOPIA CREEK",
+    "site_no": "50822.",
+    "lat": 65.99277777,
+    "lon": -153.70416666
+  },
+  {
+    "wx_id": "VAK",
+    "wx_type": "AWOS-3P",
+    "city": "CHEVAK",
+    "site_no": "50096.22",
+    "lat": 61.53642302,
+    "lon": -165.60265905
+  },
+  {
+    "wx_id": "VDZ",
+    "wx_type": "AWOS-3P",
+    "city": "VALDEZ",
+    "site_no": "50825.1",
+    "lat": 61.13237283,
+    "lon": -146.25104311
+  },
+  {
+    "wx_id": "WLK",
+    "wx_type": "AWOS-3P",
+    "city": "SELAWIK",
+    "site_no": "50692.",
+    "lat": 66.6,
+    "lon": -159.98611111
+  },
+  {
+    "wx_id": "WMO",
+    "wx_type": "AWOS-3P",
+    "city": "WHITE MOUNTAIN",
+    "site_no": "50874.",
+    "lat": 64.68919444,
+    "lon": -163.41275
+  },
+  {
+    "wx_id": "WNA",
+    "wx_type": "AWOS-3P",
+    "city": "NAPAKIAK",
+    "site_no": "50520.01",
+    "lat": 60.69033333,
+    "lon": -161.9785
+  },
+  {
+    "wx_id": "WRG",
+    "wx_type": "AWOS-3P",
+    "city": "WRANGELL",
+    "site_no": "50905.2",
+    "lat": 56.48444444,
+    "lon": -132.36972222
+  },
+  {
+    "wx_id": "WSN",
+    "wx_type": "AWOS-3P",
+    "city": "SOUTH NAKNEK",
+    "site_no": "50714.45",
+    "lat": 58.70208333,
+    "lon": -157.00258333
+  },
+  {
+    "wx_id": "WTK",
+    "wx_type": "AWOS-3P",
+    "city": "NOATAK",
+    "site_no": "50536.1",
+    "lat": 67.56654444,
+    "lon": -162.97663333
+  },
+  {
+    "wx_id": "YAK",
+    "wx_type": "ASOS",
+    "city": "YAKUTAT",
+    "site_no": "50920.",
+    "lat": 59.51208925,
+    "lon": -139.67099655
+  },
+  {
+    "wx_id": "Z13",
+    "wx_type": "AWOS-3P",
+    "city": "AKIACHAK",
+    "site_no": "50017.",
+    "lat": 60.91561111,
+    "lon": -161.48841666
+  }
+]

@@ -1,0 +1,2438 @@
+[
+  {
+    "id": "adak-island",
+    "input_row": 1,
+    "input": {
+      "name": "Adak Island",
+      "lookup_code": "ADK",
+      "study_area": "AJ",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AJ",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50009.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "cape-sarichef",
+    "input_row": 5,
+    "input": {
+      "name": "Cape Sarichef",
+      "lookup_code": "26AK",
+      "study_area": "AJ",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AJ",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50088.3",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "attu-casco-cove-cgs",
+    "input_row": 6,
+    "input": {
+      "name": "Attu/Casco Cove CGS",
+      "lookup_code": "ATU",
+      "study_area": "AK",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AK",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50046.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "eareckson-as-shemya",
+    "input_row": 8,
+    "input": {
+      "name": "Eareckson AS, Shemya",
+      "lookup_code": "SYA",
+      "study_area": "AK",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AK",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50699.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "mekoryuk",
+    "input_row": 46,
+    "input": {
+      "name": "Mekoryuk",
+      "lookup_code": "MYU",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50488.5",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "nunapitchuk-and-seaplane",
+    "input_row": 53,
+    "input": {
+      "name": "Nunapitchuk & Seaplane",
+      "lookup_code": "16A",
+      "study_area": "AG",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AG",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50552.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "aniak",
+    "input_row": 69,
+    "input": {
+      "name": "Aniak",
+      "lookup_code": "ANI",
+      "study_area": "AF",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AF",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50038.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "clarks-point",
+    "input_row": 100,
+    "input": {
+      "name": "Clarks Point",
+      "lookup_code": "CLP",
+      "study_area": "AH",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50108.3",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kulik-lake",
+    "input_row": 112,
+    "input": {
+      "name": "Kulik Lake",
+      "lookup_code": "LKK",
+      "study_area": "AE",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AE",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50437.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "tahneta-pass-rco",
+    "input_row": 149,
+    "input": {
+      "name": "Tahneta Pass RCO",
+      "lookup_code": "HNE",
+      "study_area": "AC",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AC",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "COM",
+      "key": "HNE:RCO",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "homer",
+    "input_row": 152,
+    "input": {
+      "name": "Homer",
+      "lookup_code": "HOM",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50320.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "homer-beluga-lake-seaplane",
+    "input_row": 153,
+    "input": {
+      "name": "Homer-Beluga Lake Seaplane",
+      "lookup_code": "5BL",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50320.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "bootleggers-cove",
+    "input_row": 154,
+    "input": {
+      "name": "Bootlegger’s Cove",
+      "lookup_code": "2AK4",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50320.14",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "jakolof-bay",
+    "input_row": 155,
+    "input": {
+      "name": "Jakolof Bay",
+      "lookup_code": "4Z9",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50360.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kasitsna-bay",
+    "input_row": 156,
+    "input": {
+      "name": "Kasitsna Bay",
+      "lookup_code": "5Z7",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "needs_review",
+    "match": null,
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "nanwalek-english-bay",
+    "input_row": 157,
+    "input": {
+      "name": "Nanwalek/English Bay",
+      "lookup_code": "KEB",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50519.8",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "ninilchik",
+    "input_row": 158,
+    "input": {
+      "name": "Ninilchik",
+      "lookup_code": "NIN",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50533.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "port-graham",
+    "input_row": 159,
+    "input": {
+      "name": "Port Graham",
+      "lookup_code": "PGM",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50614.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "seldovia-and-seaplane",
+    "input_row": 160,
+    "input": {
+      "name": "Seldovia & Seaplane",
+      "lookup_code": "SOV",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50693.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "butte-muni",
+    "input_row": 161,
+    "input": {
+      "name": "Butte Muni",
+      "lookup_code": "AK1",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50585.14",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "downwind-landing",
+    "input_row": 162,
+    "input": {
+      "name": "Downwind Landing",
+      "lookup_code": "AK53",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "needs_review",
+    "match": null,
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "finger-lake-seaplane",
+    "input_row": 163,
+    "input": {
+      "name": "Finger Lake Seaplane",
+      "lookup_code": "99Z",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50585.12",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "buddy-woods-palmer-muni",
+    "input_row": 164,
+    "input": {
+      "name": "Buddy Woods Palmer Muni",
+      "lookup_code": "PAQ",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50584.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla-creek-airpark",
+    "input_row": 165,
+    "input": {
+      "name": "Wasilla Creek Airpark",
+      "lookup_code": "05AK",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50584.14",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "talkeetna-and-heliport",
+    "input_row": 166,
+    "input": {
+      "name": "Talkeetna & Heliport",
+      "lookup_code": "TKA",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50738.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "christiansen-lake-seaplane",
+    "input_row": 167,
+    "input": {
+      "name": "Christiansen Lake Seaplane",
+      "lookup_code": "AK8",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50738.07",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "alaska-regional-hospital-heliport",
+    "input_row": 168,
+    "input": {
+      "name": "Alaska Regional Hospital Heliport",
+      "lookup_code": "20K",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "needs_review",
+    "match": null,
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "bold",
+    "input_row": 169,
+    "input": {
+      "name": "Bold (Anchorage)",
+      "lookup_code": "A13",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50033.5",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "campbell-airstrip",
+    "input_row": 170,
+    "input": {
+      "name": "Campbell Airstrip",
+      "lookup_code": "CSR",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50033.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "flying-crown",
+    "input_row": 171,
+    "input": {
+      "name": "Flying Crown (Anchorage)",
+      "lookup_code": "AK12",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50033.4",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "lake-hood-seaplane-base-and-strip",
+    "input_row": 172,
+    "input": {
+      "name": "Lake Hood Seaplane Base and Strip (Anchorage)",
+      "lookup_code": "LHD",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50037.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "merrill-field",
+    "input_row": 173,
+    "input": {
+      "name": "Merrill Field (Anchorage)",
+      "lookup_code": "MRI",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50035.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "providence-hospital-heliport",
+    "input_row": 174,
+    "input": {
+      "name": "Providence Hospital Heliport",
+      "lookup_code": "AK38",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50033.01",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "ted-stevens-anchorage-international",
+    "input_row": 175,
+    "input": {
+      "name": "Ted Stevens Anchorage International",
+      "lookup_code": "ANC",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50034.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "beluga",
+    "input_row": 176,
+    "input": {
+      "name": "Beluga",
+      "lookup_code": "BLG",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50059.95",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "big-lake",
+    "input_row": 177,
+    "input": {
+      "name": "Big Lake",
+      "lookup_code": "BGQ",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50068.6",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "beaver-lake-seaplane",
+    "input_row": 178,
+    "input": {
+      "name": "Beaver Lake Seaplane",
+      "lookup_code": "D71",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50068.65",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "brocker-lake-seaplane",
+    "input_row": 179,
+    "input": {
+      "name": "Brocker Lake Seaplane",
+      "lookup_code": "6A7",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50068.69",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "jones-landing-seaplane",
+    "input_row": 180,
+    "input": {
+      "name": "Jones Landing Seaplane",
+      "lookup_code": "L95",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50068.67",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "birchwood",
+    "input_row": 181,
+    "input": {
+      "name": "Birchwood",
+      "lookup_code": "BCV",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50069.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "bryant-aaf",
+    "input_row": 182,
+    "input": {
+      "name": "Bryant AAF",
+      "lookup_code": "FRN",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50036.5",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "cantwell",
+    "input_row": 183,
+    "input": {
+      "name": "Cantwell",
+      "lookup_code": "TTW",
+      "study_area": "AB|FC",
+      "review_note": "confirm study area"
+    },
+    "display_name": null,
+    "study_area": null,
+    "cue_id": null,
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "APT",
+      "key": "50078.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "cooper-landing-quartz-creek",
+    "input_row": 184,
+    "input": {
+      "name": "Cooper Landing/Quartz Creek",
+      "lookup_code": "JLA",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50121.5",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "eagle-river-d-and-c-fire-lake-flying-club-seaplane",
+    "input_row": 185,
+    "input": {
+      "name": "Eagle River/D&C Fire Lake Flying Club Seaplane",
+      "lookup_code": "D72",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50176.03",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "elmendorf-afb",
+    "input_row": 186,
+    "input": {
+      "name": "Elmendorf AFB",
+      "lookup_code": "EDF",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50036.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "elmendorf-hospital-heliport",
+    "input_row": 187,
+    "input": {
+      "name": "Elmendorf Hospital Heliport",
+      "lookup_code": "AK91",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50036.01",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "girdwood",
+    "input_row": 188,
+    "input": {
+      "name": "Girdwood",
+      "lookup_code": "AQY",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50270.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "goose-bay",
+    "input_row": 189,
+    "input": {
+      "name": "Goose Bay",
+      "lookup_code": "Z40",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50278.6",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "hope",
+    "input_row": 190,
+    "input": {
+      "name": "Hope",
+      "lookup_code": "5HO",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50324.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kasilof",
+    "input_row": 191,
+    "input": {
+      "name": "Kasilof",
+      "lookup_code": "5KS",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50406.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "drift-river-and-heliport",
+    "input_row": 192,
+    "input": {
+      "name": "Drift River & Heliport",
+      "lookup_code": "3AK5",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50410.11",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "island-lake-seaplane",
+    "input_row": 193,
+    "input": {
+      "name": "Island Lake Seaplane",
+      "lookup_code": "2R3",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50410.13",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "kenai-muni-and-seaplane",
+    "input_row": 194,
+    "input": {
+      "name": "Kenai Muni & Seaplane",
+      "lookup_code": "ENA",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50410.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "mankomen-lake",
+    "input_row": 195,
+    "input": {
+      "name": "Mankomen Lake",
+      "lookup_code": "4AK5",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50474.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "moose-pass-summit-lake-seaplane",
+    "input_row": 196,
+    "input": {
+      "name": "Moose Pass/Summit Lake Seaplane",
+      "lookup_code": "52Z",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50500.07",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "nugget-bench",
+    "input_row": 197,
+    "input": {
+      "name": "Nugget Bench",
+      "lookup_code": "33AK",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50548.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "grouse-ridge",
+    "input_row": 198,
+    "input": {
+      "name": "Grouse Ridge",
+      "lookup_code": "AK93",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50584.24",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "sky-ranch-at-pioneer-peak",
+    "input_row": 199,
+    "input": {
+      "name": "Sky Ranch At Pioneer Peak",
+      "lookup_code": "AK50",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50585.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wolf-lake",
+    "input_row": 200,
+    "input": {
+      "name": "Wolf Lake",
+      "lookup_code": "4AK6",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50584.21",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "providence-seward-med-ctr-heliport",
+    "input_row": 202,
+    "input": {
+      "name": "Providence Seward Med. Ctr. Heliport",
+      "lookup_code": "01AK",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50696.01",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "seward",
+    "input_row": 203,
+    "input": {
+      "name": "Seward",
+      "lookup_code": "SWD",
+      "study_area": "AB|AD",
+      "review_note": "confirm study area"
+    },
+    "display_name": null,
+    "study_area": null,
+    "cue_id": null,
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "APT",
+      "key": "50696.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "skwentna",
+    "input_row": 205,
+    "input": {
+      "name": "Skwentna",
+      "lookup_code": "SKW",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50708.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "soldotna-kenai-river-airpark",
+    "input_row": 206,
+    "input": {
+      "name": "Soldotna/Kenai River Airpark",
+      "lookup_code": "1AK4",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50713.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "mackeys-lakes-seaplane",
+    "input_row": 207,
+    "input": {
+      "name": "Mackeys Lakes Seaplane",
+      "lookup_code": "L85",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50713.21",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "soldotna",
+    "input_row": 208,
+    "input": {
+      "name": "Soldotna",
+      "lookup_code": "SXQ",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50713.2",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "soldotna-hospital-heliport",
+    "input_row": 209,
+    "input": {
+      "name": "Soldotna Hospital Heliport",
+      "lookup_code": "SD1",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50713.19",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "sterling-breeden",
+    "input_row": 210,
+    "input": {
+      "name": "Sterling/Breeden",
+      "lookup_code": "AK05",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50720.06",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "sterling-dutch-landing-strip",
+    "input_row": 211,
+    "input": {
+      "name": "Sterling/Dutch Landing Strip",
+      "lookup_code": "88AK",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50720.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "sterling-lakewood-airstrip",
+    "input_row": 212,
+    "input": {
+      "name": "Sterling/Lakewood Airstrip",
+      "lookup_code": "53AK",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50720.04",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "sterling-air-park",
+    "input_row": 213,
+    "input": {
+      "name": "Sterling Air Park",
+      "lookup_code": "40AK",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50720.01",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "summit",
+    "input_row": 214,
+    "input": {
+      "name": "Summit",
+      "lookup_code": "UMM",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50725.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "jonesville-mine",
+    "input_row": 215,
+    "input": {
+      "name": "Jonesville Mine",
+      "lookup_code": "JVM",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "needs_review",
+    "match": null,
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "sutton-chickaloon",
+    "input_row": 216,
+    "input": {
+      "name": "Sutton/Chickaloon",
+      "lookup_code": "48AK",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "APT",
+      "key": "50096.9",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "talkeetna-bald-mountain",
+    "input_row": 217,
+    "input": {
+      "name": "Talkeetna/Bald Mountain",
+      "lookup_code": "2AK7",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "needs_review",
+    "match": null,
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "songlo-vista",
+    "input_row": 218,
+    "input": {
+      "name": "Songlo Vista",
+      "lookup_code": "3AK3",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50738.02",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "trapper-creek-talkeetna",
+    "input_row": 219,
+    "input": {
+      "name": "Trapper Creek/Talkeetna",
+      "lookup_code": "61AK",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "needs_review",
+    "match": {
+      "dataset": "APT",
+      "key": "50769.9",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "tyonek-nikolai-creek",
+    "input_row": 220,
+    "input": {
+      "name": "Tyonek/Nikolai Creek",
+      "lookup_code": "9AK3",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50788.1",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "tyonek",
+    "input_row": 221,
+    "input": {
+      "name": "Tyonek",
+      "lookup_code": "TYE",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50788.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla-anderson-lake-and-seaplane",
+    "input_row": 222,
+    "input": {
+      "name": "Wasilla/Anderson Lake & Seaplane",
+      "lookup_code": "0AK1",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.24",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla-blodget-lake-seaplane",
+    "input_row": 223,
+    "input": {
+      "name": "Wasilla/Blodget Lake Seaplane",
+      "lookup_code": "D75",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.6",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla-buff-park-farm",
+    "input_row": 224,
+    "input": {
+      "name": "Wasilla/Buff Park Farm",
+      "lookup_code": "71AK",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.25",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla-gannons-landing",
+    "input_row": 225,
+    "input": {
+      "name": "Wasilla/Gannon’s Landing",
+      "lookup_code": "AK83",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.11",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla-gattis-strip",
+    "input_row": 226,
+    "input": {
+      "name": "Wasilla/Gattis Strip",
+      "lookup_code": "16AK",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.26",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla-greens-strip",
+    "input_row": 227,
+    "input": {
+      "name": "Wasilla/Green’s Strip",
+      "lookup_code": "AK65",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.28",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla-hunt-strip",
+    "input_row": 228,
+    "input": {
+      "name": "Wasilla/Hunt Strip",
+      "lookup_code": "10AK",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.29",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla-island-lake-seaplane",
+    "input_row": 229,
+    "input": {
+      "name": "Wasilla/Island Lake Seaplane",
+      "lookup_code": "29A",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.67",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla-lake-lucille-seaplane",
+    "input_row": 230,
+    "input": {
+      "name": "Wasilla/Lake Lucille Seaplane",
+      "lookup_code": "4A3",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.58",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla-lawrence-airstrip",
+    "input_row": 231,
+    "input": {
+      "name": "Wasilla/Lawrence Airstrip",
+      "lookup_code": "55AK",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.49",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla-lincoln-village-airpark",
+    "input_row": 232,
+    "input": {
+      "name": "Wasilla/Lincoln Village Airpark",
+      "lookup_code": "89AK",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.27",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "browns-homestead-big-lake",
+    "input_row": 233,
+    "input": {
+      "name": "Brown’s Homestead, Big Lake",
+      "lookup_code": "95AK",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50068.681",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla-niklason-lake-seaplane",
+    "input_row": 234,
+    "input": {
+      "name": "Wasilla/Niklason Lake Seaplane",
+      "lookup_code": "4AK0",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.64",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla-piper-landing",
+    "input_row": 235,
+    "input": {
+      "name": "Wasilla/Piper Landing",
+      "lookup_code": "AK25",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.13",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla-seymour-lake-seaplane-base",
+    "input_row": 236,
+    "input": {
+      "name": "Wasilla/Seymour Lake Seaplane Base",
+      "lookup_code": "3A3",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.47",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla-soloy-strip",
+    "input_row": 237,
+    "input": {
+      "name": "Wasilla/Soloy Strip",
+      "lookup_code": "87AK",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.31",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "upper-wasilla-lake-seaplane",
+    "input_row": 238,
+    "input": {
+      "name": "Upper Wasilla Lake Seaplane",
+      "lookup_code": "3K9",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.62",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla-valley-flying-crown",
+    "input_row": 239,
+    "input": {
+      "name": "Wasilla/Valley Flying Crown",
+      "lookup_code": "AK27",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.54",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla-visnaw-lake-seaplane",
+    "input_row": 240,
+    "input": {
+      "name": "Wasilla/Visnaw Lake Seaplane",
+      "lookup_code": "T66",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.18",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla",
+    "input_row": 241,
+    "input": {
+      "name": "Wasilla",
+      "lookup_code": "IYS",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.3",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "wasilla-lake-seaplane",
+    "input_row": 242,
+    "input": {
+      "name": "Wasilla Lake Seaplane",
+      "lookup_code": "5L6",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50870.2",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "willow-honeybee-lake-aero-park",
+    "input_row": 243,
+    "input": {
+      "name": "Willow/Honeybee Lake Aero Park",
+      "lookup_code": "25AK",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50877.27",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "willow-kashwitna-lake-seaplane",
+    "input_row": 244,
+    "input": {
+      "name": "Willow/Kashwitna Lake Seaplane",
+      "lookup_code": "AK34",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50877.24",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "willow-minuteman-lake-seaplane",
+    "input_row": 245,
+    "input": {
+      "name": "Willow/Minuteman Lake Seaplane",
+      "lookup_code": "MFN",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50877.32",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "willow",
+    "input_row": 246,
+    "input": {
+      "name": "Willow",
+      "lookup_code": "UUO",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50878.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "willow-seaplane",
+    "input_row": 247,
+    "input": {
+      "name": "Willow Seaplane",
+      "lookup_code": "2X2",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50877.01",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "annette",
+    "input_row": 267,
+    "input": {
+      "name": "Annette",
+      "lookup_code": "ANN",
+      "study_area": "JD",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "JD",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50039.",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "portage-glacier",
+    "input_row": 291,
+    "input": {
+      "name": "Portage Glacier",
+      "lookup_code": "POR",
+      "study_area": "AD",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AD",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "AWOS",
+      "key": "POR",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "chulitna",
+    "input_row": 292,
+    "input": {
+      "name": "Chulitna",
+      "lookup_code": "IEC",
+      "study_area": "AB",
+      "review_note": ""
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "cue_id": null,
+    "notes": "",
+    "status": "draft",
+    "match": {
+      "dataset": "AWOS",
+      "key": "IEC",
+      "method": "auto",
+      "proposed_on": "2026-12-01"
+    },
+    "related": [],
+    "review_notes": []
+  }
+]

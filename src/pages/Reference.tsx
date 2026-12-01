@@ -1,0 +1,24 @@
+import { useEffect, useState } from "preact/hooks";
+import { loadData, type SiteMeta } from "../lib/data.ts";
+
+export function Reference() {
+  const [meta, setMeta] = useState<SiteMeta | null>(null);
+  useEffect(() => { loadData().then((d) => setMeta(d.meta), () => {}); }, []);
+  return (
+    <div class="page">
+      <h1>Reference</h1>
+      <p class="muted">Airspace, routes, weather patterns and lookup exercises arrive in phase 6. Sources and data dates are below.</p>
+      <section class="card">
+        <h2>Sources and data dates</h2>
+        {meta ? (
+          <ul style="margin:0;padding-left:18px">
+            <li><a href={meta.nasr.source_url} target="_blank" rel="noopener">FAA NASR 28-day subscription</a>, cycle {meta.nasr.cycle}, checked {meta.nasr.checked_on}. Identifiers, names, facility types and coordinates.</li>
+            <li><a href={meta.chart_supplement.source_url} target="_blank" rel="noopener">FAA Chart Supplement Alaska</a>, effective {meta.chart_supplement.effective} to {meta.chart_supplement.expires}, checked {meta.chart_supplement.checked_on}. Location pages are republished unmodified.</li>
+            <li>Basemap: Natural Earth (public domain).</li>
+          </ul>
+        ) : <p class="muted">Data not built yet.</p>}
+        <p class="muted" style="margin:12px 0 0;font-size:13px">Radio frequencies are not study items. Look them up in the current Chart Supplement.</p>
+      </section>
+    </div>
+  );
+}

@@ -1,0 +1,107 @@
+/**
+ * Validate data against the schemas and the content rules (CLAUDE.md, brief section 2).
+ * Exit code 1 on any error. Warnings do not fail the run.
+ *
+ *   npm run validate
+ */
+import { execFileSync } from "node:child_process";
+import { readdirSync, readFileSync, statSync } from "node:fs";
+import { join } from "node:path";
+import Ajv from "ajv";
+import addFormats from "ajv-formats";
+import { p, readJson } from "./lib/paths.ts";
+import { cueRevealsAnswer, FORBIDDEN_KEY, displayCase } from "../src/lib/rules.ts";
+import type { FaaLocation, ManualLocation, MatchResult } from "../src/data/types.ts";
+
+const errors: string[] = [];
+const warnings: string[] = [];
+const ajv = new Ajv({ allErrors: true });
+addFormats(ajv);
+
+function schemaCheck(schemaFile: string, dataFile: string) {
+  const validate = ajv.compile(readJson(p("data/schema", schemaFile)));
+  if (!validate(readJson(p(dataFile))))
+    for (const e of validate.errors ?? []) errors.push(`${dataFile}${e.instancePath}: ${e.message}`);
+}
+schemaCheck("manual-locations.schema.json", "data/manual/locations.json");
+schemaCheck("faa-locations.schema.json", "data/generated/locations-faa.json");
+
+// Rule 5/6: no frequency, phone or dial fields anywhere in study data.
+function scanKeys(v: unknown, path: string) {
+  if (Array.isArray(v)) v.forEach((x, i) => scanKeys(x, `${path}[${i}]`));
+  else if (v && typeof v === "object")
+    for (const [k, x] of Object.entries(v)) {
+      if (FORBIDDEN_KEY.test(k)) errors.push(`${path}.${k}: forbidden field (frequencies/phone numbers are not study data)`);
+      scanKeys(x, `${path}.${k}`);
+    }
+}
+function walk(dir: string): string[] {
+  return readdirSync(dir).flatMap((f) => {
+    const full = join(dir, f);
+    return statSync(full).isDirectory() ? walk(full) : full.endsWith(".json") ? [full] : [];
+  });
+}
+for (const f of [...walk(p("data/manual")), ...walk(p("data/generated"))]) scanKeys(JSON.parse(readFileSync(f, "utf8")), f.replace(p(""), ""));
+
+const manual = readJson<ManualLocation[]>(p("data/manual/locations.json"));
+const faa = readJson<{ records: FaaLocation[] }>(p("data/generated/locations-faa.json")).records;
+const report = readJson<{ results: MatchResult[] }>(p("data/generated/match-report.json")).results;
+const airports = readJson<{ site_no: string; faa_id: string; icao_id: string | null }[]>(p("data/generated/nasr/airports.json"));
+const cues = readJson<{ cues: { id: string; text: string; status: string }[] }>(p("data/manual/cues.json")).cues;
+const areaCodes = new Set(readJson<{ areas: { code: string }[] }>(p("data/manual/study-areas.json")).areas.map((a) => a.code));
+
+// IDs: unique, and never removed once committed.
+const ids = new Set<string>();
+for (const m of manual) {
+  if (ids.has(m.id)) errors.push(`Duplicate id ${m.id}`);
+  ids.add(m.id);
+  if (m.study_area && !areaCodes.has(m.study_area)) errors.push(`${m.id}: unknown study area ${m.study_area}`);
+}
+try {
+  const prev = JSON.parse(execFileSync("git", ["show", "HEAD:data/manual/locations.json"], { stdio: ["ignore", "pipe", "ignore"] }).toString()) as ManualLocation[];
+  for (const old of prev) if (!ids.has(old.id)) errors.push(`Location id ${old.id} was removed or renamed; ids are permanent.`);
+} catch { /* no committed version yet */ }
+
+// Generated FAA fields
+for (const f of faa) {
+  if (!ids.has(f.id)) errors.push(`Generated record ${f.id} has no manual record`);
+  if (f.icao_id && f.faa_id && f.icao_id === f.faa_id) errors.push(`${f.id}: ICAO equals FAA id ${f.faa_id}`);
+  // ICAO must come from FAA data: compare with the NASR airport record it was taken from.
+  const m = manual.find((x) => x.id === f.id);
+  if (m?.match?.dataset === "APT") {
+    const a = airports.find((x) => x.site_no === m.match!.key);
+    if (!a) errors.push(`${f.id}: matched NASR site ${m.match.key} not found`);
+    else if ((a.icao_id ?? null) !== f.icao_id) errors.push(`${f.id}: icao_id ${f.icao_id} does not match NASR (${a.icao_id})`);
+  } else if (f.icao_id) errors.push(`${f.id}: ICAO id on a non-airport record`);
+}
+
+// Approval requirements
+for (const m of manual) {
+  if (m.status !== "approved") continue;
+  const f = faa.find((x) => x.id === m.id);
+  const r = report.find((x) => x.id === m.id);
+  if (!m.match || !f) errors.push(`${m.id}: approved without an FAA match`);
+  if (!m.study_area) errors.push(`${m.id}: approved without a single study area`);
+  if (r?.flags.some((x) => x.blocking)) warnings.push(`${m.id}: approved but has open blocking flags; withheld from the public build`);
+  if (m.cue_id) {
+    const c = cues.find((x) => x.id === m.cue_id);
+    if (!c) errors.push(`${m.id}: unknown cue ${m.cue_id}`);
+    else {
+      if (c.status !== "approved") warnings.push(`${m.id}: cue ${c.id} is not approved; hidden in the public build`);
+      if (f && cueRevealsAnswer(c.text, { name: m.display_name ?? displayCase(f.faa_name), faa_id: f.faa_id, icao_id: f.icao_id }))
+        errors.push(`${m.id}: cue "${c.text}" contains the name or a code`);
+    }
+  }
+}
+
+// Public build output (if present): only approved records
+try {
+  const meta = readJson<{ build: string }>(p("public/data/meta.json"));
+  const site = readJson<{ id: string; status: string }[]>(p("public/data/locations.json"));
+  if (meta.build === "public") for (const s of site) if (s.status !== "approved") errors.push(`public build contains ${s.status} record ${s.id}`);
+} catch { /* not built yet */ }
+
+for (const w of warnings) console.warn(`warning: ${w}`);
+for (const e of errors) console.error(`error: ${e}`);
+console.log(`Validation: ${errors.length} errors, ${warnings.length} warnings.`);
+if (errors.length) process.exit(1);

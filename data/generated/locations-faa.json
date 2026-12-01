@@ -1,0 +1,2342 @@
+{
+  "nasr_cycle": "2026-11-26",
+  "records": [
+    {
+      "id": "adak-island",
+      "faa_id": "ADK",
+      "icao_id": "PADK",
+      "faa_name": "ADAK",
+      "city": "ADAK ISLAND",
+      "facility_type": "airport",
+      "lat": 51.88358277,
+      "lon": -176.64248222,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50009.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "cape-sarichef",
+      "faa_id": "26AK",
+      "icao_id": "PACS",
+      "faa_name": "CAPE SARICHEF",
+      "city": "CAPE SARICHEF",
+      "facility_type": "airport",
+      "lat": 54.58243111,
+      "lon": -164.91448083,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50088.3)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "attu-casco-cove-cgs",
+      "faa_id": "ATU",
+      "icao_id": "PAAT",
+      "faa_name": "CASCO COVE CGS",
+      "city": "ATTU",
+      "facility_type": "military_airfield",
+      "lat": 52.83254166,
+      "lon": 173.17555416,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50046.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "eareckson-as-shemya",
+      "faa_id": "SYA",
+      "icao_id": "PASY",
+      "faa_name": "EARECKSON AS",
+      "city": "SHEMYA",
+      "facility_type": "military_airfield",
+      "lat": 52.71225833,
+      "lon": 174.11358888,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50699.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "mekoryuk",
+      "faa_id": "MYU",
+      "icao_id": "PAMY",
+      "faa_name": "MEKORYUK",
+      "city": "MEKORYUK",
+      "facility_type": "airport",
+      "lat": 60.37238888,
+      "lon": -166.27019444,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50488.5)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "nunapitchuk-and-seaplane",
+      "faa_id": "16A",
+      "icao_id": "PPIT",
+      "faa_name": "NUNAPITCHUK",
+      "city": "NUNAPITCHUK",
+      "facility_type": "airport",
+      "lat": 60.906,
+      "lon": -162.44058333,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50552.1)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "aniak",
+      "faa_id": "ANI",
+      "icao_id": "PANI",
+      "faa_name": "ANIAK",
+      "city": "ANIAK",
+      "facility_type": "airport",
+      "lat": 61.58140527,
+      "lon": -159.54529805,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50038.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "clarks-point",
+      "faa_id": "CLP",
+      "icao_id": "PFCL",
+      "faa_name": "CLARKS POINT",
+      "city": "CLARKS POINT",
+      "facility_type": "airport",
+      "lat": 58.83369444,
+      "lon": -158.52938888,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50108.3)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "kulik-lake",
+      "faa_id": "LKK",
+      "icao_id": "PAKL",
+      "faa_name": "KULIK LAKE",
+      "city": "KULIK LAKE",
+      "facility_type": "airport",
+      "lat": 58.96500555,
+      "lon": -155.0956125,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50437.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "tahneta-pass-rco",
+      "faa_id": "HNE",
+      "icao_id": null,
+      "faa_name": "TAHNETA PASS RCO",
+      "city": "TAHNETA PASS LODGE",
+      "facility_type": "comm_outlet",
+      "lat": 61.83256111,
+      "lon": -147.32786944,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, COM (HNE) and LID",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "homer",
+      "faa_id": "HOM",
+      "icao_id": "PAHO",
+      "faa_name": "HOMER",
+      "city": "HOMER",
+      "facility_type": "airport",
+      "lat": 59.64554861,
+      "lon": -151.47659472,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50320.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "homer-beluga-lake-seaplane",
+      "faa_id": "5BL",
+      "icao_id": null,
+      "faa_name": "HOMER-BELUGA LAKE",
+      "city": "HOMER",
+      "facility_type": "seaplane_base",
+      "lat": 59.64155555,
+      "lon": -151.52112777,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50320.1)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "bootleggers-cove",
+      "faa_id": "2AK4",
+      "icao_id": null,
+      "faa_name": "BOOTLEGGERS COVE",
+      "city": "HOMER",
+      "facility_type": "airport",
+      "lat": 59.47,
+      "lon": -151.5125,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50320.14)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "jakolof-bay",
+      "faa_id": "4Z9",
+      "icao_id": null,
+      "faa_name": "JAKOLOF BAY",
+      "city": "JAKOLOF BAY",
+      "facility_type": "airport",
+      "lat": 59.45216055,
+      "lon": -151.52238111,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50360.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "nanwalek-english-bay",
+      "faa_id": "KEB",
+      "icao_id": "PAAW",
+      "faa_name": "NANWALEK",
+      "city": "NANWALEK",
+      "facility_type": "airport",
+      "lat": 59.35214833,
+      "lon": -151.92515583,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50519.8)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "ninilchik",
+      "faa_id": "NIN",
+      "icao_id": null,
+      "faa_name": "NINILCHIK",
+      "city": "NINILCHIK",
+      "facility_type": "airport",
+      "lat": 60.02023416,
+      "lon": -151.58941861,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50533.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "port-graham",
+      "faa_id": "PGM",
+      "icao_id": null,
+      "faa_name": "PORT GRAHAM",
+      "city": "PORT GRAHAM",
+      "facility_type": "airport",
+      "lat": 59.348475,
+      "lon": -151.83032222,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50614.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "seldovia-and-seaplane",
+      "faa_id": "SOV",
+      "icao_id": "PASO",
+      "faa_name": "SELDOVIA",
+      "city": "SELDOVIA",
+      "facility_type": "airport",
+      "lat": 59.44390555,
+      "lon": -151.70504166,
+      "related": [
+        {
+          "faa_id": "A27",
+          "faa_name": "SELDOVIA",
+          "facility_type": "seaplane_base"
+        }
+      ],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50693.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "butte-muni",
+      "faa_id": "AK1",
+      "icao_id": null,
+      "faa_name": "BUTTE MUNI",
+      "city": "PALMER",
+      "facility_type": "airport",
+      "lat": 61.53031527,
+      "lon": -149.01763611,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50585.14)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "finger-lake-seaplane",
+      "faa_id": "99Z",
+      "icao_id": null,
+      "faa_name": "FINGER LAKE",
+      "city": "PALMER",
+      "facility_type": "seaplane_base",
+      "lat": 61.60923611,
+      "lon": -149.26354166,
+      "related": [
+        {
+          "faa_id": "2D3",
+          "faa_name": "GOODING LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "9AK1",
+          "faa_name": "STORMY HILL",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "AA85",
+          "faa_name": "WALBY LAKE",
+          "facility_type": "seaplane_base"
+        }
+      ],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50585.12)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "buddy-woods-palmer-muni",
+      "faa_id": "PAQ",
+      "icao_id": "PAAQ",
+      "faa_name": "WARREN \"BUD\" WOODS PALMER MUNI",
+      "city": "PALMER",
+      "facility_type": "airport",
+      "lat": 61.59491666,
+      "lon": -149.08872222,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50584.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla-creek-airpark",
+      "faa_id": "05AK",
+      "icao_id": null,
+      "faa_name": "WASILLA CREEK AIRPARK",
+      "city": "PALMER",
+      "facility_type": "airport",
+      "lat": 61.66865416,
+      "lon": -149.18733333,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50584.14)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "talkeetna-and-heliport",
+      "faa_id": "TKA",
+      "icao_id": "PATK",
+      "faa_name": "TALKEETNA",
+      "city": "TALKEETNA",
+      "facility_type": "airport",
+      "lat": 62.32137194,
+      "lon": -150.09271833,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50738.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "christiansen-lake-seaplane",
+      "faa_id": "AK8",
+      "icao_id": null,
+      "faa_name": "CHRISTIANSEN LAKE",
+      "city": "TALKEETNA",
+      "facility_type": "seaplane_base",
+      "lat": 62.31341388,
+      "lon": -150.06935,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50738.07)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "bold",
+      "faa_id": "A13",
+      "icao_id": null,
+      "faa_name": "BOLD",
+      "city": "ANCHORAGE",
+      "facility_type": "airport",
+      "lat": 61.34133888,
+      "lon": -148.99888055,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50033.5)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "campbell-airstrip",
+      "faa_id": "CSR",
+      "icao_id": null,
+      "faa_name": "CAMPBELL AIRSTRIP",
+      "city": "ANCHORAGE",
+      "facility_type": "airport",
+      "lat": 61.1587,
+      "lon": -149.78061111,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50033.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "flying-crown",
+      "faa_id": "AK12",
+      "icao_id": null,
+      "faa_name": "FLYING CROWN",
+      "city": "ANCHORAGE",
+      "facility_type": "airport",
+      "lat": 61.10598272,
+      "lon": -149.86378997,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50033.4)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "lake-hood-seaplane-base-and-strip",
+      "faa_id": "LHD",
+      "icao_id": "PALH",
+      "faa_name": "LAKE HOOD",
+      "city": "ANCHORAGE",
+      "facility_type": "airport",
+      "lat": 61.18663919,
+      "lon": -149.96539363,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50037.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "merrill-field",
+      "faa_id": "MRI",
+      "icao_id": "PAMR",
+      "faa_name": "MERRILL FLD",
+      "city": "ANCHORAGE",
+      "facility_type": "airport",
+      "lat": 61.21354638,
+      "lon": -149.84470944,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50035.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "providence-hospital-heliport",
+      "faa_id": "AK38",
+      "icao_id": null,
+      "faa_name": "PROVIDENCE HOSPITAL",
+      "city": "ANCHORAGE",
+      "facility_type": "heliport",
+      "lat": 61.18903055,
+      "lon": -149.82183055,
+      "related": [
+        {
+          "faa_id": "AA04",
+          "faa_name": "VIKING",
+          "facility_type": "heliport"
+        },
+        {
+          "faa_id": "2OK",
+          "faa_name": "ALASKA RGNL HOSPITAL",
+          "facility_type": "heliport"
+        },
+        {
+          "faa_id": "AK82",
+          "faa_name": "CAMPBELL BLM",
+          "facility_type": "heliport"
+        },
+        {
+          "faa_id": "99AA",
+          "faa_name": "AVIATOR HOTEL ANCHORAGE",
+          "facility_type": "heliport"
+        }
+      ],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50033.01)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "ted-stevens-anchorage-international",
+      "faa_id": "ANC",
+      "icao_id": "PANC",
+      "faa_name": "TED STEVENS ANCHORAGE INTL",
+      "city": "ANCHORAGE",
+      "facility_type": "airport",
+      "lat": 61.17408472,
+      "lon": -149.9981375,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50034.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "beluga",
+      "faa_id": "BLG",
+      "icao_id": "PABG",
+      "faa_name": "BELUGA",
+      "city": "BELUGA",
+      "facility_type": "airport",
+      "lat": 61.17296188,
+      "lon": -151.0454163,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50059.95)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "big-lake",
+      "faa_id": "BGQ",
+      "icao_id": "PAGQ",
+      "faa_name": "BIG LAKE",
+      "city": "BIG LAKE",
+      "facility_type": "airport",
+      "lat": 61.53468305,
+      "lon": -149.81254833,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50068.6)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "beaver-lake-seaplane",
+      "faa_id": "D71",
+      "icao_id": null,
+      "faa_name": "BEAVER LAKE",
+      "city": "BIG LAKE",
+      "facility_type": "seaplane_base",
+      "lat": 61.57513888,
+      "lon": -149.84766666,
+      "related": [
+        {
+          "faa_id": "AA01",
+          "faa_name": "WEST BEAVER",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "AA02",
+          "faa_name": "HORSESHOE LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "91AK",
+          "faa_name": "KUCERA",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "L95",
+          "faa_name": "JONES LANDING",
+          "facility_type": "seaplane_base"
+        }
+      ],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50068.65)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "brocker-lake-seaplane",
+      "faa_id": "6A7",
+      "icao_id": null,
+      "faa_name": "BROCKER LAKE",
+      "city": "BIG LAKE",
+      "facility_type": "seaplane_base",
+      "lat": 61.48183888,
+      "lon": -149.77324444,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50068.69)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "jones-landing-seaplane",
+      "faa_id": "L95",
+      "icao_id": null,
+      "faa_name": "JONES LANDING",
+      "city": "BIG LAKE",
+      "facility_type": "seaplane_base",
+      "lat": 61.55477222,
+      "lon": -149.93933611,
+      "related": [
+        {
+          "faa_id": "85AK",
+          "faa_name": "MARION",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "AA02",
+          "faa_name": "HORSESHOE LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "86AK",
+          "faa_name": "HOPPES",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "91AK",
+          "faa_name": "KUCERA",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "D71",
+          "faa_name": "BEAVER LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "AK48",
+          "faa_name": "HAGGARDS LANDING",
+          "facility_type": "seaplane_base"
+        }
+      ],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50068.67)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "birchwood",
+      "faa_id": "BCV",
+      "icao_id": "PABV",
+      "faa_name": "BIRCHWOOD",
+      "city": "BIRCHWOOD",
+      "facility_type": "airport",
+      "lat": 61.4160875,
+      "lon": -149.50830977,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50069.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "bryant-aaf",
+      "faa_id": "FRN",
+      "icao_id": "PAFR",
+      "faa_name": "BRYANT AAF",
+      "city": "FORT RICHARDSON (ANCHORAGE)",
+      "facility_type": "military_airfield",
+      "lat": 61.2659,
+      "lon": -149.65330777,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50036.5)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "cantwell",
+      "faa_id": "TTW",
+      "icao_id": "PATW",
+      "faa_name": "CANTWELL",
+      "city": "CANTWELL",
+      "facility_type": "airport",
+      "lat": 63.39120472,
+      "lon": -148.95561638,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50078.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "cooper-landing-quartz-creek",
+      "faa_id": "JLA",
+      "icao_id": null,
+      "faa_name": "QUARTZ CREEK",
+      "city": "COOPER LANDING",
+      "facility_type": "airport",
+      "lat": 60.48426388,
+      "lon": -149.7229,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50121.5)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "eagle-river-d-and-c-fire-lake-flying-club-seaplane",
+      "faa_id": "D72",
+      "icao_id": null,
+      "faa_name": "D&C FIRE LAKE FLYING CLUB",
+      "city": "EAGLE RIVER",
+      "facility_type": "seaplane_base",
+      "lat": 61.35251944,
+      "lon": -149.54635,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50176.03)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "elmendorf-afb",
+      "faa_id": "EDF",
+      "icao_id": "PAED",
+      "faa_name": "ELMENDORF AFB",
+      "city": "ANCHORAGE",
+      "facility_type": "military_airfield",
+      "lat": 61.25135319,
+      "lon": -149.80652566,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50036.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "elmendorf-hospital-heliport",
+      "faa_id": "AK91",
+      "icao_id": null,
+      "faa_name": "ELMENDORF HOSPITAL",
+      "city": "ANCHORAGE",
+      "facility_type": "heliport",
+      "lat": 61.23538333,
+      "lon": -149.749275,
+      "related": [
+        {
+          "faa_id": "AA04",
+          "faa_name": "VIKING",
+          "facility_type": "heliport"
+        },
+        {
+          "faa_id": "2OK",
+          "faa_name": "ALASKA RGNL HOSPITAL",
+          "facility_type": "heliport"
+        }
+      ],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50036.01)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "girdwood",
+      "faa_id": "AQY",
+      "icao_id": null,
+      "faa_name": "GIRDWOOD",
+      "city": "GIRDWOOD",
+      "facility_type": "airport",
+      "lat": 60.96902222,
+      "lon": -149.11934583,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50270.1)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "goose-bay",
+      "faa_id": "Z40",
+      "icao_id": null,
+      "faa_name": "GOOSE BAY",
+      "city": "GOOSE BAY",
+      "facility_type": "airport",
+      "lat": 61.39465,
+      "lon": -149.84226944,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50278.6)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "hope",
+      "faa_id": "5HO",
+      "icao_id": null,
+      "faa_name": "HOPE",
+      "city": "HOPE",
+      "facility_type": "airport",
+      "lat": 60.90725277,
+      "lon": -149.62281111,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50324.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "kasilof",
+      "faa_id": "5KS",
+      "icao_id": null,
+      "faa_name": "KASILOF",
+      "city": "KASILOF",
+      "facility_type": "airport",
+      "lat": 60.35052083,
+      "lon": -151.26285638,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50406.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "drift-river-and-heliport",
+      "faa_id": "3AK5",
+      "icao_id": null,
+      "faa_name": "DRIFT RIVER",
+      "city": "KENAI",
+      "facility_type": "airport",
+      "lat": 60.5888675,
+      "lon": -152.16197722,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50410.11)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "island-lake-seaplane",
+      "faa_id": "2R3",
+      "icao_id": null,
+      "faa_name": "ISLAND LAKE",
+      "city": "KENAI",
+      "facility_type": "seaplane_base",
+      "lat": 60.70443611,
+      "lon": -151.31140277,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50410.13)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "kenai-muni-and-seaplane",
+      "faa_id": "ENA",
+      "icao_id": "PAEN",
+      "faa_name": "KENAI MUNI",
+      "city": "KENAI",
+      "facility_type": "airport",
+      "lat": 60.57327777,
+      "lon": -151.24483333,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50410.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "mankomen-lake",
+      "faa_id": "4AK5",
+      "icao_id": null,
+      "faa_name": "MANKOMEN LAKE",
+      "city": "MANKOMEN LAKE",
+      "facility_type": "airport",
+      "lat": 62.98988222,
+      "lon": -144.47999888,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50474.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "moose-pass-summit-lake-seaplane",
+      "faa_id": "52Z",
+      "icao_id": null,
+      "faa_name": "SUMMIT LAKE",
+      "city": "MOOSE PASS",
+      "facility_type": "seaplane_base",
+      "lat": 60.64108111,
+      "lon": -149.49713444,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50500.07)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "nugget-bench",
+      "faa_id": "33AK",
+      "icao_id": null,
+      "faa_name": "NUGGET BENCH",
+      "city": "NUGGET BENCH",
+      "facility_type": "airport",
+      "lat": 62.51725611,
+      "lon": -150.94534166,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50548.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "grouse-ridge",
+      "faa_id": "AK93",
+      "icao_id": null,
+      "faa_name": "GROUSE RIDGE",
+      "city": "PALMER",
+      "facility_type": "airport",
+      "lat": 61.65518055,
+      "lon": -149.27348888,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50584.24)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "sky-ranch-at-pioneer-peak",
+      "faa_id": "AK50",
+      "icao_id": null,
+      "faa_name": "SKY RANCH AT PIONEER PEAK",
+      "city": "PALMER",
+      "facility_type": "airport",
+      "lat": 61.55463333,
+      "lon": -149.14151388,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50585.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wolf-lake",
+      "faa_id": "4AK6",
+      "icao_id": null,
+      "faa_name": "WOLF LAKE",
+      "city": "PALMER",
+      "facility_type": "airport",
+      "lat": 61.639375,
+      "lon": -149.28395138,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50584.21)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "providence-seward-med-ctr-heliport",
+      "faa_id": "01AK",
+      "icao_id": null,
+      "faa_name": "PROVIDENCE SEWARD MEDICAL CENTER",
+      "city": "SEWARD",
+      "facility_type": "heliport",
+      "lat": 60.10579444,
+      "lon": -149.44625555,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50696.01)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "seward",
+      "faa_id": "SWD",
+      "icao_id": "PAWD",
+      "faa_name": "SEWARD",
+      "city": "SEWARD",
+      "facility_type": "airport",
+      "lat": 60.12988586,
+      "lon": -149.41662944,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50696.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "skwentna",
+      "faa_id": "SKW",
+      "icao_id": "PASW",
+      "faa_name": "SKWENTNA",
+      "city": "SKWENTNA",
+      "facility_type": "airport",
+      "lat": 61.9661125,
+      "lon": -151.19539027,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50708.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "soldotna-kenai-river-airpark",
+      "faa_id": "1AK4",
+      "icao_id": null,
+      "faa_name": "KENAI RIVER AIRPARK",
+      "city": "SOLDOTNA",
+      "facility_type": "airport",
+      "lat": 60.52415444,
+      "lon": -150.75220916,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50713.1)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "mackeys-lakes-seaplane",
+      "faa_id": "L85",
+      "icao_id": null,
+      "faa_name": "MACKEYS LAKES",
+      "city": "SOLDOTNA",
+      "facility_type": "seaplane_base",
+      "lat": 60.53361111,
+      "lon": -150.99555555,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50713.21)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "soldotna",
+      "faa_id": "SXQ",
+      "icao_id": "PASX",
+      "faa_name": "SOLDOTNA",
+      "city": "SOLDOTNA",
+      "facility_type": "airport",
+      "lat": 60.47513888,
+      "lon": -151.03963888,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50713.2)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "soldotna-hospital-heliport",
+      "faa_id": "SD1",
+      "icao_id": null,
+      "faa_name": "SOLDOTNA HOSPITAL",
+      "city": "SOLDOTNA",
+      "facility_type": "heliport",
+      "lat": 60.49265277,
+      "lon": -151.07893888,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50713.19)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "sterling-breeden",
+      "faa_id": "AK05",
+      "icao_id": null,
+      "faa_name": "BREEDEN",
+      "city": "STERLING",
+      "facility_type": "airport",
+      "lat": 60.54105,
+      "lon": -150.59921666,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50720.06)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "sterling-dutch-landing-strip",
+      "faa_id": "88AK",
+      "icao_id": null,
+      "faa_name": "DUTCH LANDING STRIP",
+      "city": "STERLING",
+      "facility_type": "airport",
+      "lat": 60.54027777,
+      "lon": -150.86805555,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50720.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "sterling-lakewood-airstrip",
+      "faa_id": "53AK",
+      "icao_id": null,
+      "faa_name": "LAKEWOOD AIRSTRIP",
+      "city": "STERLING",
+      "facility_type": "airport",
+      "lat": 60.53386111,
+      "lon": -150.85646388,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50720.04)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "sterling-air-park",
+      "faa_id": "40AK",
+      "icao_id": null,
+      "faa_name": "STERLING AIR PARK",
+      "city": "STERLING",
+      "facility_type": "airport",
+      "lat": 60.5574185,
+      "lon": -150.843492,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50720.01)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "summit",
+      "faa_id": "UMM",
+      "icao_id": "PAST",
+      "faa_name": "SUMMIT",
+      "city": "SUMMIT",
+      "facility_type": "airport",
+      "lat": 63.33104013,
+      "lon": -149.12883611,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50725.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "sutton-chickaloon",
+      "faa_id": "48AK",
+      "icao_id": null,
+      "faa_name": "CASTLE MOUNTAIN AIRSTRIP",
+      "city": "CHICKALOON",
+      "facility_type": "airport",
+      "lat": 61.79308888,
+      "lon": -148.49249611,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50096.9)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "songlo-vista",
+      "faa_id": "3AK3",
+      "icao_id": null,
+      "faa_name": "SONGLO VISTA",
+      "city": "TALKEETNA",
+      "facility_type": "airport",
+      "lat": 62.56376666,
+      "lon": -150.2205,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50738.02)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "trapper-creek-talkeetna",
+      "faa_id": "61AK",
+      "icao_id": null,
+      "faa_name": "ERA CHULITNA RIVER",
+      "city": "TRAPPER CREEK/TALKEETNA",
+      "facility_type": "heliport",
+      "lat": 62.56755277,
+      "lon": -150.23588333,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50769.9)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "tyonek-nikolai-creek",
+      "faa_id": "9AK3",
+      "icao_id": null,
+      "faa_name": "NIKOLAI CREEK",
+      "city": "TYONEK",
+      "facility_type": "airport",
+      "lat": 61.01388444,
+      "lon": -151.44891027,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50788.1)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "tyonek",
+      "faa_id": "TYE",
+      "icao_id": null,
+      "faa_name": "TYONEK",
+      "city": "TYONEK",
+      "facility_type": "airport",
+      "lat": 61.0766625,
+      "lon": -151.13807027,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50788.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla-anderson-lake-and-seaplane",
+      "faa_id": "0AK1",
+      "icao_id": null,
+      "faa_name": "ANDERSON LAKE",
+      "city": "WASILLA",
+      "facility_type": "airport",
+      "lat": 61.61688055,
+      "lon": -149.32153888,
+      "related": [
+        {
+          "faa_id": "3H3",
+          "faa_name": "COTTONWOOD LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "3K9",
+          "faa_name": "UPPER WASILLA LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "4AK0",
+          "faa_name": "NIKLASON LAKE",
+          "facility_type": "seaplane_base"
+        }
+      ],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.24)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla-blodget-lake-seaplane",
+      "faa_id": "D75",
+      "icao_id": null,
+      "faa_name": "BLODGETT LAKE",
+      "city": "WASILLA",
+      "facility_type": "seaplane_base",
+      "lat": 61.57608055,
+      "lon": -149.67556944,
+      "related": [
+        {
+          "faa_id": "T66",
+          "faa_name": "VISNAW LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "62AK",
+          "faa_name": "WALLIS LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "3A3",
+          "faa_name": "SEYMOUR LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "AA11",
+          "faa_name": "MISTY LAKE",
+          "facility_type": "seaplane_base"
+        }
+      ],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.6)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla-buff-park-farm",
+      "faa_id": "71AK",
+      "icao_id": null,
+      "faa_name": "BLUFF PARK FARM",
+      "city": "WASILLA",
+      "facility_type": "airport",
+      "lat": 61.52763888,
+      "lon": -149.49631111,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.25)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla-gannons-landing",
+      "faa_id": "AK83",
+      "icao_id": null,
+      "faa_name": "GANNON'S LANDING",
+      "city": "WASILLA",
+      "facility_type": "airport",
+      "lat": 61.62725,
+      "lon": -149.60933055,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.11)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla-gattis-strip",
+      "faa_id": "16AK",
+      "icao_id": null,
+      "faa_name": "GATTIS STRIP",
+      "city": "WASILLA",
+      "facility_type": "airport",
+      "lat": 61.59916666,
+      "lon": -149.34694444,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.26)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla-greens-strip",
+      "faa_id": "AK65",
+      "icao_id": null,
+      "faa_name": "GREEN'S STRIP",
+      "city": "WASILLA",
+      "facility_type": "airport",
+      "lat": 61.59795,
+      "lon": -149.35051111,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.28)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla-hunt-strip",
+      "faa_id": "10AK",
+      "icao_id": null,
+      "faa_name": "HUNT STRIP",
+      "city": "WASILLA",
+      "facility_type": "airport",
+      "lat": 61.59188055,
+      "lon": -149.67791111,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.29)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla-island-lake-seaplane",
+      "faa_id": "29A",
+      "icao_id": null,
+      "faa_name": "ISLAND LAKE",
+      "city": "WASILLA",
+      "facility_type": "seaplane_base",
+      "lat": 61.62890277,
+      "lon": -149.61784027,
+      "related": [
+        {
+          "faa_id": "T66",
+          "faa_name": "VISNAW LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "3A3",
+          "faa_name": "SEYMOUR LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "54AK",
+          "faa_name": "KALMBACH LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "66AK",
+          "faa_name": "JUNE LAKE",
+          "facility_type": "seaplane_base"
+        }
+      ],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.67)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla-lake-lucille-seaplane",
+      "faa_id": "4A3",
+      "icao_id": null,
+      "faa_name": "LAKE LUCILLE",
+      "city": "WASILLA",
+      "facility_type": "seaplane_base",
+      "lat": 61.57502777,
+      "lon": -149.47561111,
+      "related": [
+        {
+          "faa_id": "5L6",
+          "faa_name": "WASILLA LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "62AK",
+          "faa_name": "WALLIS LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "AK43",
+          "faa_name": "JACOBSEN LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "3K9",
+          "faa_name": "UPPER WASILLA LAKE",
+          "facility_type": "seaplane_base"
+        }
+      ],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.58)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla-lawrence-airstrip",
+      "faa_id": "55AK",
+      "icao_id": null,
+      "faa_name": "LAWRENCE AIRSTRIP",
+      "city": "WASILLA",
+      "facility_type": "airport",
+      "lat": 61.49578055,
+      "lon": -149.69931944,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.49)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla-lincoln-village-airpark",
+      "faa_id": "89AK",
+      "icao_id": null,
+      "faa_name": "LINCOLN VILLAGE AIRPARK",
+      "city": "WASILLA",
+      "facility_type": "airport",
+      "lat": 61.55938888,
+      "lon": -149.70546944,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.27)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "browns-homestead-big-lake",
+      "faa_id": "95AK",
+      "icao_id": null,
+      "faa_name": "BROWN'S HOMESTEAD",
+      "city": "BIG LAKE",
+      "facility_type": "airport",
+      "lat": 61.47261944,
+      "lon": -149.98246944,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50068.681)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla-niklason-lake-seaplane",
+      "faa_id": "4AK0",
+      "icao_id": null,
+      "faa_name": "NIKLASON LAKE",
+      "city": "WASILLA",
+      "facility_type": "seaplane_base",
+      "lat": 61.6292,
+      "lon": -149.27108055,
+      "related": [
+        {
+          "faa_id": "3H3",
+          "faa_name": "COTTONWOOD LAKE",
+          "facility_type": "seaplane_base"
+        }
+      ],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.64)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla-piper-landing",
+      "faa_id": "AK25",
+      "icao_id": null,
+      "faa_name": "PIPER LANDING",
+      "city": "WASILLA",
+      "facility_type": "airport",
+      "lat": 61.6175,
+      "lon": -149.61473888,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.13)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla-seymour-lake-seaplane-base",
+      "faa_id": "3A3",
+      "icao_id": null,
+      "faa_name": "SEYMOUR LAKE",
+      "city": "WASILLA",
+      "facility_type": "seaplane_base",
+      "lat": 61.61346111,
+      "lon": -149.66556944,
+      "related": [
+        {
+          "faa_id": "T66",
+          "faa_name": "VISNAW LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "54AK",
+          "faa_name": "KALMBACH LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "D75",
+          "faa_name": "BLODGETT LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "29A",
+          "faa_name": "ISLAND LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "66AK",
+          "faa_name": "JUNE LAKE",
+          "facility_type": "seaplane_base"
+        }
+      ],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.47)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla-soloy-strip",
+      "faa_id": "87AK",
+      "icao_id": null,
+      "faa_name": "SOLOY STRIP",
+      "city": "WASILLA",
+      "facility_type": "airport",
+      "lat": 61.65153055,
+      "lon": -149.28848055,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.31)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "upper-wasilla-lake-seaplane",
+      "faa_id": "3K9",
+      "icao_id": null,
+      "faa_name": "UPPER WASILLA LAKE",
+      "city": "WASILLA",
+      "facility_type": "seaplane_base",
+      "lat": 61.58875,
+      "lon": -149.38506111,
+      "related": [
+        {
+          "faa_id": "5L6",
+          "faa_name": "WASILLA LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "3H3",
+          "faa_name": "COTTONWOOD LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "4A3",
+          "faa_name": "LAKE LUCILLE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "69AK",
+          "faa_name": "MEMORY LAKE",
+          "facility_type": "seaplane_base"
+        }
+      ],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.62)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla-valley-flying-crown",
+      "faa_id": "AK27",
+      "icao_id": null,
+      "faa_name": "VALLEY FLYING CROWN",
+      "city": "WASILLA",
+      "facility_type": "airport",
+      "lat": 61.64258055,
+      "lon": -149.62445,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.54)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla-visnaw-lake-seaplane",
+      "faa_id": "T66",
+      "icao_id": null,
+      "faa_name": "VISNAW LAKE",
+      "city": "WASILLA",
+      "facility_type": "seaplane_base",
+      "lat": 61.61901111,
+      "lon": -149.67856111,
+      "related": [
+        {
+          "faa_id": "3A3",
+          "faa_name": "SEYMOUR LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "D75",
+          "faa_name": "BLODGETT LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "29A",
+          "faa_name": "ISLAND LAKE",
+          "facility_type": "seaplane_base"
+        }
+      ],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.18)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla",
+      "faa_id": "IYS",
+      "icao_id": "PAWS",
+      "faa_name": "WASILLA",
+      "city": "WASILLA",
+      "facility_type": "airport",
+      "lat": 61.57198613,
+      "lon": -149.53955669,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.3)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "wasilla-lake-seaplane",
+      "faa_id": "5L6",
+      "icao_id": null,
+      "faa_name": "WASILLA LAKE",
+      "city": "WASILLA",
+      "facility_type": "seaplane_base",
+      "lat": 61.58640611,
+      "lon": -149.40749916,
+      "related": [
+        {
+          "faa_id": "3H3",
+          "faa_name": "COTTONWOOD LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "4A3",
+          "faa_name": "LAKE LUCILLE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "3K9",
+          "faa_name": "UPPER WASILLA LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "69AK",
+          "faa_name": "MEMORY LAKE",
+          "facility_type": "seaplane_base"
+        }
+      ],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50870.2)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "willow-honeybee-lake-aero-park",
+      "faa_id": "25AK",
+      "icao_id": null,
+      "faa_name": "HONEYBEE LAKE AERO PARK",
+      "city": "WILLOW",
+      "facility_type": "airport",
+      "lat": 61.71223888,
+      "lon": -150.06333055,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50877.27)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "willow-kashwitna-lake-seaplane",
+      "faa_id": "AK34",
+      "icao_id": null,
+      "faa_name": "KASHWITNA LAKE",
+      "city": "WILLOW",
+      "facility_type": "seaplane_base",
+      "lat": 61.83530305,
+      "lon": -150.07973833,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50877.24)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "willow-minuteman-lake-seaplane",
+      "faa_id": "MFN",
+      "icao_id": null,
+      "faa_name": "MINUTEMAN LAKE",
+      "city": "WILLOW",
+      "facility_type": "seaplane_base",
+      "lat": 61.72131111,
+      "lon": -150.04686944,
+      "related": [
+        {
+          "faa_id": "2X2",
+          "faa_name": "WILLOW SPB",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "AK57",
+          "faa_name": "LONG LAKE",
+          "facility_type": "seaplane_base"
+        }
+      ],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50877.32)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "willow",
+      "faa_id": "UUO",
+      "icao_id": "PAUO",
+      "faa_name": "WILLOW",
+      "city": "WILLOW",
+      "facility_type": "airport",
+      "lat": 61.75418888,
+      "lon": -150.05173888,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50878.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "willow-seaplane",
+      "faa_id": "2X2",
+      "icao_id": null,
+      "faa_name": "WILLOW SPB",
+      "city": "WILLOW",
+      "facility_type": "seaplane_base",
+      "lat": 61.74344444,
+      "lon": -150.05969444,
+      "related": [
+        {
+          "faa_id": "AK57",
+          "faa_name": "LONG LAKE",
+          "facility_type": "seaplane_base"
+        },
+        {
+          "faa_id": "MFN",
+          "faa_name": "MINUTEMAN LAKE",
+          "facility_type": "seaplane_base"
+        }
+      ],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50877.01)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "annette",
+      "faa_id": "ANN",
+      "icao_id": "PANT",
+      "faa_name": "ANNETTE ISLAND",
+      "city": "ANNETTE",
+      "facility_type": "airport",
+      "lat": 55.04229358,
+      "lon": -131.57089936,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50039.)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "portage-glacier",
+      "faa_id": "POR",
+      "icao_id": null,
+      "faa_name": "ASOS PORTAGE GLACIER - PORTAGE VISITOR CENTER",
+      "city": "PORTAGE GLACIER - PORTAGE VISITOR CENTER",
+      "facility_type": "weather_station",
+      "lat": 60.78444444,
+      "lon": -148.84111111,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, AWOS (POR) and LID",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "chulitna",
+      "faa_id": "IEC",
+      "icao_id": null,
+      "faa_name": "CHULITNA weather reporting location",
+      "city": "CHULITNA",
+      "facility_type": "weather_station",
+      "lat": 62.88286111,
+      "lon": -149.60227777,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, WXL_BASE (IEC) and LID",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    }
+  ]
+}

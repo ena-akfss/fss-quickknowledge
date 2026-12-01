@@ -1,0 +1,111 @@
+/** Shared data types for the build scripts and the site. */
+
+export type Status = "draft" | "approved" | "needs_review";
+export type Dataset = "APT" | "NAV" | "AWOS" | "COM";
+
+export type FacilityType =
+  | "airport"
+  | "seaplane_base"
+  | "heliport"
+  | "military_airfield"
+  | "weather_station"
+  | "comm_outlet"
+  | "navaid"
+  | "other";
+
+/** Hand-maintained record: data/manual/locations.json. FAA updates never touch these fields. */
+export interface ManualLocation {
+  id: string;
+  input_row: number;
+  input: { name: string; lookup_code: string; study_area: string; review_note: string };
+  display_name: string | null;
+  study_area: string | null;
+  cue_id: string | null;
+  notes: string;
+  status: Status;
+  match: { dataset: Dataset; key: string; method: "auto" | "manual"; proposed_on: string } | null;
+  related: { dataset: Dataset; key: string }[];
+  review_notes: string[];
+}
+
+export interface Source {
+  title: string;
+  url: string;
+  checked_on: string;
+}
+
+/** Generated FAA fields: data/generated/locations-faa.json (regenerated every NASR cycle). */
+export interface FaaLocation {
+  id: string;
+  faa_id: string | null;
+  icao_id: string | null;
+  faa_name: string;
+  city: string;
+  facility_type: FacilityType;
+  lat: number;
+  lon: number;
+  related: { faa_id: string; faa_name: string; facility_type: FacilityType }[];
+  nasr_cycle: string;
+  sources: Source[];
+  checked_on: string;
+}
+
+export type FlagCode =
+  | "code_not_found"
+  | "code_name_mismatch"
+  | "name_differs"
+  | "better_name_match"
+  | "non_airport"
+  | "not_operational"
+  | "outside_alaska"
+  | "study_area_conflict"
+  | "study_area_unassigned"
+  | "no_codes"
+  | "colocated_candidates"
+  | "chart_missing"
+  | "chart_coords_differ"
+  | "chart_multi_page_check";
+
+export interface Flag {
+  code: FlagCode;
+  blocking: boolean;
+  detail: string;
+}
+
+export interface Candidate {
+  dataset: Dataset;
+  key: string;
+  code: string;
+  name: string;
+  city: string;
+  facility_type: FacilityType;
+  score: number;
+  lat: number | null;
+  lon: number | null;
+}
+
+export interface MatchResult {
+  id: string;
+  result: "matched" | "matched_with_notes" | "unmatched";
+  name_score: number | null;
+  flags: Flag[];
+  candidates: Candidate[];
+}
+
+/** Merged record published to the site. */
+export interface SiteLocation {
+  id: string;
+  name: string;
+  faa_name: string;
+  facility_type: FacilityType;
+  faa_id: string | null;
+  icao_id: string | null;
+  lat: number;
+  lon: number;
+  study_area: string | null;
+  cue: string | null;
+  status: Status;
+  chart: { path: string; pages: number; edition: string } | null;
+  sources: Source[];
+  checked_on: string;
+}

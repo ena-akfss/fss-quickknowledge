@@ -1,0 +1,54 @@
+# Quick Knowledge
+
+Static GitHub Pages study site for new Alaska Flight Service trainees. The full spec is `docs/PROJECT_BRIEF.md`. Every page and printout shows: **"Unofficial study aid. Not for operational use."**
+
+## Content rules (brief section 2, non-negotiable)
+
+1. Public information only. Nothing internal.
+2. Every published fact, image and map layer traces to a public source. Each record stores its source link and the date it was checked.
+3. `data/input/core-locations.csv` (the appendix) only says which locations to include. Its names, codes and study areas are unverified hints, not sources. The build never reads it.
+4. Never request, use or add training materials.
+5. Exclude internal procedures, phone or dial information, facility agreements, and test content or scoring.
+6. Frequencies are not study items. Keep them out of site data, cards and quizzes. The hosted Chart Supplement pages cover lookup. The owner confirmed it is fine to host those unmodified public FAA pages.
+7. Write weather and terrain text fresh from public references.
+8. Use only public-domain or reuse-licensed images and map data. Store the author, license and source, and show any required credit.
+9. Never invent a code, coordinate, cue, aircraft fact or source. Anything unverified goes on the review list.
+
+Review: Liam approves content. Statuses are `draft`, `approved` and `needs_review`. Preview builds show drafts with a badge, and the public build includes approved content only. Automated data changes arrive as pull requests and are never published directly. Don't push, publish, enable Pages or create remotes without asking.
+
+## Key decisions
+
+- **Stack:** Vite, TypeScript, Preact, MapLibre GL JS 6 (D3 for printable maps later), with hash routing and `base: "./"` so the site works under any Pages subpath. Data scripts run with `tsx` on Node 22. Chart Supplement parsing needs `pdftotext` (poppler-utils).
+- **Data split:** `data/manual/` is hand-maintained (IDs, study area, cue, display name, status, accepted match). `data/generated/` is regenerated from FAA data and never edited by hand. Scripts only add new manual records and never overwrite manual fields.
+- **IDs** are permanent slugs taken from the hint name when a record is created, such as `ted-stevens-anchorage-international`. Validation fails if a committed ID disappears.
+- **Matching:** pinned by NASR site number (airports) or dataset key (AWOS, WXL, COM, NAV). ICAO codes come only from NASR `ICAO_ID`. Codes are never built from "PA" plus the FAA ID.
+- **Co-located facilities** ("X & Seaplane", "& Heliport") form one study location, per the owner.
+- **Cues** must not contain the full name or a code. Word overlap is allowed, per the owner.
+- **Chart Supplement:** pages are split per location to `charts/<location id>.pdf`, a path that never changes between editions. The page index (`data/generated/chart-supplement/index.json`) is committed. The PDFs are not committed; the deploy workflow rebuilds them from the edition whose sha256 matches the approved index.
+- **Layout breakpoints:** 1024 px and wider gets a collapsible sidebar and a right detail panel. 768–1023 px gets a top bar, a menu drawer and a bottom sheet. Under 768 px gets bottom navigation and a bottom sheet. Short, wide screens (phones in landscape) get the drawer and a side panel. Touch targets are at least 44 px.
+- **Basemap:** Natural Earth 1:10m (public domain) via `world-atlas`, clipped and shifted so the Aleutians are continuous across 180°.
+- **Owner notes recorded as hints** (each still verified against FAA data): AK0 is Jakes Bar, AK15 is Alpine Airstrip in Nuiqsut, and ADQ and KDK are separate airports.
+
+## Commands
+
+```bash
+npm install
+npm run dev                      # local dev server (needs public/data: run data:build first)
+QK_BUILD=preview npm run data:build   # merge data, drafts included
+npm run build                    # public build (approved only) → dist/
+npm run build:preview            # preview build with draft badges
+npm run typecheck && npm run validate && npm test
+npm run test:e2e                 # Playwright; serves dist/ under /fss-quickknowledge/
+```
+
+Data update (manual, from FAA downloads):
+
+```bash
+npm run data:nasr -- --dir <unzipped NASR CSV folder>
+npm run data:match               # Phase 1 sample; add -- --all for every input row
+npm run data:charts -- --pdf <CS_AK_YYYYMMDD.pdf> --split public/charts
+npm run validate && npm run report    # → reports/review-report.md / .html
+npm run approve -- --area AB     # after review; skips rows with open questions
+```
+
+Other: `npm run charts:simulate -- --pdf <pdf> --work <scratch dir>` runs the edition-change test, `npm run data:basemap` rebuilds the basemap, and `npm run data:fetch -- --out <dir>` is the FAA download used by the Action.

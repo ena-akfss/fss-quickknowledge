@@ -1,0 +1,1794 @@
+[
+  {
+    "wx_id": "05K",
+    "wx_type": "WXL",
+    "city": "PORT ALSWORTH",
+    "site_no": null,
+    "lat": 60.19716666,
+    "lon": -154.32413888
+  },
+  {
+    "wx_id": "16A",
+    "wx_type": "WXL",
+    "city": "NUNAPITCHUK",
+    "site_no": null,
+    "lat": 60.90375277,
+    "lon": -162.44493611
+  },
+  {
+    "wx_id": "2A9",
+    "wx_type": "WXL",
+    "city": "KOTLIK",
+    "site_no": null,
+    "lat": 63.03336944,
+    "lon": -163.53229166
+  },
+  {
+    "wx_id": "2C7",
+    "wx_type": "WXL",
+    "city": "SHAKTOOLIK",
+    "site_no": null,
+    "lat": 64.37108333,
+    "lon": -161.22397222
+  },
+  {
+    "wx_id": "4KA",
+    "wx_type": "WXL",
+    "city": "TUNUNAK",
+    "site_no": null,
+    "lat": 60.56886111,
+    "lon": -165.24847222
+  },
+  {
+    "wx_id": "5AC",
+    "wx_type": "WXL",
+    "city": "GULF OF ALASKA",
+    "site_no": null,
+    "lat": 51.99961111,
+    "lon": -135.0015
+  },
+  {
+    "wx_id": "5AD",
+    "wx_type": "WXL",
+    "city": "GULF OF ALASKA",
+    "site_no": null,
+    "lat": 53.99941666,
+    "lon": -145.00161111
+  },
+  {
+    "wx_id": "5AE",
+    "wx_type": "WXL",
+    "city": "GULF OF ALASKA",
+    "site_no": null,
+    "lat": 54.99922222,
+    "lon": -155.00213888
+  },
+  {
+    "wx_id": "5AF",
+    "wx_type": "WXL",
+    "city": "GULF OF ALASKA",
+    "site_no": null,
+    "lat": 55.99961111,
+    "lon": -137.00177777
+  },
+  {
+    "wx_id": "5AG",
+    "wx_type": "WXL",
+    "city": "GULF OF ALASKA",
+    "site_no": null,
+    "lat": 57.99952777,
+    "lon": -142.00169444
+  },
+  {
+    "wx_id": "6K8",
+    "wx_type": "WXL",
+    "city": "TOK",
+    "site_no": null,
+    "lat": 63.32783888,
+    "lon": -142.94969166
+  },
+  {
+    "wx_id": "7AK",
+    "wx_type": "WXL",
+    "city": "AKUTAN",
+    "site_no": null,
+    "lat": 54.14670277,
+    "lon": -165.60906111
+  },
+  {
+    "wx_id": "ABC",
+    "wx_type": "WXL",
+    "city": "BETHEL",
+    "site_no": null,
+    "lat": 60.79194444,
+    "lon": -161.87666666
+  },
+  {
+    "wx_id": "ACG",
+    "wx_type": "WXL",
+    "city": "SITKA",
+    "site_no": null,
+    "lat": 56.8525,
+    "lon": -135.52888888
+  },
+  {
+    "wx_id": "ADK",
+    "wx_type": "WXL",
+    "city": "ADAK ISLAND",
+    "site_no": null,
+    "lat": 51.88847538,
+    "lon": -176.63180188
+  },
+  {
+    "wx_id": "ADQ",
+    "wx_type": "WXL",
+    "city": "KODIAK",
+    "site_no": null,
+    "lat": 57.75072347,
+    "lon": -152.48767675
+  },
+  {
+    "wx_id": "AEC",
+    "wx_type": "WXL",
+    "city": "NOME",
+    "site_no": null,
+    "lat": 64.49611111,
+    "lon": -165.31833333
+  },
+  {
+    "wx_id": "AFE",
+    "wx_type": "WXL",
+    "city": "KAKE",
+    "site_no": null,
+    "lat": 56.9613625,
+    "lon": -133.91026111
+  },
+  {
+    "wx_id": "AFM",
+    "wx_type": "WXL",
+    "city": "AMBLER",
+    "site_no": null,
+    "lat": 67.10594108,
+    "lon": -157.85808644
+  },
+  {
+    "wx_id": "AGN",
+    "wx_type": "WXL",
+    "city": "ANGOON",
+    "site_no": null,
+    "lat": 57.50355527,
+    "lon": -134.58509388
+  },
+  {
+    "wx_id": "AHG",
+    "wx_type": "WXL",
+    "city": "NIKISKI",
+    "site_no": null,
+    "lat": 60.72583333,
+    "lon": -151.35138888
+  },
+  {
+    "wx_id": "AHP",
+    "wx_type": "WXL",
+    "city": "PORT ALEXANDER",
+    "site_no": null,
+    "lat": 56.24684222,
+    "lon": -134.64815388
+  },
+  {
+    "wx_id": "AIH",
+    "wx_type": "WXL",
+    "city": "MIDDLETON ISLAND",
+    "site_no": null,
+    "lat": 59.43305555,
+    "lon": -146.33388888
+  },
+  {
+    "wx_id": "AJB",
+    "wx_type": "WXL",
+    "city": "BIORKA ISLAND",
+    "site_no": null,
+    "lat": 56.85941666,
+    "lon": -135.55130555
+  },
+  {
+    "wx_id": "AJC",
+    "wx_type": "WXL",
+    "city": "CHIGNIK",
+    "site_no": null,
+    "lat": 56.3114625,
+    "lon": -158.37323694
+  },
+  {
+    "wx_id": "AK32",
+    "wx_type": "WXL",
+    "city": "NUIQSUT",
+    "site_no": null,
+    "lat": 70.49542222,
+    "lon": -150.25346666
+  },
+  {
+    "wx_id": "AKA",
+    "wx_type": "WXL",
+    "city": "ATKA",
+    "site_no": null,
+    "lat": 52.218875,
+    "lon": -174.20751472
+  },
+  {
+    "wx_id": "AKC",
+    "wx_type": "WXL",
+    "city": "KING SALMON",
+    "site_no": null,
+    "lat": 58.67944444,
+    "lon": -156.62944444
+  },
+  {
+    "wx_id": "AKK",
+    "wx_type": "WXL",
+    "city": "AKHIOK",
+    "site_no": null,
+    "lat": 56.94120833,
+    "lon": -154.17900277
+  },
+  {
+    "wx_id": "AKN",
+    "wx_type": "WXL",
+    "city": "KING SALMON",
+    "site_no": null,
+    "lat": 58.68296705,
+    "lon": -156.6562625
+  },
+  {
+    "wx_id": "AKP",
+    "wx_type": "WXL",
+    "city": "ANAKTUVUK PASS",
+    "site_no": null,
+    "lat": 68.13361111,
+    "lon": -151.74333333
+  },
+  {
+    "wx_id": "AKW",
+    "wx_type": "WXL",
+    "city": "KLAWOCK",
+    "site_no": null,
+    "lat": 55.57923333,
+    "lon": -133.07599722
+  },
+  {
+    "wx_id": "ANC",
+    "wx_type": "WXL",
+    "city": "ANCHORAGE",
+    "site_no": null,
+    "lat": 61.19618536,
+    "lon": -150.01503836
+  },
+  {
+    "wx_id": "ANI",
+    "wx_type": "WXL",
+    "city": "ANIAK",
+    "site_no": null,
+    "lat": 61.57737083,
+    "lon": -159.531467
+  },
+  {
+    "wx_id": "ANV",
+    "wx_type": "WXL",
+    "city": "ANVIK",
+    "site_no": null,
+    "lat": 62.64733333,
+    "lon": -160.19005555
+  },
+  {
+    "wx_id": "APD",
+    "wx_type": "WXL",
+    "city": "FAIRBANKS",
+    "site_no": null,
+    "lat": 65.035,
+    "lon": -147.50166666
+  },
+  {
+    "wx_id": "AQC",
+    "wx_type": "WXL",
+    "city": "KLAWOCK",
+    "site_no": null,
+    "lat": 55.5546575,
+    "lon": -133.10169277
+  },
+  {
+    "wx_id": "AQH",
+    "wx_type": "WXL",
+    "city": "QUINHAGAK",
+    "site_no": null,
+    "lat": 59.75070744,
+    "lon": -161.84369775
+  },
+  {
+    "wx_id": "AQT",
+    "wx_type": "WXL",
+    "city": "NUIQSUT",
+    "site_no": null,
+    "lat": 70.20983333,
+    "lon": -151.00647222
+  },
+  {
+    "wx_id": "ARC",
+    "wx_type": "WXL",
+    "city": "ARCTIC VILLAGE",
+    "site_no": null,
+    "lat": 68.11466944,
+    "lon": -145.57941527
+  },
+  {
+    "wx_id": "ATK",
+    "wx_type": "WXL",
+    "city": "ATQASUK",
+    "site_no": null,
+    "lat": 70.46711111,
+    "lon": -157.43566666
+  },
+  {
+    "wx_id": "AWI",
+    "wx_type": "WXL",
+    "city": "WAINWRIGHT",
+    "site_no": null,
+    "lat": 70.638,
+    "lon": -159.99475
+  },
+  {
+    "wx_id": "AZK",
+    "wx_type": "WXL",
+    "city": "EUREKA",
+    "site_no": null,
+    "lat": 61.93699583,
+    "lon": -147.168865
+  },
+  {
+    "wx_id": "BCV",
+    "wx_type": "WXL",
+    "city": "BIRCHWOOD",
+    "site_no": null,
+    "lat": 61.41623863,
+    "lon": -149.51172677
+  },
+  {
+    "wx_id": "BCW",
+    "wx_type": "WXL",
+    "city": "BULDIR ISLAND",
+    "site_no": null,
+    "lat": 52.41533333,
+    "lon": -176.00244444
+  },
+  {
+    "wx_id": "BET",
+    "wx_type": "WXL",
+    "city": "BETHEL",
+    "site_no": null,
+    "lat": 60.78503611,
+    "lon": -161.82926388
+  },
+  {
+    "wx_id": "BIG",
+    "wx_type": "WXL",
+    "city": "DELTA JUNCTION FT GREELY",
+    "site_no": null,
+    "lat": 63.99314444,
+    "lon": -145.72137777
+  },
+  {
+    "wx_id": "BRW",
+    "wx_type": "WXL",
+    "city": "UTQIAGVIK",
+    "site_no": null,
+    "lat": 71.28488888,
+    "lon": -156.76858333
+  },
+  {
+    "wx_id": "BTI",
+    "wx_type": "WXL",
+    "city": "BARTER ISLAND",
+    "site_no": null,
+    "lat": 70.11110333,
+    "lon": -143.63225402
+  },
+  {
+    "wx_id": "BTT",
+    "wx_type": "WXL",
+    "city": "BETTLES",
+    "site_no": null,
+    "lat": 66.91767813,
+    "lon": -151.51891336
+  },
+  {
+    "wx_id": "BVK",
+    "wx_type": "WXL",
+    "city": "BUCKLAND",
+    "site_no": null,
+    "lat": 65.98155555,
+    "lon": -161.14913888
+  },
+  {
+    "wx_id": "C05",
+    "wx_type": "WXL",
+    "city": "CHENEGA",
+    "site_no": null,
+    "lat": 60.08222222,
+    "lon": -147.99568888
+  },
+  {
+    "wx_id": "CDB",
+    "wx_type": "WXL",
+    "city": "COLD BAY",
+    "site_no": null,
+    "lat": 55.22071625,
+    "lon": -162.73229602
+  },
+  {
+    "wx_id": "CDV",
+    "wx_type": "WXL",
+    "city": "CORDOVA",
+    "site_no": null,
+    "lat": 60.48605572,
+    "lon": -145.44445769
+  },
+  {
+    "wx_id": "CFK",
+    "wx_type": "WXL",
+    "city": "CHEFORNAK",
+    "site_no": null,
+    "lat": 60.14922555,
+    "lon": -164.2856325
+  },
+  {
+    "wx_id": "CJX",
+    "wx_type": "WXL",
+    "city": "CROOKED CREEK",
+    "site_no": null,
+    "lat": 61.87073055,
+    "lon": -158.13475555
+  },
+  {
+    "wx_id": "CLP",
+    "wx_type": "WXL",
+    "city": "CLARKS POINT",
+    "site_no": null,
+    "lat": 58.83369444,
+    "lon": -158.52938888
+  },
+  {
+    "wx_id": "CPI",
+    "wx_type": "WXL",
+    "city": "CAPE SAINT ELIAS",
+    "site_no": null,
+    "lat": 59.79944444,
+    "lon": -144.60197222
+  },
+  {
+    "wx_id": "CRC",
+    "wx_type": "WXL",
+    "city": "CIRCLE",
+    "site_no": null,
+    "lat": 65.83049388,
+    "lon": -144.07581277
+  },
+  {
+    "wx_id": "CXF",
+    "wx_type": "WXL",
+    "city": "COLDFOOT",
+    "site_no": null,
+    "lat": 67.251425,
+    "lon": -150.20093055
+  },
+  {
+    "wx_id": "CYT",
+    "wx_type": "WXL",
+    "city": "YAKATAGA",
+    "site_no": null,
+    "lat": 60.0820125,
+    "lon": -142.49348527
+  },
+  {
+    "wx_id": "CZF",
+    "wx_type": "WXL",
+    "city": "CAPE ROMANZOF",
+    "site_no": null,
+    "lat": 61.78180847,
+    "lon": -166.03696541
+  },
+  {
+    "wx_id": "D76",
+    "wx_type": "WXL",
+    "city": "NOORVIK",
+    "site_no": null,
+    "lat": 66.818575,
+    "lon": -161.02380277
+  },
+  {
+    "wx_id": "DDT",
+    "wx_type": "WXL",
+    "city": "SLANA",
+    "site_no": null,
+    "lat": 62.72461194,
+    "lon": -143.92051444
+  },
+  {
+    "wx_id": "DEE",
+    "wx_type": "WXL",
+    "city": "DEERING",
+    "site_no": null,
+    "lat": 66.06953333,
+    "lon": -162.76136111
+  },
+  {
+    "wx_id": "DGG",
+    "wx_type": "WXL",
+    "city": "RED DOG",
+    "site_no": null,
+    "lat": 68.03211111,
+    "lon": -162.89919444
+  },
+  {
+    "wx_id": "DLG",
+    "wx_type": "WXL",
+    "city": "DILLINGHAM",
+    "site_no": null,
+    "lat": 59.04466666,
+    "lon": -158.5055
+  },
+  {
+    "wx_id": "DUT",
+    "wx_type": "WXL",
+    "city": "UNALASKA",
+    "site_no": null,
+    "lat": 53.89653805,
+    "lon": -166.54352972
+  },
+  {
+    "wx_id": "DUY",
+    "wx_type": "WXL",
+    "city": "KONGIGANAK",
+    "site_no": null,
+    "lat": 59.96080555,
+    "lon": -162.88125
+  },
+  {
+    "wx_id": "EAA",
+    "wx_type": "WXL",
+    "city": "EAGLE",
+    "site_no": null,
+    "lat": 64.77616102,
+    "lon": -141.16352386
+  },
+  {
+    "wx_id": "EHM",
+    "wx_type": "WXL",
+    "city": "CAPE NEWENHAM",
+    "site_no": null,
+    "lat": 58.64642888,
+    "lon": -162.0627775
+  },
+  {
+    "wx_id": "EII",
+    "wx_type": "WXL",
+    "city": "EGEGIK",
+    "site_no": null,
+    "lat": 58.18549027,
+    "lon": -157.37542777
+  },
+  {
+    "wx_id": "ELI",
+    "wx_type": "WXL",
+    "city": "ELIM",
+    "site_no": null,
+    "lat": 64.61497222,
+    "lon": -162.27052777
+  },
+  {
+    "wx_id": "ELV",
+    "wx_type": "WXL",
+    "city": "ELFIN COVE",
+    "site_no": null,
+    "lat": 58.19518416,
+    "lon": -136.34739277
+  },
+  {
+    "wx_id": "ENA",
+    "wx_type": "WXL",
+    "city": "KENAI",
+    "site_no": null,
+    "lat": 60.57311111,
+    "lon": -151.245
+  },
+  {
+    "wx_id": "ENM",
+    "wx_type": "WXL",
+    "city": "EMMONAK",
+    "site_no": null,
+    "lat": 62.78613888,
+    "lon": -164.49075
+  },
+  {
+    "wx_id": "ENN",
+    "wx_type": "WXL",
+    "city": "NENANA",
+    "site_no": null,
+    "lat": 64.54727869,
+    "lon": -149.08717797
+  },
+  {
+    "wx_id": "ERW",
+    "wx_type": "WXL",
+    "city": "MERRILL PASS WEST",
+    "site_no": null,
+    "lat": 61.266,
+    "lon": -153.81894444
+  },
+  {
+    "wx_id": "ETM",
+    "wx_type": "WXL",
+    "city": "EAST SIMPSON",
+    "site_no": null,
+    "lat": 70.91627777,
+    "lon": -154.68669444
+  },
+  {
+    "wx_id": "FAI",
+    "wx_type": "WXL",
+    "city": "FAIRBANKS",
+    "site_no": null,
+    "lat": 64.81535555,
+    "lon": -147.85666666
+  },
+  {
+    "wx_id": "FIV",
+    "wx_type": "WXL",
+    "city": "FIVE FINGER",
+    "site_no": null,
+    "lat": 57.26633333,
+    "lon": -133.61838888
+  },
+  {
+    "wx_id": "FNR",
+    "wx_type": "WXL",
+    "city": "FUNTER BAY",
+    "site_no": null,
+    "lat": 58.25438583,
+    "lon": -134.89790666
+  },
+  {
+    "wx_id": "FRN",
+    "wx_type": "WXL",
+    "city": "FORT RICHARDSON (ANCHORAGE)",
+    "site_no": null,
+    "lat": 61.2658993,
+    "lon": -149.65330763
+  },
+  {
+    "wx_id": "FSP",
+    "wx_type": "WXL",
+    "city": "NIKOLAI",
+    "site_no": null,
+    "lat": 63.01547383,
+    "lon": -154.36672608
+  },
+  {
+    "wx_id": "FYU",
+    "wx_type": "WXL",
+    "city": "FORT YUKON",
+    "site_no": null,
+    "lat": 66.57241666,
+    "lon": -145.24633333
+  },
+  {
+    "wx_id": "GAL",
+    "wx_type": "WXL",
+    "city": "GALENA",
+    "site_no": null,
+    "lat": 64.73769905,
+    "lon": -156.92313586
+  },
+  {
+    "wx_id": "GAM",
+    "wx_type": "WXL",
+    "city": "GAMBELL",
+    "site_no": null,
+    "lat": 63.77033352,
+    "lon": -171.73146738
+  },
+  {
+    "wx_id": "GKN",
+    "wx_type": "WXL",
+    "city": "GULKANA",
+    "site_no": null,
+    "lat": 62.15494444,
+    "lon": -145.45433333
+  },
+  {
+    "wx_id": "GLV",
+    "wx_type": "WXL",
+    "city": "GOLOVIN",
+    "site_no": null,
+    "lat": 64.547848,
+    "lon": -163.01542433
+  },
+  {
+    "wx_id": "GST",
+    "wx_type": "WXL",
+    "city": "GUSTAVUS",
+    "site_no": null,
+    "lat": 58.42523941,
+    "lon": -135.70659769
+  },
+  {
+    "wx_id": "HCA",
+    "wx_type": "WXL",
+    "city": "HOLY CROSS",
+    "site_no": null,
+    "lat": 62.19049722,
+    "lon": -159.77484166
+  },
+  {
+    "wx_id": "HLA",
+    "wx_type": "WXL",
+    "city": "HUSLIA",
+    "site_no": null,
+    "lat": 65.69786111,
+    "lon": -156.35138888
+  },
+  {
+    "wx_id": "HNH",
+    "wx_type": "WXL",
+    "city": "HOONAH",
+    "site_no": null,
+    "lat": 58.09609138,
+    "lon": -135.4096975
+  },
+  {
+    "wx_id": "HNS",
+    "wx_type": "WXL",
+    "city": "HAINES",
+    "site_no": null,
+    "lat": 59.2428855,
+    "lon": -135.51142555
+  },
+  {
+    "wx_id": "HOM",
+    "wx_type": "WXL",
+    "city": "HOMER",
+    "site_no": null,
+    "lat": 59.64555555,
+    "lon": -151.47658333
+  },
+  {
+    "wx_id": "HPB",
+    "wx_type": "WXL",
+    "city": "HOOPER BAY",
+    "site_no": null,
+    "lat": 61.51920075,
+    "lon": -166.13803883
+  },
+  {
+    "wx_id": "HVI",
+    "wx_type": "WXL",
+    "city": "HEALY RIVER",
+    "site_no": null,
+    "lat": 63.86619444,
+    "lon": -148.96897222
+  },
+  {
+    "wx_id": "HYG",
+    "wx_type": "WXL",
+    "city": "HYDABURG",
+    "site_no": null,
+    "lat": 55.20631611,
+    "lon": -132.82831305
+  },
+  {
+    "wx_id": "HZZ",
+    "wx_type": "WXL",
+    "city": "HAYES RIVER",
+    "site_no": null,
+    "lat": 61.98277777,
+    "lon": -152.08555555
+  },
+  {
+    "wx_id": "IAN",
+    "wx_type": "WXL",
+    "city": "KIANA",
+    "site_no": null,
+    "lat": 66.975053,
+    "lon": -160.43741191
+  },
+  {
+    "wx_id": "IBN",
+    "wx_type": "WXL",
+    "city": "NABESNA",
+    "site_no": null,
+    "lat": 62.40184611,
+    "lon": -142.99546805
+  },
+  {
+    "wx_id": "IEC",
+    "wx_type": "WXL",
+    "city": "CHULITNA",
+    "site_no": null,
+    "lat": 62.88286111,
+    "lon": -149.60227777
+  },
+  {
+    "wx_id": "IEM",
+    "wx_type": "WXL",
+    "city": "WHITTIER",
+    "site_no": null,
+    "lat": 60.7772125,
+    "lon": -148.7215775
+  },
+  {
+    "wx_id": "IGG",
+    "wx_type": "WXL",
+    "city": "IGIUGIG",
+    "site_no": null,
+    "lat": 59.32404166,
+    "lon": -155.90177277
+  },
+  {
+    "wx_id": "IGT",
+    "wx_type": "WXL",
+    "city": "NIGHTMUTE",
+    "site_no": null,
+    "lat": 60.47032722,
+    "lon": -164.68564138
+  },
+  {
+    "wx_id": "IIK",
+    "wx_type": "WXL",
+    "city": "KIPNUK",
+    "site_no": null,
+    "lat": 59.93413236,
+    "lon": -164.03115886
+  },
+  {
+    "wx_id": "IKO",
+    "wx_type": "WXL",
+    "city": "NIKOLSKI",
+    "site_no": null,
+    "lat": 52.94166666,
+    "lon": -168.85
+  },
+  {
+    "wx_id": "ILI",
+    "wx_type": "WXL",
+    "city": "ILIAMNA",
+    "site_no": null,
+    "lat": 59.75557811,
+    "lon": -154.91775225
+  },
+  {
+    "wx_id": "INR",
+    "wx_type": "WXL",
+    "city": "MCKINLEY PARK",
+    "site_no": null,
+    "lat": 63.73259833,
+    "lon": -148.91063833
+  },
+  {
+    "wx_id": "IWK",
+    "wx_type": "WXL",
+    "city": "WALES",
+    "site_no": null,
+    "lat": 65.62255555,
+    "lon": -168.09497222
+  },
+  {
+    "wx_id": "IYS",
+    "wx_type": "WXL",
+    "city": "WASILLA",
+    "site_no": null,
+    "lat": 61.57165944,
+    "lon": -149.54029472
+  },
+  {
+    "wx_id": "IZY",
+    "wx_type": "WXL",
+    "city": "LAZY MOUNTAIN",
+    "site_no": null,
+    "lat": 61.63280555,
+    "lon": -149.03555555
+  },
+  {
+    "wx_id": "JNU",
+    "wx_type": "WXL",
+    "city": "JUNEAU",
+    "site_no": null,
+    "lat": 58.35497222,
+    "lon": -134.57627777
+  },
+  {
+    "wx_id": "JOH",
+    "wx_type": "WXL",
+    "city": "JOHNSTONE POINT",
+    "site_no": null,
+    "lat": 60.48094444,
+    "lon": -146.59933333
+  },
+  {
+    "wx_id": "JZZ",
+    "wx_type": "WXL",
+    "city": "KOLIGANEK",
+    "site_no": null,
+    "lat": 59.72664194,
+    "lon": -157.25947222
+  },
+  {
+    "wx_id": "KAE",
+    "wx_type": "WXL",
+    "city": "KAKE",
+    "site_no": null,
+    "lat": 56.97299638,
+    "lon": -133.94561472
+  },
+  {
+    "wx_id": "KAL",
+    "wx_type": "WXL",
+    "city": "KALTAG",
+    "site_no": null,
+    "lat": 64.31898,
+    "lon": -158.74130583
+  },
+  {
+    "wx_id": "KFP",
+    "wx_type": "WXL",
+    "city": "FALSE PASS",
+    "site_no": null,
+    "lat": 54.85022008,
+    "lon": -163.41250413
+  },
+  {
+    "wx_id": "KKA",
+    "wx_type": "WXL",
+    "city": "KOYUK",
+    "site_no": null,
+    "lat": 64.93948944,
+    "lon": -161.15426555
+  },
+  {
+    "wx_id": "KLG",
+    "wx_type": "WXL",
+    "city": "KALSKAG",
+    "site_no": null,
+    "lat": 61.53784722,
+    "lon": -160.33272777
+  },
+  {
+    "wx_id": "KNW",
+    "wx_type": "WXL",
+    "city": "NEW STUYAHOK",
+    "site_no": null,
+    "lat": 59.45616702,
+    "lon": -157.36899816
+  },
+  {
+    "wx_id": "KPC",
+    "wx_type": "WXL",
+    "city": "PORT CLARENCE",
+    "site_no": null,
+    "lat": 65.25366416,
+    "lon": -166.85851972
+  },
+  {
+    "wx_id": "KQA",
+    "wx_type": "WXL",
+    "city": "AKUTAN",
+    "site_no": null,
+    "lat": 54.14665,
+    "lon": -165.60906666
+  },
+  {
+    "wx_id": "KSM",
+    "wx_type": "WXL",
+    "city": "ST MARY'S",
+    "site_no": null,
+    "lat": 62.06782316,
+    "lon": -163.29853875
+  },
+  {
+    "wx_id": "KTN",
+    "wx_type": "WXL",
+    "city": "KETCHIKAN",
+    "site_no": null,
+    "lat": 55.35408333,
+    "lon": -131.71122222
+  },
+  {
+    "wx_id": "KTS",
+    "wx_type": "WXL",
+    "city": "BREVIG MISSION",
+    "site_no": null,
+    "lat": 65.33133333,
+    "lon": -166.46572222
+  },
+  {
+    "wx_id": "KVC",
+    "wx_type": "WXL",
+    "city": "KING COVE",
+    "site_no": null,
+    "lat": 55.11451052,
+    "lon": -162.27081447
+  },
+  {
+    "wx_id": "KVL",
+    "wx_type": "WXL",
+    "city": "KIVALINA",
+    "site_no": null,
+    "lat": 67.73613888,
+    "lon": -164.5635
+  },
+  {
+    "wx_id": "KWT",
+    "wx_type": "WXL",
+    "city": "KWETHLUK",
+    "site_no": null,
+    "lat": 60.79033333,
+    "lon": -161.44369444
+  },
+  {
+    "wx_id": "LHD",
+    "wx_type": "WXL",
+    "city": "ANCHORAGE",
+    "site_no": null,
+    "lat": 61.18,
+    "lon": -149.97194444
+  },
+  {
+    "wx_id": "LNI",
+    "wx_type": "WXL",
+    "city": "LONELY",
+    "site_no": null,
+    "lat": 70.90880555,
+    "lon": -153.25916666
+  },
+  {
+    "wx_id": "LUR",
+    "wx_type": "WXL",
+    "city": "CAPE LISBURNE",
+    "site_no": null,
+    "lat": 68.87512777,
+    "lon": -166.11108194
+  },
+  {
+    "wx_id": "LVR",
+    "wx_type": "WXL",
+    "city": "BIG RIVER LAKES",
+    "site_no": null,
+    "lat": 60.81608333,
+    "lon": -152.30222222
+  },
+  {
+    "wx_id": "MBA",
+    "wx_type": "WXL",
+    "city": "MANOKOTAK",
+    "site_no": null,
+    "lat": 58.93205833,
+    "lon": -158.90189722
+  },
+  {
+    "wx_id": "MCG",
+    "wx_type": "WXL",
+    "city": "MC GRATH",
+    "site_no": null,
+    "lat": 62.952785,
+    "lon": -155.60705083
+  },
+  {
+    "wx_id": "MDO",
+    "wx_type": "WXL",
+    "city": "MIDDLETON ISLAND",
+    "site_no": null,
+    "lat": 59.43166666,
+    "lon": -146.33777777
+  },
+  {
+    "wx_id": "MHM",
+    "wx_type": "WXL",
+    "city": "MINCHUMINA",
+    "site_no": null,
+    "lat": 63.88597222,
+    "lon": -152.30183333
+  },
+  {
+    "wx_id": "MOU",
+    "wx_type": "WXL",
+    "city": "MOUNTAIN VILLAGE",
+    "site_no": null,
+    "lat": 62.09477777,
+    "lon": -163.68286111
+  },
+  {
+    "wx_id": "MRI",
+    "wx_type": "WXL",
+    "city": "ANCHORAGE",
+    "site_no": null,
+    "lat": 61.21532202,
+    "lon": -149.85043611
+  },
+  {
+    "wx_id": "MTM",
+    "wx_type": "WXL",
+    "city": "METLAKATLA",
+    "site_no": null,
+    "lat": 55.13104527,
+    "lon": -131.5780675
+  },
+  {
+    "wx_id": "MXY",
+    "wx_type": "WXL",
+    "city": "MCCARTHY",
+    "site_no": null,
+    "lat": 61.42872222,
+    "lon": -142.92677777
+  },
+  {
+    "wx_id": "MYU",
+    "wx_type": "WXL",
+    "city": "MEKORYUK",
+    "site_no": null,
+    "lat": 60.37142,
+    "lon": -166.27060833
+  },
+  {
+    "wx_id": "NUL",
+    "wx_type": "WXL",
+    "city": "NULATO",
+    "site_no": null,
+    "lat": 64.73041111,
+    "lon": -158.07517222
+  },
+  {
+    "wx_id": "ODK",
+    "wx_type": "WXL",
+    "city": "KODIAK",
+    "site_no": null,
+    "lat": 57.77502777,
+    "lon": -152.33977777
+  },
+  {
+    "wx_id": "OME",
+    "wx_type": "WXL",
+    "city": "NOME",
+    "site_no": null,
+    "lat": 64.51116202,
+    "lon": -165.44001455
+  },
+  {
+    "wx_id": "OOK",
+    "wx_type": "WXL",
+    "city": "TOKSOOK BAY",
+    "site_no": null,
+    "lat": 60.53675569,
+    "lon": -165.08866952
+  },
+  {
+    "wx_id": "ORT",
+    "wx_type": "WXL",
+    "city": "NORTHWAY",
+    "site_no": null,
+    "lat": 62.96116666,
+    "lon": -141.92808333
+  },
+  {
+    "wx_id": "OTZ",
+    "wx_type": "WXL",
+    "city": "KOTZEBUE",
+    "site_no": null,
+    "lat": 66.88469444,
+    "lon": -162.5985
+  },
+  {
+    "wx_id": "OUL",
+    "wx_type": "WXL",
+    "city": "NELSON LAGOON",
+    "site_no": null,
+    "lat": 56.00753611,
+    "lon": -161.16036722
+  },
+  {
+    "wx_id": "PABA",
+    "wx_type": "WXL",
+    "city": "BARTER ISLAND",
+    "site_no": null,
+    "lat": 70.13455555,
+    "lon": -143.58111111
+  },
+  {
+    "wx_id": "PACZ",
+    "wx_type": "WXL",
+    "city": "CAPE ROMANZOF",
+    "site_no": null,
+    "lat": 61.77919444,
+    "lon": -166.03736111
+  },
+  {
+    "wx_id": "PAED",
+    "wx_type": "WXL",
+    "city": "ELMENDORF AFB",
+    "site_no": null,
+    "lat": 61.25111111,
+    "lon": -149.79219444
+  },
+  {
+    "wx_id": "PAEH",
+    "wx_type": "WXL",
+    "city": "CAPE NEWENHAM AFS",
+    "site_no": null,
+    "lat": 58.64419444,
+    "lon": -162.06055555
+  },
+  {
+    "wx_id": "PAEI",
+    "wx_type": "WXL",
+    "city": "EIELSON AFB",
+    "site_no": null,
+    "lat": 64.66791666,
+    "lon": -147.09905555
+  },
+  {
+    "wx_id": "PAFA",
+    "wx_type": "WXL",
+    "city": "FAIRBANKS",
+    "site_no": null,
+    "lat": 64.80005555,
+    "lon": -148.01197222
+  },
+  {
+    "wx_id": "PAFB",
+    "wx_type": "WXL",
+    "city": "WAINWRIGHT AFB",
+    "site_no": null,
+    "lat": 64.83791666,
+    "lon": -147.61575
+  },
+  {
+    "wx_id": "PAFR",
+    "wx_type": "WXL",
+    "city": "BRYANT AHP",
+    "site_no": null,
+    "lat": 61.26111111,
+    "lon": -149.65719444
+  },
+  {
+    "wx_id": "PAIM",
+    "wx_type": "WXL",
+    "city": "INDIAN MOUNTAIN AFS",
+    "site_no": null,
+    "lat": 65.99447222,
+    "lon": -153.70594444
+  },
+  {
+    "wx_id": "PAKN",
+    "wx_type": "WXL",
+    "city": "KING SALMON",
+    "site_no": null,
+    "lat": 58.72469444,
+    "lon": -156.75211111
+  },
+  {
+    "wx_id": "PALU",
+    "wx_type": "WXL",
+    "city": "CAPE LISBURNE AFS",
+    "site_no": null,
+    "lat": 68.87430555,
+    "lon": -166.11141666
+  },
+  {
+    "wx_id": "PANC",
+    "wx_type": "WXL",
+    "city": "ANCHORAGE",
+    "site_no": null,
+    "lat": 61.15080555,
+    "lon": -150.20658333
+  },
+  {
+    "wx_id": "PAOM",
+    "wx_type": "WXL",
+    "city": "NOME",
+    "site_no": null,
+    "lat": 64.48516666,
+    "lon": -165.25405555
+  },
+  {
+    "wx_id": "PAQ",
+    "wx_type": "WXL",
+    "city": "PALMER",
+    "site_no": null,
+    "lat": 61.59503888,
+    "lon": -149.09179166
+  },
+  {
+    "wx_id": "PASV",
+    "wx_type": "WXL",
+    "city": "SPARREVOHN AFS",
+    "site_no": null,
+    "lat": 61.10097222,
+    "lon": -155.59394444
+  },
+  {
+    "wx_id": "PASY",
+    "wx_type": "WXL",
+    "city": "SHEMYA AFB",
+    "site_no": null,
+    "lat": 52.71038888,
+    "lon": 174.11633333
+  },
+  {
+    "wx_id": "PATC",
+    "wx_type": "WXL",
+    "city": "TIN CITY AFS",
+    "site_no": null,
+    "lat": 65.56088888,
+    "lon": -167.92277777
+  },
+  {
+    "wx_id": "PATL",
+    "wx_type": "WXL",
+    "city": "TATALINA",
+    "site_no": null,
+    "lat": 62.89602777,
+    "lon": -155.97902777
+  },
+  {
+    "wx_id": "PBV",
+    "wx_type": "WXL",
+    "city": "ST GEORGE",
+    "site_no": null,
+    "lat": 56.57483888,
+    "lon": -169.66257222
+  },
+  {
+    "wx_id": "PEV",
+    "wx_type": "WXL",
+    "city": "PERRYVILLE",
+    "site_no": null,
+    "lat": 55.90955555,
+    "lon": -159.15952777
+  },
+  {
+    "wx_id": "PHO",
+    "wx_type": "WXL",
+    "city": "POINT HOPE",
+    "site_no": null,
+    "lat": 68.344425,
+    "lon": -166.79989722
+  },
+  {
+    "wx_id": "PIZ",
+    "wx_type": "WXL",
+    "city": "POINT LAY",
+    "site_no": null,
+    "lat": 69.732875,
+    "lon": -163.00534166
+  },
+  {
+    "wx_id": "PJA",
+    "wx_type": "WXL",
+    "city": "PORT ALSWORTH",
+    "site_no": null,
+    "lat": 60.19933333,
+    "lon": -154.33552777
+  },
+  {
+    "wx_id": "PNP",
+    "wx_type": "WXL",
+    "city": "PILOT POINT",
+    "site_no": null,
+    "lat": 57.58038055,
+    "lon": -157.57195694
+  },
+  {
+    "wx_id": "PPC",
+    "wx_type": "WXL",
+    "city": "PROSPECT CREEK",
+    "site_no": null,
+    "lat": 66.81404977,
+    "lon": -150.64359977
+  },
+  {
+    "wx_id": "PSG",
+    "wx_type": "WXL",
+    "city": "PETERSBURG",
+    "site_no": null,
+    "lat": 56.80165194,
+    "lon": -132.94527805
+  },
+  {
+    "wx_id": "PTH",
+    "wx_type": "WXL",
+    "city": "PORT HEIDEN",
+    "site_no": null,
+    "lat": 56.95910111,
+    "lon": -158.63336194
+  },
+  {
+    "wx_id": "PTI",
+    "wx_type": "WXL",
+    "city": "PUNTILLA LAKE",
+    "site_no": null,
+    "lat": 62.07330555,
+    "lon": -152.73308333
+  },
+  {
+    "wx_id": "PTU",
+    "wx_type": "WXL",
+    "city": "PLATINUM",
+    "site_no": null,
+    "lat": 59.01573611,
+    "lon": -161.82521111
+  },
+  {
+    "wx_id": "PTZ",
+    "wx_type": "WXL",
+    "city": "DEADHORSE",
+    "site_no": null,
+    "lat": 70.13936388,
+    "lon": -146.27768055
+  },
+  {
+    "wx_id": "PUO",
+    "wx_type": "WXL",
+    "city": "PRUDHOE BAY",
+    "site_no": null,
+    "lat": 70.25180555,
+    "lon": -148.35802777
+  },
+  {
+    "wx_id": "PXK",
+    "wx_type": "WXL",
+    "city": "PAXSON",
+    "site_no": null,
+    "lat": 63.02458,
+    "lon": -145.50055083
+  },
+  {
+    "wx_id": "RBY",
+    "wx_type": "WXL",
+    "city": "RUBY",
+    "site_no": null,
+    "lat": 64.73080833,
+    "lon": -155.46257222
+  },
+  {
+    "wx_id": "RSH",
+    "wx_type": "WXL",
+    "city": "RUSSIAN MISSION",
+    "site_no": null,
+    "lat": 61.77488888,
+    "lon": -161.31938888
+  },
+  {
+    "wx_id": "SCC",
+    "wx_type": "WXL",
+    "city": "DEADHORSE",
+    "site_no": null,
+    "lat": 70.19554586,
+    "lon": -148.46579011
+  },
+  {
+    "wx_id": "SCM",
+    "wx_type": "WXL",
+    "city": "SCAMMON BAY",
+    "site_no": null,
+    "lat": 61.84461808,
+    "lon": -165.58098819
+  },
+  {
+    "wx_id": "SDP",
+    "wx_type": "WXL",
+    "city": "SAND POINT",
+    "site_no": null,
+    "lat": 55.31369444,
+    "lon": -160.52141666
+  },
+  {
+    "wx_id": "SGY",
+    "wx_type": "WXL",
+    "city": "SKAGWAY",
+    "site_no": null,
+    "lat": 59.46,
+    "lon": -135.31555555
+  },
+  {
+    "wx_id": "SHG",
+    "wx_type": "WXL",
+    "city": "SHUNGNAK",
+    "site_no": null,
+    "lat": 66.88808333,
+    "lon": -157.16241666
+  },
+  {
+    "wx_id": "SHH",
+    "wx_type": "WXL",
+    "city": "SHISHMAREF",
+    "site_no": null,
+    "lat": 66.25206111,
+    "lon": -166.08119444
+  },
+  {
+    "wx_id": "SHX",
+    "wx_type": "WXL",
+    "city": "SHAGELUK",
+    "site_no": null,
+    "lat": 62.68829722,
+    "lon": -159.56673055
+  },
+  {
+    "wx_id": "SIT",
+    "wx_type": "WXL",
+    "city": "SITKA",
+    "site_no": null,
+    "lat": 57.04713888,
+    "lon": -135.36158333
+  },
+  {
+    "wx_id": "SKW",
+    "wx_type": "WXL",
+    "city": "SKWENTNA",
+    "site_no": null,
+    "lat": 61.965295,
+    "lon": -151.19136611
+  },
+  {
+    "wx_id": "SLQ",
+    "wx_type": "WXL",
+    "city": "SLEETMUTE",
+    "site_no": null,
+    "lat": 61.70180166,
+    "lon": -157.16820305
+  },
+  {
+    "wx_id": "SMK",
+    "wx_type": "WXL",
+    "city": "ST MICHAEL",
+    "site_no": null,
+    "lat": 63.49005555,
+    "lon": -162.11038888
+  },
+  {
+    "wx_id": "SMU",
+    "wx_type": "WXL",
+    "city": "SHEEP MOUNTAIN",
+    "site_no": null,
+    "lat": 61.81198944,
+    "lon": -147.50692194
+  },
+  {
+    "wx_id": "SNP",
+    "wx_type": "WXL",
+    "city": "ST PAUL ISLAND",
+    "site_no": null,
+    "lat": 57.16630555,
+    "lon": -170.22255555
+  },
+  {
+    "wx_id": "SOV",
+    "wx_type": "WXL",
+    "city": "SELDOVIA",
+    "site_no": null,
+    "lat": 59.44390555,
+    "lon": -151.70504166
+  },
+  {
+    "wx_id": "SSR",
+    "wx_type": "WXL",
+    "city": "SISTERS ISLAND",
+    "site_no": null,
+    "lat": 58.17766666,
+    "lon": -135.25886111
+  },
+  {
+    "wx_id": "SVA",
+    "wx_type": "WXL",
+    "city": "SAVOONGA",
+    "site_no": null,
+    "lat": 63.68627777,
+    "lon": -170.49316666
+  },
+  {
+    "wx_id": "SWD",
+    "wx_type": "WXL",
+    "city": "SEWARD",
+    "site_no": null,
+    "lat": 60.13008055,
+    "lon": -149.41684444
+  },
+  {
+    "wx_id": "SXQ",
+    "wx_type": "WXL",
+    "city": "SOLDOTNA",
+    "site_no": null,
+    "lat": 60.47631388,
+    "lon": -151.02623611
+  },
+  {
+    "wx_id": "TAL",
+    "wx_type": "WXL",
+    "city": "TANANA",
+    "site_no": null,
+    "lat": 65.17439527,
+    "lon": -152.10938861
+  },
+  {
+    "wx_id": "TER",
+    "wx_type": "WXL",
+    "city": "TELLER",
+    "site_no": null,
+    "lat": 65.24177175,
+    "lon": -166.34446177
+  },
+  {
+    "wx_id": "TKA",
+    "wx_type": "WXL",
+    "city": "TALKEETNA",
+    "site_no": null,
+    "lat": 62.31981944,
+    "lon": -150.09741327
+  },
+  {
+    "wx_id": "TOG",
+    "wx_type": "WXL",
+    "city": "TOGIAK VILLAGE",
+    "site_no": null,
+    "lat": 59.05362611,
+    "lon": -160.39692416
+  },
+  {
+    "wx_id": "TTW",
+    "wx_type": "WXL",
+    "city": "CANTWELL",
+    "site_no": null,
+    "lat": 63.39120472,
+    "lon": -148.95561638
+  },
+  {
+    "wx_id": "UBW",
+    "wx_type": "WXL",
+    "city": "KUPARUK",
+    "site_no": null,
+    "lat": 70.33081861,
+    "lon": -149.59755472
+  },
+  {
+    "wx_id": "UMM",
+    "wx_type": "WXL",
+    "city": "SUMMIT",
+    "site_no": null,
+    "lat": 63.33147944,
+    "lon": -149.12728333
+  },
+  {
+    "wx_id": "UMT",
+    "wx_type": "WXL",
+    "city": "UMIAT",
+    "site_no": null,
+    "lat": 69.37108722,
+    "lon": -152.13565222
+  },
+  {
+    "wx_id": "UNK",
+    "wx_type": "WXL",
+    "city": "UNALAKLEET",
+    "site_no": null,
+    "lat": 63.8885,
+    "lon": -160.79911111
+  },
+  {
+    "wx_id": "VAK",
+    "wx_type": "WXL",
+    "city": "CHEVAK",
+    "site_no": null,
+    "lat": 61.53642302,
+    "lon": -165.60265905
+  },
+  {
+    "wx_id": "VDZ",
+    "wx_type": "WXL",
+    "city": "VALDEZ",
+    "site_no": null,
+    "lat": 61.13237283,
+    "lon": -146.25104311
+  },
+  {
+    "wx_id": "VTM",
+    "wx_type": "WXL",
+    "city": "MONTAGUE ISLAND",
+    "site_no": null,
+    "lat": 59.88333333,
+    "lon": -147.75
+  },
+  {
+    "wx_id": "VWS",
+    "wx_type": "WXL",
+    "city": "VALDEZ",
+    "site_no": null,
+    "lat": 61.13502777,
+    "lon": -146.25202777
+  },
+  {
+    "wx_id": "WCR",
+    "wx_type": "WXL",
+    "city": "CHANDALAR LAKE",
+    "site_no": null,
+    "lat": 67.50451666,
+    "lon": -148.48322222
+  },
+  {
+    "wx_id": "WLK",
+    "wx_type": "WXL",
+    "city": "SELAWIK",
+    "site_no": null,
+    "lat": 66.6,
+    "lon": -159.98611111
+  },
+  {
+    "wx_id": "WMO",
+    "wx_type": "WXL",
+    "city": "WHITE MOUNTAIN",
+    "site_no": null,
+    "lat": 64.68919444,
+    "lon": -163.41275
+  },
+  {
+    "wx_id": "WNA",
+    "wx_type": "WXL",
+    "city": "NAPAKIAK",
+    "site_no": null,
+    "lat": 60.69033333,
+    "lon": -161.9785
+  },
+  {
+    "wx_id": "WRG",
+    "wx_type": "WXL",
+    "city": "WRANGELL",
+    "site_no": null,
+    "lat": 56.48432583,
+    "lon": -132.36982416
+  },
+  {
+    "wx_id": "WSN",
+    "wx_type": "WXL",
+    "city": "SOUTH NAKNEK",
+    "site_no": null,
+    "lat": 58.70208333,
+    "lon": -157.00258333
+  },
+  {
+    "wx_id": "WTK",
+    "wx_type": "WXL",
+    "city": "NOATAK",
+    "site_no": null,
+    "lat": 67.56654444,
+    "lon": -162.97663333
+  },
+  {
+    "wx_id": "YAK",
+    "wx_type": "WXL",
+    "city": "YAKUTAT",
+    "site_no": null,
+    "lat": 59.51208925,
+    "lon": -139.67099655
+  },
+  {
+    "wx_id": "Z13",
+    "wx_type": "WXL",
+    "city": "AKIACHAK",
+    "site_no": null,
+    "lat": 60.91561111,
+    "lon": -161.48841666
+  },
+  {
+    "wx_id": "ZAN",
+    "wx_type": "WXL",
+    "city": "ANCHORAGE",
+    "site_no": null,
+    "lat": 61.16611111,
+    "lon": -149.98555555
+  }
+]

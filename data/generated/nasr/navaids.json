@@ -1,0 +1,713 @@
+[
+  {
+    "nav_id": "ADK",
+    "nav_type": "NDB/DME",
+    "name": "MOUNT MOFFETT",
+    "city": "ADAK ISLAND",
+    "status": "OPERATIONAL IFR",
+    "lat": 51.87187647,
+    "lon": -176.6759875
+  },
+  {
+    "nav_id": "AKN",
+    "nav_type": "VORTAC",
+    "name": "KING SALMON",
+    "city": "KING SALMON",
+    "status": "OPERATIONAL IFR",
+    "lat": 58.72471258,
+    "lon": -156.75234675
+  },
+  {
+    "nav_id": "AKW",
+    "nav_type": "DME",
+    "name": "KLAWOCK",
+    "city": "KLAWOCK",
+    "status": "OPERATIONAL IFR",
+    "lat": 55.56862102,
+    "lon": -133.08139586
+  },
+  {
+    "nav_id": "ANC",
+    "nav_type": "VOT",
+    "name": "ANCHORAGE",
+    "city": "ANCHORAGE",
+    "status": "OPERATIONAL IFR",
+    "lat": 61.16666855,
+    "lon": -149.99453897
+  },
+  {
+    "nav_id": "ANI",
+    "nav_type": "NDB",
+    "name": "ANIAK",
+    "city": "ANIAK",
+    "status": "OPERATIONAL IFR",
+    "lat": 61.59015666,
+    "lon": -159.59789272
+  },
+  {
+    "nav_id": "ANN",
+    "nav_type": "VOR/DME",
+    "name": "ANNETTE ISLAND",
+    "city": "ANNETTE",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 55.06040861,
+    "lon": -131.57839944
+  },
+  {
+    "nav_id": "BER",
+    "nav_type": "TACAN",
+    "name": "ADAK",
+    "city": "ADAK ISLAND",
+    "status": "OPERATIONAL IFR",
+    "lat": 51.87123055,
+    "lon": -176.67411111
+  },
+  {
+    "nav_id": "BET",
+    "nav_type": "VORTAC",
+    "name": "BETHEL",
+    "city": "BETHEL",
+    "status": "OPERATIONAL IFR",
+    "lat": 60.784837,
+    "lon": -161.82432983
+  },
+  {
+    "nav_id": "BGQ",
+    "nav_type": "VORTAC",
+    "name": "BIG LAKE",
+    "city": "BIG LAKE",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 61.5694325,
+    "lon": -149.96715905
+  },
+  {
+    "nav_id": "BIG",
+    "nav_type": "VORTAC",
+    "name": "BIG DELTA",
+    "city": "DELTA JUNCTION FT GREELY",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 64.00446111,
+    "lon": -145.71724722
+  },
+  {
+    "nav_id": "BKA",
+    "nav_type": "VORTAC",
+    "name": "BIORKA ISLAND",
+    "city": "SITKA",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 56.85940944,
+    "lon": -135.55131222
+  },
+  {
+    "nav_id": "BRW",
+    "nav_type": "VOR/DME",
+    "name": "BARROW",
+    "city": "UTQIAGVIK",
+    "status": "OPERATIONAL IFR",
+    "lat": 71.2734263,
+    "lon": -156.7881178
+  },
+  {
+    "nav_id": "BTT",
+    "nav_type": "VOR/DME",
+    "name": "BETTLES",
+    "city": "BETTLES",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 66.90500841,
+    "lon": -151.53588286
+  },
+  {
+    "nav_id": "CDB",
+    "nav_type": "VORTAC",
+    "name": "COLD BAY",
+    "city": "COLD BAY",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 55.26729461,
+    "lon": -162.77399627
+  },
+  {
+    "nav_id": "CGL",
+    "nav_type": "NDB",
+    "name": "COGHLAN ISLAND",
+    "city": "COGHLAN ISLAND",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 58.35932547,
+    "lon": -134.699451
+  },
+  {
+    "nav_id": "CMJ",
+    "nav_type": "NDB",
+    "name": "CLAM COVE",
+    "city": "KETCHIKAN",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 55.34217341,
+    "lon": -131.69076516
+  },
+  {
+    "nav_id": "CRN",
+    "nav_type": "NDB",
+    "name": "CAIRN MOUNTAIN",
+    "city": "SPARREVOHN",
+    "status": "OPERATIONAL IFR",
+    "lat": 61.10175,
+    "lon": -155.56864722
+  },
+  {
+    "nav_id": "CUN",
+    "nav_type": "NDB",
+    "name": "CHENA",
+    "city": "FAIRBANKS",
+    "status": "OPERATIONAL IFR",
+    "lat": 64.83858402,
+    "lon": -147.49507838
+  },
+  {
+    "nav_id": "CZF",
+    "nav_type": "DME",
+    "name": "CAPE ROMANZOF",
+    "city": "CAPE ROMANZOF",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 61.77601433,
+    "lon": -166.04343716
+  },
+  {
+    "nav_id": "CZF",
+    "nav_type": "NDB",
+    "name": "CAPE ROMANZOF",
+    "city": "CAPE ROMANZOF",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 61.79037827,
+    "lon": -165.9700603
+  },
+  {
+    "nav_id": "DGG",
+    "nav_type": "NDB/DME",
+    "name": "RED DOG",
+    "city": "RED DOG",
+    "status": "OPERATIONAL IFR",
+    "lat": 68.03248611,
+    "lon": -162.90416944
+  },
+  {
+    "nav_id": "DJN",
+    "nav_type": "NDB",
+    "name": "DELTA JUNCTION",
+    "city": "DELTA JUNCTION",
+    "status": "OPERATIONAL IFR",
+    "lat": 64.02345638,
+    "lon": -145.68682666
+  },
+  {
+    "nav_id": "DLG",
+    "nav_type": "VOR/DME",
+    "name": "DILLINGHAM",
+    "city": "DILLINGHAM",
+    "status": "OPERATIONAL IFR",
+    "lat": 58.99423375,
+    "lon": -158.55221955
+  },
+  {
+    "nav_id": "DUT",
+    "nav_type": "NDB/DME",
+    "name": "DUTCH HARBOR",
+    "city": "UNALASKA",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 53.90514602,
+    "lon": -166.54786775
+  },
+  {
+    "nav_id": "ECH",
+    "nav_type": "VOT",
+    "name": "KETCHIKAN",
+    "city": "KETCHIKAN",
+    "status": "OPERATIONAL IFR",
+    "lat": 55.35678161,
+    "lon": -131.70923172
+  },
+  {
+    "nav_id": "EDF",
+    "nav_type": "TACAN",
+    "name": "ELMENDORF",
+    "city": "ANCHORAGE",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 61.25500833,
+    "lon": -149.769175
+  },
+  {
+    "nav_id": "EEF",
+    "nav_type": "NDB",
+    "name": "ELEPHANT",
+    "city": "SISTERS ISLAND",
+    "status": "OPERATIONAL IFR",
+    "lat": 58.17096638,
+    "lon": -135.2579175
+  },
+  {
+    "nav_id": "EHM",
+    "nav_type": "NDB/DME",
+    "name": "CAPE NEWENHAM",
+    "city": "CAPE NEWENHAM",
+    "status": "OPERATIONAL IFR",
+    "lat": 58.65602222,
+    "lon": -162.07374444
+  },
+  {
+    "nav_id": "EIL",
+    "nav_type": "TACAN",
+    "name": "EIELSON",
+    "city": "FAIRBANKS",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 64.65379444,
+    "lon": -147.09397777
+  },
+  {
+    "nav_id": "ELF",
+    "nav_type": "NDB",
+    "name": "ELFEE",
+    "city": "COLD BAY",
+    "status": "OPERATIONAL IFR",
+    "lat": 55.29614947,
+    "lon": -162.78924052
+  },
+  {
+    "nav_id": "ENA",
+    "nav_type": "VOR/DME",
+    "name": "KENAI",
+    "city": "KENAI",
+    "status": "OPERATIONAL IFR",
+    "lat": 60.61470211,
+    "lon": -151.19524266
+  },
+  {
+    "nav_id": "ENM",
+    "nav_type": "VOR/DME",
+    "name": "EMMONAK",
+    "city": "EMMONAK",
+    "status": "OPERATIONAL IFR",
+    "lat": 62.78458847,
+    "lon": -164.48753397
+  },
+  {
+    "nav_id": "ENN",
+    "nav_type": "VORTAC",
+    "name": "NENANA",
+    "city": "NENANA",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 64.59000691,
+    "lon": -149.07285783
+  },
+  {
+    "nav_id": "FAI",
+    "nav_type": "VORTAC",
+    "name": "FAIRBANKS",
+    "city": "FAIRBANKS",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 64.80007047,
+    "lon": -148.01197588
+  },
+  {
+    "nav_id": "FYU",
+    "nav_type": "VORTAC",
+    "name": "FORT YUKON",
+    "city": "FORT YUKON",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 66.57425377,
+    "lon": -145.27665708
+  },
+  {
+    "nav_id": "GAL",
+    "nav_type": "VOR/DME",
+    "name": "GALENA",
+    "city": "GALENA",
+    "status": "OPERATIONAL IFR",
+    "lat": 64.73812777,
+    "lon": -156.77713611
+  },
+  {
+    "nav_id": "GAM",
+    "nav_type": "DME",
+    "name": "GAMBELL",
+    "city": "GAMBELL",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 63.7818755,
+    "lon": -171.73677822
+  },
+  {
+    "nav_id": "GCR",
+    "nav_type": "NDB",
+    "name": "GLACIER RIVER",
+    "city": "CORDOVA",
+    "status": "OPERATIONAL IFR",
+    "lat": 60.49875625,
+    "lon": -145.47446722
+  },
+  {
+    "nav_id": "GKN",
+    "nav_type": "VOR/DME",
+    "name": "GULKANA",
+    "city": "GULKANA",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 62.15375305,
+    "lon": -145.44736494
+  },
+  {
+    "nav_id": "HBT",
+    "nav_type": "NDB/DME",
+    "name": "BORLAND",
+    "city": "SAND POINT",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 55.31566647,
+    "lon": -160.51839427
+  },
+  {
+    "nav_id": "HOM",
+    "nav_type": "VOR/DME",
+    "name": "HOMER",
+    "city": "HOMER",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 59.70942916,
+    "lon": -151.45659894
+  },
+  {
+    "nav_id": "HPB",
+    "nav_type": "VOR/DME",
+    "name": "HOOPER BAY",
+    "city": "HOOPER BAY",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 61.51434738,
+    "lon": -166.13448055
+  },
+  {
+    "nav_id": "HSL",
+    "nav_type": "VOR/DME",
+    "name": "HUSLIA",
+    "city": "HUSLIA",
+    "status": "OPERATIONAL IFR",
+    "lat": 65.70787619,
+    "lon": -156.36308652
+  },
+  {
+    "nav_id": "ICW",
+    "nav_type": "NDB",
+    "name": "ICE POOL",
+    "city": "NENANA",
+    "status": "OPERATIONAL IFR",
+    "lat": 64.5456913,
+    "lon": -149.07687688
+  },
+  {
+    "nav_id": "ILI",
+    "nav_type": "NDB/DME",
+    "name": "ILIAMNA",
+    "city": "ILIAMNA",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 59.74807711,
+    "lon": -154.90963925
+  },
+  {
+    "nav_id": "JNU",
+    "nav_type": "VOT",
+    "name": "JUNEAU",
+    "city": "JUNEAU",
+    "status": "OPERATIONAL IFR",
+    "lat": 58.35914722,
+    "lon": -134.63325277
+  },
+  {
+    "nav_id": "JOH",
+    "nav_type": "VOR/DME",
+    "name": "JOHNSTONE POINT",
+    "city": "JOHNSTONE POINT",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 60.48095222,
+    "lon": -146.59933527
+  },
+  {
+    "nav_id": "LUR",
+    "nav_type": "NDB/DME",
+    "name": "CAPE LISBURNE",
+    "city": "CAPE LISBURNE",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 68.87125441,
+    "lon": -166.07600402
+  },
+  {
+    "nav_id": "LVD",
+    "nav_type": "VOR/DME",
+    "name": "LEVEL ISLAND",
+    "city": "LEVEL ISLAND",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 56.46770888,
+    "lon": -133.08311361
+  },
+  {
+    "nav_id": "MCG",
+    "nav_type": "VORTAC",
+    "name": "MC GRATH",
+    "city": "MC GRATH",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 62.95103219,
+    "lon": -155.61138
+  },
+  {
+    "nav_id": "MDO",
+    "nav_type": "VOR/DME",
+    "name": "MIDDLETON ISLAND",
+    "city": "MIDDLETON ISLAND",
+    "status": "OPERATIONAL IFR",
+    "lat": 59.42180444,
+    "lon": -146.350015
+  },
+  {
+    "nav_id": "MNL",
+    "nav_type": "NDB",
+    "name": "MINERAL CREEK",
+    "city": "VALDEZ",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 61.1242263,
+    "lon": -146.3522403
+  },
+  {
+    "nav_id": "MOS",
+    "nav_type": "VOR/DME",
+    "name": "MOSES POINT",
+    "city": "ELIM",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 64.69652463,
+    "lon": -162.07126791
+  },
+  {
+    "nav_id": "MRI",
+    "nav_type": "VOT",
+    "name": "ANCHORAGE",
+    "city": "ANCHORAGE",
+    "status": "OPERATIONAL IFR",
+    "lat": 61.21699433,
+    "lon": -149.84431977
+  },
+  {
+    "nav_id": "OCC",
+    "nav_type": "NDB",
+    "name": "OCEAN CAPE",
+    "city": "YAKUTAT",
+    "status": "OPERATIONAL IFR",
+    "lat": 59.54363908,
+    "lon": -139.72817058
+  },
+  {
+    "nav_id": "ODK",
+    "nav_type": "VOR/DME",
+    "name": "KODIAK",
+    "city": "KODIAK",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 57.775036,
+    "lon": -152.33983997
+  },
+  {
+    "nav_id": "OME",
+    "nav_type": "VOR/DME",
+    "name": "NOME",
+    "city": "NOME",
+    "status": "OPERATIONAL IFR",
+    "lat": 64.48510891,
+    "lon": -165.25317372
+  },
+  {
+    "nav_id": "OQK",
+    "nav_type": "NDB/DME",
+    "name": "NOATAK",
+    "city": "NOATAK",
+    "status": "OPERATIONAL IFR",
+    "lat": 67.57011188,
+    "lon": -162.97262566
+  },
+  {
+    "nav_id": "ORT",
+    "nav_type": "VORTAC",
+    "name": "NORTHWAY",
+    "city": "NORTHWAY",
+    "status": "OPERATIONAL IFR",
+    "lat": 62.94719941,
+    "lon": -141.91260808
+  },
+  {
+    "nav_id": "OTZ",
+    "nav_type": "VOR/DME",
+    "name": "KOTZEBUE",
+    "city": "KOTZEBUE",
+    "status": "OPERATIONAL IFR",
+    "lat": 66.88568202,
+    "lon": -162.53993741
+  },
+  {
+    "nav_id": "PDN",
+    "nav_type": "NDB/DME",
+    "name": "PORT HEIDEN",
+    "city": "PORT HEIDEN",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 56.95428333,
+    "lon": -158.64756666
+  },
+  {
+    "nav_id": "PYC",
+    "nav_type": "NDB",
+    "name": "PITSAND",
+    "city": "KUPARUK",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 70.32804,
+    "lon": -149.63533361
+  },
+  {
+    "nav_id": "RWO",
+    "nav_type": "NDB",
+    "name": "WOODY ISLAND",
+    "city": "KODIAK",
+    "status": "OPERATIONAL IFR",
+    "lat": 57.77481602,
+    "lon": -152.32458661
+  },
+  {
+    "nav_id": "SCC",
+    "nav_type": "VOR/DME",
+    "name": "DEADHORSE",
+    "city": "DEADHORSE",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 70.19919838,
+    "lon": -148.41615955
+  },
+  {
+    "nav_id": "SPY",
+    "nav_type": "NDB/DME",
+    "name": "ST PAUL ISLAND",
+    "city": "ST PAUL ISLAND",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 57.15699908,
+    "lon": -170.23299205
+  },
+  {
+    "nav_id": "SQA",
+    "nav_type": "VOR/DME",
+    "name": "SPARREVOHN",
+    "city": "SPARREVOHN",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 61.09857975,
+    "lon": -155.63457947
+  },
+  {
+    "nav_id": "SQM",
+    "nav_type": "NDB",
+    "name": "SUMNER STRAIT",
+    "city": "LEVEL ISLAND",
+    "status": "OPERATIONAL IFR",
+    "lat": 56.46458083,
+    "lon": -133.097375
+  },
+  {
+    "nav_id": "SRI",
+    "nav_type": "NDB/DME",
+    "name": "PRIBILOF",
+    "city": "ST GEORGE",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 56.57190638,
+    "lon": -169.64756141
+  },
+  {
+    "nav_id": "SSR",
+    "nav_type": "VORTAC",
+    "name": "SISTERS ISLAND",
+    "city": "SISTERS ISLAND",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 58.17766102,
+    "lon": -135.2588625
+  },
+  {
+    "nav_id": "SYA",
+    "nav_type": "VORTAC",
+    "name": "SHEMYA",
+    "city": "SHEMYA",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 52.71827222,
+    "lon": 174.06208333
+  },
+  {
+    "nav_id": "TAL",
+    "nav_type": "VOR/DME",
+    "name": "TANANA",
+    "city": "TANANA",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 65.17712463,
+    "lon": -152.17754902
+  },
+  {
+    "nav_id": "TED",
+    "nav_type": "VOR/DME",
+    "name": "ANCHORAGE",
+    "city": "ANCHORAGE",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 61.1678665,
+    "lon": -149.96014422
+  },
+  {
+    "nav_id": "TKA",
+    "nav_type": "VOR/DME",
+    "name": "TALKEETNA",
+    "city": "TALKEETNA",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 62.29837808,
+    "lon": -150.10525008
+  },
+  {
+    "nav_id": "TNC",
+    "nav_type": "NDB/DME",
+    "name": "TIN CITY",
+    "city": "TIN CITY",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 65.56173055,
+    "lon": -167.92480277
+  },
+  {
+    "nav_id": "ULL",
+    "nav_type": "VOR/DME",
+    "name": "KUKULIAK",
+    "city": "SAVOONGA",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 63.69232972,
+    "lon": -170.46990305
+  },
+  {
+    "nav_id": "UNK",
+    "nav_type": "VOR/DME",
+    "name": "UNALAKLEET",
+    "city": "UNALAKLEET",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 63.89194036,
+    "lon": -160.68427455
+  },
+  {
+    "nav_id": "UTO",
+    "nav_type": "NDB/DME",
+    "name": "UTOPIA CREEK",
+    "city": "UTOPIA CREEK",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 65.99516136,
+    "lon": -153.69375944
+  },
+  {
+    "nav_id": "WLK",
+    "nav_type": "VOR/DME",
+    "name": "SELAWIK",
+    "city": "SELAWIK",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 66.59947608,
+    "lon": -159.99082841
+  },
+  {
+    "nav_id": "YAK",
+    "nav_type": "VOR/DME",
+    "name": "YAKUTAT",
+    "city": "YAKUTAT",
+    "status": "OPERATIONAL RESTRICTED",
+    "lat": 59.51083105,
+    "lon": -139.64812733
+  }
+]

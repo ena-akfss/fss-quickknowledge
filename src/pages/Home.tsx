@@ -5,6 +5,9 @@ import { storage } from "../lib/storage.ts";
 import { href } from "../lib/router.ts";
 import { Icon } from "../components/Icon.tsx";
 import type { SiteLocation } from "../data/types.ts";
+import { cardKey, deckLocations } from "../lib/deck.ts";
+import { loadProgress, mastery } from "../lib/progress.ts";
+import { loadSettings } from "./Practice.tsx";
 
 export function Home() {
   const [data, setData] = useState<{ locations: SiteLocation[]; meta: SiteMeta } | null>(null);
@@ -29,8 +32,34 @@ export function Home() {
       <div class="grid">
         <section class="card">
           <h2>Continue</h2>
-          <p class="muted">Practice and progress tracking start in phase 2.</p>
-          <a class="btn primary" href={href("map")}><Icon name="map2" /> Explore the map</a>
+          {data && (() => {
+            const settings = loadSettings();
+            const progress = loadProgress();
+            const keys = deckLocations(data.locations, settings.areas).flatMap((l) => [cardKey(l.id, "forward"), cardKey(l.id, "reverse")]);
+            const m = mastery(keys, progress);
+            const areaCodes = [...new Set(data.locations.map((l) => l.study_area).filter(Boolean) as string[])].sort();
+            const practised = areaCodes.map((a) => ({ a, m: mastery(deckLocations(data.locations, [a]).flatMap((l) => [cardKey(l.id, "forward"), cardKey(l.id, "reverse")]), progress) })).filter((x) => x.m.seen > 0);
+            return (
+              <>
+                <p class="muted">{m.seen ? `${settings.areas.join(", ")}: ${m.known} of ${m.total} cards known.` : "Start with a short flash card session."}</p>
+                <div class="row" style="margin-bottom:12px">
+                  <a class="btn primary" href="#/practice"><Icon name="cards" /> {m.seen ? "Resume practice" : "Start practice"}</a>
+                  <a class="btn" href={href("map")}><Icon name="map2" /> Map</a>
+                </div>
+                {practised.length > 0 && (
+                  <ul class="area-list" aria-label="Progress by study area">
+                    {practised.map(({ a, m }) => (
+                      <li key={a} style="display:grid;grid-template-columns:3em 1fr auto;gap:8px;align-items:center">
+                        <span class="mono">{a}</span>
+                        <span class="bar" role="progressbar" aria-label={`${a} cards known`} aria-valuemin={0} aria-valuemax={m.total} aria-valuenow={m.known}><span style={{ width: `${Math.round((m.known / m.total) * 100)}%` }} /></span>
+                        <span class="muted" style="font-size:13px">{m.known}/{m.total}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </>
+            );
+          })()}
           {!storage.available() && <p class="muted" style="margin:12px 0 0;font-size:13px">Browser storage is unavailable, so progress will not be saved on this device.</p>}
         </section>
         <section class="card">

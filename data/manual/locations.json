@@ -10,7 +10,6 @@
     },
     "display_name": null,
     "study_area": "AJ",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -33,7 +32,6 @@
     },
     "display_name": null,
     "study_area": "AJ",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -56,7 +54,6 @@
     },
     "display_name": null,
     "study_area": "AK",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -79,7 +76,6 @@
     },
     "display_name": null,
     "study_area": "AK",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -102,7 +98,6 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -125,7 +120,6 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -148,7 +142,6 @@
     },
     "display_name": null,
     "study_area": "AF",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -171,7 +164,6 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -194,7 +186,6 @@
     },
     "display_name": null,
     "study_area": "AE",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -217,7 +208,6 @@
     },
     "display_name": null,
     "study_area": "AC",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -240,7 +230,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -263,7 +252,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -279,14 +267,13 @@
     "id": "bootleggers-cove",
     "input_row": 154,
     "input": {
-      "name": "Bootlegger’s Cove",
+      "name": "Bootlegger\u2019s Cove",
       "lookup_code": "2AK4",
       "study_area": "AB",
       "review_note": ""
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -309,7 +296,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -332,7 +318,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "needs_review",
     "match": null,
@@ -350,7 +335,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -373,7 +357,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -396,7 +379,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -419,7 +401,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -442,7 +423,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -465,7 +445,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "needs_review",
     "match": null,
@@ -483,7 +462,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -506,7 +484,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -529,7 +506,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -552,7 +528,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -575,7 +550,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -598,7 +572,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "needs_review",
     "match": null,
@@ -616,7 +589,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -639,7 +611,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -662,7 +633,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -685,7 +655,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -708,7 +677,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -731,7 +699,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -754,7 +721,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -777,7 +743,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -800,7 +765,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -823,7 +787,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -846,7 +809,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -869,7 +831,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -892,7 +853,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -915,7 +875,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -938,7 +897,6 @@
     },
     "display_name": null,
     "study_area": null,
-    "cue_id": null,
     "notes": "",
     "status": "needs_review",
     "match": {
@@ -961,7 +919,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -984,7 +941,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1007,7 +963,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1030,7 +985,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1053,7 +1007,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1076,7 +1029,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1099,7 +1051,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1122,7 +1073,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1145,7 +1095,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1168,7 +1117,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1191,7 +1139,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1214,9 +1161,8 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
-    "status": "approved",
+    "status": "needs_review",
     "match": {
       "dataset": "APT",
       "key": "50474.",
@@ -1224,7 +1170,9 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-01: withdrawn from approval: FAA position is 173 nm from the rest of AB (study_area_far). Confirm the study area."
+    ]
   },
   {
     "id": "moose-pass-summit-lake-seaplane",
@@ -1237,7 +1185,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1260,7 +1207,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1283,7 +1229,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1306,7 +1251,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1329,7 +1273,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1352,7 +1295,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1375,7 +1317,6 @@
     },
     "display_name": null,
     "study_area": null,
-    "cue_id": null,
     "notes": "",
     "status": "needs_review",
     "match": {
@@ -1398,7 +1339,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1421,7 +1361,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1444,7 +1383,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1467,7 +1405,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1490,7 +1427,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1513,7 +1449,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1536,7 +1471,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1559,7 +1493,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1582,7 +1515,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1605,7 +1537,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1628,7 +1559,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "needs_review",
     "match": null,
@@ -1646,7 +1576,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "needs_review",
     "match": {
@@ -1669,7 +1598,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "needs_review",
     "match": null,
@@ -1687,7 +1615,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1710,7 +1637,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "needs_review",
     "match": {
@@ -1733,7 +1659,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1756,7 +1681,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1779,7 +1703,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1802,7 +1725,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1825,7 +1747,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1841,14 +1762,13 @@
     "id": "wasilla-gannons-landing",
     "input_row": 225,
     "input": {
-      "name": "Wasilla/Gannon’s Landing",
+      "name": "Wasilla/Gannon\u2019s Landing",
       "lookup_code": "AK83",
       "study_area": "AB",
       "review_note": ""
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1871,7 +1791,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1887,14 +1806,13 @@
     "id": "wasilla-greens-strip",
     "input_row": 227,
     "input": {
-      "name": "Wasilla/Green’s Strip",
+      "name": "Wasilla/Green\u2019s Strip",
       "lookup_code": "AK65",
       "study_area": "AB",
       "review_note": ""
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1917,7 +1835,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1940,7 +1857,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1963,7 +1879,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -1986,7 +1901,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -2009,7 +1923,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -2025,14 +1938,13 @@
     "id": "browns-homestead-big-lake",
     "input_row": 233,
     "input": {
-      "name": "Brown’s Homestead, Big Lake",
+      "name": "Brown\u2019s Homestead, Big Lake",
       "lookup_code": "95AK",
       "study_area": "AB",
       "review_note": ""
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -2055,7 +1967,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -2078,7 +1989,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -2101,7 +2011,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -2124,7 +2033,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -2147,7 +2055,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -2170,7 +2077,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -2193,7 +2099,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -2216,7 +2121,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -2239,7 +2143,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -2262,7 +2165,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -2285,7 +2187,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -2308,7 +2209,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -2331,7 +2231,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -2354,7 +2253,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -2377,7 +2275,6 @@
     },
     "display_name": null,
     "study_area": "JD",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -2400,7 +2297,6 @@
     },
     "display_name": null,
     "study_area": "AD",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {
@@ -2423,7 +2319,6 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "cue_id": null,
     "notes": "",
     "status": "approved",
     "match": {

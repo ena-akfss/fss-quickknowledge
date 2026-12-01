@@ -20,7 +20,6 @@ export interface ManualLocation {
   input: { name: string; lookup_code: string; study_area: string; review_note: string };
   display_name: string | null;
   study_area: string | null;
-  cue_id: string | null;
   notes: string;
   status: Status;
   match: { dataset: Dataset; key: string; method: "auto" | "manual"; proposed_on: string } | null;
@@ -32,6 +31,12 @@ export interface Source {
   title: string;
   url: string;
   checked_on: string;
+}
+
+/** data/manual/cues.json: shared cue list plus per-location assignments, approved separately. */
+export interface CueFile {
+  cues: { id: string; text: string; status: Status }[];
+  assignments: Record<string, { cue_id: string; status: Status }>;
 }
 
 /** Generated FAA fields: data/generated/locations-faa.json (regenerated every NASR cycle). */
@@ -64,7 +69,8 @@ export type FlagCode =
   | "colocated_candidates"
   | "chart_missing"
   | "chart_coords_differ"
-  | "chart_multi_page_check";
+  | "chart_multi_page_check"
+  | "study_area_far";
 
 export interface Flag {
   code: FlagCode;

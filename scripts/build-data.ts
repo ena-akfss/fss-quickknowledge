@@ -8,7 +8,7 @@
  */
 import { p, readJson, today, writeJson } from "./lib/paths.ts";
 import { displayCase } from "../src/lib/rules.ts";
-import type { FaaLocation, ManualLocation, MatchResult, SiteLocation } from "../src/data/types.ts";
+import type { CueFile, FaaLocation, ManualLocation, MatchResult, SiteLocation } from "../src/data/types.ts";
 
 const mode = process.env.QK_BUILD === "preview" ? "preview" : "public";
 const manual = readJson<ManualLocation[]>(p("data/manual/locations.json"));
@@ -17,7 +17,7 @@ const report = readJson<{ results: MatchResult[] }>(p("data/generated/match-repo
 const charts = readJson<{ edition: { effective: string; expires: string; source_url: string; checked_on: string }; entries: Record<string, { pages: number }> }>(
   p("data/generated/chart-supplement/index.json"),
 );
-const cues = readJson<{ cues: { id: string; text: string; status: string }[] }>(p("data/manual/cues.json")).cues;
+const cueFile = readJson<CueFile>(p("data/manual/cues.json"));
 const areas = readJson<{ status: string; suggested_order: string[]; areas: { code: string; name: string }[] }>(p("data/manual/study-areas.json"));
 const nasrMeta = readJson<{ cycle: string; source_url: string; checked_on: string }>(p("data/generated/nasr/meta.json"));
 
@@ -30,7 +30,10 @@ for (const m of manual) {
   if (!f) { if (mode === "preview") withheld.push(`${m.id} (no FAA match yet)`); continue; }
   const approved = m.status === "approved" && !blocking.has(m.id);
   if (mode === "public" && !approved) continue;
-  const cue = cues.find((c) => c.id === m.cue_id && (mode === "preview" || c.status === "approved"));
+  // A cue shows publicly only when its text AND its assignment to this location are approved.
+  const asg = cueFile.assignments[m.id];
+  const cueText = asg && cueFile.cues.find((c) => c.id === asg.cue_id);
+  const cue = cueText && (mode === "preview" || (cueText.status === "approved" && asg.status === "approved")) ? cueText : undefined;
   const chart = charts.entries[m.id];
   out.push({
     id: m.id,

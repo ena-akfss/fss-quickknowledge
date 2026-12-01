@@ -1206,7 +1206,13 @@
       "id": "mankomen-lake",
       "result": "matched",
       "name_score": 1,
-      "flags": [],
+      "flags": [
+        {
+          "code": "study_area_far",
+          "blocking": true,
+          "detail": "173 nm from the middle of the other AB locations. Confirm the study area."
+        }
+      ],
       "candidates": [
         {
           "dataset": "APT",

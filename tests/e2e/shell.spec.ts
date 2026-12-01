@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 
-const ROUTES = ["", "map", "practice", "aircraft", "terrain", "reference"];
+const ROUTES = ["", "map", "practice", "practice?tab=map", "practice?tab=print", "aircraft", "terrain", "reference"];
 const DISCLAIMER = "Unofficial study aid. Not for operational use.";
 
 async function noHorizontalScroll(page: Page) {
@@ -12,10 +12,12 @@ async function smallTargets(page: Page) {
   return page.evaluate(() => {
     const bad: string[] = [];
     for (const el of document.querySelectorAll<HTMLElement>("a[href], button, input, select")) {
-      const r = el.getBoundingClientRect();
+      // Visually hidden inputs are operated through their label: measure the label.
+      const target = el.tagName === "INPUT" && el.closest("label") ? el.closest("label")! : el;
+      const r = target.getBoundingClientRect();
       const s = getComputedStyle(el);
-      if (r.width === 0 || r.height === 0 || s.visibility === "hidden") continue;
-      if (el.closest(".maplibregl-ctrl-attrib, .sources, .chip")) continue; // inline text links and 36px chips with full-width labels
+      if (r.width === 0 || r.height === 0 || s.visibility === "hidden" || target.classList.contains("sr-only")) continue;
+      if (el.closest(".maplibregl-ctrl-attrib, .sources")) continue; // inline text links in running text
       if (r.height < 44 && r.width < 44) bad.push(`${el.tagName} "${(el.textContent || el.getAttribute("aria-label") || "").trim().slice(0, 30)}" ${Math.round(r.width)}x${Math.round(r.height)}`);
     }
     return bad;

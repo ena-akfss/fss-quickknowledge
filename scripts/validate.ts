@@ -11,7 +11,7 @@ import Ajv from "ajv";
 import addFormats from "ajv-formats";
 import { p, readJson } from "./lib/paths.ts";
 import { cueRevealsAnswer, FORBIDDEN_KEY, displayCase } from "../src/lib/rules.ts";
-import type { FaaLocation, ManualLocation, MatchResult } from "../src/data/types.ts";
+import type { CueFile, FaaLocation, ManualLocation, MatchResult } from "../src/data/types.ts";
 
 const errors: string[] = [];
 const warnings: string[] = [];
@@ -47,7 +47,6 @@ const manual = readJson<ManualLocation[]>(p("data/manual/locations.json"));
 const faa = readJson<{ records: FaaLocation[] }>(p("data/generated/locations-faa.json")).records;
 const report = readJson<{ results: MatchResult[] }>(p("data/generated/match-report.json")).results;
 const airports = readJson<{ site_no: string; faa_id: string; icao_id: string | null }[]>(p("data/generated/nasr/airports.json"));
-const cues = readJson<{ cues: { id: string; text: string; status: string }[] }>(p("data/manual/cues.json")).cues;
 const areaCodes = new Set(readJson<{ areas: { code: string }[] }>(p("data/manual/study-areas.json")).areas.map((a) => a.code));
 
 // IDs: unique, and never removed once committed.
@@ -83,15 +82,21 @@ for (const m of manual) {
   if (!m.match || !f) errors.push(`${m.id}: approved without an FAA match`);
   if (!m.study_area) errors.push(`${m.id}: approved without a single study area`);
   if (r?.flags.some((x) => x.blocking)) warnings.push(`${m.id}: approved but has open blocking flags; withheld from the public build`);
-  if (m.cue_id) {
-    const c = cues.find((x) => x.id === m.cue_id);
-    if (!c) errors.push(`${m.id}: unknown cue ${m.cue_id}`);
-    else {
-      if (c.status !== "approved") warnings.push(`${m.id}: cue ${c.id} is not approved; hidden in the public build`);
-      if (f && cueRevealsAnswer(c.text, { name: m.display_name ?? displayCase(f.faa_name), faa_id: f.faa_id, icao_id: f.icao_id }))
-        errors.push(`${m.id}: cue "${c.text}" contains the name or a code`);
-    }
-  }
+}
+
+// Cues: every assignment points at a known cue and never reveals the answer.
+const cueFile = readJson<CueFile>(p("data/manual/cues.json"));
+const cueIds = new Set(cueFile.cues.map((c) => c.id));
+for (const c of cueFile.cues) if (FORBIDDEN_KEY.test(c.id)) errors.push(`cue ${c.id}: bad id`);
+for (const [id, a] of Object.entries(cueFile.assignments)) {
+  const m = manual.find((x) => x.id === id);
+  const f = faa.find((x) => x.id === id);
+  if (!m) { errors.push(`cue assignment for unknown location ${id}`); continue; }
+  if (!cueIds.has(a.cue_id)) { errors.push(`${id}: unknown cue ${a.cue_id}`); continue; }
+  const c = cueFile.cues.find((x) => x.id === a.cue_id)!;
+  if (f && cueRevealsAnswer(c.text, { name: m.display_name ?? displayCase(f.faa_name), faa_id: f.faa_id, icao_id: f.icao_id }))
+    errors.push(`${id}: cue "${c.text}" contains the name or a code`);
+  if (a.status === "approved" && c.status !== "approved") warnings.push(`${id}: assignment approved but cue text "${c.text}" is not`);
 }
 
 // Public build output (if present): only approved records

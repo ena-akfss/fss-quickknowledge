@@ -1,0 +1,43 @@
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { layoutLabels, layoutProblems } from "../../src/print/layout.ts";
+import { planSheets, numbering, type Paper, type Version } from "../../src/print/sheets.ts";
+import type { SiteLocation } from "../../src/data/types.ts";
+
+const load = (f: string) => JSON.parse(readFileSync(new URL(`../../${f}`, import.meta.url), "utf8"));
+
+describe("label layout", () => {
+  it("places crowded labels without overlaps or crossings", () => {
+    const pts = Array.from({ length: 8 }, (_, i) => ({ id: `p${i}`, x: 300 + (i % 4) * 14, y: 300 + Math.floor(i / 4) * 14 }));
+    const o = { frame: { x: 0, y: 0, w: 600, h: 600 }, label: { w: 104, h: 26 } };
+    const r = layoutLabels(pts, o);
+    expect(r.unplaced).toEqual([]);
+    expect(layoutProblems(pts, r, o)).toEqual([]);
+  });
+  it("uses a hand-set adjustment exactly", () => {
+    const r = layoutLabels([{ id: "a", x: 100, y: 100 }], { frame: { x: 0, y: 0, w: 400, h: 400 }, label: { w: 20, h: 10 }, adjustments: { a: [50, 0] } });
+    expect(r.placed[0].rect).toEqual({ x: 140, y: 95, w: 20, h: 10 });
+  });
+});
+
+describe("AB printable sheets (committed data)", () => {
+  // Rebuild what the site sees for approved AB records from the committed data.
+  const manual = load("data/manual/locations.json") as { id: string; study_area: string; status: string }[];
+  const faa = load("data/generated/locations-faa.json").records as { id: string; lat: number; lon: number; faa_id: string; facility_type: string; faa_name: string }[];
+  const layouts = load("data/manual/print-layouts.json").areas;
+  const ab = manual.filter((m) => m.study_area === "AB" && m.status === "approved")
+    .map((m) => ({ ...faa.find((f) => f.id === m.id)!, id: m.id, name: m.id, study_area: "AB" })) as unknown as SiteLocation[];
+
+  for (const paper of ["letter", "tabloid"] as Paper[]) for (const version of ["blank", "numbered", "key"] as Version[]) {
+    it(`${paper} ${version}: every label placed, nothing overlaps, nothing leaves the frame`, () => {
+      const sheets = planSheets(ab, layouts.AB, paper, version);
+      const labelled = sheets.flatMap((s) => s.locs.map((l) => l.id));
+      expect(new Set(labelled).size).toBe(ab.length);
+      for (const s of sheets) {
+        expect(s.layout.unplaced, `${s.id} unplaced`).toEqual([]);
+        expect(layoutProblems(s.points, s.layout, { frame: s.frame, label: s.label, obstacles: s.obstacles }), s.id).toEqual([]);
+      }
+      expect(numbering(sheets).size).toBe(ab.length);
+    });
+  }
+});

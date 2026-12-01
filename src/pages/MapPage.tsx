@@ -1,22 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
-import type { Map as MlMap, GeoJSONSource } from "maplibre-gl";
-import "maplibre-gl/dist/maplibre-gl.css";
-// MapLibre 6 ships its worker as a separate module; Vite copies it and gives a URL relative to the build.
-import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
+import type { Map as MlMap } from "maplibre-gl";
+import { createAlaskaMap, type AlaskaMap } from "../lib/map.ts";
 import type { SiteLocation } from "../data/types.ts";
 import { FACILITY_LABEL, loadData, type SiteMeta } from "../lib/data.ts";
 import { continuousLon } from "../lib/rules.ts";
 import { effectiveTheme } from "../lib/theme.ts";
 import { Icon } from "../components/Icon.tsx";
 import { LocationPanel } from "../components/LocationPanel.tsx";
-import { PIN_GROUP, PIN_STYLE, pinImage, shapePath, type PinGroup } from "../components/pins.ts";
-
-// Continuous longitudes: the western Aleutians (east of 180°) sit at < -180.
-const ALASKA_BOUNDS: [[number, number], [number, number]] = [[-189, 50.5], [-129, 71.8]];
-
-function cssVar(name: string) {
-  return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
-}
+import { PIN_GROUP, PIN_STYLE, shapePath, type PinGroup } from "../components/pins.ts";
 
 function selectedFromHash(): string | null {
   const q = location.hash.split("?")[1];
@@ -52,76 +43,33 @@ export function MapPage() {
       .slice(0, 8);
   }, [data, query]);
 
+  const amRef = useRef<AlaskaMap | null>(null);
+  const [ready, setReady] = useState(0);
+
   // Create the map once data has loaded.
   useEffect(() => {
-    if (!data || !el.current || mapRef.current) return;
+    if (!data || !el.current || amRef.current) return;
     let cancelled = false;
-    (async () => {
-      const [maplibregl, basemap] = await Promise.all([
-        import("maplibre-gl"),
-        import("../assets/basemap.json").then((m) => m.default),
-      ]);
-      if (cancelled || !el.current) return;
-      maplibregl.setWorkerUrl(workerUrl);
-      const map = new maplibregl.Map({
-        container: el.current,
-        style: { version: 8, sources: {}, layers: [{ id: "bg", type: "background", paint: { "background-color": cssVar("--map-water") } }] },
-        bounds: ALASKA_BOUNDS,
-        fitBoundsOptions: { padding: 24 },
-        attributionControl: false,
-        dragRotate: false,
-        pitchWithRotate: false,
-        renderWorldCopies: true,
-      });
-      map.touchZoomRotate.disableRotation();
-      map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
-      map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: "Natural Earth (public domain) · FAA NASR" }), "bottom-right");
-      mapRef.current = map;
-      (window as unknown as { __qk: unknown }).__qk = { map };
-
-      map.on("load", () => {
-        map.addSource("land", { type: "geojson", data: basemap as unknown as GeoJSON.FeatureCollection });
-        map.addLayer({ id: "land", type: "fill", source: "land", paint: { "fill-color": ["case", ["get", "alaska"], cssVar("--map-land"), cssVar("--map-land-other")], "fill-outline-color": "rgba(0,0,0,0)" } });
-        for (const g of Object.keys(PIN_STYLE) as PinGroup[]) map.addImage(`pin-${g}`, pinImage(g), { pixelRatio: 2 });
-        map.addSource("locs", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
-        map.addLayer({
-          id: "sel", type: "circle", source: "locs", filter: ["==", ["get", "id"], ""],
-          paint: { "circle-radius": 14, "circle-color": "rgba(0,0,0,0)", "circle-stroke-width": 3, "circle-stroke-color": cssVar("--accent") },
-        });
-        map.addLayer({
-          id: "pins", type: "symbol", source: "locs",
-          layout: { "icon-image": ["concat", "pin-", ["get", "group"]], "icon-allow-overlap": true, "icon-size": ["interpolate", ["linear"], ["zoom"], 3, 0.75, 8, 1.1] },
-        });
-        map.on("click", "pins", (e: { features?: { properties?: Record<string, unknown> }[] }) => { const id = e.features?.[0]?.properties?.id; if (id) setSelected(String(id)); });
-        map.on("mouseenter", "pins", () => (map.getCanvas().style.cursor = "pointer"));
-        map.on("mouseleave", "pins", () => (map.getCanvas().style.cursor = ""));
-        setReady((n) => n + 1);
-      });
-    })();
+    createAlaskaMap(el.current).then((am) => {
+      if (cancelled) { am.destroy(); return; }
+      amRef.current = am;
+      mapRef.current = am.map;
+      am.onPick((id) => { if (id) setSelected(id); });
+      setReady((n) => n + 1);
+    });
     return () => { cancelled = true; };
   }, [data]);
 
-  const [ready, setReady] = useState(0);
   // Remove the map when leaving the page.
-  useEffect(() => () => { mapRef.current?.remove(); mapRef.current = null; }, []);
+  useEffect(() => () => { amRef.current?.destroy(); amRef.current = null; mapRef.current = null; }, []);
 
   // Update pins when filters change.
-  useEffect(() => {
-    const src = mapRef.current?.getSource("locs") as GeoJSONSource | undefined;
-    src?.setData({
-      type: "FeatureCollection",
-      features: visible.map((l) => ({
-        type: "Feature",
-        properties: { id: l.id, group: PIN_GROUP[l.facility_type] },
-        geometry: { type: "Point", coordinates: [continuousLon(l.lon), l.lat] },
-      })),
-    });
-  }, [visible, ready]);
+  useEffect(() => { amRef.current?.setPins(visible); }, [visible, ready]);
 
   // Selection: highlight, keep in URL, bring into view.
   useEffect(() => {
     const map = mapRef.current;
-    if (map?.getLayer("sel")) map.setFilter("sel", ["==", ["get", "id"], selected ?? ""]);
+    if (map) amRef.current?.setRing(selected);
     const base = location.hash.split("?")[0] || "#/map";
     const next = selected ? `${base}?loc=${encodeURIComponent(selected)}` : base;
     if (location.hash !== next) history.replaceState(null, "", next);
@@ -134,22 +82,6 @@ export function MapPage() {
 
   // Resize the map when the side panel opens or closes.
   useEffect(() => { requestAnimationFrame(() => mapRef.current?.resize()); }, [selected]);
-
-  // Follow theme changes.
-  useEffect(() => {
-    const restyle = () => {
-      const map = mapRef.current;
-      if (!map?.getLayer("land")) return;
-      map.setPaintProperty("bg", "background-color", cssVar("--map-water"));
-      map.setPaintProperty("land", "fill-color", ["case", ["get", "alaska"], cssVar("--map-land"), cssVar("--map-land-other")]);
-      map.setPaintProperty("sel", "circle-stroke-color", cssVar("--accent"));
-    };
-    const obs = new MutationObserver(restyle);
-    obs.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
-    const mq = window.matchMedia("(prefers-color-scheme: dark)");
-    mq.addEventListener?.("change", restyle);
-    return () => { obs.disconnect(); mq.removeEventListener?.("change", restyle); };
-  }, []);
 
   useEffect(() => {
     const map = mapRef.current;

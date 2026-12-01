@@ -8,7 +8,7 @@ Generated 2026-12-01. Unofficial study aid. Not for operational use.
 | Chart Supplement Alaska | 2026-10-29 to 2026-12-24, 533 pages, 497 directory entries |
 | Scope | Phase 1 sample: 107 of 355 input rows |
 
-**Status:** 98 approved, 0 draft, 9 needs review. Study area names: needs_review.
+**Status:** 97 approved, 0 draft, 10 needs review. Study area names: needs_review.
 
 ## How to approve
 
@@ -25,6 +25,7 @@ Generated 2026-12-01. Unofficial study aid. Not for operational use.
 | Downwind Landing (AK53) | AK53 is FAA "STONY MOUNTAIN LODGE" (LIME VILLAGE); input name is "Downwind Landing". | AK53 STONY MOUNTAIN LODGE (LIME VILLAGE, airport, score 0) |
 | Alaska Regional Hospital Heliport (20K) | 20K is FAA "QUAIL CREEK" (QUAIL CREEK); input name is "Alaska Regional Hospital Heliport". Name matches 2OK "ALASKA RGNL HOSPITAL" better than 20K. | 20K QUAIL CREEK (QUAIL CREEK, airport, score 0); 2OK ALASKA RGNL HOSPITAL (ANCHORAGE, heliport, score 1) |
 | Cantwell (TTW) | Input lists AB or FC. | TTW CANTWELL (CANTWELL, airport, score 1) |
+| Mankomen Lake (4AK5) | 173 nm from the middle of the other AB locations. Confirm the study area. | 4AK5 MANKOMEN LAKE (MANKOMEN LAKE, airport, score 1) |
 | Seward (SWD) | Input lists AB or AD. | SWD SEWARD (SEWARD, airport, score 1) |
 | Jonesville Mine (JVM) | JVM is not in the current NASR airport, navaid, weather, communications or identifier data. | none |
 | Sutton/Chickaloon (48AK) | Input "Sutton/Chickaloon" vs FAA "CASTLE MOUNTAIN AIRSTRIP" (CHICKALOON, airport). | 48AK CASTLE MOUNTAIN AIRSTRIP (CHICKALOON, airport, score 1) |
@@ -58,6 +59,28 @@ Each location's pages are published at `charts/<location id>.pdf`. The path stay
 - Page-range cross-check (continuation markers vs next header) disagreed for 0 entries.
 - Coordinates differing from NASR by more than 0.1 nm: none.
 - No directory entry: tahneta-pass-rco (HNE): HNE has no airport-directory entry in this edition; kasitsna-bay: No accepted FAA match yet; downwind-landing: No accepted FAA match yet; alaska-regional-hospital-heliport: No accepted FAA match yet; mankomen-lake (4AK5): 4AK5 has no airport-directory entry in this edition; jonesville-mine: No accepted FAA match yet; talkeetna-bald-mountain: No accepted FAA match yet; browns-homestead-big-lake (95AK): 95AK has no airport-directory entry in this edition; portage-glacier (POR): POR has no airport-directory entry in this edition; chulitna (IEC): IEC has no airport-directory entry in this edition.
+
+## Approximate-location cues
+
+Drafted from map position. A cue shows on the public site only when both its text and its assignment are approved. Approve with `npm run approve -- --cues --area AB`, or edit `data/manual/cues.json`.
+
+| Cue | Status | Assigned locations |
+| --- | --- | --- |
+| In the Anchorage Bowl | draft | Bryant AAF (FRN) (draft), Campbell Airstrip (CSR) (draft), Elmendorf AFB (EDF) (draft), Elmendorf Hospital (AK91) (draft), Flying Crown (AK12) (draft), Lake Hood (LHD) (draft), Merrill Fld (MRI) (draft), Providence Hospital (AK38) (draft), Ted Stevens Anchorage Intl (ANC) (draft) |
+| Along Knik Arm, north of Anchorage | draft | Birchwood (BCV) (draft), Bold (A13) (draft), D&C Fire Lake Flying Club (D72) (draft), Goose Bay (Z40) (draft) |
+| In the lower Mat-Su Valley | draft | Beaver Lake (D71) (draft), Big Lake (BGQ) (draft), Brocker Lake (6A7) (draft), Brown's Homestead (95AK) (draft), Warren "Bud" Woods Palmer Muni (PAQ) (draft), Butte Muni (AK1) (draft), Finger Lake (99Z) (draft), Grouse Ridge (AK93) (draft), Jones Landing (L95) (draft), Sky Ranch At Pioneer Peak (AK50) (draft), Upper Wasilla Lake (3K9) (draft), Wasilla (IYS) (draft), Anderson Lake (0AK1) (draft), Blodgett Lake (D75) (draft), Bluff Park Farm (71AK) (draft), Wasilla Creek Airpark (05AK) (draft), Gannon's Landing (AK83) (draft), Gattis Strip (16AK) (draft), Green's Strip (AK65) (draft), Hunt Strip (10AK) (draft), Island Lake (29A) (draft), Lake Lucille (4A3) (draft), Wasilla Lake (5L6) (draft), Lawrence Airstrip (55AK) (draft), Lincoln Village Airpark (89AK) (draft), Niklason Lake (4AK0) (draft), Piper Landing (AK25) (draft), Seymour Lake (3A3) (draft), Soloy Strip (87AK) (draft), Valley Flying Crown (AK27) (draft), Visnaw Lake (T66) (draft), Wolf Lake (4AK6) (draft) |
+| In the upper Matanuska Valley | draft | Castle Mountain Airstrip (48AK) (draft) |
+| In the Susitna Valley, along the Parks Highway | draft | Christiansen Lake (AK8) (draft), Songlo Vista (3AK3) (draft), Talkeetna (TKA) (draft), Era Chulitna River (61AK) (draft), Willow (UUO) (draft), Honeybee Lake Aero Park (25AK) (draft), Kashwitna Lake (AK34) (draft), Minuteman Lake (MFN) (draft), Willow SPB (2X2) (draft) |
+| West of the Susitna River | draft | Nugget Bench (33AK) (draft), Skwentna (SKW) (draft) |
+| Along the Parks Highway, north of Talkeetna | draft | Chulitna Weather Reporting Location (IEC) (draft) |
+| Near Broad Pass | draft | Cantwell (TTW) (draft), Summit (UMM) (draft) |
+| On the west side of Cook Inlet | draft | Beluga (BLG) (draft), Drift River (3AK5) (draft), Island Lake (2R3) (draft), Kenai Muni (ENA) (draft), Tyonek (TYE) (draft), Nikolai Creek (9AK3) (draft) |
+| Along Turnagain Arm | draft | Girdwood (AQY) (draft), Hope (5HO) (draft) |
+| On the northwest Kenai Peninsula | draft | Kasilof (5KS) (draft), Mackeys Lakes (L85) (draft), Soldotna (SXQ) (draft), Soldotna Hospital (SD1) (draft), Kenai River Airpark (1AK4) (draft), Sterling Air Park (40AK) (draft), Breeden (AK05) (draft), Dutch Landing Strip (88AK) (draft), Lakewood Airstrip (53AK) (draft) |
+| On the eastern Kenai Peninsula | draft | Quartz Creek (JLA) (draft), Summit Lake (52Z) (draft), Providence Seward Medical Center (01AK) (draft), Seward (SWD) (draft) |
+| On the southern Kenai Peninsula | draft | Bootleggers Cove (2AK4) (draft), Homer (HOM) (draft), Homer-Beluga Lake (5BL) (draft), Jakolof Bay (4Z9) (draft), Nanwalek (KEB) (draft), Ninilchik (NIN) (draft), Port Graham (PGM) (draft), Seldovia (SOV) (draft) |
+
+AB locations without a cue: kasitsna-bay, downwind-landing, alaska-regional-hospital-heliport, mankomen-lake, jonesville-mine, talkeetna-bald-mountain.
 
 ## Locations by study area
 
@@ -107,7 +130,7 @@ Each location's pages are published at `charts/<location id>.pdf`. The path stay
 | Approved | Drift River & Heliport (3AK5) | DRIFT RIVER → Drift River | 3AK5 | — | airport | 60.58887, -152.16198 | 154 | name differs |
 | Approved | Island Lake Seaplane (2R3) | ISLAND LAKE → Island Lake | 2R3 | — | seaplane base | 60.70444, -151.31140 | 154 | name differs |
 | Approved | Kenai Muni & Seaplane (ENA) | KENAI MUNI → Kenai Muni | ENA | PAEN | airport | 60.57328, -151.24483 | 155 | name differs, colocated candidates |
-| Approved | Mankomen Lake (4AK5) | MANKOMEN LAKE → Mankomen Lake | 4AK5 | — | airport | 62.98988, -144.48000 | — |  |
+| **Needs review** | Mankomen Lake (4AK5) | MANKOMEN LAKE → Mankomen Lake | 4AK5 | — | airport | 62.98988, -144.48000 | — | **study area far** |
 | Approved | Moose Pass/Summit Lake Seaplane (52Z) | SUMMIT LAKE → Summit Lake | 52Z | — | seaplane base | 60.64108, -149.49713 | 188–189 | name differs |
 | Approved | Nugget Bench (33AK) | NUGGET BENCH → Nugget Bench | 33AK | — | airport | 62.51726, -150.94534 | 203 |  |
 | Approved | Grouse Ridge (AK93) | GROUSE RIDGE → Grouse Ridge | AK93 | — | airport | 61.65518, -149.27349 | 209 |  |

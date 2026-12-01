@@ -1,0 +1,121 @@
+import { expect, test, type Page } from "@playwright/test";
+
+type QkWindow = { __qk?: { map: { loaded(): boolean; project(c: [number, number]): { x: number; y: number }; getContainer(): HTMLElement; queryRenderedFeatures(o: unknown): unknown[] } } };
+
+async function startCards(page: Page, opts: { reverse?: boolean } = {}) {
+  await page.goto("#/practice");
+  if (opts.reverse) await page.getByText("Codes → name").click();
+  await page.getByRole("button", { name: "Start" }).click();
+  await expect(page.getByTestId("flashcard")).toBeVisible();
+}
+
+test("flash cards: flip with Space, rate with keys, missed cards come back, session ends", async ({ page }) => {
+  await startCards(page);
+  const card = page.getByTestId("flashcard");
+  // Forward: name side first, no codes until flipped.
+  await expect(card.locator(".name")).toBeVisible();
+  await expect(card.getByText("FAA ID")).toHaveCount(0);
+  const first = await card.locator(".name").textContent();
+  await page.keyboard.press("Space");
+  await expect(card.getByText("FAA ID")).toBeVisible();
+  await page.keyboard.press("1"); // missed
+  // The missed card returns within the next few cards.
+  let seenAgain = false;
+  for (let i = 0; i < 4; i++) {
+    if ((await card.locator(".name").textContent()) === first) { seenAgain = true; await expect(card.getByText("Missed earlier")).toBeVisible(); }
+    await page.keyboard.press("Space");
+    await page.keyboard.press("3");
+    if (seenAgain) break;
+  }
+  expect(seenAgain).toBe(true);
+  // Finish the rest with the on-screen buttons.
+  for (let i = 0; i < 20 && (await card.count()); i++) {
+    await page.getByRole("button", { name: "Show answer" }).click();
+    await page.getByRole("button", { name: /Knew it/ }).click();
+  }
+  await expect(page.getByRole("heading", { name: "Session complete" })).toBeVisible();
+  // Progress persists across a reload.
+  await page.goto("#/");
+  await expect(page.getByRole("link", { name: "Resume practice" })).toBeVisible();
+});
+
+test("reverse cards show labelled codes first and the name after", async ({ page }) => {
+  await startCards(page, { reverse: true });
+  const card = page.getByTestId("flashcard");
+  await expect(card.getByText(/FAA ID|ICAO ID/).first()).toBeVisible();
+  await expect(card.locator(".name")).toHaveCount(0);
+  await card.click();
+  await expect(card.locator(".name")).toBeVisible();
+});
+
+test("progress export and import", async ({ page, browser }, info) => {
+  await startCards(page);
+  await page.getByRole("button", { name: "Show answer" }).click();
+  await page.getByRole("button", { name: /Knew it/ }).click();
+  await expect(page.getByText("1 of 10")).toBeVisible();
+  await page.getByRole("button", { name: "End" }).click();
+  const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Export progress" }).click()]);
+  const text = (await import("node:fs")).readFileSync((await download.path())!, "utf8");
+  expect(Object.keys(JSON.parse(text).cards).length).toBeGreaterThan(0);
+
+  // Import on a "second device": a fresh browser context with empty storage.
+  const ctx = await browser.newContext({ baseURL: info.project.use.baseURL, viewport: info.project.use.viewport });
+  const other = await ctx.newPage();
+  await other.goto("#/practice");
+  await other.locator('input[type="file"]').setInputFiles({ name: "p.json", mimeType: "application/json", buffer: Buffer.from(text) });
+  await expect(other.getByRole("status")).toContainText(/Imported: [1-9]\d* new/);
+  await other.locator('input[type="file"]').setInputFiles({ name: "bad.json", mimeType: "application/json", buffer: Buffer.from("{}") });
+  await expect(other.getByRole("status")).toContainText("not a Quick Knowledge progress export");
+  await ctx.close();
+});
+
+async function waitMap(page: Page) {
+  await page.waitForFunction(() => { const m = (window as unknown as QkWindow).__qk?.map; return !!m && m.loaded() && m.queryRenderedFeatures({ layers: ["pins"] }).length > 0; }, null, { timeout: 20_000 });
+}
+
+test("map quiz Find it: tapping the right pin is marked correct", async ({ page }) => {
+  await page.goto("#/practice?tab=map");
+  await page.getByRole("button", { name: "Start" }).click();
+  await waitMap(page);
+  const name = (await page.locator(".quiz-card .prompt").textContent())!.replace(/^Tap /, "").replace(/\s*\(.*\)$/, "").trim();
+  const data = await page.evaluate(() => fetch("data/locations.json").then((r) => r.json()));
+  const target = (data as { name: string; lat: number; lon: number }[]).find((l) => l.name === name)!;
+  // Zoom right in on the target so neighbouring pins cannot be hit instead.
+  await page.evaluate(([lon, lat]) => (window as unknown as { __qk: { map: { jumpTo(o: unknown): void } } }).__qk.map.jumpTo({ center: [lon, lat], zoom: 12 }), [target.lon, target.lat]);
+  await page.waitForTimeout(500);
+  const box = await page.locator(".quiz .map").boundingBox();
+  const pt = await page.evaluate(([lon, lat]) => (window as unknown as QkWindow).__qk!.map.project([lon, lat]), [target.lon, target.lat]);
+  await page.mouse.click(box!.x + pt.x, box!.y + pt.y);
+  await expect(page.locator(".feedback")).toHaveText(/Correct/);
+  await page.getByRole("button", { name: "Next" }).click();
+  await expect(page.locator(".quiz-card .prompt")).not.toHaveText(`Tap ${name}`);
+});
+
+test("map quiz Name it: shows four choices and marks the answer", async ({ page }) => {
+  await page.goto("#/practice?tab=map");
+  await page.getByText("Name it", { exact: true }).click();
+  await page.getByRole("button", { name: "Start" }).click();
+  await waitMap(page);
+  const choices = page.getByRole("group", { name: "Answer choices" }).getByRole("button");
+  await expect(choices).toHaveCount(4);
+  await choices.first().click();
+  await expect(page.locator(".feedback")).toHaveText(/Correct|It was/);
+  await expect(choices.locator("visible=true").and(page.locator(".good"))).toHaveCount(1);
+});
+
+test("printable maps: every version lays out without problems and prints one page per sheet", async ({ page, browserName }, info) => {
+  await page.goto("#/practice?tab=print");
+  const sheets = page.getByTestId("print-sheets").locator("svg.sheet");
+  await expect(sheets.first()).toBeVisible();
+  for (const v of ["Blank labels", "Numbered", "Answer key"]) {
+    await page.getByText(v, { exact: true }).click();
+    await expect(page.getByRole("alert")).toHaveCount(0); // no "labels did not fit"
+    await expect(sheets).toHaveCount(6);
+    await expect(sheets.first()).toContainText("Unofficial study aid. Not for operational use.");
+  }
+  test.skip(browserName !== "chromium" || info.project.name !== "desktop", "PDF output checked once");
+  await page.getByText("Answer key", { exact: true }).click();
+  const pdf = await page.pdf({ preferCSSPageSize: true, printBackground: true });
+  const pages = (pdf.toString("latin1").match(/\/Type\s*\/Page[^s]/g) ?? []).length;
+  expect(pages).toBe(6);
+});

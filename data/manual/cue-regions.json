@@ -1,0 +1,18 @@
+{
+  "_note": "Approximate boxes used only to PROPOSE draft cues (scripts/propose-cues.ts). Not published. First matching box wins. Every proposed cue and assignment is a draft until Liam approves it.",
+  "regions": [
+    { "cue_id": "anchorage-bowl", "box": [-150.05, 61.05, -149.60, 61.30] },
+    { "cue_id": "knik-arm", "box": [-150.00, 61.30, -148.90, 61.45] },
+    { "cue_id": "lower-mat-su", "box": [-150.00, 61.45, -148.90, 61.70] },
+    { "cue_id": "upper-matanuska", "box": [-148.90, 61.60, -147.80, 62.00] },
+    { "cue_id": "susitna-valley", "box": [-150.50, 61.70, -149.90, 62.70] },
+    { "cue_id": "west-susitna", "box": [-151.60, 61.70, -150.50, 62.80] },
+    { "cue_id": "parks-hwy-north", "box": [-150.00, 62.70, -149.30, 63.10] },
+    { "cue_id": "broad-pass", "box": [-149.40, 63.10, -148.70, 63.50] },
+    { "cue_id": "west-cook-inlet", "box": [-152.50, 60.50, -151.00, 61.40] },
+    { "cue_id": "turnagain-arm", "box": [-150.00, 60.85, -148.90, 61.05] },
+    { "cue_id": "nw-kenai", "box": [-151.50, 60.30, -150.50, 60.85] },
+    { "cue_id": "eastern-kenai", "box": [-150.00, 59.90, -149.10, 60.85] },
+    { "cue_id": "southern-kenai", "box": [-152.20, 59.20, -151.20, 60.30] }
+  ]
+}

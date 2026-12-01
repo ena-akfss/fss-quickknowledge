@@ -1,0 +1,114 @@
+/** Shared MapLibre setup for the Map page and the map quizzes. */
+import type { GeoJSONSource, Map as MlMap, MapMouseEvent } from "maplibre-gl";
+import "maplibre-gl/dist/maplibre-gl.css";
+// MapLibre 6 ships its worker as a separate module; Vite copies it and gives a URL relative to the build.
+import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
+import type { SiteLocation } from "../data/types.ts";
+import { continuousLon } from "./rules.ts";
+import { PIN_GROUP, PIN_STYLE, pinImage, type PinGroup } from "../components/pins.ts";
+
+// Continuous longitudes: the western Aleutians (east of 180°) sit at < -180.
+export const ALASKA_BOUNDS: [[number, number], [number, number]] = [[-189, 50.5], [-129, 71.8]];
+
+export const cssVar = (name: string) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+
+export interface AlaskaMap {
+  map: MlMap;
+  setPins(locs: SiteLocation[]): void;
+  /** Ring around one pin. tone: accent (selected), good, bad. */
+  setRing(id: string | null, tone?: "accent" | "good" | "bad"): void;
+  /** Fit the view to these locations. */
+  fit(locs: SiteLocation[], padding?: number | { top: number; bottom: number; left: number; right: number }): void;
+  /** Nearest pin within `tolerance` px of a click, or null. */
+  onPick(cb: (id: string | null, e: MapMouseEvent) => void, tolerance?: number): void;
+  destroy(): void;
+}
+
+export async function createAlaskaMap(container: HTMLElement, opts: { attribution?: string } = {}): Promise<AlaskaMap> {
+  const [maplibregl, basemap] = await Promise.all([
+    import("maplibre-gl"),
+    import("../assets/basemap.json").then((m) => m.default),
+  ]);
+  maplibregl.setWorkerUrl(workerUrl);
+  const map = new maplibregl.Map({
+    container,
+    style: { version: 8, sources: {}, layers: [{ id: "bg", type: "background", paint: { "background-color": cssVar("--map-water") } }] },
+    bounds: ALASKA_BOUNDS,
+    fitBoundsOptions: { padding: 24 },
+    attributionControl: false,
+    dragRotate: false,
+    pitchWithRotate: false,
+    renderWorldCopies: true,
+  });
+  map.touchZoomRotate.disableRotation();
+  map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
+  map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: opts.attribution ?? "Natural Earth (public domain) · FAA NASR" }), "bottom-right");
+  (window as unknown as { __qk: unknown }).__qk = { map };
+
+  await new Promise<void>((resolve) => map.on("load", () => resolve()));
+  map.addSource("land", { type: "geojson", data: basemap as unknown as GeoJSON.FeatureCollection });
+  map.addLayer({ id: "land", type: "fill", source: "land", paint: { "fill-color": ["case", ["get", "alaska"], cssVar("--map-land"), cssVar("--map-land-other")], "fill-outline-color": "rgba(0,0,0,0)" } });
+  for (const g of Object.keys(PIN_STYLE) as PinGroup[]) map.addImage(`pin-${g}`, pinImage(g), { pixelRatio: 2 });
+  map.addSource("locs", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+  map.addLayer({
+    id: "sel", type: "circle", source: "locs", filter: ["==", ["get", "id"], ""],
+    paint: { "circle-radius": 15, "circle-color": "rgba(0,0,0,0)", "circle-stroke-width": 3.5, "circle-stroke-color": cssVar("--accent") },
+  });
+  map.addLayer({
+    id: "pins", type: "symbol", source: "locs",
+    layout: { "icon-image": ["concat", "pin-", ["get", "group"]], "icon-allow-overlap": true, "icon-size": ["interpolate", ["linear"], ["zoom"], 3, 0.75, 8, 1.1] },
+  });
+  map.on("mouseenter", "pins", () => (map.getCanvas().style.cursor = "pointer"));
+  map.on("mouseleave", "pins", () => (map.getCanvas().style.cursor = ""));
+
+  let ringTone: "accent" | "good" | "bad" = "accent";
+  const restyle = () => {
+    if (!map.getLayer("land")) return;
+    map.setPaintProperty("bg", "background-color", cssVar("--map-water"));
+    map.setPaintProperty("land", "fill-color", ["case", ["get", "alaska"], cssVar("--map-land"), cssVar("--map-land-other")]);
+    map.setPaintProperty("sel", "circle-stroke-color", cssVar(ringTone === "accent" ? "--accent" : ringTone === "good" ? "--good" : "--bad"));
+  };
+  const obs = new MutationObserver(restyle);
+  obs.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  const mq = window.matchMedia("(prefers-color-scheme: dark)");
+  mq.addEventListener?.("change", restyle);
+
+  return {
+    map,
+    setPins(locs) {
+      (map.getSource("locs") as GeoJSONSource).setData({
+        type: "FeatureCollection",
+        features: locs.map((l) => ({
+          type: "Feature",
+          properties: { id: l.id, group: PIN_GROUP[l.facility_type] },
+          geometry: { type: "Point", coordinates: [continuousLon(l.lon), l.lat] },
+        })),
+      });
+    },
+    setRing(id, tone = "accent") {
+      ringTone = tone;
+      map.setFilter("sel", ["==", ["get", "id"], id ?? ""]);
+      restyle();
+    },
+    fit(locs, padding = 48) {
+      if (!locs.length) return;
+      const xs = locs.map((l) => continuousLon(l.lon)), ys = locs.map((l) => l.lat);
+      map.fitBounds([[Math.min(...xs), Math.min(...ys)], [Math.max(...xs), Math.max(...ys)]], { padding, maxZoom: 9, duration: 0 });
+    },
+    onPick(cb, tolerance = 14) {
+      map.on("click", (e) => {
+        const { x, y } = e.point;
+        const hits = map.queryRenderedFeatures([[x - tolerance, y - tolerance], [x + tolerance, y + tolerance]], { layers: ["pins"] });
+        let best: { id: string; d: number } | null = null;
+        for (const h of hits) {
+          const [lon, lat] = (h.geometry as GeoJSON.Point).coordinates;
+          const p = map.project([lon, lat]);
+          const d = Math.hypot(p.x - x, p.y - y);
+          if (!best || d < best.d) best = { id: String(h.properties?.id), d };
+        }
+        cb(best?.id ?? null, e);
+      });
+    },
+    destroy() { obs.disconnect(); mq.removeEventListener?.("change", restyle); map.remove(); },
+  };
+}

@@ -18,8 +18,13 @@ import menu from "@tabler/icons/outline/menu-2.svg?raw";
 import world from "@tabler/icons/outline/world.svg?raw";
 import map from "@tabler/icons/outline/map.svg?raw";
 import external from "@tabler/icons/outline/external-link.svg?raw";
+import check from "@tabler/icons/outline/check.svg?raw";
+import printer from "@tabler/icons/outline/printer.svg?raw";
+import download from "@tabler/icons/outline/download.svg?raw";
+import upload from "@tabler/icons/outline/upload.svg?raw";
+import target from "@tabler/icons/outline/target.svg?raw";
 
-const ICONS = { home, map2, cards, plane, mountain, book, sun, moon, desktop, collapse, expand, x, search, filter, fileText, alert, menu, world, map, external };
+const ICONS = { home, map2, cards, plane, mountain, book, sun, moon, desktop, collapse, expand, x, search, filter, fileText, alert, menu, world, map, external, check, printer, download, upload, target };
 export type IconName = keyof typeof ICONS;
 
 /** Tabler outline icon, thin stroke, decorative unless a label is given. */

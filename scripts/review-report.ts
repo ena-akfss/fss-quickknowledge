@@ -8,7 +8,7 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { parseCsv } from "./lib/csv.ts";
 import { p, readJson, today } from "./lib/paths.ts";
 import { displayCase } from "../src/lib/rules.ts";
-import type { FaaLocation, ManualLocation, MatchResult } from "../src/data/types.ts";
+import type { CueFile, FaaLocation, ManualLocation, MatchResult } from "../src/data/types.ts";
 
 const manual = readJson<ManualLocation[]>(p("data/manual/locations.json"));
 const faa = readJson<{ records: FaaLocation[] }>(p("data/generated/locations-faa.json")).records;
@@ -88,6 +88,19 @@ for (const x of rows) {
   const k = x.m.study_area ?? (x.m.input.study_area || "Unassigned");
   byArea.set(k, [...(byArea.get(k) ?? []), x]);
 }
+const cueFile = readJson<CueFile>(p("data/manual/cues.json"));
+md.push(`## Approximate-location cues`, ``);
+md.push(`Drafted from map position. A cue shows on the public site only when both its text and its assignment are approved. Approve with \`npm run approve -- --cues --area AB\`, or edit \`data/manual/cues.json\`.`, ``);
+md.push(`| Cue | Status | Assigned locations |`, `| --- | --- | --- |`);
+for (const c of cueFile.cues) {
+  const who = Object.entries(cueFile.assignments).filter(([, a]) => a.cue_id === c.id)
+    .map(([id, a]) => `${x(id)}${a.status === "approved" ? "" : " (draft)"}`);
+  md.push(`| ${esc(c.text)} | ${c.status} | ${who.join(", ") || "none"} |`);
+}
+function x(id: string) { const f = faa.find((r) => r.id === id); const m = manual.find((r) => r.id === id); return f ? `${m?.display_name ?? displayCase(f.faa_name)} (${f.faa_id})` : id; }
+const noCue = manual.filter((m) => m.study_area === "AB" && !cueFile.assignments[m.id]).map((m) => m.id);
+md.push(``, `AB locations without a cue: ${noCue.join(", ") || "none"}.`, ``);
+
 md.push(`## Locations by study area`, ``);
 for (const [code, list] of [...byArea].sort((a, b) => b[1].length - a[1].length)) {
   md.push(`### ${code}: ${code.includes("|") ? "Conflicting area" : areaName(code)} (${list.length})`, ``);

@@ -1,0 +1,60 @@
+{
+  "_note": "Printable map layout per study area. Insets get their own sheet; the overview sheet shows their outline. 'adjustments' holds hand-set label offsets in points (label centre minus pin), keyed '<sheet id>/<location id>'. Layout only: no facts here.",
+  "areas": {
+    "AB": {
+      "insets": [
+        {
+          "id": "anchorage",
+          "title": "Anchorage and Knik Arm",
+          "box": [
+            -150.12,
+            61.04,
+            -148.9,
+            61.44
+          ]
+        },
+        {
+          "id": "wasilla-palmer",
+          "title": "Wasilla and Palmer",
+          "box": [
+            -149.56,
+            61.44,
+            -148.95,
+            61.7
+          ]
+        },
+        {
+          "id": "big-lake",
+          "title": "Big Lake and west Wasilla",
+          "box": [
+            -150.05,
+            61.44,
+            -149.56,
+            61.7
+          ]
+        },
+        {
+          "id": "kenai",
+          "title": "Kenai, Soldotna and Sterling",
+          "box": [
+            -151.4,
+            60.3,
+            -150.5,
+            60.76
+          ]
+        },
+        {
+          "id": "kachemak",
+          "title": "Homer and Kachemak Bay",
+          "box": [
+            -152.05,
+            59.28,
+            -151.38,
+            59.7
+          ]
+        }
+      ],
+      "adjustments": {}
+    }
+  }
+}

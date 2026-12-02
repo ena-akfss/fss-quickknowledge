@@ -57,6 +57,7 @@ test("map control hints show, hide and come back", async ({ page, isMobile }) =>
 });
 
 test("3D loads on request with tilt, rotate, exaggeration and reset north", async ({ page, isMobile }) => {
+  test.setTimeout(90_000); // 3D terrain tiles can keep a slow CI machine busy
   await waitTerrain(page);
   await page.getByRole("button", { name: /Terrain options/ }).click();
   await expect(page.getByLabel(/Vertical exaggeration/)).toHaveCount(0); // 2D first

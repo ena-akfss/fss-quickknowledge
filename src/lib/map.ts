@@ -46,7 +46,7 @@ export interface AlaskaMap {
   destroy(): void;
 }
 
-export async function createAlaskaMap(container: HTMLElement, opts: { attribution?: string; topo?: boolean; names?: boolean } = {}): Promise<AlaskaMap> {
+export async function createAlaskaMap(container: HTMLElement, opts: { attribution?: string; topo?: boolean; names?: boolean; orbit?: boolean } = {}): Promise<AlaskaMap> {
   const [maplibregl, basemap] = await Promise.all([
     import("maplibre-gl"),
     import("../assets/basemap.json").then((m) => m.default),
@@ -59,7 +59,8 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
     fitBoundsOptions: { padding: 24 },
     attributionControl: false,
     dragRotate: false,
-    pitchWithRotate: false,
+    // Orbit (right-drag rotates and tilts) only where 3D is offered; dragRotate stays off until 3D is on.
+    pitchWithRotate: opts.orbit ?? false,
     renderWorldCopies: true,
   });
   map.touchZoomRotate.disableRotation();

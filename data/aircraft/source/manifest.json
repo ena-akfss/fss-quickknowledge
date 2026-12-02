@@ -1,0 +1,47 @@
+[
+  {
+    "aircraft": "cessna-210-centurion",
+    "file": "data/aircraft/source/cessna-210-centurion--1.png",
+    "commons_title": "File:Cessna 210H Centurion 3-view line drawing.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Cessna_210H_Centurion_3-view_line_drawing.png",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Cessna_210H_Centurion_3-view_line_drawing.png",
+    "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Cessna_210H_Centurion_3-view_line_drawing.png/1280px-Cessna_210H_Centurion_3-view_line_drawing.png",
+    "license": "Public domain",
+    "author": "Cessna Aircraft Company",
+    "original_size": [
+      1292,
+      1776
+    ],
+    "checked_on": "2026-12-02"
+  },
+  {
+    "aircraft": "cessna-172-skyhawk",
+    "file": "data/aircraft/source/cessna-172-skyhawk--1.png",
+    "commons_title": "File:Cessna 172 3-view line drawing.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Cessna_172_3-view_line_drawing.png",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Cessna_172_3-view_line_drawing.png",
+    "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Cessna_172_3-view_line_drawing.png",
+    "license": "Public domain",
+    "author": "Cessna Aircraft Company",
+    "original_size": [
+      1202,
+      1751
+    ],
+    "checked_on": "2026-12-02"
+  },
+  {
+    "aircraft": "cessna-172-skyhawk",
+    "file": "data/aircraft/source/cessna-172-skyhawk--2.svg",
+    "commons_title": "File:Cessna 172 Skyhawk line drawing.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cessna_172_Skyhawk_line_drawing.svg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Cessna_172_Skyhawk_line_drawing.svg",
+    "downloaded_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Cessna_172_Skyhawk_line_drawing.svg",
+    "license": "Public domain",
+    "author": "Werneuchen",
+    "original_size": [
+      1800,
+      1200
+    ],
+    "checked_on": "2026-12-02"
+  }
+]

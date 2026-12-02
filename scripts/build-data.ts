@@ -6,9 +6,11 @@
  *
  * The input list (data/input) is never read here: it is not a source.
  */
+import { copyFileSync, existsSync, mkdirSync } from "node:fs";
+import { basename } from "node:path";
 import { p, readJson, today, writeJson } from "./lib/paths.ts";
 import { displayCase } from "../src/lib/rules.ts";
-import type { CueFile, FaaLocation, ManualLocation, ManualTerrain, MatchResult, SiteLocation, SiteTerrain } from "../src/data/types.ts";
+import type { CueFile, FaaLocation, ManualAircraft, ManualLocation, ManualTerrain, SiteAircraft, MatchResult, SiteLocation, SiteTerrain } from "../src/data/types.ts";
 
 const mode = process.env.QK_BUILD === "preview" ? "preview" : "public";
 const manual = readJson<ManualLocation[]>(p("data/manual/locations.json"));
@@ -115,6 +117,29 @@ writeJson(p("public/data/airways.json"), mode === "preview" || layers.airways.st
     }
   : { status: layers.airways.status, source: null, airways: [] });
 
+// ---- Aircraft (drafts until reviewed; source drawings copied next to the data) ----
+const aircraftManual = readJson<ManualAircraft[]>(p("data/manual/aircraft.json"), []);
+const drawingManifest = readJson<{ file: string; commons_title: string; page: string; license: string; author: string; checked_on: string }[]>(p("data/aircraft/source/manifest.json"), []);
+const aircraft: SiteAircraft[] = [];
+mkdirSync(p("public/aircraft"), { recursive: true });
+for (const a of aircraftManual) {
+  if (a.status === "excluded" || (mode === "public" && a.status !== "approved")) continue;
+  const d = a.drawing ? drawingManifest.find((x) => x.file === a.drawing) : undefined;
+  if (d) copyFileSync(p(d.file), p("public/aircraft", basename(d.file)));
+  // Traced views (scripts/trace-aircraft.ts), when they exist for this drawing.
+  const views: Record<string, string> = {};
+  if (d) for (const v of ["side", "top", "front"]) {
+    const t = `data/aircraft/traced/${basename(d.file).replace(/\.[a-z]+$/, "")}--${v}.svg`;
+    if (existsSync(p(t))) { copyFileSync(p(t), p("public/aircraft", basename(t))); views[v] = `aircraft/${basename(t)}`; }
+  }
+  aircraft.push({
+    id: a.id, name: a.name, designator: a.designator, designator_status: a.designator_status, status: a.status,
+    tags: a.tags ?? {}, tag_sources: a.tag_sources ?? {}, notes: mode === "preview" ? a.notes : null,
+    drawing: d ? { path: `aircraft/${basename(d.file)}`, title: d.commons_title.replace(/^File:/, ""), page: d.page, license: d.license, author: d.author, checked_on: d.checked_on, traced: Object.keys(views).length > 0, views } : null,
+  });
+}
+writeJson(p("public/data/aircraft.json"), aircraft);
+
 writeJson(p("public/data/meta.json"), {
   build: mode,
   generated_on: today(),
@@ -126,4 +151,4 @@ writeJson(p("public/data/meta.json"), {
   study_areas_source: areas.status === "approved" ? areas.source ?? null : null,
   suggested_order: areas.suggested_order,
 });
-console.log(`Built ${mode} data: ${out.length} locations, ${terrain.length} terrain features${withheld.length ? `, ${withheld.length} withheld (unmatched)` : ""}.`);
+console.log(`Built ${mode} data: ${out.length} locations, ${terrain.length} terrain features, ${aircraft.length} aircraft${withheld.length ? `, ${withheld.length} withheld (unmatched)` : ""}.`);

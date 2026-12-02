@@ -1,0 +1,291 @@
+{
+  "_note": "Reuse-licensed three-view drawings found on Wikimedia Commons (license and author from the file page). Download the ones not yet downloaded from their page and run npm run aircraft:import -- --dir <folder>.",
+  "candidates": [
+    {
+      "aircraft": "cessna-210-centurion",
+      "commons_title": "File:Cessna 210H Centurion 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_210H_Centurion_3-view_line_drawing.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Cessna_210H_Centurion_3-view_line_drawing.png",
+      "license": "Public domain",
+      "author": "Cessna Aircraft Company",
+      "original_size": [
+        1292,
+        1776
+      ],
+      "downloaded": true
+    },
+    {
+      "aircraft": "cessna-172-skyhawk",
+      "commons_title": "File:Cessna 172 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_172_3-view_line_drawing.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Cessna_172_3-view_line_drawing.png",
+      "license": "Public domain",
+      "author": "Cessna Aircraft Company",
+      "original_size": [
+        1202,
+        1751
+      ],
+      "downloaded": true
+    },
+    {
+      "aircraft": "cessna-172-skyhawk",
+      "commons_title": "File:Cessna 172 Skyhawk line drawing.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_172_Skyhawk_line_drawing.svg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Cessna_172_Skyhawk_line_drawing.svg",
+      "license": "Public domain",
+      "author": "Werneuchen",
+      "original_size": [
+        1800,
+        1200
+      ],
+      "downloaded": true
+    },
+    {
+      "aircraft": "cessna-182-skylane",
+      "commons_title": "File:Cessna 182M Skylane 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_182M_Skylane_3-view_line_drawing.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Cessna_182M_Skylane_3-view_line_drawing.png",
+      "license": "Public domain",
+      "author": "Cessna Aircraft Company",
+      "original_size": [
+        1288,
+        1742
+      ],
+      "downloaded": false
+    },
+    {
+      "aircraft": "cessna-185-skywagon",
+      "commons_title": "File:Cessna 180E 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_180E_3-view_line_drawing.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Cessna_180E_3-view_line_drawing.png",
+      "license": "Public domain",
+      "author": "Cessna Aircraft Company",
+      "original_size": [
+        1285,
+        1821
+      ],
+      "downloaded": false
+    },
+    {
+      "aircraft": "curtiss-c46-commando",
+      "commons_title": "File:Curtiss C-46 Commando 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Curtiss_C-46_Commando_3-view_line_drawing.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Curtiss_C-46_Commando_3-view_line_drawing.png",
+      "license": "Public domain",
+      "author": "U.S. Military",
+      "original_size": [
+        1876,
+        2510
+      ],
+      "downloaded": false
+    },
+    {
+      "aircraft": "piper-pa27-aztec",
+      "commons_title": "File:Piper PA-23-250 Aztec C 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-23-250_Aztec_C_3-view_line_drawing.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Piper_PA-23-250_Aztec_C_3-view_line_drawing.png",
+      "license": "Public domain",
+      "author": "Publications Department, Piper Aircraft Corporation",
+      "original_size": [
+        1078,
+        1765
+      ],
+      "downloaded": false
+    },
+    {
+      "aircraft": "piper-pa27-aztec",
+      "commons_title": "File:Piper PA-23 Aztech Dreiseitenansicht.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-23_Aztech_Dreiseitenansicht.svg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Piper_PA-23_Aztech_Dreiseitenansicht.svg",
+      "license": "CC BY 3.0",
+      "author": "Frank Murmann",
+      "original_size": [
+        800,
+        550
+      ],
+      "downloaded": false
+    },
+    {
+      "aircraft": "piper-cherokee",
+      "commons_title": "File:Piper PA-28-140 Cherokee 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-28-140_Cherokee_3-view_line_drawing.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Piper_PA-28-140_Cherokee_3-view_line_drawing.png",
+      "license": "Public domain",
+      "author": "Technical Publications, Piper Aircraft Corporation",
+      "original_size": [
+        1161,
+        1680
+      ],
+      "downloaded": false
+    },
+    {
+      "aircraft": "piper-pa18-super-cub",
+      "commons_title": "File:Piper PA-18 Super Cub 3-view line drawing.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-18_Super_Cub_3-view_line_drawing.svg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Piper_PA-18_Super_Cub_3-view_line_drawing.svg",
+      "license": "CC BY 3.0",
+      "author": "Frank Murmann",
+      "original_size": [
+        800,
+        600
+      ],
+      "downloaded": false
+    },
+    {
+      "aircraft": "piper-pa22-tri-pacer",
+      "commons_title": "File:Piper PA-22-108 Colt 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-22-108_Colt_3-view_line_drawing.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Piper_PA-22-108_Colt_3-view_line_drawing.png",
+      "license": "Public domain",
+      "author": "Technical Productions, Piper Aircraft Corporation",
+      "original_size": [
+        1198,
+        1795
+      ],
+      "downloaded": false
+    },
+    {
+      "aircraft": "piper-pa22-tri-pacer",
+      "commons_title": "File:Dreiseitenansicht Piper PA-20.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dreiseitenansicht_Piper_PA-20.svg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Dreiseitenansicht_Piper_PA-20.svg",
+      "license": "CC BY 3.0",
+      "author": "Frank Murmann",
+      "original_size": [
+        800,
+        570
+      ],
+      "downloaded": false
+    },
+    {
+      "aircraft": "beech-super-king-air",
+      "commons_title": "File:Beechcraft B200 King Air 3-view line drawing.gif",
+      "page": "https://commons.wikimedia.org/wiki/File:Beechcraft_B200_King_Air_3-view_line_drawing.gif",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Beechcraft_B200_King_Air_3-view_line_drawing.gif",
+      "license": "Public domain",
+      "author": "NASA",
+      "original_size": [
+        3030,
+        1757
+      ],
+      "downloaded": false
+    },
+    {
+      "aircraft": "dhc2-beaver",
+      "commons_title": "File:De Havilland Canada L-20A Beaver 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:De_Havilland_Canada_L-20A_Beaver_3-view_line_drawing.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/De_Havilland_Canada_L-20A_Beaver_3-view_line_drawing.png",
+      "license": "Public domain",
+      "author": "U.S. Air Force",
+      "original_size": [
+        1052,
+        1279
+      ],
+      "downloaded": false
+    },
+    {
+      "aircraft": "dhc3-otter",
+      "commons_title": "File:De Havilland Canada U-1A Otter 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:De_Havilland_Canada_U-1A_Otter_3-view_line_drawing.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/De_Havilland_Canada_U-1A_Otter_3-view_line_drawing.png",
+      "license": "Public domain",
+      "author": "U.S. Military",
+      "original_size": [
+        1866,
+        1450
+      ],
+      "downloaded": false
+    },
+    {
+      "aircraft": "beech-bonanza-35",
+      "commons_title": "File:Beechcraft G35 Bonanza 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Beechcraft_G35_Bonanza_3-view_line_drawing.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Beechcraft_G35_Bonanza_3-view_line_drawing.png",
+      "license": "Public domain",
+      "author": "Beech Aircraft Corporation",
+      "original_size": [
+        1878,
+        2762
+      ],
+      "downloaded": false
+    },
+    {
+      "aircraft": "beech-bonanza-35",
+      "commons_title": "File:Beechcraft V35B Bonanza 3-view line drawing.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beechcraft_V35B_Bonanza_3-view_line_drawing.svg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Beechcraft_V35B_Bonanza_3-view_line_drawing.svg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kaboldy",
+      "original_size": [
+        1384,
+        1530
+      ],
+      "downloaded": false
+    },
+    {
+      "aircraft": "cessna-206-stationair",
+      "commons_title": "File:Cessna TU206A Super Skywagon 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_TU206A_Super_Skywagon_3-view_line_drawing.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Cessna_TU206A_Super_Skywagon_3-view_line_drawing.png",
+      "license": "Public domain",
+      "author": "Cessna Aircraft Company",
+      "original_size": [
+        1305,
+        1764
+      ],
+      "downloaded": false
+    },
+    {
+      "aircraft": "cessna-207",
+      "commons_title": "File:Cessna 207 Skywagon 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Cessna_207_Skywagon_3-view_line_drawing.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Cessna_207_Skywagon_3-view_line_drawing.png",
+      "license": "Public domain",
+      "author": "Cessna Aircraft Company",
+      "original_size": [
+        1119,
+        1751
+      ],
+      "downloaded": false
+    },
+    {
+      "aircraft": "cessna-208-caravan",
+      "commons_title": "File:Caravan three views.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Caravan_three_views.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Caravan_three_views.png",
+      "license": "CC BY-SA 4.0",
+      "author": "Marc Lacoste",
+      "original_size": [
+        1400,
+        1300
+      ],
+      "downloaded": false
+    },
+    {
+      "aircraft": "piper-pa31-navajo",
+      "commons_title": "File:Piper PA-31-350 Chieftan 3-view line drawing.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-31-350_Chieftan_3-view_line_drawing.svg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Piper_PA-31-350_Chieftan_3-view_line_drawing.svg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kaboldy",
+      "original_size": [
+        1443,
+        1629
+      ],
+      "downloaded": false
+    },
+    {
+      "aircraft": "piper-pa32",
+      "commons_title": "File:Piper PA-32-260 Cherokee Six 3-view line drawing.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Piper_PA-32-260_Cherokee_Six_3-view_line_drawing.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Piper_PA-32-260_Cherokee_Six_3-view_line_drawing.png",
+      "license": "Public domain",
+      "author": "Technical Productions, Piper Aircraft Corporation",
+      "original_size": [
+        1045,
+        1824
+      ],
+      "downloaded": false
+    }
+  ]
+}

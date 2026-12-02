@@ -34,15 +34,3 @@ export function terrainFacts(f: SiteTerrain, locs: SiteLocation[]): Fact[] {
   if (near.length) out.push({ kind: "nearby", text: `About ${near.map((x) => `${x.nm} nm ${x.dir} of ${x.label}${x.code ? ` (${x.code})` : ""}`).join(" and ")}.` });
   return out;
 }
-
-/** Plausible wrong answers for "Name it": the nearest features of the same kind, then any kind. */
-export function terrainDistractors(target: SiteTerrain, pool: SiteTerrain[], n = 3): SiteTerrain[] {
-  const [lon, lat] = anchorOf(target);
-  const byDist = (list: SiteTerrain[]) => list
-    .filter((x) => x.id !== target.id && x.name !== target.name)
-    .map((x) => { const [xl, yl] = anchorOf(x); return { x, d: distanceNm(lat, lon, yl, xl) }; })
-    .sort((a, b) => a.d - b.d).map((a) => a.x);
-  const same = byDist(pool.filter((x) => x.kind === target.kind));
-  const rest = byDist(pool.filter((x) => x.kind !== target.kind));
-  return [...same, ...rest].slice(0, n);
-}

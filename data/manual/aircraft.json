@@ -1,0 +1,309 @@
+[
+ {
+  "id": "robinson-r44",
+  "name": "Robinson R44",
+  "designator": "R44",
+  "designator_status": "unverified",
+  "owner_list": true,
+  "status": "draft",
+  "notes": null,
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "cessna-210-centurion",
+  "name": "Cessna Centurion",
+  "designator": "C210",
+  "designator_status": "unverified",
+  "owner_list": true,
+  "status": "draft",
+  "notes": null,
+  "tags": {
+   "category": "airplane",
+   "wing": "high",
+   "strut_braced": false,
+   "engines": 1,
+   "gear": "tricycle",
+   "tail": "conventional"
+  },
+  "drawing": "data/aircraft/source/cessna-210-centurion--1.png",
+  "tag_sources": {
+   "category": "drawing:data/aircraft/source/cessna-210-centurion--1.png",
+   "wing": "drawing:data/aircraft/source/cessna-210-centurion--1.png",
+   "strut_braced": "drawing:data/aircraft/source/cessna-210-centurion--1.png",
+   "engines": "drawing:data/aircraft/source/cessna-210-centurion--1.png",
+   "gear": "drawing:data/aircraft/source/cessna-210-centurion--1.png",
+   "tail": "drawing:data/aircraft/source/cessna-210-centurion--1.png"
+  }
+ },
+ {
+  "id": "cessna-172-skyhawk",
+  "name": "Cessna Skyhawk",
+  "designator": "C172",
+  "designator_status": "unverified",
+  "owner_list": true,
+  "status": "draft",
+  "notes": null,
+  "tags": {
+   "category": "airplane",
+   "wing": "high",
+   "strut_braced": true,
+   "engines": 1,
+   "gear": "tricycle",
+   "retractable": false,
+   "tail": "conventional"
+  },
+  "drawing": "data/aircraft/source/cessna-172-skyhawk--2.svg",
+  "tag_sources": {
+   "category": "drawing:data/aircraft/source/cessna-172-skyhawk--2.svg",
+   "wing": "drawing:data/aircraft/source/cessna-172-skyhawk--2.svg",
+   "strut_braced": "drawing:data/aircraft/source/cessna-172-skyhawk--2.svg",
+   "engines": "drawing:data/aircraft/source/cessna-172-skyhawk--2.svg",
+   "gear": "drawing:data/aircraft/source/cessna-172-skyhawk--2.svg",
+   "retractable": "drawing:data/aircraft/source/cessna-172-skyhawk--2.svg",
+   "tail": "drawing:data/aircraft/source/cessna-172-skyhawk--2.svg"
+  }
+ },
+ {
+  "id": "cessna-182-skylane",
+  "name": "Cessna Skylane",
+  "designator": "C182",
+  "designator_status": "unverified",
+  "owner_list": true,
+  "status": "draft",
+  "notes": null,
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "cessna-185-skywagon",
+  "name": "Cessna Skywagon",
+  "designator": "C185",
+  "designator_status": "unverified",
+  "owner_list": true,
+  "status": "draft",
+  "notes": "Owner's list gives C182 for the Skywagon. The Skywagon is the Cessna 185 (designator C185); C182 is the Skylane. Confirm with the owner and JO 7360.1.",
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "curtiss-c46-commando",
+  "name": "Curtiss Commando",
+  "designator": "C46",
+  "designator_status": "unverified",
+  "owner_list": true,
+  "status": "draft",
+  "notes": "Owner's list spells it \"Curtis\".",
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "glastar",
+  "name": "GlaStar",
+  "designator": "GLST",
+  "designator_status": "unverified",
+  "owner_list": true,
+  "status": "draft",
+  "notes": null,
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "maule-m5",
+  "name": "Maule Rocket",
+  "designator": "M5",
+  "designator_status": "unverified",
+  "owner_list": true,
+  "status": "draft",
+  "notes": "Owner's list spells it \"Maul\". Maule sold the M-5 as the Lunar Rocket and Strata Rocket; confirm which models to cover.",
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "piper-pa27-aztec",
+  "name": "Piper Aztec",
+  "designator": "PA27",
+  "designator_status": "unverified",
+  "owner_list": true,
+  "status": "draft",
+  "notes": null,
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "piper-cherokee",
+  "name": "Piper Cherokee",
+  "designator": "P28A",
+  "designator_status": "unverified",
+  "owner_list": true,
+  "status": "draft",
+  "notes": null,
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "piper-pa18-super-cub",
+  "name": "Piper Super Cub",
+  "designator": "PA18",
+  "designator_status": "unverified",
+  "owner_list": true,
+  "status": "draft",
+  "notes": null,
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "piper-pa22-tri-pacer",
+  "name": "Piper Tri-Pacer",
+  "designator": "PA22",
+  "designator_status": "unverified",
+  "owner_list": true,
+  "status": "draft",
+  "notes": "Owner's list gives PA20. The Tri-Pacer is the PA-22 (tricycle gear); PA-20 is the Pacer (tailwheel). Confirm which one is meant.",
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "beech-super-king-air",
+  "name": "Beech Super King Air",
+  "designator": "BE20",
+  "designator_status": "unverified",
+  "owner_list": true,
+  "status": "draft",
+  "notes": null,
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "tecnam-p2012-traveller",
+  "name": "Tecnam Traveller",
+  "designator": "P212",
+  "designator_status": "unverified",
+  "owner_list": true,
+  "status": "draft",
+  "notes": null,
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "dhc2-beaver",
+  "name": "de Havilland Beaver",
+  "designator": "DHC2",
+  "designator_status": "unverified",
+  "owner_list": true,
+  "status": "draft",
+  "notes": "Turbine conversions have their own designator (DH2T in the brief's list); verify.",
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "dhc3-otter",
+  "name": "de Havilland Otter",
+  "designator": "DHC3",
+  "designator_status": "unverified",
+  "owner_list": true,
+  "status": "draft",
+  "notes": "Turbine conversions have their own designator (DH3T in the brief's list); verify.",
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "beech-bonanza-35",
+  "name": "Beech Bonanza",
+  "designator": "BE35",
+  "designator_status": "unverified",
+  "owner_list": true,
+  "status": "draft",
+  "notes": "BE35 is the V-tail Model 35; straight-tail Bonanzas have other designators.",
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "cessna-206-stationair",
+  "name": "Cessna Stationair",
+  "designator": "C206",
+  "designator_status": "unverified",
+  "owner_list": false,
+  "status": "draft",
+  "notes": "Suggested addition (brief candidate).",
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "cessna-207",
+  "name": "Cessna 207 Skywagon",
+  "designator": "C207",
+  "designator_status": "unverified",
+  "owner_list": false,
+  "status": "draft",
+  "notes": "Suggested addition (brief candidate).",
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "cessna-208-caravan",
+  "name": "Cessna Caravan",
+  "designator": "C208",
+  "designator_status": "unverified",
+  "owner_list": false,
+  "status": "draft",
+  "notes": "Suggested addition (brief pilot type).",
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "piper-pa31-navajo",
+  "name": "Piper Navajo",
+  "designator": "PA31",
+  "designator_status": "unverified",
+  "owner_list": false,
+  "status": "draft",
+  "notes": "Suggested addition (brief candidate).",
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "piper-pa32",
+  "name": "Piper Cherokee Six",
+  "designator": "PA32",
+  "designator_status": "unverified",
+  "owner_list": false,
+  "status": "draft",
+  "notes": "Suggested addition (brief candidate).",
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "dhc6-twin-otter",
+  "name": "de Havilland Twin Otter",
+  "designator": "DHC6",
+  "designator_status": "unverified",
+  "owner_list": false,
+  "status": "draft",
+  "notes": "Suggested addition (brief candidate).",
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "bn2-islander",
+  "name": "Britten-Norman Islander",
+  "designator": "BN2P",
+  "designator_status": "unverified",
+  "owner_list": false,
+  "status": "draft",
+  "notes": "Suggested addition (brief candidate).",
+  "tags": null,
+  "drawing": null
+ },
+ {
+  "id": "pilatus-pc12",
+  "name": "Pilatus PC-12",
+  "designator": "PC12",
+  "designator_status": "unverified",
+  "owner_list": false,
+  "status": "draft",
+  "notes": "Suggested addition (brief candidate).",
+  "tags": null,
+  "drawing": null
+ }
+]

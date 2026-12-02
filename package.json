@@ -23,7 +23,9 @@
     "charts:simulate": "tsx scripts/simulate-edition-change.ts",
     "cues:propose": "tsx scripts/propose-cues.ts",
     "data:geolabels": "tsx scripts/build-geo-labels.ts",
-    "data:terrain": "tsx scripts/build-terrain.ts"
+    "data:terrain": "tsx scripts/build-terrain.ts",
+    "aircraft:trace": "tsx scripts/trace-aircraft.ts",
+    "aircraft:import": "tsx scripts/import-aircraft-drawings.ts"
   },
   "dependencies": {
     "@fontsource/ibm-plex-mono": "5.3.0",

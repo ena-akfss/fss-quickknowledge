@@ -163,3 +163,42 @@ export interface SiteTerrain {
   status: "draft" | "approved" | "needs_review";
   sources: { title: string; url: string; checked_on: string }[];
 }
+
+/** Aircraft recognition (data/manual/aircraft.json). Every tag records where it came from. */
+export interface AircraftTags {
+  category: "airplane" | "helicopter" | null;
+  wing: "high" | "mid" | "low" | null;
+  strut_braced: boolean | null;
+  engines: number | null;
+  engine_type: "piston" | "turboprop" | "jet" | "turboshaft" | null;
+  gear: "tricycle" | "tailwheel" | "skids" | null;
+  retractable: boolean | null;
+  tail: "conventional" | "t-tail" | "v-tail" | "twin" | null;
+}
+export type TagKey = keyof AircraftTags;
+export interface ManualAircraft {
+  id: string;
+  name: string;
+  designator: string;
+  designator_status: "unverified" | "verified";
+  owner_list: boolean;
+  status: "draft" | "approved" | "needs_review" | "excluded";
+  notes: string | null;
+  /** Null until sourced. */
+  tags: Partial<AircraftTags> | null;
+  /** Source of each tag value, e.g. "drawing:<file>" or "jo7360". */
+  tag_sources?: Partial<Record<TagKey, string>>;
+  /** Which source drawing to show (path under data/aircraft/source). */
+  drawing: string | null;
+}
+export interface SiteAircraft {
+  id: string;
+  name: string;
+  designator: string;
+  designator_status: "unverified" | "verified";
+  status: "draft" | "approved" | "needs_review";
+  tags: Partial<AircraftTags>;
+  tag_sources: Partial<Record<TagKey, string>>;
+  drawing: { path: string; title: string; page: string; license: string; author: string; checked_on: string; traced: boolean; views: Partial<Record<"side" | "top" | "front", string>> } | null;
+  notes: string | null;
+}

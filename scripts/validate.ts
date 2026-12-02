@@ -5,13 +5,13 @@
  *   npm run validate
  */
 import { execFileSync } from "node:child_process";
-import { readdirSync, readFileSync, statSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 import Ajv from "ajv";
 import addFormats from "ajv-formats";
 import { p, readJson } from "./lib/paths.ts";
 import { cueRevealsAnswer, FORBIDDEN_KEY, displayCase } from "../src/lib/rules.ts";
-import type { CueFile, FaaLocation, ManualLocation, MatchResult } from "../src/data/types.ts";
+import type { CueFile, FaaLocation, ManualAircraft, ManualLocation, MatchResult, TagKey } from "../src/data/types.ts";
 
 const errors: string[] = [];
 const warnings: string[] = [];
@@ -120,6 +120,33 @@ try {
   for (const old of prevT) if (!tIds.has(old.id)) errors.push(`Terrain id ${old.id} was removed or renamed; ids are permanent.`);
 } catch { /* not committed yet */ }
 
+// Aircraft: every drawing is a downloaded, reuse-licensed file with its source page; every tag has a source.
+const aircraft = readJson<ManualAircraft[]>(p("data/manual/aircraft.json"), []);
+const acManifest = readJson<{ file: string; page: string; license: string; author: string; checked_on: string }[]>(p("data/aircraft/source/manifest.json"), []);
+const LICENSE_OK = /^(Public domain|CC0|CC BY(-SA)? [0-9.]+)$/;
+for (const m of acManifest) {
+  if (!LICENSE_OK.test(m.license)) errors.push(`aircraft drawing ${m.file}: license "${m.license}" is not public domain or CC BY/BY-SA`);
+  if (!m.page?.startsWith("https://") || !m.author || !/^\d{4}-\d{2}-\d{2}$/.test(m.checked_on ?? "")) errors.push(`aircraft drawing ${m.file}: missing source page, author or check date`);
+  if (!existsSync(p(m.file))) errors.push(`aircraft drawing ${m.file}: file missing`);
+}
+const acIds = new Set<string>();
+for (const a of aircraft) {
+  if (acIds.has(a.id)) errors.push(`aircraft: duplicate id ${a.id}`);
+  acIds.add(a.id);
+  if (!["draft", "approved", "needs_review", "excluded"].includes(a.status)) errors.push(`aircraft ${a.id}: bad status ${a.status}`);
+  if (a.drawing && !acManifest.some((m) => m.file === a.drawing)) errors.push(`aircraft ${a.id}: drawing ${a.drawing} is not in the source manifest`);
+  for (const k of Object.keys(a.tags ?? {}) as TagKey[]) {
+    const src = a.tag_sources?.[k];
+    if (!src) errors.push(`aircraft ${a.id}: tag ${k} has no source`);
+    else if (src.startsWith("drawing:") && src.slice(8) !== a.drawing) errors.push(`aircraft ${a.id}: tag ${k} cites a drawing that is not this aircraft's`);
+  }
+  if (a.status === "approved" && a.designator_status !== "verified") errors.push(`aircraft ${a.id}: approved with an unverified designator`);
+}
+try {
+  const prevA = JSON.parse(execFileSync("git", ["show", "HEAD:data/manual/aircraft.json"], { stdio: ["ignore", "pipe", "ignore"] }).toString()) as { id: string }[];
+  for (const old of prevA) if (!acIds.has(old.id)) errors.push(`Aircraft id ${old.id} was removed or renamed; ids are permanent.`);
+} catch { /* not committed yet */ }
+
 // Public build output (if present): only approved records
 try {
   const meta = readJson<{ build: string }>(p("public/data/meta.json"));
@@ -127,6 +154,8 @@ try {
   if (meta.build === "public") for (const s of site) if (s.status !== "approved") errors.push(`public build contains ${s.status} record ${s.id}`);
   const siteT = readJson<{ id: string; status: string }[]>(p("public/data/terrain.json"), []);
   if (meta.build === "public") for (const s of siteT) if (s.status !== "approved") errors.push(`public build contains ${s.status} terrain feature ${s.id}`);
+  const siteA = readJson<{ id: string; status: string }[]>(p("public/data/aircraft.json"), []);
+  if (meta.build === "public") for (const s of siteA) if (s.status !== "approved") errors.push(`public build contains ${s.status} aircraft ${s.id}`);
 } catch { /* not built yet */ }
 
 for (const w of warnings) console.warn(`warning: ${w}`);

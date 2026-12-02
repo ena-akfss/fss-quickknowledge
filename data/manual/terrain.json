@@ -1,2417 +1,2417 @@
 [
- {
-  "id": "windy-pass",
-  "kind": "pass",
-  "name": "Windy Pass",
-  "gnis_names": [
-   "Windy Pass"
-  ],
-  "region": "sc",
-  "aawu_name": "WINDY PASS",
-  "status": "needs_review"
- },
- {
-  "id": "chulitna-pass",
-  "kind": "pass",
-  "name": "Chulitna Pass",
-  "gnis_names": [
-   "Chulitna Pass"
-  ],
-  "region": "sc",
-  "aawu_name": "CHULITNA PASS",
-  "status": "draft"
- },
- {
-  "id": "shellabarger-pass",
-  "kind": "pass",
-  "name": "Shellabarger Pass",
-  "gnis_names": [
-   "Shellabarger Pass"
-  ],
-  "region": "sc",
-  "aawu_name": "SHELLABARGER PASS",
-  "status": "draft"
- },
- {
-  "id": "rainy-pass",
-  "kind": "pass",
-  "name": "Rainy Pass",
-  "gnis_names": [
-   "Rainy Pass"
-  ],
-  "region": "sc",
-  "aawu_name": "RAINY PASS",
-  "status": "draft"
- },
- {
-  "id": "merrill-pass",
-  "kind": "pass",
-  "name": "Merrill Pass",
-  "gnis_names": [
-   "Merrill Pass"
-  ],
-  "region": "sc",
-  "aawu_name": "MERRILL PASS",
-  "status": "draft"
- },
- {
-  "id": "lake-clark-pass",
-  "kind": "pass",
-  "name": "Lake Clark Pass",
-  "gnis_names": [
-   "Lake Clark Pass"
-  ],
-  "region": "sc",
-  "aawu_name": "LAKE CLARK PASS",
-  "status": "draft"
- },
- {
-  "id": "isabel-pass",
-  "kind": "pass",
-  "name": "Isabel Pass",
-  "gnis_names": [
-   "Isabel Pass"
-  ],
-  "region": "sc",
-  "aawu_name": "ISABEL PASS",
-  "status": "draft"
- },
- {
-  "id": "mentasta-pass",
-  "kind": "pass",
-  "name": "Mentasta Pass",
-  "gnis_names": [
-   "Mentasta Pass"
-  ],
-  "region": "sc",
-  "aawu_name": "MENTASTA PASS",
-  "status": "draft"
- },
- {
-  "id": "tahneta-pass",
-  "kind": "pass",
-  "name": "Tahneta Pass",
-  "gnis_names": [
-   "Tahneta Pass"
-  ],
-  "region": "sc",
-  "aawu_name": "TAHNETA PASS",
-  "status": "draft"
- },
- {
-  "id": "chilkoot-pass",
-  "kind": "pass",
-  "name": "Chilkoot Pass",
-  "gnis_names": [
-   "Chilkoot Pass"
-  ],
-  "region": "se",
-  "aawu_name": "CHILKOOT PASS",
-  "status": "needs_review"
- },
- {
-  "id": "white-pass",
-  "kind": "pass",
-  "name": "White Pass",
-  "gnis_names": [
-   "White Pass"
-  ],
-  "region": "se",
-  "aawu_name": "WHITE PASS",
-  "status": "needs_review"
- },
- {
-  "id": "howard-pass",
-  "kind": "pass",
-  "name": "Howard Pass",
-  "gnis_names": [
-   "Howard Pass"
-  ],
-  "region": "n",
-  "aawu_name": "HOWARD PASS",
-  "status": "draft"
- },
- {
-  "id": "survey-pass",
-  "kind": "pass",
-  "name": "Survey Pass",
-  "gnis_names": [
-   "Survey Pass"
-  ],
-  "region": "n",
-  "aawu_name": "SURVEY PASS",
-  "status": "draft"
- },
- {
-  "id": "gull-pass",
-  "kind": "pass",
-  "name": "Gull Pass",
-  "gnis_names": [
-   "Gull Pass"
-  ],
-  "region": "n",
-  "aawu_name": "GULL PASS",
-  "status": "draft"
- },
- {
-  "id": "atigun-pass",
-  "kind": "pass",
-  "name": "Atigun Pass",
-  "gnis_names": [
-   "Atigun Pass"
-  ],
-  "region": "n",
-  "aawu_name": "ATIGUN PASS",
-  "status": "draft"
- },
- {
-  "id": "holmes-pass",
-  "kind": "pass",
-  "name": "Holmes Pass",
-  "gnis_names": [
-   "Holmes Pass"
-  ],
-  "region": "n",
-  "aawu_name": "HOLMES PASS",
-  "status": "draft"
- },
- {
-  "id": "guilbeau-pass",
-  "kind": "pass",
-  "name": "Guilbeau Pass",
-  "gnis_names": [
-   "Guilbeau Pass"
-  ],
-  "region": "n",
-  "aawu_name": "GUILBEAU PASS",
-  "status": "draft"
- },
- {
-  "id": "thompson-pass",
-  "kind": "pass",
-  "name": "Thompson Pass",
-  "gnis_names": [
-   "Thompson Pass"
-  ],
-  "region": "sc",
-  "status": "draft"
- },
- {
-  "id": "broad-pass",
-  "kind": "pass",
-  "name": "Broad Pass",
-  "gnis_names": [
-   "Broad Pass"
-  ],
-  "region": "sc",
-  "status": "draft"
- },
- {
-  "id": "portage-pass",
-  "kind": "pass",
-  "name": "Portage Pass",
-  "gnis_names": [
-   "Portage Pass"
-  ],
-  "region": "sc",
-  "status": "draft",
-  "gnis_id": "1424618",
-  "notes": "GNIS feature chosen: the pass between Portage and Whittier (the other two are far from Cook Inlet routes)."
- },
- {
-  "id": "denali",
-  "kind": "peak",
-  "name": "Denali",
-  "gnis_names": [
-   "Denali",
-   "Mount McKinley"
-  ],
-  "region": "sc",
-  "status": "draft"
- },
- {
-  "id": "mount-foraker",
-  "kind": "peak",
-  "name": "Mount Foraker",
-  "gnis_names": [
-   "Mount Foraker"
-  ],
-  "region": "sc",
-  "status": "draft"
- },
- {
-  "id": "mount-hunter",
-  "kind": "peak",
-  "name": "Mount Hunter",
-  "gnis_names": [
-   "Mount Hunter"
-  ],
-  "region": "sc",
-  "status": "draft"
- },
- {
-  "id": "mount-spurr",
-  "kind": "peak",
-  "name": "Mount Spurr",
-  "gnis_names": [
-   "Mount Spurr"
-  ],
-  "region": "sc",
-  "status": "draft"
- },
- {
-  "id": "redoubt-volcano",
-  "kind": "peak",
-  "name": "Redoubt Volcano",
-  "gnis_names": [
-   "Redoubt Volcano",
-   "Mount Redoubt"
-  ],
-  "region": "sc",
-  "aawu_name": "MT REDOUBT",
-  "status": "draft"
- },
- {
-  "id": "iliamna-volcano",
-  "kind": "peak",
-  "name": "Iliamna Volcano",
-  "gnis_names": [
-   "Iliamna Volcano",
-   "Mount Iliamna"
-  ],
-  "region": "sc",
-  "aawu_name": "MT ILIAMNA",
-  "status": "draft"
- },
- {
-  "id": "augustine-volcano",
-  "kind": "peak",
-  "name": "Augustine Volcano",
-  "gnis_names": [
-   "Augustine Volcano",
-   "Augustine Island"
-  ],
-  "region": "sc",
-  "aawu_name": "AUGUSTINE",
-  "status": "draft"
- },
- {
-  "id": "mount-douglas",
-  "kind": "peak",
-  "name": "Mount Douglas",
-  "gnis_names": [
-   "Mount Douglas"
-  ],
-  "region": "sc",
-  "aawu_name": "MT DOUGLAS",
-  "status": "draft"
- },
- {
-  "id": "mount-susitna",
-  "kind": "peak",
-  "name": "Mount Susitna",
-  "gnis_names": [
-   "Mount Susitna"
-  ],
-  "region": "sc",
-  "aawu_name": "MT SUSITNA",
-  "status": "draft"
- },
- {
-  "id": "mount-marcus-baker",
-  "kind": "peak",
-  "name": "Mount Marcus Baker",
-  "gnis_names": [
-   "Mount Marcus Baker"
-  ],
-  "region": "sc",
-  "status": "draft"
- },
- {
-  "id": "pioneer-peak",
-  "kind": "peak",
-  "name": "Pioneer Peak",
-  "gnis_names": [
-   "Pioneer Peak"
-  ],
-  "region": "sc",
-  "status": "draft"
- },
- {
-  "id": "mount-hayes",
-  "kind": "peak",
-  "name": "Mount Hayes",
-  "gnis_names": [
-   "Mount Hayes"
-  ],
-  "region": "sc",
-  "status": "draft"
- },
- {
-  "id": "mount-deborah",
-  "kind": "peak",
-  "name": "Mount Deborah",
-  "gnis_names": [
-   "Mount Deborah"
-  ],
-  "region": "sc",
-  "status": "draft"
- },
- {
-  "id": "mount-sanford",
-  "kind": "peak",
-  "name": "Mount Sanford",
-  "gnis_names": [
-   "Mount Sanford"
-  ],
-  "region": "sc",
-  "status": "draft"
- },
- {
-  "id": "mount-wrangell",
-  "kind": "peak",
-  "name": "Mount Wrangell",
-  "gnis_names": [
-   "Mount Wrangell"
-  ],
-  "region": "sc",
-  "status": "draft"
- },
- {
-  "id": "mount-blackburn",
-  "kind": "peak",
-  "name": "Mount Blackburn",
-  "gnis_names": [
-   "Mount Blackburn"
-  ],
-  "region": "sc",
-  "status": "draft"
- },
- {
-  "id": "mount-drum",
-  "kind": "peak",
-  "name": "Mount Drum",
-  "gnis_names": [
-   "Mount Drum"
-  ],
-  "region": "sc",
-  "status": "draft"
- },
- {
-  "id": "mount-saint-elias",
-  "kind": "peak",
-  "name": "Mount Saint Elias",
-  "gnis_names": [
-   "Mount Saint Elias"
-  ],
-  "region": "se",
-  "status": "draft"
- },
- {
-  "id": "mount-fairweather",
-  "kind": "peak",
-  "name": "Mount Fairweather",
-  "gnis_names": [
-   "Mount Fairweather"
-  ],
-  "region": "se",
-  "status": "draft"
- },
- {
-  "id": "mount-edgecumbe",
-  "kind": "peak",
-  "name": "Mount Edgecumbe",
-  "gnis_names": [
-   "Mount Edgecumbe"
-  ],
-  "region": "se",
-  "status": "draft"
- },
- {
-  "id": "mount-katmai",
-  "kind": "peak",
-  "name": "Mount Katmai",
-  "gnis_names": [
-   "Mount Katmai"
-  ],
-  "region": "sw",
-  "status": "draft"
- },
- {
-  "id": "mount-veniaminof",
-  "kind": "peak",
-  "name": "Mount Veniaminof",
-  "gnis_names": [
-   "Mount Veniaminof"
-  ],
-  "region": "sw",
-  "status": "draft"
- },
- {
-  "id": "pavlof-volcano",
-  "kind": "peak",
-  "name": "Pavlof Volcano",
-  "gnis_names": [
-   "Pavlof Volcano"
-  ],
-  "region": "sw",
-  "status": "draft"
- },
- {
-  "id": "shishaldin-volcano",
-  "kind": "peak",
-  "name": "Shishaldin Volcano",
-  "gnis_names": [
-   "Shishaldin Volcano",
-   "Mount Shishaldin"
-  ],
-  "region": "sw",
-  "aawu_name": "MT SHISHALDIN",
-  "status": "draft"
- },
- {
-  "id": "mount-cleveland",
-  "kind": "peak",
-  "name": "Mount Cleveland",
-  "gnis_names": [
-   "Mount Cleveland"
-  ],
-  "region": "al",
-  "aawu_name": "MT CLEVELAND",
-  "status": "draft"
- },
- {
-  "id": "makushin-volcano",
-  "kind": "peak",
-  "name": "Makushin Volcano",
-  "gnis_names": [
-   "Makushin Volcano"
-  ],
-  "region": "al",
-  "status": "draft"
- },
- {
-  "id": "granite-mountain",
-  "kind": "peak",
-  "name": "Granite Mountain",
-  "gnis_names": [
-   "Granite Mountain"
-  ],
-  "region": "sp",
-  "aawu_name": "GRANITE MT",
-  "status": "draft",
-  "gnis_id": "1418635",
-  "notes": "GNIS feature chosen: the one on the AAWU Seward Peninsula map, northeast of Council."
- },
- {
-  "id": "indian-mountain",
-  "kind": "peak",
-  "name": "Indian Mountain",
-  "gnis_names": [
-   "Indian Mountain"
-  ],
-  "region": "n",
-  "status": "draft"
- },
- {
-  "id": "alaska-range",
-  "kind": "range",
-  "name": "Alaska Range",
-  "gnis_names": [
-   "Alaska Range"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "brooks-range",
-  "kind": "range",
-  "name": "Brooks Range",
-  "gnis_names": [
-   "Brooks Range"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "chugach-mountains",
-  "kind": "range",
-  "name": "Chugach Mountains",
-  "gnis_names": [
-   "Chugach Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "kenai-mountains",
-  "kind": "range",
-  "name": "Kenai Mountains",
-  "gnis_names": [
-   "Kenai Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "talkeetna-mountains",
-  "kind": "range",
-  "name": "Talkeetna Mountains",
-  "gnis_names": [
-   "Talkeetna Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "wrangell-mountains",
-  "kind": "range",
-  "name": "Wrangell Mountains",
-  "gnis_names": [
-   "Wrangell Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "saint-elias-mountains",
-  "kind": "range",
-  "name": "Saint Elias Mountains",
-  "gnis_names": [
-   "Saint Elias Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "aleutian-range",
-  "kind": "range",
-  "name": "Aleutian Range",
-  "gnis_names": [
-   "Aleutian Range"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "kuskokwim-mountains",
-  "kind": "range",
-  "name": "Kuskokwim Mountains",
-  "gnis_names": [
-   "Kuskokwim Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "ahklun-mountains",
-  "kind": "range",
-  "name": "Ahklun Mountains",
-  "gnis_names": [
-   "Ahklun Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "kilbuck-mountains",
-  "kind": "range",
-  "name": "Kilbuck Mountains",
-  "gnis_names": [
-   "Kilbuck Mountains"
-  ],
-  "region": "ak",
-  "aawu_name": "KILBUCK MTS",
-  "status": "draft"
- },
- {
-  "id": "tordrillo-mountains",
-  "kind": "range",
-  "name": "Tordrillo Mountains",
-  "gnis_names": [
-   "Tordrillo Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "chigmit-mountains",
-  "kind": "range",
-  "name": "Chigmit Mountains",
-  "gnis_names": [
-   "Chigmit Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "neacola-mountains",
-  "kind": "range",
-  "name": "Neacola Mountains",
-  "gnis_names": [
-   "Neacola Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "coast-mountains",
-  "kind": "range",
-  "name": "Coast Mountains",
-  "gnis_names": [
-   "Coast Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "fairweather-range",
-  "kind": "range",
-  "name": "Fairweather Range",
-  "gnis_names": [
-   "Fairweather Range"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "mentasta-mountains",
-  "kind": "range",
-  "name": "Mentasta Mountains",
-  "gnis_names": [
-   "Mentasta Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "nutzotin-mountains",
-  "kind": "range",
-  "name": "Nutzotin Mountains",
-  "gnis_names": [
-   "Nutzotin Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "philip-smith-mountains",
-  "kind": "range",
-  "name": "Philip Smith Mountains",
-  "gnis_names": [
-   "Philip Smith Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "endicott-mountains",
-  "kind": "range",
-  "name": "Endicott Mountains",
-  "gnis_names": [
-   "Endicott Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "de-long-mountains",
-  "kind": "range",
-  "name": "De Long Mountains",
-  "gnis_names": [
-   "De Long Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "baird-mountains",
-  "kind": "range",
-  "name": "Baird Mountains",
-  "gnis_names": [
-   "Baird Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "schwatka-mountains",
-  "kind": "range",
-  "name": "Schwatka Mountains",
-  "gnis_names": [
-   "Schwatka Mountains"
-  ],
-  "region": "ak",
-  "status": "draft",
-  "gnis_id": "1413918",
-  "notes": "GNIS feature chosen: GNIS has two points for the same range."
- },
- {
-  "id": "romanzof-mountains",
-  "kind": "range",
-  "name": "Romanzof Mountains",
-  "gnis_names": [
-   "Romanzof Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "ray-mountains",
-  "kind": "range",
-  "name": "Ray Mountains",
-  "gnis_names": [
-   "Ray Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "white-mountains",
-  "kind": "range",
-  "name": "White Mountains",
-  "gnis_names": [
-   "White Mountains"
-  ],
-  "region": "n",
-  "status": "draft"
- },
- {
-  "id": "nulato-hills",
-  "kind": "range",
-  "name": "Nulato Hills",
-  "gnis_names": [
-   "Nulato Hills"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "kokrines-hills",
-  "kind": "range",
-  "name": "Kokrines Hills",
-  "gnis_names": [
-   "Kokrines Hills"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "kigluaik-mountains",
-  "kind": "range",
-  "name": "Kigluaik Mountains",
-  "gnis_names": [
-   "Kigluaik Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "bendeleben-mountains",
-  "kind": "range",
-  "name": "Bendeleben Mountains",
-  "gnis_names": [
-   "Bendeleben Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "waring-mountains",
-  "kind": "range",
-  "name": "Waring Mountains",
-  "gnis_names": [
-   "Waring Mountains"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "taylor-mountains",
-  "kind": "range",
-  "name": "Taylor Mountains",
-  "gnis_names": [
-   "Taylor Mountains"
-  ],
-  "region": "sw",
-  "aawu_name": "TAYLOR MT",
-  "status": "draft"
- },
- {
-  "id": "cook-inlet",
-  "kind": "water",
-  "name": "Cook Inlet",
-  "gnis_names": [
-   "Cook Inlet"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "knik-arm",
-  "kind": "water",
-  "name": "Knik Arm",
-  "gnis_names": [
-   "Knik Arm"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "turnagain-arm",
-  "kind": "water",
-  "name": "Turnagain Arm",
-  "gnis_names": [
-   "Turnagain Arm"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "kachemak-bay",
-  "kind": "water",
-  "name": "Kachemak Bay",
-  "gnis_names": [
-   "Kachemak Bay"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "kamishak-bay",
-  "kind": "water",
-  "name": "Kamishak Bay",
-  "gnis_names": [
-   "Kamishak Bay"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "prince-william-sound",
-  "kind": "water",
-  "name": "Prince William Sound",
-  "gnis_names": [
-   "Prince William Sound"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "shelikof-strait",
-  "kind": "water",
-  "name": "Shelikof Strait",
-  "gnis_names": [
-   "Shelikof Strait"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "bristol-bay",
-  "kind": "water",
-  "name": "Bristol Bay",
-  "gnis_names": [
-   "Bristol Bay"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "kuskokwim-bay",
-  "kind": "water",
-  "name": "Kuskokwim Bay",
-  "gnis_names": [
-   "Kuskokwim Bay"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "norton-sound",
-  "kind": "water",
-  "name": "Norton Sound",
-  "gnis_names": [
-   "Norton Sound"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "norton-bay",
-  "kind": "water",
-  "name": "Norton Bay",
-  "gnis_names": [
-   "Norton Bay"
-  ],
-  "region": "ak",
-  "status": "draft",
-  "gnis_id": "1407261",
-  "notes": "GNIS feature chosen: GNIS has two points for the same bay."
- },
- {
-  "id": "kotzebue-sound",
-  "kind": "water",
-  "name": "Kotzebue Sound",
-  "gnis_names": [
-   "Kotzebue Sound"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "bering-strait",
-  "kind": "water",
-  "name": "Bering Strait",
-  "gnis_names": [
-   "Bering Strait"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "lynn-canal",
-  "kind": "water",
-  "name": "Lynn Canal",
-  "gnis_names": [
-   "Lynn Canal"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "icy-strait",
-  "kind": "water",
-  "name": "Icy Strait",
-  "gnis_names": [
-   "Icy Strait"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "chatham-strait",
-  "kind": "water",
-  "name": "Chatham Strait",
-  "gnis_names": [
-   "Chatham Strait"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "frederick-sound",
-  "kind": "water",
-  "name": "Frederick Sound",
-  "gnis_names": [
-   "Frederick Sound"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "clarence-strait",
-  "kind": "water",
-  "name": "Clarence Strait",
-  "gnis_names": [
-   "Clarence Strait"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "stephens-passage",
-  "kind": "water",
-  "name": "Stephens Passage",
-  "gnis_names": [
-   "Stephens Passage"
-  ],
-  "region": "ak",
-  "status": "draft",
-  "gnis_id": "1415003",
-  "notes": "GNIS feature chosen: the channel entry (the other is a gut)."
- },
- {
-  "id": "yakutat-bay",
-  "kind": "water",
-  "name": "Yakutat Bay",
-  "gnis_names": [
-   "Yakutat Bay"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "cross-sound",
-  "kind": "water",
-  "name": "Cross Sound",
-  "gnis_names": [
-   "Cross Sound"
-  ],
-  "region": "se",
-  "aawu_name": "CROSS SOUND",
-  "status": "draft"
- },
- {
-  "id": "glacier-bay",
-  "kind": "water",
-  "name": "Glacier Bay",
-  "gnis_names": [
-   "Glacier Bay"
-  ],
-  "region": "se",
-  "aawu_name": "GLACIER BAY",
-  "status": "draft"
- },
- {
-  "id": "holkham-bay",
-  "kind": "water",
-  "name": "Holkham Bay",
-  "gnis_names": [
-   "Holkham Bay"
-  ],
-  "region": "se",
-  "aawu_name": "HOLKHAM BAY",
-  "status": "draft"
- },
- {
-  "id": "icy-bay",
-  "kind": "water",
-  "name": "Icy Bay",
-  "gnis_names": [
-   "Icy Bay"
-  ],
-  "region": "sc",
-  "aawu_name": "ICY BAY",
-  "status": "draft",
-  "gnis_id": "1403669",
-  "notes": "GNIS feature chosen: near Cape Yakataga, as on the AAWU map."
- },
- {
-  "id": "dry-bay",
-  "kind": "water",
-  "name": "Dry Bay",
-  "gnis_names": [
-   "Dry Bay"
-  ],
-  "region": "se",
-  "aawu_name": "DRY BAY",
-  "status": "draft",
-  "gnis_id": "1421552",
-  "notes": "GNIS feature chosen: southeast of Yakutat, as on the AAWU map."
- },
- {
-  "id": "cordova-bay",
-  "kind": "water",
-  "name": "Cordova Bay",
-  "gnis_names": [
-   "Cordova Bay"
-  ],
-  "region": "se",
-  "aawu_name": "CORDOVA BAY",
-  "status": "draft"
- },
- {
-  "id": "katmai-bay",
-  "kind": "water",
-  "name": "Katmai Bay",
-  "gnis_names": [
-   "Katmai Bay"
-  ],
-  "region": "sw",
-  "aawu_name": "KATMAI BAY",
-  "status": "draft"
- },
- {
-  "id": "wide-bay",
-  "kind": "water",
-  "name": "Wide Bay",
-  "gnis_names": [
-   "Wide Bay"
-  ],
-  "region": "sw",
-  "aawu_name": "WIDE BAY",
-  "status": "draft",
-  "gnis_id": "1412031",
-  "notes": "GNIS feature chosen: on the Alaska Peninsula, as on the AAWU Southwest map."
- },
- {
-  "id": "port-moller",
-  "kind": "water",
-  "name": "Port Moller",
-  "gnis_names": [
-   "Port Moller"
-  ],
-  "region": "sw",
-  "aawu_name": "PORT MOLLER",
-  "status": "draft"
- },
- {
-  "id": "unimak-pass",
-  "kind": "water",
-  "name": "Unimak Pass",
-  "gnis_names": [
-   "Unimak Pass"
-  ],
-  "region": "ak",
-  "status": "needs_review"
- },
- {
-  "id": "iliamna-lake",
-  "kind": "lake",
-  "name": "Iliamna Lake",
-  "gnis_names": [
-   "Iliamna Lake"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "lake-clark",
-  "kind": "lake",
-  "name": "Lake Clark",
-  "gnis_names": [
-   "Lake Clark"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "tustumena-lake",
-  "kind": "lake",
-  "name": "Tustumena Lake",
-  "gnis_names": [
-   "Tustumena Lake"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "skilak-lake",
-  "kind": "lake",
-  "name": "Skilak Lake",
-  "gnis_names": [
-   "Skilak Lake"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "kenai-lake",
-  "kind": "lake",
-  "name": "Kenai Lake",
-  "gnis_names": [
-   "Kenai Lake"
-  ],
-  "region": "sc",
-  "aawu_name": "KENAI LAKE",
-  "status": "draft"
- },
- {
-  "id": "becharof-lake",
-  "kind": "lake",
-  "name": "Becharof Lake",
-  "gnis_names": [
-   "Becharof Lake"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "naknek-lake",
-  "kind": "lake",
-  "name": "Naknek Lake",
-  "gnis_names": [
-   "Naknek Lake"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "lake-louise",
-  "kind": "lake",
-  "name": "Lake Louise",
-  "gnis_names": [
-   "Lake Louise"
-  ],
-  "region": "sc",
-  "status": "draft",
-  "gnis_id": "1405739",
-  "notes": "GNIS feature chosen: the Lake Louise near Glennallen."
- },
- {
-  "id": "tazlina-lake",
-  "kind": "lake",
-  "name": "Tazlina Lake",
-  "gnis_names": [
-   "Tazlina Lake"
-  ],
-  "region": "sc",
-  "aawu_name": "TAZLINA LAKE",
-  "status": "draft"
- },
- {
-  "id": "big-lake",
-  "kind": "lake",
-  "name": "Big Lake",
-  "gnis_names": [
-   "Big Lake"
-  ],
-  "region": "sc",
-  "aawu_name": "BIG LAKE",
-  "status": "draft",
-  "gnis_id": "1398979",
-  "notes": "GNIS feature chosen: the Big Lake in the Mat-Su, as on the AAWU Southcentral map."
- },
- {
-  "id": "puntilla-lake",
-  "kind": "lake",
-  "name": "Puntilla Lake",
-  "gnis_names": [
-   "Puntilla Lake"
-  ],
-  "region": "sc",
-  "status": "draft"
- },
- {
-  "id": "farewell-lake",
-  "kind": "lake",
-  "name": "Farewell Lake",
-  "gnis_names": [
-   "Farewell Lake"
-  ],
-  "region": "sw",
-  "aawu_name": "FAREWELL LAKE",
-  "status": "draft"
- },
- {
-  "id": "tikchik-lake",
-  "kind": "lake",
-  "name": "Tikchik Lake",
-  "gnis_names": [
-   "Tikchik Lake"
-  ],
-  "region": "sw",
-  "aawu_name": "TIKCHIK LAKE",
-  "status": "draft"
- },
- {
-  "id": "aropuk-lake",
-  "kind": "lake",
-  "name": "Aropuk Lake",
-  "gnis_names": [
-   "Aropuk Lake"
-  ],
-  "region": "sw",
-  "aawu_name": "AROPUK LAKE",
-  "status": "draft"
- },
- {
-  "id": "chandalar-lake",
-  "kind": "lake",
-  "name": "Chandalar Lake",
-  "gnis_names": [
-   "Chandalar Lake"
-  ],
-  "region": "n",
-  "aawu_name": "CHANDALAR LAKE",
-  "status": "draft"
- },
- {
-  "id": "teshekpuk-lake",
-  "kind": "lake",
-  "name": "Teshekpuk Lake",
-  "gnis_names": [
-   "Teshekpuk Lake"
-  ],
-  "region": "n",
-  "status": "draft"
- },
- {
-  "id": "selawik-lake",
-  "kind": "lake",
-  "name": "Selawik Lake",
-  "gnis_names": [
-   "Selawik Lake"
-  ],
-  "region": "n",
-  "status": "draft"
- },
- {
-  "id": "yukon-river",
-  "kind": "river",
-  "name": "Yukon River",
-  "gnis_names": [
-   "Yukon River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "kuskokwim-river",
-  "kind": "river",
-  "name": "Kuskokwim River",
-  "gnis_names": [
-   "Kuskokwim River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "tanana-river",
-  "kind": "river",
-  "name": "Tanana River",
-  "gnis_names": [
-   "Tanana River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "susitna-river",
-  "kind": "river",
-  "name": "Susitna River",
-  "gnis_names": [
-   "Susitna River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "yentna-river",
-  "kind": "river",
-  "name": "Yentna River",
-  "gnis_names": [
-   "Yentna River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "skwentna-river",
-  "kind": "river",
-  "name": "Skwentna River",
-  "gnis_names": [
-   "Skwentna River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "chulitna-river",
-  "kind": "river",
-  "name": "Chulitna River",
-  "gnis_names": [
-   "Chulitna River"
-  ],
-  "region": "sc",
-  "status": "draft",
-  "gnis_id": "1400392",
-  "notes": "GNIS feature chosen: the Mat-Su river through Broad Pass country."
- },
- {
-  "id": "matanuska-river",
-  "kind": "river",
-  "name": "Matanuska River",
-  "gnis_names": [
-   "Matanuska River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "knik-river",
-  "kind": "river",
-  "name": "Knik River",
-  "gnis_names": [
-   "Knik River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "kenai-river",
-  "kind": "river",
-  "name": "Kenai River",
-  "gnis_names": [
-   "Kenai River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "copper-river",
-  "kind": "river",
-  "name": "Copper River",
-  "gnis_names": [
-   "Copper River"
-  ],
-  "region": "ak",
-  "status": "draft",
-  "gnis_id": "1421207",
-  "notes": "GNIS feature chosen: the river reaching the Gulf near Cordova."
- },
- {
-  "id": "chitina-river",
-  "kind": "river",
-  "name": "Chitina River",
-  "gnis_names": [
-   "Chitina River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "gulkana-river",
-  "kind": "river",
-  "name": "Gulkana River",
-  "gnis_names": [
-   "Gulkana River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "nenana-river",
-  "kind": "river",
-  "name": "Nenana River",
-  "gnis_names": [
-   "Nenana River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "delta-river",
-  "kind": "river",
-  "name": "Delta River",
-  "gnis_names": [
-   "Delta River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "nushagak-river",
-  "kind": "river",
-  "name": "Nushagak River",
-  "gnis_names": [
-   "Nushagak River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "mulchatna-river",
-  "kind": "river",
-  "name": "Mulchatna River",
-  "gnis_names": [
-   "Mulchatna River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "kvichak-river",
-  "kind": "river",
-  "name": "Kvichak River",
-  "gnis_names": [
-   "Kvichak River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "koyukuk-river",
-  "kind": "river",
-  "name": "Koyukuk River",
-  "gnis_names": [
-   "Koyukuk River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "kobuk-river",
-  "kind": "river",
-  "name": "Kobuk River",
-  "gnis_names": [
-   "Kobuk River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "noatak-river",
-  "kind": "river",
-  "name": "Noatak River",
-  "gnis_names": [
-   "Noatak River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "colville-river",
-  "kind": "river",
-  "name": "Colville River",
-  "gnis_names": [
-   "Colville River"
-  ],
-  "region": "n",
-  "status": "draft"
- },
- {
-  "id": "sagavanirktok-river",
-  "kind": "river",
-  "name": "Sagavanirktok River",
-  "gnis_names": [
-   "Sagavanirktok River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "porcupine-river",
-  "kind": "river",
-  "name": "Porcupine River",
-  "gnis_names": [
-   "Porcupine River"
-  ],
-  "region": "n",
-  "aawu_name": "PORCUPINE RVR",
-  "status": "draft"
- },
- {
-  "id": "innoko-river",
-  "kind": "river",
-  "name": "Innoko River",
-  "gnis_names": [
-   "Innoko River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "stikine-river",
-  "kind": "river",
-  "name": "Stikine River",
-  "gnis_names": [
-   "Stikine River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "taku-river",
-  "kind": "river",
-  "name": "Taku River",
-  "gnis_names": [
-   "Taku River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "alsek-river",
-  "kind": "river",
-  "name": "Alsek River",
-  "gnis_names": [
-   "Alsek River"
-  ],
-  "region": "ak",
-  "status": "draft"
- },
- {
-  "id": "wx-telida",
-  "kind": "place",
-  "name": "Telida",
-  "gnis_names": [
-   "Telida"
-  ],
-  "region": "sc",
-  "aawu_name": "TELIDA",
-  "status": "draft"
- },
- {
-  "id": "wx-kantishna",
-  "kind": "place",
-  "name": "Kantishna",
-  "gnis_names": [
-   "Kantishna"
-  ],
-  "region": "sc",
-  "aawu_name": "KANTISHNA",
-  "status": "draft"
- },
- {
-  "id": "wx-paxson",
-  "kind": "place",
-  "name": "Paxson",
-  "gnis_names": [
-   "Paxson"
-  ],
-  "region": "sc",
-  "aawu_name": "PAXSON",
-  "status": "draft"
- },
- {
-  "id": "wx-chistochina",
-  "kind": "place",
-  "name": "Chistochina",
-  "gnis_names": [
-   "Chistochina"
-  ],
-  "region": "sc",
-  "aawu_name": "CHISTOCHINA",
-  "status": "draft"
- },
- {
-  "id": "wx-nabesna",
-  "kind": "place",
-  "name": "Nabesna",
-  "gnis_names": [
-   "Nabesna"
-  ],
-  "region": "sc",
-  "aawu_name": "NEBESNA",
-  "status": "draft"
- },
- {
-  "id": "wx-chisana",
-  "kind": "place",
-  "name": "Chisana",
-  "gnis_names": [
-   "Chisana"
-  ],
-  "region": "sc",
-  "aawu_name": "CHISANA",
-  "status": "draft"
- },
- {
-  "id": "wx-chickaloon",
-  "kind": "place",
-  "name": "Chickaloon",
-  "gnis_names": [
-   "Chickaloon"
-  ],
-  "region": "sc",
-  "aawu_name": "CHICKALOON",
-  "status": "draft"
- },
- {
-  "id": "wx-chitina",
-  "kind": "place",
-  "name": "Chitina",
-  "gnis_names": [
-   "Chitina"
-  ],
-  "region": "sc",
-  "aawu_name": "CHITINA",
-  "status": "draft"
- },
- {
-  "id": "wx-mccarthy",
-  "kind": "place",
-  "name": "McCarthy",
-  "gnis_names": [
-   "McCarthy"
-  ],
-  "region": "sc",
-  "aawu_name": "MCCARTHY",
-  "status": "draft"
- },
- {
-  "id": "wx-hope",
-  "kind": "place",
-  "name": "Hope",
-  "gnis_names": [
-   "Hope"
-  ],
-  "region": "sc",
-  "aawu_name": "HOPE",
-  "status": "draft"
- },
- {
-  "id": "wx-moose-pass",
-  "kind": "place",
-  "name": "Moose Pass",
-  "gnis_names": [
-   "Moose Pass"
-  ],
-  "region": "sc",
-  "aawu_name": "MOOSE PASS",
-  "status": "draft"
- },
- {
-  "id": "wx-beluga",
-  "kind": "place",
-  "name": "Beluga",
-  "gnis_names": [
-   "Beluga"
-  ],
-  "region": "sc",
-  "aawu_name": "BELUGA",
-  "status": "draft"
- },
- {
-  "id": "wx-johnstone-point",
-  "kind": "place",
-  "name": "Johnstone Point",
-  "gnis_names": [
-   "Johnstone Point"
-  ],
-  "region": "sc",
-  "aawu_name": "JOHNSTONE PT",
-  "status": "draft"
- },
- {
-  "id": "wx-chenega-bay",
-  "kind": "place",
-  "name": "Chenega Bay",
-  "gnis_names": [
-   "Chenega Bay"
-  ],
-  "region": "sc",
-  "aawu_name": "CHENEGA BAY",
-  "status": "draft",
-  "nasr_faa_id": "C05",
-  "notes": "Position from FAA NASR: Chenega Bay airport."
- },
- {
-  "id": "wx-kayak-island",
-  "kind": "place",
-  "name": "Kayak Island",
-  "gnis_names": [
-   "Kayak Island"
-  ],
-  "region": "sc",
-  "aawu_name": "KAYAK IS",
-  "status": "draft"
- },
- {
-  "id": "wx-cape-saint-elias",
-  "kind": "place",
-  "name": "Cape Saint Elias",
-  "gnis_names": [
-   "Cape Saint Elias"
-  ],
-  "region": "sc",
-  "aawu_name": "CAPE ST ELIAS",
-  "status": "draft"
- },
- {
-  "id": "wx-cape-yakataga",
-  "kind": "place",
-  "name": "Cape Yakataga",
-  "gnis_names": [
-   "Cape Yakataga"
-  ],
-  "region": "sc",
-  "aawu_name": "CAPE YAKATAGA",
-  "status": "draft"
- },
- {
-  "id": "wx-barren-islands",
-  "kind": "place",
-  "name": "Barren Islands",
-  "gnis_names": [
-   "Barren Islands"
-  ],
-  "region": "sc",
-  "aawu_name": "BARREN IS",
-  "status": "draft"
- },
- {
-  "id": "wx-old-harbor",
-  "kind": "place",
-  "name": "Old Harbor",
-  "gnis_names": [
-   "Old Harbor"
-  ],
-  "region": "sc",
-  "aawu_name": "OLD HARBOR",
-  "status": "draft"
- },
- {
-  "id": "wx-cape-spencer",
-  "kind": "place",
-  "name": "Cape Spencer",
-  "gnis_names": [
-   "Cape Spencer"
-  ],
-  "region": "se",
-  "aawu_name": "CAPE SPENCER",
-  "status": "draft"
- },
- {
-  "id": "wx-the-sisters",
-  "kind": "place",
-  "name": "The Sisters",
-  "gnis_names": [
-   "The Sisters"
-  ],
-  "region": "se",
-  "aawu_name": "SISTERS IS",
-  "status": "draft",
-  "gnis_id": "1410838",
-  "notes": "GNIS feature chosen: the islands in Icy Strait, as on the AAWU Southeast map."
- },
- {
-  "id": "wx-false-island",
-  "kind": "place",
-  "name": "False Island",
-  "gnis_names": [
-   "False Island"
-  ],
-  "region": "se",
-  "aawu_name": "FALSE ISLAND",
-  "status": "draft",
-  "gnis_id": "1421863",
-  "notes": "GNIS feature chosen: between Hoonah and Sitka, as on the AAWU Southeast map."
- },
- {
-  "id": "wx-baranof",
-  "kind": "place",
-  "name": "Baranof",
-  "gnis_names": [
-   "Baranof"
-  ],
-  "region": "se",
-  "aawu_name": "BARANOF",
-  "status": "draft"
- },
- {
-  "id": "wx-cape-fanshaw",
-  "kind": "place",
-  "name": "Cape Fanshaw",
-  "gnis_names": [
-   "Cape Fanshaw"
-  ],
-  "region": "se",
-  "aawu_name": "CAPE FANSHAW",
-  "status": "draft"
- },
- {
-  "id": "wx-point-baker",
-  "kind": "place",
-  "name": "Point Baker",
-  "gnis_names": [
-   "Point Baker"
-  ],
-  "region": "se",
-  "aawu_name": "PT BAKER",
-  "status": "draft"
- },
- {
-  "id": "wx-cape-decision",
-  "kind": "place",
-  "name": "Cape Decision",
-  "gnis_names": [
-   "Cape Decision"
-  ],
-  "region": "se",
-  "aawu_name": "CAPE DECISION",
-  "status": "draft"
- },
- {
-  "id": "wx-coffman-cove",
-  "kind": "place",
-  "name": "Coffman Cove",
-  "gnis_names": [
-   "Coffman Cove"
-  ],
-  "region": "se",
-  "aawu_name": "COFFMAN COVE",
-  "status": "draft"
- },
- {
-  "id": "wx-edna-bay",
-  "kind": "place",
-  "name": "Edna Bay",
-  "gnis_names": [
-   "Edna Bay"
-  ],
-  "region": "se",
-  "aawu_name": "EDNA BAY",
-  "status": "draft"
- },
- {
-  "id": "wx-meyers-chuck",
-  "kind": "place",
-  "name": "Meyers Chuck",
-  "gnis_names": [
-   "Meyers Chuck"
-  ],
-  "region": "se",
-  "aawu_name": "MEYERS CHUCK",
-  "status": "draft"
- },
- {
-  "id": "wx-kasaan",
-  "kind": "place",
-  "name": "Kasaan",
-  "gnis_names": [
-   "Kasaan"
-  ],
-  "region": "se",
-  "aawu_name": "KASAAN",
-  "status": "draft"
- },
- {
-  "id": "wx-yes-bay",
-  "kind": "place",
-  "name": "Yes Bay",
-  "gnis_names": [
-   "Yes Bay"
-  ],
-  "region": "se",
-  "aawu_name": "YES BAY LODGE",
-  "status": "draft"
- },
- {
-  "id": "wx-misty-fiords-national-monument",
-  "kind": "place",
-  "name": "Misty Fiords National Monument",
-  "gnis_names": [
-   "Misty Fiords National Monument"
-  ],
-  "region": "se",
-  "aawu_name": "MISTY FJORDS",
-  "status": "needs_review"
- },
- {
-  "id": "wx-hyder",
-  "kind": "place",
-  "name": "Hyder",
-  "gnis_names": [
-   "Hyder"
-  ],
-  "region": "se",
-  "aawu_name": "HYDER",
-  "status": "draft"
- },
- {
-  "id": "wx-craig",
-  "kind": "place",
-  "name": "Craig",
-  "gnis_names": [
-   "Craig"
-  ],
-  "region": "se",
-  "aawu_name": "CRAIG",
-  "status": "draft"
- },
- {
-  "id": "wx-crooked-creek",
-  "kind": "place",
-  "name": "Crooked Creek",
-  "gnis_names": [
-   "Crooked Creek"
-  ],
-  "region": "sw",
-  "aawu_name": "CROOKED CREEK",
-  "status": "draft",
-  "gnis_id": "1400824",
-  "notes": "GNIS feature chosen: the village on the Kuskokwim."
- },
- {
-  "id": "wx-stony-river",
-  "kind": "place",
-  "name": "Stony River",
-  "gnis_names": [
-   "Stony River"
-  ],
-  "region": "sw",
-  "aawu_name": "STONEY RIVER",
-  "status": "draft"
- },
- {
-  "id": "wx-nyac",
-  "kind": "place",
-  "name": "Nyac",
-  "gnis_names": [
-   "Nyac"
-  ],
-  "region": "sw",
-  "aawu_name": "NYAC",
-  "status": "draft"
- },
- {
-  "id": "wx-chirikof-island",
-  "kind": "place",
-  "name": "Chirikof Island",
-  "gnis_names": [
-   "Chirikof Island"
-  ],
-  "region": "sw",
-  "aawu_name": "CHIRIKOF IS",
-  "status": "draft"
- },
- {
-  "id": "wx-icy-cape",
-  "kind": "place",
-  "name": "Icy Cape",
-  "gnis_names": [
-   "Icy Cape"
-  ],
-  "region": "n",
-  "aawu_name": "ICY CAPE",
-  "status": "draft"
- },
- {
-  "id": "wx-lonely",
-  "kind": "place",
-  "name": "Lonely",
-  "gnis_names": [
-   "Lonely"
-  ],
-  "region": "n",
-  "aawu_name": "LONELY",
-  "status": "draft",
-  "nasr_faa_id": "AK71",
-  "notes": "Position from FAA NASR: Lonely airstrip."
- },
- {
-  "id": "wx-umiat",
-  "kind": "place",
-  "name": "Umiat",
-  "gnis_names": [
-   "Umiat"
-  ],
-  "region": "n",
-  "aawu_name": "UMIAT",
-  "status": "draft"
- },
- {
-  "id": "wx-kavik",
-  "kind": "place",
-  "name": "Kavik",
-  "gnis_names": [
-   "Kavik"
-  ],
-  "region": "n",
-  "aawu_name": "KAVIK",
-  "status": "draft",
-  "nasr_faa_id": "RK1",
-  "notes": "Position from FAA NASR: Kavik Strip."
- },
- {
-  "id": "wx-chalkyitsik",
-  "kind": "place",
-  "name": "Chalkyitsik",
-  "gnis_names": [
-   "Chalkyitsik"
-  ],
-  "region": "n",
-  "aawu_name": "CHALKYITSIK",
-  "status": "draft"
- },
- {
-  "id": "wx-cape-krusenstern",
-  "kind": "place",
-  "name": "Cape Krusenstern",
-  "gnis_names": [
-   "Cape Krusenstern"
-  ],
-  "region": "n",
-  "aawu_name": "CAPE KRUSENSTERN",
-  "status": "draft"
- },
- {
-  "id": "wx-cape-espenberg",
-  "kind": "place",
-  "name": "Cape Espenberg",
-  "gnis_names": [
-   "Cape Espenberg"
-  ],
-  "region": "n",
-  "aawu_name": "CAPE ESPENBERG",
-  "status": "draft"
- },
- {
-  "id": "wx-prospect-creek",
-  "kind": "place",
-  "name": "Prospect Creek",
-  "gnis_names": [
-   "Prospect Creek"
-  ],
-  "region": "n",
-  "aawu_name": "PROSPECT CREEK",
-  "status": "draft",
-  "nasr_faa_id": "PPC",
-  "notes": "Position from FAA NASR: Prospect Creek airport."
- },
- {
-  "id": "wx-hughes",
-  "kind": "place",
-  "name": "Hughes",
-  "gnis_names": [
-   "Hughes"
-  ],
-  "region": "n",
-  "aawu_name": "HUGHES",
-  "status": "draft"
- },
- {
-  "id": "wx-hog-river",
-  "kind": "place",
-  "name": "Hog River",
-  "gnis_names": [
-   "Hog River"
-  ],
-  "region": "n",
-  "aawu_name": "HOG RVR",
-  "status": "draft",
-  "nasr_faa_id": "2AK6",
-  "notes": "Position from FAA NASR: Hog River airstrip (Hogatza)."
- },
- {
-  "id": "wx-yukon-river-bridge",
-  "kind": "place",
-  "name": "Yukon River Bridge",
-  "gnis_names": [
-   "Yukon River Bridge"
-  ],
-  "region": "n",
-  "aawu_name": "YKN RVR BRIDGE",
-  "status": "needs_review"
- },
- {
-  "id": "wx-stevens-village",
-  "kind": "place",
-  "name": "Stevens Village",
-  "gnis_names": [
-   "Stevens Village"
-  ],
-  "region": "n",
-  "aawu_name": "STEVENS VILLAGE",
-  "status": "draft"
- },
- {
-  "id": "wx-birch-creek",
-  "kind": "place",
-  "name": "Birch Creek",
-  "gnis_names": [
-   "Birch Creek"
-  ],
-  "region": "n",
-  "aawu_name": "BIRCH CREEK",
-  "status": "draft",
-  "gnis_id": "1399049",
-  "notes": "GNIS feature chosen: the village near Fort Yukon, as on the AAWU Northern map."
- },
- {
-  "id": "wx-circle",
-  "kind": "place",
-  "name": "Circle",
-  "gnis_names": [
-   "Circle"
-  ],
-  "region": "n",
-  "aawu_name": "CIRCLE CITY",
-  "status": "draft"
- },
- {
-  "id": "wx-livengood",
-  "kind": "place",
-  "name": "Livengood",
-  "gnis_names": [
-   "Livengood"
-  ],
-  "region": "n",
-  "aawu_name": "LIVENGOOD",
-  "status": "draft"
- },
- {
-  "id": "wx-steese-highway",
-  "kind": "place",
-  "name": "Steese Highway",
-  "gnis_names": [
-   "Steese Highway"
-  ],
-  "region": "n",
-  "aawu_name": "STEESE HWY",
-  "status": "needs_review"
- },
- {
-  "id": "wx-taylor-highway",
-  "kind": "place",
-  "name": "Taylor Highway",
-  "gnis_names": [
-   "Taylor Highway"
-  ],
-  "region": "n",
-  "aawu_name": "TAYLOR HWY",
-  "status": "needs_review"
- },
- {
-  "id": "wx-council",
-  "kind": "place",
-  "name": "Council",
-  "gnis_names": [
-   "Council"
-  ],
-  "region": "sp",
-  "aawu_name": "COUNCIL",
-  "status": "draft"
- },
- {
-  "id": "wx-bear-creek",
-  "kind": "place",
-  "name": "Bear Creek",
-  "gnis_names": [
-   "Bear Creek"
-  ],
-  "region": "n",
-  "aawu_name": "BEAR CREEK",
-  "status": "draft",
-  "nasr_faa_id": "Z48",
-  "notes": "Position from FAA NASR: Bear Creek 3 airstrip, the one inside the AAWU map frame."
- },
- {
-  "id": "wx-flat",
-  "kind": "place",
-  "name": "Flat",
-  "gnis_names": [
-   "Flat"
-  ],
-  "region": "n",
-  "aawu_name": "FLAT",
-  "status": "draft"
- },
- {
-  "id": "wx-gold-king-creek",
-  "kind": "place",
-  "name": "Gold King Creek",
-  "gnis_names": [
-   "Gold King Creek"
-  ],
-  "region": "tv",
-  "aawu_name": "GOLD KING CREEK",
-  "status": "draft"
- },
- {
-  "id": "wx-pogo-mine",
-  "kind": "place",
-  "name": "Pogo Mine",
-  "gnis_names": [
-   "Pogo Mine"
-  ],
-  "region": "tv",
-  "aawu_name": "POGO MINE",
-  "status": "draft",
-  "nasr_faa_id": "76AK",
-  "notes": "Position from FAA NASR: Pogo Mine Airstrip."
- },
- {
-  "id": "wx-minto",
-  "kind": "place",
-  "name": "Minto",
-  "gnis_names": [
-   "Minto"
-  ],
-  "region": "tv",
-  "aawu_name": "MINTO",
-  "status": "draft"
- },
- {
-  "id": "wx-diomede",
-  "kind": "place",
-  "name": "Diomede",
-  "gnis_names": [
-   "Diomede"
-  ],
-  "region": "sp",
-  "aawu_name": "DIOMEDE",
-  "status": "draft"
- },
- {
-  "id": "wx-pilgrim-hot-springs",
-  "kind": "place",
-  "name": "Pilgrim Hot Springs",
-  "gnis_names": [
-   "Pilgrim Hot Springs"
-  ],
-  "region": "sp",
-  "aawu_name": "HOT SPRINGS",
-  "status": "needs_review"
- },
- {
-  "id": "wx-attu",
-  "kind": "place",
-  "name": "Attu",
-  "gnis_names": [
-   "Attu"
-  ],
-  "region": "al",
-  "aawu_name": "ATTU",
-  "status": "draft"
- },
- {
-  "id": "wx-buldir-island",
-  "kind": "place",
-  "name": "Buldir Island",
-  "gnis_names": [
-   "Buldir Island"
-  ],
-  "region": "al",
-  "aawu_name": "BULDIR",
-  "status": "draft"
- },
- {
-  "id": "wx-kiska-island",
-  "kind": "place",
-  "name": "Kiska Island",
-  "gnis_names": [
-   "Kiska Island"
-  ],
-  "region": "al",
-  "aawu_name": "KISKA",
-  "status": "draft"
- },
- {
-  "id": "wx-amchitka-island",
-  "kind": "place",
-  "name": "Amchitka Island",
-  "gnis_names": [
-   "Amchitka Island"
-  ],
-  "region": "al",
-  "aawu_name": "AMCHITKA",
-  "status": "draft"
- },
- {
-  "id": "wx-tanaga-island",
-  "kind": "place",
-  "name": "Tanaga Island",
-  "gnis_names": [
-   "Tanaga Island"
-  ],
-  "region": "al",
-  "aawu_name": "TANAGA",
-  "status": "draft"
- },
- {
-  "id": "wx-seguam-island",
-  "kind": "place",
-  "name": "Seguam Island",
-  "gnis_names": [
-   "Seguam Island"
-  ],
-  "region": "al",
-  "aawu_name": "SEGUAM IS",
-  "status": "draft"
- },
- {
-  "id": "wx-akutan",
-  "kind": "place",
-  "name": "Akutan",
-  "gnis_names": [
-   "Akutan"
-  ],
-  "region": "al",
-  "aawu_name": "AKUTAN",
-  "status": "draft"
- }
+  {
+    "id": "windy-pass",
+    "kind": "pass",
+    "name": "Windy Pass",
+    "gnis_names": [
+      "Windy Pass"
+    ],
+    "region": "sc",
+    "aawu_name": "WINDY PASS",
+    "status": "needs_review"
+  },
+  {
+    "id": "chulitna-pass",
+    "kind": "pass",
+    "name": "Chulitna Pass",
+    "gnis_names": [
+      "Chulitna Pass"
+    ],
+    "region": "sc",
+    "aawu_name": "CHULITNA PASS",
+    "status": "approved"
+  },
+  {
+    "id": "shellabarger-pass",
+    "kind": "pass",
+    "name": "Shellabarger Pass",
+    "gnis_names": [
+      "Shellabarger Pass"
+    ],
+    "region": "sc",
+    "aawu_name": "SHELLABARGER PASS",
+    "status": "approved"
+  },
+  {
+    "id": "rainy-pass",
+    "kind": "pass",
+    "name": "Rainy Pass",
+    "gnis_names": [
+      "Rainy Pass"
+    ],
+    "region": "sc",
+    "aawu_name": "RAINY PASS",
+    "status": "approved"
+  },
+  {
+    "id": "merrill-pass",
+    "kind": "pass",
+    "name": "Merrill Pass",
+    "gnis_names": [
+      "Merrill Pass"
+    ],
+    "region": "sc",
+    "aawu_name": "MERRILL PASS",
+    "status": "approved"
+  },
+  {
+    "id": "lake-clark-pass",
+    "kind": "pass",
+    "name": "Lake Clark Pass",
+    "gnis_names": [
+      "Lake Clark Pass"
+    ],
+    "region": "sc",
+    "aawu_name": "LAKE CLARK PASS",
+    "status": "approved"
+  },
+  {
+    "id": "isabel-pass",
+    "kind": "pass",
+    "name": "Isabel Pass",
+    "gnis_names": [
+      "Isabel Pass"
+    ],
+    "region": "sc",
+    "aawu_name": "ISABEL PASS",
+    "status": "approved"
+  },
+  {
+    "id": "mentasta-pass",
+    "kind": "pass",
+    "name": "Mentasta Pass",
+    "gnis_names": [
+      "Mentasta Pass"
+    ],
+    "region": "sc",
+    "aawu_name": "MENTASTA PASS",
+    "status": "approved"
+  },
+  {
+    "id": "tahneta-pass",
+    "kind": "pass",
+    "name": "Tahneta Pass",
+    "gnis_names": [
+      "Tahneta Pass"
+    ],
+    "region": "sc",
+    "aawu_name": "TAHNETA PASS",
+    "status": "approved"
+  },
+  {
+    "id": "chilkoot-pass",
+    "kind": "pass",
+    "name": "Chilkoot Pass",
+    "gnis_names": [
+      "Chilkoot Pass"
+    ],
+    "region": "se",
+    "aawu_name": "CHILKOOT PASS",
+    "status": "needs_review"
+  },
+  {
+    "id": "white-pass",
+    "kind": "pass",
+    "name": "White Pass",
+    "gnis_names": [
+      "White Pass"
+    ],
+    "region": "se",
+    "aawu_name": "WHITE PASS",
+    "status": "needs_review"
+  },
+  {
+    "id": "howard-pass",
+    "kind": "pass",
+    "name": "Howard Pass",
+    "gnis_names": [
+      "Howard Pass"
+    ],
+    "region": "n",
+    "aawu_name": "HOWARD PASS",
+    "status": "approved"
+  },
+  {
+    "id": "survey-pass",
+    "kind": "pass",
+    "name": "Survey Pass",
+    "gnis_names": [
+      "Survey Pass"
+    ],
+    "region": "n",
+    "aawu_name": "SURVEY PASS",
+    "status": "approved"
+  },
+  {
+    "id": "gull-pass",
+    "kind": "pass",
+    "name": "Gull Pass",
+    "gnis_names": [
+      "Gull Pass"
+    ],
+    "region": "n",
+    "aawu_name": "GULL PASS",
+    "status": "approved"
+  },
+  {
+    "id": "atigun-pass",
+    "kind": "pass",
+    "name": "Atigun Pass",
+    "gnis_names": [
+      "Atigun Pass"
+    ],
+    "region": "n",
+    "aawu_name": "ATIGUN PASS",
+    "status": "approved"
+  },
+  {
+    "id": "holmes-pass",
+    "kind": "pass",
+    "name": "Holmes Pass",
+    "gnis_names": [
+      "Holmes Pass"
+    ],
+    "region": "n",
+    "aawu_name": "HOLMES PASS",
+    "status": "approved"
+  },
+  {
+    "id": "guilbeau-pass",
+    "kind": "pass",
+    "name": "Guilbeau Pass",
+    "gnis_names": [
+      "Guilbeau Pass"
+    ],
+    "region": "n",
+    "aawu_name": "GUILBEAU PASS",
+    "status": "approved"
+  },
+  {
+    "id": "thompson-pass",
+    "kind": "pass",
+    "name": "Thompson Pass",
+    "gnis_names": [
+      "Thompson Pass"
+    ],
+    "region": "sc",
+    "status": "approved"
+  },
+  {
+    "id": "broad-pass",
+    "kind": "pass",
+    "name": "Broad Pass",
+    "gnis_names": [
+      "Broad Pass"
+    ],
+    "region": "sc",
+    "status": "approved"
+  },
+  {
+    "id": "portage-pass",
+    "kind": "pass",
+    "name": "Portage Pass",
+    "gnis_names": [
+      "Portage Pass"
+    ],
+    "region": "sc",
+    "status": "approved",
+    "gnis_id": "1424618",
+    "notes": "GNIS feature chosen: the pass between Portage and Whittier (the other two are far from Cook Inlet routes)."
+  },
+  {
+    "id": "denali",
+    "kind": "peak",
+    "name": "Denali",
+    "gnis_names": [
+      "Denali",
+      "Mount McKinley"
+    ],
+    "region": "sc",
+    "status": "approved"
+  },
+  {
+    "id": "mount-foraker",
+    "kind": "peak",
+    "name": "Mount Foraker",
+    "gnis_names": [
+      "Mount Foraker"
+    ],
+    "region": "sc",
+    "status": "approved"
+  },
+  {
+    "id": "mount-hunter",
+    "kind": "peak",
+    "name": "Mount Hunter",
+    "gnis_names": [
+      "Mount Hunter"
+    ],
+    "region": "sc",
+    "status": "approved"
+  },
+  {
+    "id": "mount-spurr",
+    "kind": "peak",
+    "name": "Mount Spurr",
+    "gnis_names": [
+      "Mount Spurr"
+    ],
+    "region": "sc",
+    "status": "approved"
+  },
+  {
+    "id": "redoubt-volcano",
+    "kind": "peak",
+    "name": "Redoubt Volcano",
+    "gnis_names": [
+      "Redoubt Volcano",
+      "Mount Redoubt"
+    ],
+    "region": "sc",
+    "aawu_name": "MT REDOUBT",
+    "status": "approved"
+  },
+  {
+    "id": "iliamna-volcano",
+    "kind": "peak",
+    "name": "Iliamna Volcano",
+    "gnis_names": [
+      "Iliamna Volcano",
+      "Mount Iliamna"
+    ],
+    "region": "sc",
+    "aawu_name": "MT ILIAMNA",
+    "status": "approved"
+  },
+  {
+    "id": "augustine-volcano",
+    "kind": "peak",
+    "name": "Augustine Volcano",
+    "gnis_names": [
+      "Augustine Volcano",
+      "Augustine Island"
+    ],
+    "region": "sc",
+    "aawu_name": "AUGUSTINE",
+    "status": "approved"
+  },
+  {
+    "id": "mount-douglas",
+    "kind": "peak",
+    "name": "Mount Douglas",
+    "gnis_names": [
+      "Mount Douglas"
+    ],
+    "region": "sc",
+    "aawu_name": "MT DOUGLAS",
+    "status": "approved"
+  },
+  {
+    "id": "mount-susitna",
+    "kind": "peak",
+    "name": "Mount Susitna",
+    "gnis_names": [
+      "Mount Susitna"
+    ],
+    "region": "sc",
+    "aawu_name": "MT SUSITNA",
+    "status": "approved"
+  },
+  {
+    "id": "mount-marcus-baker",
+    "kind": "peak",
+    "name": "Mount Marcus Baker",
+    "gnis_names": [
+      "Mount Marcus Baker"
+    ],
+    "region": "sc",
+    "status": "approved"
+  },
+  {
+    "id": "pioneer-peak",
+    "kind": "peak",
+    "name": "Pioneer Peak",
+    "gnis_names": [
+      "Pioneer Peak"
+    ],
+    "region": "sc",
+    "status": "approved"
+  },
+  {
+    "id": "mount-hayes",
+    "kind": "peak",
+    "name": "Mount Hayes",
+    "gnis_names": [
+      "Mount Hayes"
+    ],
+    "region": "sc",
+    "status": "approved"
+  },
+  {
+    "id": "mount-deborah",
+    "kind": "peak",
+    "name": "Mount Deborah",
+    "gnis_names": [
+      "Mount Deborah"
+    ],
+    "region": "sc",
+    "status": "approved"
+  },
+  {
+    "id": "mount-sanford",
+    "kind": "peak",
+    "name": "Mount Sanford",
+    "gnis_names": [
+      "Mount Sanford"
+    ],
+    "region": "sc",
+    "status": "approved"
+  },
+  {
+    "id": "mount-wrangell",
+    "kind": "peak",
+    "name": "Mount Wrangell",
+    "gnis_names": [
+      "Mount Wrangell"
+    ],
+    "region": "sc",
+    "status": "approved"
+  },
+  {
+    "id": "mount-blackburn",
+    "kind": "peak",
+    "name": "Mount Blackburn",
+    "gnis_names": [
+      "Mount Blackburn"
+    ],
+    "region": "sc",
+    "status": "approved"
+  },
+  {
+    "id": "mount-drum",
+    "kind": "peak",
+    "name": "Mount Drum",
+    "gnis_names": [
+      "Mount Drum"
+    ],
+    "region": "sc",
+    "status": "approved"
+  },
+  {
+    "id": "mount-saint-elias",
+    "kind": "peak",
+    "name": "Mount Saint Elias",
+    "gnis_names": [
+      "Mount Saint Elias"
+    ],
+    "region": "se",
+    "status": "approved"
+  },
+  {
+    "id": "mount-fairweather",
+    "kind": "peak",
+    "name": "Mount Fairweather",
+    "gnis_names": [
+      "Mount Fairweather"
+    ],
+    "region": "se",
+    "status": "approved"
+  },
+  {
+    "id": "mount-edgecumbe",
+    "kind": "peak",
+    "name": "Mount Edgecumbe",
+    "gnis_names": [
+      "Mount Edgecumbe"
+    ],
+    "region": "se",
+    "status": "approved"
+  },
+  {
+    "id": "mount-katmai",
+    "kind": "peak",
+    "name": "Mount Katmai",
+    "gnis_names": [
+      "Mount Katmai"
+    ],
+    "region": "sw",
+    "status": "approved"
+  },
+  {
+    "id": "mount-veniaminof",
+    "kind": "peak",
+    "name": "Mount Veniaminof",
+    "gnis_names": [
+      "Mount Veniaminof"
+    ],
+    "region": "sw",
+    "status": "approved"
+  },
+  {
+    "id": "pavlof-volcano",
+    "kind": "peak",
+    "name": "Pavlof Volcano",
+    "gnis_names": [
+      "Pavlof Volcano"
+    ],
+    "region": "sw",
+    "status": "approved"
+  },
+  {
+    "id": "shishaldin-volcano",
+    "kind": "peak",
+    "name": "Shishaldin Volcano",
+    "gnis_names": [
+      "Shishaldin Volcano",
+      "Mount Shishaldin"
+    ],
+    "region": "sw",
+    "aawu_name": "MT SHISHALDIN",
+    "status": "approved"
+  },
+  {
+    "id": "mount-cleveland",
+    "kind": "peak",
+    "name": "Mount Cleveland",
+    "gnis_names": [
+      "Mount Cleveland"
+    ],
+    "region": "al",
+    "aawu_name": "MT CLEVELAND",
+    "status": "approved"
+  },
+  {
+    "id": "makushin-volcano",
+    "kind": "peak",
+    "name": "Makushin Volcano",
+    "gnis_names": [
+      "Makushin Volcano"
+    ],
+    "region": "al",
+    "status": "approved"
+  },
+  {
+    "id": "granite-mountain",
+    "kind": "peak",
+    "name": "Granite Mountain",
+    "gnis_names": [
+      "Granite Mountain"
+    ],
+    "region": "sp",
+    "aawu_name": "GRANITE MT",
+    "status": "approved",
+    "gnis_id": "1418635",
+    "notes": "GNIS feature chosen: the one on the AAWU Seward Peninsula map, northeast of Council."
+  },
+  {
+    "id": "indian-mountain",
+    "kind": "peak",
+    "name": "Indian Mountain",
+    "gnis_names": [
+      "Indian Mountain"
+    ],
+    "region": "n",
+    "status": "approved"
+  },
+  {
+    "id": "alaska-range",
+    "kind": "range",
+    "name": "Alaska Range",
+    "gnis_names": [
+      "Alaska Range"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "brooks-range",
+    "kind": "range",
+    "name": "Brooks Range",
+    "gnis_names": [
+      "Brooks Range"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "chugach-mountains",
+    "kind": "range",
+    "name": "Chugach Mountains",
+    "gnis_names": [
+      "Chugach Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "kenai-mountains",
+    "kind": "range",
+    "name": "Kenai Mountains",
+    "gnis_names": [
+      "Kenai Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "talkeetna-mountains",
+    "kind": "range",
+    "name": "Talkeetna Mountains",
+    "gnis_names": [
+      "Talkeetna Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "wrangell-mountains",
+    "kind": "range",
+    "name": "Wrangell Mountains",
+    "gnis_names": [
+      "Wrangell Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "saint-elias-mountains",
+    "kind": "range",
+    "name": "Saint Elias Mountains",
+    "gnis_names": [
+      "Saint Elias Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "aleutian-range",
+    "kind": "range",
+    "name": "Aleutian Range",
+    "gnis_names": [
+      "Aleutian Range"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "kuskokwim-mountains",
+    "kind": "range",
+    "name": "Kuskokwim Mountains",
+    "gnis_names": [
+      "Kuskokwim Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "ahklun-mountains",
+    "kind": "range",
+    "name": "Ahklun Mountains",
+    "gnis_names": [
+      "Ahklun Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "kilbuck-mountains",
+    "kind": "range",
+    "name": "Kilbuck Mountains",
+    "gnis_names": [
+      "Kilbuck Mountains"
+    ],
+    "region": "ak",
+    "aawu_name": "KILBUCK MTS",
+    "status": "approved"
+  },
+  {
+    "id": "tordrillo-mountains",
+    "kind": "range",
+    "name": "Tordrillo Mountains",
+    "gnis_names": [
+      "Tordrillo Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "chigmit-mountains",
+    "kind": "range",
+    "name": "Chigmit Mountains",
+    "gnis_names": [
+      "Chigmit Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "neacola-mountains",
+    "kind": "range",
+    "name": "Neacola Mountains",
+    "gnis_names": [
+      "Neacola Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "coast-mountains",
+    "kind": "range",
+    "name": "Coast Mountains",
+    "gnis_names": [
+      "Coast Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "fairweather-range",
+    "kind": "range",
+    "name": "Fairweather Range",
+    "gnis_names": [
+      "Fairweather Range"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "mentasta-mountains",
+    "kind": "range",
+    "name": "Mentasta Mountains",
+    "gnis_names": [
+      "Mentasta Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "nutzotin-mountains",
+    "kind": "range",
+    "name": "Nutzotin Mountains",
+    "gnis_names": [
+      "Nutzotin Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "philip-smith-mountains",
+    "kind": "range",
+    "name": "Philip Smith Mountains",
+    "gnis_names": [
+      "Philip Smith Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "endicott-mountains",
+    "kind": "range",
+    "name": "Endicott Mountains",
+    "gnis_names": [
+      "Endicott Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "de-long-mountains",
+    "kind": "range",
+    "name": "De Long Mountains",
+    "gnis_names": [
+      "De Long Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "baird-mountains",
+    "kind": "range",
+    "name": "Baird Mountains",
+    "gnis_names": [
+      "Baird Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "schwatka-mountains",
+    "kind": "range",
+    "name": "Schwatka Mountains",
+    "gnis_names": [
+      "Schwatka Mountains"
+    ],
+    "region": "ak",
+    "status": "approved",
+    "gnis_id": "1413918",
+    "notes": "GNIS feature chosen: GNIS has two points for the same range."
+  },
+  {
+    "id": "romanzof-mountains",
+    "kind": "range",
+    "name": "Romanzof Mountains",
+    "gnis_names": [
+      "Romanzof Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "ray-mountains",
+    "kind": "range",
+    "name": "Ray Mountains",
+    "gnis_names": [
+      "Ray Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "white-mountains",
+    "kind": "range",
+    "name": "White Mountains",
+    "gnis_names": [
+      "White Mountains"
+    ],
+    "region": "n",
+    "status": "approved"
+  },
+  {
+    "id": "nulato-hills",
+    "kind": "range",
+    "name": "Nulato Hills",
+    "gnis_names": [
+      "Nulato Hills"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "kokrines-hills",
+    "kind": "range",
+    "name": "Kokrines Hills",
+    "gnis_names": [
+      "Kokrines Hills"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "kigluaik-mountains",
+    "kind": "range",
+    "name": "Kigluaik Mountains",
+    "gnis_names": [
+      "Kigluaik Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "bendeleben-mountains",
+    "kind": "range",
+    "name": "Bendeleben Mountains",
+    "gnis_names": [
+      "Bendeleben Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "waring-mountains",
+    "kind": "range",
+    "name": "Waring Mountains",
+    "gnis_names": [
+      "Waring Mountains"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "taylor-mountains",
+    "kind": "range",
+    "name": "Taylor Mountains",
+    "gnis_names": [
+      "Taylor Mountains"
+    ],
+    "region": "sw",
+    "aawu_name": "TAYLOR MT",
+    "status": "approved"
+  },
+  {
+    "id": "cook-inlet",
+    "kind": "water",
+    "name": "Cook Inlet",
+    "gnis_names": [
+      "Cook Inlet"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "knik-arm",
+    "kind": "water",
+    "name": "Knik Arm",
+    "gnis_names": [
+      "Knik Arm"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "turnagain-arm",
+    "kind": "water",
+    "name": "Turnagain Arm",
+    "gnis_names": [
+      "Turnagain Arm"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "kachemak-bay",
+    "kind": "water",
+    "name": "Kachemak Bay",
+    "gnis_names": [
+      "Kachemak Bay"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "kamishak-bay",
+    "kind": "water",
+    "name": "Kamishak Bay",
+    "gnis_names": [
+      "Kamishak Bay"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "prince-william-sound",
+    "kind": "water",
+    "name": "Prince William Sound",
+    "gnis_names": [
+      "Prince William Sound"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "shelikof-strait",
+    "kind": "water",
+    "name": "Shelikof Strait",
+    "gnis_names": [
+      "Shelikof Strait"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "bristol-bay",
+    "kind": "water",
+    "name": "Bristol Bay",
+    "gnis_names": [
+      "Bristol Bay"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "kuskokwim-bay",
+    "kind": "water",
+    "name": "Kuskokwim Bay",
+    "gnis_names": [
+      "Kuskokwim Bay"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "norton-sound",
+    "kind": "water",
+    "name": "Norton Sound",
+    "gnis_names": [
+      "Norton Sound"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "norton-bay",
+    "kind": "water",
+    "name": "Norton Bay",
+    "gnis_names": [
+      "Norton Bay"
+    ],
+    "region": "ak",
+    "status": "approved",
+    "gnis_id": "1407261",
+    "notes": "GNIS feature chosen: GNIS has two points for the same bay."
+  },
+  {
+    "id": "kotzebue-sound",
+    "kind": "water",
+    "name": "Kotzebue Sound",
+    "gnis_names": [
+      "Kotzebue Sound"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "bering-strait",
+    "kind": "water",
+    "name": "Bering Strait",
+    "gnis_names": [
+      "Bering Strait"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "lynn-canal",
+    "kind": "water",
+    "name": "Lynn Canal",
+    "gnis_names": [
+      "Lynn Canal"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "icy-strait",
+    "kind": "water",
+    "name": "Icy Strait",
+    "gnis_names": [
+      "Icy Strait"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "chatham-strait",
+    "kind": "water",
+    "name": "Chatham Strait",
+    "gnis_names": [
+      "Chatham Strait"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "frederick-sound",
+    "kind": "water",
+    "name": "Frederick Sound",
+    "gnis_names": [
+      "Frederick Sound"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "clarence-strait",
+    "kind": "water",
+    "name": "Clarence Strait",
+    "gnis_names": [
+      "Clarence Strait"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "stephens-passage",
+    "kind": "water",
+    "name": "Stephens Passage",
+    "gnis_names": [
+      "Stephens Passage"
+    ],
+    "region": "ak",
+    "status": "approved",
+    "gnis_id": "1415003",
+    "notes": "GNIS feature chosen: the channel entry (the other is a gut)."
+  },
+  {
+    "id": "yakutat-bay",
+    "kind": "water",
+    "name": "Yakutat Bay",
+    "gnis_names": [
+      "Yakutat Bay"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "cross-sound",
+    "kind": "water",
+    "name": "Cross Sound",
+    "gnis_names": [
+      "Cross Sound"
+    ],
+    "region": "se",
+    "aawu_name": "CROSS SOUND",
+    "status": "approved"
+  },
+  {
+    "id": "glacier-bay",
+    "kind": "water",
+    "name": "Glacier Bay",
+    "gnis_names": [
+      "Glacier Bay"
+    ],
+    "region": "se",
+    "aawu_name": "GLACIER BAY",
+    "status": "approved"
+  },
+  {
+    "id": "holkham-bay",
+    "kind": "water",
+    "name": "Holkham Bay",
+    "gnis_names": [
+      "Holkham Bay"
+    ],
+    "region": "se",
+    "aawu_name": "HOLKHAM BAY",
+    "status": "approved"
+  },
+  {
+    "id": "icy-bay",
+    "kind": "water",
+    "name": "Icy Bay",
+    "gnis_names": [
+      "Icy Bay"
+    ],
+    "region": "sc",
+    "aawu_name": "ICY BAY",
+    "status": "approved",
+    "gnis_id": "1403669",
+    "notes": "GNIS feature chosen: near Cape Yakataga, as on the AAWU map."
+  },
+  {
+    "id": "dry-bay",
+    "kind": "water",
+    "name": "Dry Bay",
+    "gnis_names": [
+      "Dry Bay"
+    ],
+    "region": "se",
+    "aawu_name": "DRY BAY",
+    "status": "approved",
+    "gnis_id": "1421552",
+    "notes": "GNIS feature chosen: southeast of Yakutat, as on the AAWU map."
+  },
+  {
+    "id": "cordova-bay",
+    "kind": "water",
+    "name": "Cordova Bay",
+    "gnis_names": [
+      "Cordova Bay"
+    ],
+    "region": "se",
+    "aawu_name": "CORDOVA BAY",
+    "status": "approved"
+  },
+  {
+    "id": "katmai-bay",
+    "kind": "water",
+    "name": "Katmai Bay",
+    "gnis_names": [
+      "Katmai Bay"
+    ],
+    "region": "sw",
+    "aawu_name": "KATMAI BAY",
+    "status": "approved"
+  },
+  {
+    "id": "wide-bay",
+    "kind": "water",
+    "name": "Wide Bay",
+    "gnis_names": [
+      "Wide Bay"
+    ],
+    "region": "sw",
+    "aawu_name": "WIDE BAY",
+    "status": "approved",
+    "gnis_id": "1412031",
+    "notes": "GNIS feature chosen: on the Alaska Peninsula, as on the AAWU Southwest map."
+  },
+  {
+    "id": "port-moller",
+    "kind": "water",
+    "name": "Port Moller",
+    "gnis_names": [
+      "Port Moller"
+    ],
+    "region": "sw",
+    "aawu_name": "PORT MOLLER",
+    "status": "approved"
+  },
+  {
+    "id": "unimak-pass",
+    "kind": "water",
+    "name": "Unimak Pass",
+    "gnis_names": [
+      "Unimak Pass"
+    ],
+    "region": "ak",
+    "status": "needs_review"
+  },
+  {
+    "id": "iliamna-lake",
+    "kind": "lake",
+    "name": "Iliamna Lake",
+    "gnis_names": [
+      "Iliamna Lake"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "lake-clark",
+    "kind": "lake",
+    "name": "Lake Clark",
+    "gnis_names": [
+      "Lake Clark"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "tustumena-lake",
+    "kind": "lake",
+    "name": "Tustumena Lake",
+    "gnis_names": [
+      "Tustumena Lake"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "skilak-lake",
+    "kind": "lake",
+    "name": "Skilak Lake",
+    "gnis_names": [
+      "Skilak Lake"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "kenai-lake",
+    "kind": "lake",
+    "name": "Kenai Lake",
+    "gnis_names": [
+      "Kenai Lake"
+    ],
+    "region": "sc",
+    "aawu_name": "KENAI LAKE",
+    "status": "approved"
+  },
+  {
+    "id": "becharof-lake",
+    "kind": "lake",
+    "name": "Becharof Lake",
+    "gnis_names": [
+      "Becharof Lake"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "naknek-lake",
+    "kind": "lake",
+    "name": "Naknek Lake",
+    "gnis_names": [
+      "Naknek Lake"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "lake-louise",
+    "kind": "lake",
+    "name": "Lake Louise",
+    "gnis_names": [
+      "Lake Louise"
+    ],
+    "region": "sc",
+    "status": "approved",
+    "gnis_id": "1405739",
+    "notes": "GNIS feature chosen: the Lake Louise near Glennallen."
+  },
+  {
+    "id": "tazlina-lake",
+    "kind": "lake",
+    "name": "Tazlina Lake",
+    "gnis_names": [
+      "Tazlina Lake"
+    ],
+    "region": "sc",
+    "aawu_name": "TAZLINA LAKE",
+    "status": "approved"
+  },
+  {
+    "id": "big-lake",
+    "kind": "lake",
+    "name": "Big Lake",
+    "gnis_names": [
+      "Big Lake"
+    ],
+    "region": "sc",
+    "aawu_name": "BIG LAKE",
+    "status": "approved",
+    "gnis_id": "1398979",
+    "notes": "GNIS feature chosen: the Big Lake in the Mat-Su, as on the AAWU Southcentral map."
+  },
+  {
+    "id": "puntilla-lake",
+    "kind": "lake",
+    "name": "Puntilla Lake",
+    "gnis_names": [
+      "Puntilla Lake"
+    ],
+    "region": "sc",
+    "status": "approved"
+  },
+  {
+    "id": "farewell-lake",
+    "kind": "lake",
+    "name": "Farewell Lake",
+    "gnis_names": [
+      "Farewell Lake"
+    ],
+    "region": "sw",
+    "aawu_name": "FAREWELL LAKE",
+    "status": "approved"
+  },
+  {
+    "id": "tikchik-lake",
+    "kind": "lake",
+    "name": "Tikchik Lake",
+    "gnis_names": [
+      "Tikchik Lake"
+    ],
+    "region": "sw",
+    "aawu_name": "TIKCHIK LAKE",
+    "status": "approved"
+  },
+  {
+    "id": "aropuk-lake",
+    "kind": "lake",
+    "name": "Aropuk Lake",
+    "gnis_names": [
+      "Aropuk Lake"
+    ],
+    "region": "sw",
+    "aawu_name": "AROPUK LAKE",
+    "status": "approved"
+  },
+  {
+    "id": "chandalar-lake",
+    "kind": "lake",
+    "name": "Chandalar Lake",
+    "gnis_names": [
+      "Chandalar Lake"
+    ],
+    "region": "n",
+    "aawu_name": "CHANDALAR LAKE",
+    "status": "approved"
+  },
+  {
+    "id": "teshekpuk-lake",
+    "kind": "lake",
+    "name": "Teshekpuk Lake",
+    "gnis_names": [
+      "Teshekpuk Lake"
+    ],
+    "region": "n",
+    "status": "approved"
+  },
+  {
+    "id": "selawik-lake",
+    "kind": "lake",
+    "name": "Selawik Lake",
+    "gnis_names": [
+      "Selawik Lake"
+    ],
+    "region": "n",
+    "status": "approved"
+  },
+  {
+    "id": "yukon-river",
+    "kind": "river",
+    "name": "Yukon River",
+    "gnis_names": [
+      "Yukon River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "kuskokwim-river",
+    "kind": "river",
+    "name": "Kuskokwim River",
+    "gnis_names": [
+      "Kuskokwim River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "tanana-river",
+    "kind": "river",
+    "name": "Tanana River",
+    "gnis_names": [
+      "Tanana River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "susitna-river",
+    "kind": "river",
+    "name": "Susitna River",
+    "gnis_names": [
+      "Susitna River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "yentna-river",
+    "kind": "river",
+    "name": "Yentna River",
+    "gnis_names": [
+      "Yentna River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "skwentna-river",
+    "kind": "river",
+    "name": "Skwentna River",
+    "gnis_names": [
+      "Skwentna River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "chulitna-river",
+    "kind": "river",
+    "name": "Chulitna River",
+    "gnis_names": [
+      "Chulitna River"
+    ],
+    "region": "sc",
+    "status": "approved",
+    "gnis_id": "1400392",
+    "notes": "GNIS feature chosen: the Mat-Su river through Broad Pass country."
+  },
+  {
+    "id": "matanuska-river",
+    "kind": "river",
+    "name": "Matanuska River",
+    "gnis_names": [
+      "Matanuska River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "knik-river",
+    "kind": "river",
+    "name": "Knik River",
+    "gnis_names": [
+      "Knik River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "kenai-river",
+    "kind": "river",
+    "name": "Kenai River",
+    "gnis_names": [
+      "Kenai River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "copper-river",
+    "kind": "river",
+    "name": "Copper River",
+    "gnis_names": [
+      "Copper River"
+    ],
+    "region": "ak",
+    "status": "approved",
+    "gnis_id": "1421207",
+    "notes": "GNIS feature chosen: the river reaching the Gulf near Cordova."
+  },
+  {
+    "id": "chitina-river",
+    "kind": "river",
+    "name": "Chitina River",
+    "gnis_names": [
+      "Chitina River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "gulkana-river",
+    "kind": "river",
+    "name": "Gulkana River",
+    "gnis_names": [
+      "Gulkana River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "nenana-river",
+    "kind": "river",
+    "name": "Nenana River",
+    "gnis_names": [
+      "Nenana River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "delta-river",
+    "kind": "river",
+    "name": "Delta River",
+    "gnis_names": [
+      "Delta River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "nushagak-river",
+    "kind": "river",
+    "name": "Nushagak River",
+    "gnis_names": [
+      "Nushagak River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "mulchatna-river",
+    "kind": "river",
+    "name": "Mulchatna River",
+    "gnis_names": [
+      "Mulchatna River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "kvichak-river",
+    "kind": "river",
+    "name": "Kvichak River",
+    "gnis_names": [
+      "Kvichak River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "koyukuk-river",
+    "kind": "river",
+    "name": "Koyukuk River",
+    "gnis_names": [
+      "Koyukuk River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "kobuk-river",
+    "kind": "river",
+    "name": "Kobuk River",
+    "gnis_names": [
+      "Kobuk River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "noatak-river",
+    "kind": "river",
+    "name": "Noatak River",
+    "gnis_names": [
+      "Noatak River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "colville-river",
+    "kind": "river",
+    "name": "Colville River",
+    "gnis_names": [
+      "Colville River"
+    ],
+    "region": "n",
+    "status": "approved"
+  },
+  {
+    "id": "sagavanirktok-river",
+    "kind": "river",
+    "name": "Sagavanirktok River",
+    "gnis_names": [
+      "Sagavanirktok River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "porcupine-river",
+    "kind": "river",
+    "name": "Porcupine River",
+    "gnis_names": [
+      "Porcupine River"
+    ],
+    "region": "n",
+    "aawu_name": "PORCUPINE RVR",
+    "status": "approved"
+  },
+  {
+    "id": "innoko-river",
+    "kind": "river",
+    "name": "Innoko River",
+    "gnis_names": [
+      "Innoko River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "stikine-river",
+    "kind": "river",
+    "name": "Stikine River",
+    "gnis_names": [
+      "Stikine River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "taku-river",
+    "kind": "river",
+    "name": "Taku River",
+    "gnis_names": [
+      "Taku River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "alsek-river",
+    "kind": "river",
+    "name": "Alsek River",
+    "gnis_names": [
+      "Alsek River"
+    ],
+    "region": "ak",
+    "status": "approved"
+  },
+  {
+    "id": "wx-telida",
+    "kind": "place",
+    "name": "Telida",
+    "gnis_names": [
+      "Telida"
+    ],
+    "region": "sc",
+    "aawu_name": "TELIDA",
+    "status": "approved"
+  },
+  {
+    "id": "wx-kantishna",
+    "kind": "place",
+    "name": "Kantishna",
+    "gnis_names": [
+      "Kantishna"
+    ],
+    "region": "sc",
+    "aawu_name": "KANTISHNA",
+    "status": "approved"
+  },
+  {
+    "id": "wx-paxson",
+    "kind": "place",
+    "name": "Paxson",
+    "gnis_names": [
+      "Paxson"
+    ],
+    "region": "sc",
+    "aawu_name": "PAXSON",
+    "status": "approved"
+  },
+  {
+    "id": "wx-chistochina",
+    "kind": "place",
+    "name": "Chistochina",
+    "gnis_names": [
+      "Chistochina"
+    ],
+    "region": "sc",
+    "aawu_name": "CHISTOCHINA",
+    "status": "approved"
+  },
+  {
+    "id": "wx-nabesna",
+    "kind": "place",
+    "name": "Nabesna",
+    "gnis_names": [
+      "Nabesna"
+    ],
+    "region": "sc",
+    "aawu_name": "NEBESNA",
+    "status": "approved"
+  },
+  {
+    "id": "wx-chisana",
+    "kind": "place",
+    "name": "Chisana",
+    "gnis_names": [
+      "Chisana"
+    ],
+    "region": "sc",
+    "aawu_name": "CHISANA",
+    "status": "approved"
+  },
+  {
+    "id": "wx-chickaloon",
+    "kind": "place",
+    "name": "Chickaloon",
+    "gnis_names": [
+      "Chickaloon"
+    ],
+    "region": "sc",
+    "aawu_name": "CHICKALOON",
+    "status": "approved"
+  },
+  {
+    "id": "wx-chitina",
+    "kind": "place",
+    "name": "Chitina",
+    "gnis_names": [
+      "Chitina"
+    ],
+    "region": "sc",
+    "aawu_name": "CHITINA",
+    "status": "approved"
+  },
+  {
+    "id": "wx-mccarthy",
+    "kind": "place",
+    "name": "McCarthy",
+    "gnis_names": [
+      "McCarthy"
+    ],
+    "region": "sc",
+    "aawu_name": "MCCARTHY",
+    "status": "approved"
+  },
+  {
+    "id": "wx-hope",
+    "kind": "place",
+    "name": "Hope",
+    "gnis_names": [
+      "Hope"
+    ],
+    "region": "sc",
+    "aawu_name": "HOPE",
+    "status": "approved"
+  },
+  {
+    "id": "wx-moose-pass",
+    "kind": "place",
+    "name": "Moose Pass",
+    "gnis_names": [
+      "Moose Pass"
+    ],
+    "region": "sc",
+    "aawu_name": "MOOSE PASS",
+    "status": "approved"
+  },
+  {
+    "id": "wx-beluga",
+    "kind": "place",
+    "name": "Beluga",
+    "gnis_names": [
+      "Beluga"
+    ],
+    "region": "sc",
+    "aawu_name": "BELUGA",
+    "status": "approved"
+  },
+  {
+    "id": "wx-johnstone-point",
+    "kind": "place",
+    "name": "Johnstone Point",
+    "gnis_names": [
+      "Johnstone Point"
+    ],
+    "region": "sc",
+    "aawu_name": "JOHNSTONE PT",
+    "status": "approved"
+  },
+  {
+    "id": "wx-chenega-bay",
+    "kind": "place",
+    "name": "Chenega Bay",
+    "gnis_names": [
+      "Chenega Bay"
+    ],
+    "region": "sc",
+    "aawu_name": "CHENEGA BAY",
+    "status": "approved",
+    "nasr_faa_id": "C05",
+    "notes": "Position from FAA NASR: Chenega Bay airport."
+  },
+  {
+    "id": "wx-kayak-island",
+    "kind": "place",
+    "name": "Kayak Island",
+    "gnis_names": [
+      "Kayak Island"
+    ],
+    "region": "sc",
+    "aawu_name": "KAYAK IS",
+    "status": "approved"
+  },
+  {
+    "id": "wx-cape-saint-elias",
+    "kind": "place",
+    "name": "Cape Saint Elias",
+    "gnis_names": [
+      "Cape Saint Elias"
+    ],
+    "region": "sc",
+    "aawu_name": "CAPE ST ELIAS",
+    "status": "approved"
+  },
+  {
+    "id": "wx-cape-yakataga",
+    "kind": "place",
+    "name": "Cape Yakataga",
+    "gnis_names": [
+      "Cape Yakataga"
+    ],
+    "region": "sc",
+    "aawu_name": "CAPE YAKATAGA",
+    "status": "approved"
+  },
+  {
+    "id": "wx-barren-islands",
+    "kind": "place",
+    "name": "Barren Islands",
+    "gnis_names": [
+      "Barren Islands"
+    ],
+    "region": "sc",
+    "aawu_name": "BARREN IS",
+    "status": "approved"
+  },
+  {
+    "id": "wx-old-harbor",
+    "kind": "place",
+    "name": "Old Harbor",
+    "gnis_names": [
+      "Old Harbor"
+    ],
+    "region": "sc",
+    "aawu_name": "OLD HARBOR",
+    "status": "approved"
+  },
+  {
+    "id": "wx-cape-spencer",
+    "kind": "place",
+    "name": "Cape Spencer",
+    "gnis_names": [
+      "Cape Spencer"
+    ],
+    "region": "se",
+    "aawu_name": "CAPE SPENCER",
+    "status": "approved"
+  },
+  {
+    "id": "wx-the-sisters",
+    "kind": "place",
+    "name": "The Sisters",
+    "gnis_names": [
+      "The Sisters"
+    ],
+    "region": "se",
+    "aawu_name": "SISTERS IS",
+    "status": "approved",
+    "gnis_id": "1410838",
+    "notes": "GNIS feature chosen: the islands in Icy Strait, as on the AAWU Southeast map."
+  },
+  {
+    "id": "wx-false-island",
+    "kind": "place",
+    "name": "False Island",
+    "gnis_names": [
+      "False Island"
+    ],
+    "region": "se",
+    "aawu_name": "FALSE ISLAND",
+    "status": "approved",
+    "gnis_id": "1421863",
+    "notes": "GNIS feature chosen: between Hoonah and Sitka, as on the AAWU Southeast map."
+  },
+  {
+    "id": "wx-baranof",
+    "kind": "place",
+    "name": "Baranof",
+    "gnis_names": [
+      "Baranof"
+    ],
+    "region": "se",
+    "aawu_name": "BARANOF",
+    "status": "approved"
+  },
+  {
+    "id": "wx-cape-fanshaw",
+    "kind": "place",
+    "name": "Cape Fanshaw",
+    "gnis_names": [
+      "Cape Fanshaw"
+    ],
+    "region": "se",
+    "aawu_name": "CAPE FANSHAW",
+    "status": "approved"
+  },
+  {
+    "id": "wx-point-baker",
+    "kind": "place",
+    "name": "Point Baker",
+    "gnis_names": [
+      "Point Baker"
+    ],
+    "region": "se",
+    "aawu_name": "PT BAKER",
+    "status": "approved"
+  },
+  {
+    "id": "wx-cape-decision",
+    "kind": "place",
+    "name": "Cape Decision",
+    "gnis_names": [
+      "Cape Decision"
+    ],
+    "region": "se",
+    "aawu_name": "CAPE DECISION",
+    "status": "approved"
+  },
+  {
+    "id": "wx-coffman-cove",
+    "kind": "place",
+    "name": "Coffman Cove",
+    "gnis_names": [
+      "Coffman Cove"
+    ],
+    "region": "se",
+    "aawu_name": "COFFMAN COVE",
+    "status": "approved"
+  },
+  {
+    "id": "wx-edna-bay",
+    "kind": "place",
+    "name": "Edna Bay",
+    "gnis_names": [
+      "Edna Bay"
+    ],
+    "region": "se",
+    "aawu_name": "EDNA BAY",
+    "status": "approved"
+  },
+  {
+    "id": "wx-meyers-chuck",
+    "kind": "place",
+    "name": "Meyers Chuck",
+    "gnis_names": [
+      "Meyers Chuck"
+    ],
+    "region": "se",
+    "aawu_name": "MEYERS CHUCK",
+    "status": "approved"
+  },
+  {
+    "id": "wx-kasaan",
+    "kind": "place",
+    "name": "Kasaan",
+    "gnis_names": [
+      "Kasaan"
+    ],
+    "region": "se",
+    "aawu_name": "KASAAN",
+    "status": "approved"
+  },
+  {
+    "id": "wx-yes-bay",
+    "kind": "place",
+    "name": "Yes Bay",
+    "gnis_names": [
+      "Yes Bay"
+    ],
+    "region": "se",
+    "aawu_name": "YES BAY LODGE",
+    "status": "approved"
+  },
+  {
+    "id": "wx-misty-fiords-national-monument",
+    "kind": "place",
+    "name": "Misty Fiords National Monument",
+    "gnis_names": [
+      "Misty Fiords National Monument"
+    ],
+    "region": "se",
+    "aawu_name": "MISTY FJORDS",
+    "status": "needs_review"
+  },
+  {
+    "id": "wx-hyder",
+    "kind": "place",
+    "name": "Hyder",
+    "gnis_names": [
+      "Hyder"
+    ],
+    "region": "se",
+    "aawu_name": "HYDER",
+    "status": "approved"
+  },
+  {
+    "id": "wx-craig",
+    "kind": "place",
+    "name": "Craig",
+    "gnis_names": [
+      "Craig"
+    ],
+    "region": "se",
+    "aawu_name": "CRAIG",
+    "status": "approved"
+  },
+  {
+    "id": "wx-crooked-creek",
+    "kind": "place",
+    "name": "Crooked Creek",
+    "gnis_names": [
+      "Crooked Creek"
+    ],
+    "region": "sw",
+    "aawu_name": "CROOKED CREEK",
+    "status": "approved",
+    "gnis_id": "1400824",
+    "notes": "GNIS feature chosen: the village on the Kuskokwim."
+  },
+  {
+    "id": "wx-stony-river",
+    "kind": "place",
+    "name": "Stony River",
+    "gnis_names": [
+      "Stony River"
+    ],
+    "region": "sw",
+    "aawu_name": "STONEY RIVER",
+    "status": "approved"
+  },
+  {
+    "id": "wx-nyac",
+    "kind": "place",
+    "name": "Nyac",
+    "gnis_names": [
+      "Nyac"
+    ],
+    "region": "sw",
+    "aawu_name": "NYAC",
+    "status": "approved"
+  },
+  {
+    "id": "wx-chirikof-island",
+    "kind": "place",
+    "name": "Chirikof Island",
+    "gnis_names": [
+      "Chirikof Island"
+    ],
+    "region": "sw",
+    "aawu_name": "CHIRIKOF IS",
+    "status": "approved"
+  },
+  {
+    "id": "wx-icy-cape",
+    "kind": "place",
+    "name": "Icy Cape",
+    "gnis_names": [
+      "Icy Cape"
+    ],
+    "region": "n",
+    "aawu_name": "ICY CAPE",
+    "status": "approved"
+  },
+  {
+    "id": "wx-lonely",
+    "kind": "place",
+    "name": "Lonely",
+    "gnis_names": [
+      "Lonely"
+    ],
+    "region": "n",
+    "aawu_name": "LONELY",
+    "status": "approved",
+    "nasr_faa_id": "AK71",
+    "notes": "Position from FAA NASR: Lonely airstrip."
+  },
+  {
+    "id": "wx-umiat",
+    "kind": "place",
+    "name": "Umiat",
+    "gnis_names": [
+      "Umiat"
+    ],
+    "region": "n",
+    "aawu_name": "UMIAT",
+    "status": "approved"
+  },
+  {
+    "id": "wx-kavik",
+    "kind": "place",
+    "name": "Kavik",
+    "gnis_names": [
+      "Kavik"
+    ],
+    "region": "n",
+    "aawu_name": "KAVIK",
+    "status": "approved",
+    "nasr_faa_id": "RK1",
+    "notes": "Position from FAA NASR: Kavik Strip."
+  },
+  {
+    "id": "wx-chalkyitsik",
+    "kind": "place",
+    "name": "Chalkyitsik",
+    "gnis_names": [
+      "Chalkyitsik"
+    ],
+    "region": "n",
+    "aawu_name": "CHALKYITSIK",
+    "status": "approved"
+  },
+  {
+    "id": "wx-cape-krusenstern",
+    "kind": "place",
+    "name": "Cape Krusenstern",
+    "gnis_names": [
+      "Cape Krusenstern"
+    ],
+    "region": "n",
+    "aawu_name": "CAPE KRUSENSTERN",
+    "status": "approved"
+  },
+  {
+    "id": "wx-cape-espenberg",
+    "kind": "place",
+    "name": "Cape Espenberg",
+    "gnis_names": [
+      "Cape Espenberg"
+    ],
+    "region": "n",
+    "aawu_name": "CAPE ESPENBERG",
+    "status": "approved"
+  },
+  {
+    "id": "wx-prospect-creek",
+    "kind": "place",
+    "name": "Prospect Creek",
+    "gnis_names": [
+      "Prospect Creek"
+    ],
+    "region": "n",
+    "aawu_name": "PROSPECT CREEK",
+    "status": "approved",
+    "nasr_faa_id": "PPC",
+    "notes": "Position from FAA NASR: Prospect Creek airport."
+  },
+  {
+    "id": "wx-hughes",
+    "kind": "place",
+    "name": "Hughes",
+    "gnis_names": [
+      "Hughes"
+    ],
+    "region": "n",
+    "aawu_name": "HUGHES",
+    "status": "approved"
+  },
+  {
+    "id": "wx-hog-river",
+    "kind": "place",
+    "name": "Hog River",
+    "gnis_names": [
+      "Hog River"
+    ],
+    "region": "n",
+    "aawu_name": "HOG RVR",
+    "status": "approved",
+    "nasr_faa_id": "2AK6",
+    "notes": "Position from FAA NASR: Hog River airstrip (Hogatza)."
+  },
+  {
+    "id": "wx-yukon-river-bridge",
+    "kind": "place",
+    "name": "Yukon River Bridge",
+    "gnis_names": [
+      "Yukon River Bridge"
+    ],
+    "region": "n",
+    "aawu_name": "YKN RVR BRIDGE",
+    "status": "needs_review"
+  },
+  {
+    "id": "wx-stevens-village",
+    "kind": "place",
+    "name": "Stevens Village",
+    "gnis_names": [
+      "Stevens Village"
+    ],
+    "region": "n",
+    "aawu_name": "STEVENS VILLAGE",
+    "status": "approved"
+  },
+  {
+    "id": "wx-birch-creek",
+    "kind": "place",
+    "name": "Birch Creek",
+    "gnis_names": [
+      "Birch Creek"
+    ],
+    "region": "n",
+    "aawu_name": "BIRCH CREEK",
+    "status": "approved",
+    "gnis_id": "1399049",
+    "notes": "GNIS feature chosen: the village near Fort Yukon, as on the AAWU Northern map."
+  },
+  {
+    "id": "wx-circle",
+    "kind": "place",
+    "name": "Circle",
+    "gnis_names": [
+      "Circle"
+    ],
+    "region": "n",
+    "aawu_name": "CIRCLE CITY",
+    "status": "approved"
+  },
+  {
+    "id": "wx-livengood",
+    "kind": "place",
+    "name": "Livengood",
+    "gnis_names": [
+      "Livengood"
+    ],
+    "region": "n",
+    "aawu_name": "LIVENGOOD",
+    "status": "approved"
+  },
+  {
+    "id": "wx-steese-highway",
+    "kind": "place",
+    "name": "Steese Highway",
+    "gnis_names": [
+      "Steese Highway"
+    ],
+    "region": "n",
+    "aawu_name": "STEESE HWY",
+    "status": "needs_review"
+  },
+  {
+    "id": "wx-taylor-highway",
+    "kind": "place",
+    "name": "Taylor Highway",
+    "gnis_names": [
+      "Taylor Highway"
+    ],
+    "region": "n",
+    "aawu_name": "TAYLOR HWY",
+    "status": "needs_review"
+  },
+  {
+    "id": "wx-council",
+    "kind": "place",
+    "name": "Council",
+    "gnis_names": [
+      "Council"
+    ],
+    "region": "sp",
+    "aawu_name": "COUNCIL",
+    "status": "approved"
+  },
+  {
+    "id": "wx-bear-creek",
+    "kind": "place",
+    "name": "Bear Creek",
+    "gnis_names": [
+      "Bear Creek"
+    ],
+    "region": "n",
+    "aawu_name": "BEAR CREEK",
+    "status": "approved",
+    "nasr_faa_id": "Z48",
+    "notes": "Position from FAA NASR: Bear Creek 3 airstrip, the one inside the AAWU map frame."
+  },
+  {
+    "id": "wx-flat",
+    "kind": "place",
+    "name": "Flat",
+    "gnis_names": [
+      "Flat"
+    ],
+    "region": "n",
+    "aawu_name": "FLAT",
+    "status": "approved"
+  },
+  {
+    "id": "wx-gold-king-creek",
+    "kind": "place",
+    "name": "Gold King Creek",
+    "gnis_names": [
+      "Gold King Creek"
+    ],
+    "region": "tv",
+    "aawu_name": "GOLD KING CREEK",
+    "status": "approved"
+  },
+  {
+    "id": "wx-pogo-mine",
+    "kind": "place",
+    "name": "Pogo Mine",
+    "gnis_names": [
+      "Pogo Mine"
+    ],
+    "region": "tv",
+    "aawu_name": "POGO MINE",
+    "status": "approved",
+    "nasr_faa_id": "76AK",
+    "notes": "Position from FAA NASR: Pogo Mine Airstrip."
+  },
+  {
+    "id": "wx-minto",
+    "kind": "place",
+    "name": "Minto",
+    "gnis_names": [
+      "Minto"
+    ],
+    "region": "tv",
+    "aawu_name": "MINTO",
+    "status": "approved"
+  },
+  {
+    "id": "wx-diomede",
+    "kind": "place",
+    "name": "Diomede",
+    "gnis_names": [
+      "Diomede"
+    ],
+    "region": "sp",
+    "aawu_name": "DIOMEDE",
+    "status": "approved"
+  },
+  {
+    "id": "wx-pilgrim-hot-springs",
+    "kind": "place",
+    "name": "Pilgrim Hot Springs",
+    "gnis_names": [
+      "Pilgrim Hot Springs"
+    ],
+    "region": "sp",
+    "aawu_name": "HOT SPRINGS",
+    "status": "needs_review"
+  },
+  {
+    "id": "wx-attu",
+    "kind": "place",
+    "name": "Attu",
+    "gnis_names": [
+      "Attu"
+    ],
+    "region": "al",
+    "aawu_name": "ATTU",
+    "status": "approved"
+  },
+  {
+    "id": "wx-buldir-island",
+    "kind": "place",
+    "name": "Buldir Island",
+    "gnis_names": [
+      "Buldir Island"
+    ],
+    "region": "al",
+    "aawu_name": "BULDIR",
+    "status": "approved"
+  },
+  {
+    "id": "wx-kiska-island",
+    "kind": "place",
+    "name": "Kiska Island",
+    "gnis_names": [
+      "Kiska Island"
+    ],
+    "region": "al",
+    "aawu_name": "KISKA",
+    "status": "approved"
+  },
+  {
+    "id": "wx-amchitka-island",
+    "kind": "place",
+    "name": "Amchitka Island",
+    "gnis_names": [
+      "Amchitka Island"
+    ],
+    "region": "al",
+    "aawu_name": "AMCHITKA",
+    "status": "approved"
+  },
+  {
+    "id": "wx-tanaga-island",
+    "kind": "place",
+    "name": "Tanaga Island",
+    "gnis_names": [
+      "Tanaga Island"
+    ],
+    "region": "al",
+    "aawu_name": "TANAGA",
+    "status": "approved"
+  },
+  {
+    "id": "wx-seguam-island",
+    "kind": "place",
+    "name": "Seguam Island",
+    "gnis_names": [
+      "Seguam Island"
+    ],
+    "region": "al",
+    "aawu_name": "SEGUAM IS",
+    "status": "approved"
+  },
+  {
+    "id": "wx-akutan",
+    "kind": "place",
+    "name": "Akutan",
+    "gnis_names": [
+      "Akutan"
+    ],
+    "region": "al",
+    "aawu_name": "AKUTAN",
+    "status": "approved"
+  }
 ]

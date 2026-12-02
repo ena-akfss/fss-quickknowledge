@@ -75,13 +75,45 @@ const comms = read("COM.csv")
     lat: num(r.LAT_DECIMAL), lon: num(r.LONG_DECIMAL),
   }));
 
+// Low-altitude airways in Alaska (Victor, T-routes and colored airways): identifier and the
+// positions of their points only. No altitudes, courses or other en-route data.
+const LOW_AIRWAY = /^(V|T|A|B|G|R)\d{1,3}$/;
+const fixPos = new Map<string, [number, number]>();
+for (const r of read("FIX_BASE.csv")) if (r.LAT_DECIMAL) {
+  const k = r.FIX_ID; if (!fixPos.has(k) || r.STATE_CODE === "AK") fixPos.set(k, [Number(r.LONG_DECIMAL), Number(r.LAT_DECIMAL)]);
+}
+const navPos = new Map<string, [number, number]>();
+for (const r of read("NAV_BASE.csv")) if (r.LAT_DECIMAL) {
+  const k = r.NAV_ID; if (!navPos.has(k) || r.STATE_CODE === "AK") navPos.set(k, [Number(r.LONG_DECIMAL), Number(r.LAT_DECIMAL)]);
+}
+const segRows = read("AWY_SEG_ALT.csv").filter((r) => r.AWY_LOCATION === "A" && LOW_AIRWAY.test(r.AWY_ID));
+const airwayMap = new Map<string, { seq: number; point: string; gap: boolean; pos: [number, number] | null }[]>();
+for (const r of segRows) {
+  const t = r.FROM_PT_TYPE.trim();
+  const pos = (t === "WP" || t === "RP" || t === "CN" ? fixPos.get(r.FROM_POINT) ?? navPos.get(r.FROM_POINT) : navPos.get(r.FROM_POINT) ?? fixPos.get(r.FROM_POINT)) ?? null;
+  const list = airwayMap.get(r.AWY_ID) ?? [];
+  list.push({ seq: Number(r.POINT_SEQ), point: r.FROM_POINT, gap: r.AWY_SEG_GAP_FLAG === "Y", pos });
+  airwayMap.set(r.AWY_ID, list);
+}
+const airways = [...airwayMap].map(([id, pts]) => {
+  pts.sort((a, b) => a.seq - b.seq);
+  // Split into drawable parts at published gaps and at points without a position.
+  const parts: [number, number][][] = [[]];
+  for (const pt of pts) {
+    if (!pt.pos) { parts.push([]); continue; }
+    parts[parts.length - 1].push([Math.round(pt.pos[0] * 1e4) / 1e4, Math.round(pt.pos[1] * 1e4) / 1e4]);
+    if (pt.gap) parts.push([]);
+  }
+  return { id, points: pts.map((x) => x.point), parts: parts.filter((x) => x.length > 1), unresolved: pts.filter((x) => !x.pos).map((x) => x.point) };
+}).sort((a, b) => a.id.localeCompare(b.id, "en", { numeric: true }));
+
 const meta = {
   dataset: "FAA NASR 28-day subscription (CSV)",
   cycle,
   source_url: sourceUrl,
   checked_on: checked,
-  files: ["APT_BASE.csv", "LID.csv", "NAV_BASE.csv", "AWOS.csv", "COM.csv", "WXL_BASE.csv"],
-  counts: { airports: airports.length, identifiers: lid.length, navaids: navaids.length, weather: weather.length, wxl: wxl.length, comms: comms.length },
+  files: ["APT_BASE.csv", "LID.csv", "NAV_BASE.csv", "AWOS.csv", "COM.csv", "WXL_BASE.csv", "AWY_SEG_ALT.csv", "FIX_BASE.csv"],
+  counts: { airports: airports.length, identifiers: lid.length, navaids: navaids.length, weather: weather.length, wxl: wxl.length, comms: comms.length, airways: airways.length },
 };
 
 const out = p("data/generated/nasr");
@@ -91,5 +123,6 @@ writeJson(join(out, "navaids.json"), navaids);
 writeJson(join(out, "weather.json"), weather);
 writeJson(join(out, "comms.json"), comms);
 writeJson(join(out, "wxl.json"), wxl);
+writeJson(join(out, "airways.json"), airways);
 writeJson(join(out, "meta.json"), meta); // written last: marks the set complete
 console.log(`NASR cycle ${cycle}:`, meta.counts);

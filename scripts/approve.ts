@@ -5,10 +5,37 @@
  *   npm run approve -- --ids homer,seward
  *   npm run approve -- --all-clean     every record with no open blocking question
  *   npm run approve -- --cues --area AB   approve the draft cue texts and cue assignments for an area (or --ids)
+ *   npm run approve -- --terrain --all-clean   every resolved terrain feature (or --ids rainy-pass,denali)
+ *   npm run approve -- --airways              the airways map layer
  */
 import { arg, p, readJson, writeJson } from "./lib/paths.ts";
 import type { CueFile, ManualLocation, MatchResult } from "../src/data/types.ts";
 
+if (process.argv.includes("--airways")) {
+  const f = p("data/manual/terrain-layers.json");
+  const l = readJson<{ airways: { status: string } }>(f);
+  if (!process.argv.includes("--dry-run")) { l.airways.status = "approved"; writeJson(f, l); }
+  console.log("Airways layer approved.");
+  process.exit(0);
+}
+if (process.argv.includes("--terrain")) {
+  const f = p("data/manual/terrain.json");
+  const list = readJson<{ id: string; status: string }[]>(f);
+  const gen = readJson<{ features: Record<string, unknown> }>(p("data/generated/terrain/features.json"));
+  const ids = arg("ids")?.split(",").map((s) => s.trim());
+  const all = process.argv.includes("--all-clean");
+  if (!ids && !all) { console.error("Pass --ids a,b or --all-clean"); process.exit(1); }
+  const done: string[] = [], skip: string[] = [];
+  for (const t of list) {
+    if (t.status === "excluded" || t.status === "approved" || (!all && !ids!.includes(t.id))) continue;
+    if (!gen.features[t.id]) { skip.push(t.id); continue; }
+    done.push(t.id);
+    if (!process.argv.includes("--dry-run")) t.status = "approved";
+  }
+  if (!process.argv.includes("--dry-run")) writeJson(f, list);
+  console.log(`Approved ${done.length} terrain features.${skip.length ? ` Skipped (unresolved): ${skip.join(", ")}` : ""}`);
+  process.exit(0);
+}
 const area = arg("area");
 const allClean = process.argv.includes("--all-clean");
 const idList = arg("ids")?.split(",").map((s) => s.trim());

@@ -99,11 +99,34 @@ for (const [id, a] of Object.entries(cueFile.assignments)) {
   if (a.status === "approved" && c.status !== "approved") warnings.push(`${id}: assignment approved but cue text "${c.text}" is not`);
 }
 
+// Terrain features: unique permanent ids, known kinds, and every feature either resolved or on the review list.
+const terrain = readJson<{ id: string; kind: string; status: string; name: string }[]>(p("data/manual/terrain.json"), []);
+const tGen = readJson<{ features: Record<string, unknown>; problems: { id: string; problem: string }[] }>(p("data/generated/terrain/features.json"), { features: {}, problems: [] });
+const KINDS = new Set(["pass", "peak", "range", "water", "lake", "river", "place"]);
+const tIds = new Set<string>();
+for (const t of terrain) {
+  if (tIds.has(t.id)) errors.push(`terrain: duplicate id ${t.id}`);
+  tIds.add(t.id);
+  if (!KINDS.has(t.kind)) errors.push(`terrain ${t.id}: unknown kind ${t.kind}`);
+  if (!["draft", "approved", "needs_review", "excluded"].includes(t.status)) errors.push(`terrain ${t.id}: bad status ${t.status}`);
+  if (t.status === "excluded") continue;
+  const problem = tGen.problems.find((x) => x.id === t.id);
+  if (!tGen.features[t.id] && !problem) errors.push(`terrain ${t.id}: not resolved and not on the review list (run npm run data:terrain)`);
+  if (t.status === "approved" && problem) errors.push(`terrain ${t.id}: approved but unresolved (${problem.problem})`);
+  if (problem) warnings.push(`terrain ${t.id}: ${problem.problem}`);
+}
+try {
+  const prevT = JSON.parse(execFileSync("git", ["show", "HEAD:data/manual/terrain.json"], { stdio: ["ignore", "pipe", "ignore"] }).toString()) as { id: string }[];
+  for (const old of prevT) if (!tIds.has(old.id)) errors.push(`Terrain id ${old.id} was removed or renamed; ids are permanent.`);
+} catch { /* not committed yet */ }
+
 // Public build output (if present): only approved records
 try {
   const meta = readJson<{ build: string }>(p("public/data/meta.json"));
   const site = readJson<{ id: string; status: string }[]>(p("public/data/locations.json"));
   if (meta.build === "public") for (const s of site) if (s.status !== "approved") errors.push(`public build contains ${s.status} record ${s.id}`);
+  const siteT = readJson<{ id: string; status: string }[]>(p("public/data/terrain.json"), []);
+  if (meta.build === "public") for (const s of siteT) if (s.status !== "approved") errors.push(`public build contains ${s.status} terrain feature ${s.id}`);
 } catch { /* not built yet */ }
 
 for (const w of warnings) console.warn(`warning: ${w}`);

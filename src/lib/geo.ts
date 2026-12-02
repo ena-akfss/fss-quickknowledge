@@ -19,3 +19,13 @@ export function parseDegMin(hemi: string, deg: string, min: string): number {
   const v = Number(deg) + Number(min) / 60;
   return hemi === "S" || hemi === "W" ? -v : v;
 }
+
+/** Initial true bearing from point 1 to point 2, in degrees 0–360. */
+export function bearingDeg(lat1: number, lon1: number, lat2: number, lon2: number): number {
+  const t = Math.PI / 180;
+  const y = Math.sin((lon2 - lon1) * t) * Math.cos(lat2 * t);
+  const x = Math.cos(lat1 * t) * Math.sin(lat2 * t) - Math.sin(lat1 * t) * Math.cos(lat2 * t) * Math.cos((lon2 - lon1) * t);
+  return ((Math.atan2(y, x) / t) + 360) % 360;
+}
+const POINTS = ["N", "NE", "E", "SE", "S", "SW", "W", "NW"];
+export const compass = (deg: number) => POINTS[Math.round(deg / 45) % 8];

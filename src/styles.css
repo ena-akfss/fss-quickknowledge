@@ -502,3 +502,61 @@ kbd { font-family: var(--mono); font-size: 12px; border: 1px solid var(--border)
 .cs-set .dl-list { height: 220px; }
 .cs-member { cursor: default !important; }
 .swap { animation: rise .22s ease-out; }
+
+/* Water and mountain names on the interactive maps */
+.geo-name { pointer-events: none; white-space: nowrap; font-size: 11px; line-height: 1; text-shadow: 0 0 3px var(--bg), 0 0 3px var(--bg), 0 0 2px var(--bg); transition: opacity .2s; }
+.geo-name.water, .geo-name.lake { color: var(--geo-water); font-style: italic; }
+.geo-name.water.major { font-size: 13px; letter-spacing: .03em; }
+.geo-name.range { color: var(--geo-range); font-size: 10px; font-weight: 600; letter-spacing: .14em; }
+.geo-name.peak { color: var(--geo-range); font-size: 10.5px; }
+.geo-name.peak::before { content: "▲"; font-size: 8px; margin-right: 3px; }
+/* MapLibre sets an inline opacity on markers, so hide with visibility. */
+[data-zoom="far"] .geo-name.lake, [data-zoom="far"] .geo-name.peak,
+[data-zoom="far"] .geo-name.range:not(.major),
+[data-zoom="mid"] .geo-name.peak { visibility: hidden; }
+:root { --geo-water: #2f6690; --geo-range: #6e5236; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --geo-water: #8fb8dc; --geo-range: #d2b48c; } }
+:root[data-theme="dark"] { --geo-water: #8fb8dc; --geo-range: #d2b48c; }
+
+/* ---- Terrain ------------------------------------------------------------- */
+:root { --airway: #7a4fa0; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --airway: #c3a3e0; } }
+:root[data-theme="dark"] { --airway: #c3a3e0; }
+.mode-seg { background: var(--surface); box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+.mode-seg label { padding: 0 12px; }
+.tf { display: inline-flex; align-items: center; gap: 4px; background: none; border: 0; padding: 4px; margin: 0; cursor: pointer; font: inherit; color: inherit; min-height: 0; }
+.tf:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; border-radius: 4px; }
+.tf-dot { width: 7px; height: 7px; flex: none; border-radius: 50%; background: var(--geo-range); box-shadow: 0 0 0 1.5px var(--bg); }
+.tf-label { white-space: nowrap; font-size: 11px; line-height: 1; text-shadow: 0 0 3px var(--bg), 0 0 3px var(--bg), 0 0 2px var(--bg); }
+.tf.peak .tf-dot { border-radius: 0; width: 9px; height: 8px; clip-path: polygon(50% 0, 100% 100%, 0 100%); box-shadow: none; }
+.tf.pass .tf-dot { width: 10px; height: 10px; border-radius: 0; background: none; box-shadow: none; border-left: 2.5px solid var(--geo-range); border-right: 2.5px solid var(--geo-range); }
+.tf.pass .tf-label { font-weight: 600; color: var(--geo-range); }
+.tf.peak .tf-label { color: var(--geo-range); }
+.tf.range .tf-label { color: var(--geo-range); font-size: 10px; font-weight: 600; letter-spacing: .14em; }
+.tf.range .tf-dot { opacity: .45; }
+.tf.water .tf-label, .tf.lake .tf-label, .tf.river .tf-label { color: var(--geo-water); font-style: italic; }
+.tf.water .tf-dot, .tf.lake .tf-dot, .tf.river .tf-dot { background: var(--geo-water); opacity: .7; }
+.tf.river.has-line .tf-dot { opacity: 0; }
+.tf.place .tf-dot { border-radius: 1px; background: var(--muted); width: 6px; height: 6px; }
+.tf.place .tf-label { color: var(--text); font-size: 10.5px; }
+.tf.sel .tf-dot { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 50%; }
+.tf.sel.good .tf-dot { outline-color: var(--good); }
+.tf.sel.bad .tf-dot { outline-color: var(--bad); }
+.tf.sel .tf-label { visibility: visible !important; font-weight: 700; }
+/* Zoom bands: only the big names far out; weather places closer in. */
+[data-zoom="far"] .tf:not(.prominent) .tf-label,
+[data-zoom="mid"] .tf.place .tf-label, [data-zoom="mid"] .tf.lake:not(.prominent) .tf-label { visibility: hidden; }
+[data-zoom="far"] .tf.place .tf-dot { display: none; }
+.tf-quiz .tf .tf-label { visibility: hidden !important; }
+.tf-quiz .tf .tf-dot { width: 11px; height: 11px; }
+.tf-quiz[data-zoom="far"] .tf.place .tf-dot { display: block; }
+.tf-quiz .tf.sel .tf-label { visibility: hidden !important; }
+.ctl-3d { display: grid; gap: 4px; margin-top: 8px; }
+.range-row { display: flex; justify-content: space-between; font-size: 14px; }
+.range-row output { font-variant-numeric: tabular-nums; color: var(--muted); }
+.ctl-3d input[type="range"] { width: 100%; min-height: 32px; accent-color: var(--accent); }
+.facts { padding-left: 18px; margin: 6px 0 0; display: grid; gap: 6px; }
+/* After an answer, the highlighted feature shows its name. */
+.tf-quiz .tf.sel.good .tf-label, .tf-quiz .tf.sel.bad .tf-label { visibility: visible !important; }
+.tf { position: relative; }
+@media (pointer: coarse) { .tf::before { content: ""; position: absolute; left: -10px; top: -10px; width: 30px; height: 30px; } }

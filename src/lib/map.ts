@@ -32,6 +32,8 @@ export interface AlaskaMap {
   setRing(id: string | null, tone?: "accent" | "good" | "bad"): void;
   /** Topographic shading (elevation tint + hillshade) on or off. */
   setTopo(on: boolean): void;
+  /** Approximate study-area outlines with name labels (GeoJSON from the build). */
+  setAreaOutlines(data: GeoJSON.FeatureCollection | null, on: boolean): void;
   /** Fit the view to these locations. */
   fit(locs: SiteLocation[], padding?: number | { top: number; bottom: number; left: number; right: number }): void;
   /** Nearest pin within `tolerance` px of a click, or null. */
@@ -83,6 +85,9 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
   collapseCredits();
   map.once("idle", collapseCredits);
   for (const g of Object.keys(PIN_STYLE) as PinGroup[]) map.addImage(`pin-${g}`, pinImage(g), { pixelRatio: 2 });
+  map.addSource("areas", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+  map.addLayer({ id: "area-fill", type: "fill", source: "areas", layout: { visibility: "none" }, paint: { "fill-color": cssVar("--area-fill"), "fill-opacity": 0.22 } });
+  map.addLayer({ id: "area-line", type: "line", source: "areas", layout: { visibility: "none", "line-join": "round" }, paint: { "line-color": cssVar("--area-line"), "line-width": 1.3, "line-dasharray": [3, 2] } });
   map.addSource("locs", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
   map.addLayer({
     id: "sel", type: "circle", source: "locs", filter: ["==", ["get", "id"], ""],
@@ -114,6 +119,8 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
     map.setPaintProperty("bg", "background-color", cssVar("--map-water"));
     map.setPaintProperty("land", "fill-color", ["case", ["get", "alaska"], cssVar("--map-land"), cssVar("--map-land-other")]);
     map.setPaintProperty("relief", "color-relief-color", reliefColors(dark()) as never);
+    map.setPaintProperty("area-line", "line-color", cssVar("--area-line"));
+    map.setPaintProperty("area-fill", "fill-color", cssVar("--area-fill"));
     map.setPaintProperty("sel", "circle-stroke-color", cssVar(ringTone === "accent" ? "--accent" : ringTone === "good" ? "--good" : "--bad"));
   };
   const obs = new MutationObserver(restyle);
@@ -137,6 +144,10 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
       map.setLayoutProperty("relief", "visibility", on ? "visible" : "none");
       map.setLayoutProperty("hillshade", "visibility", on ? "visible" : "none");
       map.setPaintProperty("land", "fill-opacity", on ? 0 : 1);
+    },
+    setAreaOutlines(data, on) {
+      if (data) (map.getSource("areas") as GeoJSONSource).setData(data);
+      for (const l of ["area-fill", "area-line"]) map.setLayoutProperty(l, "visibility", on ? "visible" : "none");
     },
     setRing(id, tone = "accent") {
       ringTone = tone;
@@ -162,11 +173,23 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
         const id = nearest(e.point.x, e.point.y, 12);
         const info = id ? label(id) : null;
         map.getCanvas().style.cursor = info ? "pointer" : "";
-        if (!info) { tag.hidden = true; current = null; return; }
-        if (id !== current) {
-          tag.replaceChildren(Object.assign(document.createElement("span"), { textContent: info.name }));
-          if (info.code) tag.append(Object.assign(document.createElement("span"), { className: "mono", textContent: info.code }));
-          current = id;
+        // Not over a location: name the study area under the cursor, if outlines are on.
+        const area = !info && map.getLayoutProperty("area-fill", "visibility") === "visible"
+          ? map.queryRenderedFeatures(e.point, { layers: ["area-fill"] })[0]?.properties as { code: string; name: string | null } | undefined
+          : undefined;
+        if (!info && !area) { tag.hidden = true; current = null; return; }
+        const key = info ? `loc:${id}` : `area:${area!.code}`;
+        if (key !== current) {
+          if (info) {
+            tag.className = "map-tag";
+            tag.replaceChildren(Object.assign(document.createElement("span"), { textContent: info.name }));
+            if (info.code) tag.append(Object.assign(document.createElement("span"), { className: "mono", textContent: info.code }));
+          } else {
+            tag.className = "map-tag area";
+            tag.replaceChildren(Object.assign(document.createElement("span"), { textContent: area!.name ?? area!.code }));
+            if (area!.name) tag.append(Object.assign(document.createElement("span"), { className: "area-code", textContent: `(${area!.code})` }));
+          }
+          current = key;
         }
         tag.hidden = false;
         const box = map.getContainer().getBoundingClientRect();

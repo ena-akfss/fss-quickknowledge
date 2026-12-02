@@ -44,7 +44,17 @@ The site now shows names first with the code faded beside them, like "Cook Inlet
 
 Suggested: keep the brief's names unless the AAWU site says otherwise.
 
-## 5. Cues for the newly approved locations
+## 5. Exact forecast-zone boundaries (optional)
+
+The map's study-area outlines are approximate: the outer edge is traced from your AAWU screenshot, and the lines between areas are drawn from the study locations. For the exact lines, save the zone data the AAWU page loads:
+
+1. Open the AIRMET map page in Chrome or Edge.
+2. Press F12 to open the developer tools, then open the **Network** tab.
+3. Reload the page.
+4. In the Network filter box, type `json`. If that shows nothing, try `geojson`, `zone` or `airmet`.
+5. Click the request whose preview shows polygons or coordinates. Right-click it, choose **Open in new tab**, then save that page (Ctrl+S) and attach the file here.
+
+## 6. Cues for the newly approved locations
 
 Cues ("Show approximate location") exist only for AB so far, and a few new AB locations have draft cues. **Suggested:** I draft cues for every area from map position, for your approval.
 

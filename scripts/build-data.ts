@@ -8,6 +8,7 @@
  */
 import { p, readJson, today, writeJson } from "./lib/paths.ts";
 import { displayCase } from "../src/lib/rules.ts";
+import { buildAreaOutlines } from "./lib/area-outlines.ts";
 import type { CueFile, FaaLocation, ManualLocation, MatchResult, SiteLocation } from "../src/data/types.ts";
 
 const mode = process.env.QK_BUILD === "preview" ? "preview" : "public";
@@ -66,6 +67,14 @@ const counts = new Map<string, number>();
 for (const l of out) counts.set(l.name, (counts.get(l.name) ?? 0) + 1);
 for (const l of out) l.label = (counts.get(l.name) ?? 0) > 1 ? `${l.name} (${l.city})` : l.name;
 writeJson(p("public/data/locations.json"), out);
+// Approximate study-area outlines from the locations in this build (not official AAWU boundaries).
+const envelope = readJson<{ ring: [number, number][] }>(p("data/manual/forecast-envelope.json")).ring;
+writeJson(p("public/data/area-outlines.json"), buildAreaOutlines(
+  out.filter((l) => l.study_area).map((l) => ({ lat: l.lat, lon: l.lon, area: l.study_area! })),
+  envelope,
+  Object.fromEntries(areas.areas.map((a) => [a.code, a.name])),
+));
+
 writeJson(p("public/data/meta.json"), {
   build: mode,
   generated_on: today(),

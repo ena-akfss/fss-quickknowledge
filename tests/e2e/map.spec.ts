@@ -103,8 +103,9 @@ test("hovering a pin shows a name tag near the cursor; clicking opens the panel"
   await expect(tag).toContainText("MRI");
   await page.mouse.click(box.x + pt.x, box.y + pt.y);
   await expect(page.locator(".panel .code-box", { hasText: "FAA ID" }).locator(".val")).toHaveText("MRI");
+  // Away from any pin the tag stops naming the location (it may name the study area instead).
   await page.mouse.move(box.x + 5, box.y + box.height - 5);
-  await expect(tag).toBeHidden();
+  await expect(tag).not.toContainText("MRI");
 });
 
 test("map: topographic layer toggles, and you cannot zoom out past Alaska", async ({ page }) => {
@@ -123,4 +124,24 @@ test("map: topographic layer toggles, and you cannot zoom out past Alaska", asyn
   expect(r.w).toBeGreaterThan(-200);   // never the whole world
   expect(r.e).toBeLessThan(-115);
   void m;
+});
+
+test("map: approximate study-area outlines toggle, and hovering an area names it", async ({ page }, info) => {
+  await page.goto("#/map");
+  await waitForPins(page);
+  type M = { getLayoutProperty(l: string, p: string): string; project(c: [number, number]): { x: number; y: number }; jumpTo(o: unknown): void };
+  const vis = () => page.evaluate(() => (window as unknown as { __qk: { map: M } }).__qk.map.getLayoutProperty("area-line", "visibility"));
+  expect(await vis()).toBe("visible");
+  if (!info.project.use.hasTouch) {
+    // Open water in the Bering Sea, inside the zones and away from any pin.
+    await page.evaluate(() => (window as unknown as { __qk: { map: M } }).__qk.map.jumpTo({ center: [-166, 58.3], zoom: 6 }));
+    await page.waitForTimeout(600);
+    const box = (await page.locator(".map-wrap .map").boundingBox())!;
+    await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+    await expect(page.locator(".map-tag.area")).toBeVisible();
+    await expect(page.locator(".map-tag.area .area-code")).toHaveText(/^\([A-Z]{2}\)$/);
+  }
+  await page.getByRole("button", { name: /Map options/ }).click();
+  await page.getByText("Study area outlines (approximate)").click();
+  await expect.poll(vis).toBe("none");
 });

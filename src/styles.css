@@ -22,6 +22,8 @@
   --good-bg: #e3f2e8;
   --bad: #a3261d;            /* 7.0:1 on white */
   --bad-bg: #fbe7e5;
+  --area-line: #5b5348;
+  --area-fill: #c9d98a;
   --map-water: #d6e2ee;
   --map-land: #f7f5f0;
   --map-land-other: #e4e1d9;
@@ -44,7 +46,7 @@
     --border: #373737; --hover: #2c2c2c; --accent: #7fa9de; --accent-soft: #24324a; --accent-text: #111;
     --warn-bg: #3a3220; --warn-text: #f0d68a; --draft-bg: #33264a; --draft-text: #d8c2f2;
     --map-water: #1e2a36; --map-land: #2a2a28; --map-land-other: #222220; --map-line: #4a4844;
-    --good: #7ccf98; --good-bg: #1f3326; --bad: #f4948b; --bad-bg: #3d2220;
+    --good: #7ccf98; --good-bg: #1f3326; --bad: #f4948b; --bad-bg: #3d2220; --area-line: #b8ad9c; --area-fill: #7d8a4a;
   }
 }
 :root[data-theme="dark"] {
@@ -53,7 +55,7 @@
   --border: #373737; --hover: #2c2c2c; --accent: #7fa9de; --accent-soft: #24324a; --accent-text: #111;
   --warn-bg: #3a3220; --warn-text: #f0d68a; --draft-bg: #33264a; --draft-text: #d8c2f2;
   --map-water: #1e2a36; --map-land: #2a2a28; --map-land-other: #222220; --map-line: #4a4844;
-    --good: #7ccf98; --good-bg: #1f3326; --bad: #f4948b; --bad-bg: #3d2220;
+    --good: #7ccf98; --good-bg: #1f3326; --bad: #f4948b; --bad-bg: #3d2220; --area-line: #b8ad9c; --area-fill: #7d8a4a;
 }
 
 /* ---- Base ---------------------------------------------------------------- */
@@ -434,3 +436,5 @@ kbd { font-family: var(--mono); font-size: 12px; border: 1px solid var(--border)
   .hide-narrow { display: none; }
   .chart-modal-body { padding: 6px; }
 }
+
+.map-tag.area { font-weight: 500; }

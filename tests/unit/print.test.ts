@@ -84,3 +84,27 @@ describe("every study area prints cleanly (all matched records)", () => {
     });
   }
 });
+
+describe("approximate study-area outlines", async () => {
+  const { buildAreaOutlines } = await import("../../scripts/lib/area-outlines.ts");
+  const envelope = load("data/manual/forecast-envelope.json").ring as [number, number][];
+  it("covers each area out over the water, inside the traced forecast-zone envelope", () => {
+    const pts = [
+      { lat: 61.17, lon: -150.0, area: "AB" }, { lat: 61.6, lon: -149.1, area: "AB" },
+      { lat: 64.8, lon: -147.9, area: "FC" }, { lat: 64.0, lon: -145.7, area: "FC" },
+      { lat: 57.75, lon: -152.5, area: "AE" },
+    ];
+    const g = buildAreaOutlines(pts, envelope, { AB: "Cook Inlet and Susitna Valley" });
+    expect(g.features.map((f) => f.properties?.code)).toEqual(["AB", "AE", "FC"]);
+    expect(g.features[0].properties?.name).toBe("Cook Inlet and Susitna Valley");
+    // Kodiak's area reaches well offshore into the Gulf of Alaska (south and east of the island).
+    const ae = (g.features[1].geometry as GeoJSON.MultiPolygon).coordinates.flat(2);
+    expect(Math.min(...ae.map(([, lat]) => lat))).toBeLessThan(56);
+    // Nothing leaves the envelope.
+    const lats = envelope.map(([, y]) => y);
+    for (const f of g.features) for (const [, lat] of (f.geometry as GeoJSON.MultiPolygon).coordinates.flat(2)) {
+      expect(lat).toBeLessThanOrEqual(Math.max(...lats) + 1e-6);
+      expect(lat).toBeGreaterThanOrEqual(Math.min(...lats) - 1e-6);
+    }
+  });
+});

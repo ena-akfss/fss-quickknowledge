@@ -154,8 +154,12 @@ try {
   if (meta.build === "public") for (const s of site) if (s.status !== "approved") errors.push(`public build contains ${s.status} record ${s.id}`);
   const siteT = readJson<{ id: string; status: string }[]>(p("public/data/terrain.json"), []);
   if (meta.build === "public") for (const s of siteT) if (s.status !== "approved") errors.push(`public build contains ${s.status} terrain feature ${s.id}`);
-  const siteA = readJson<{ id: string; status: string }[]>(p("public/data/aircraft.json"), []);
-  if (meta.build === "public") for (const s of siteA) if (s.status !== "approved") errors.push(`public build contains ${s.status} aircraft ${s.id}`);
+  // Owner decision: draft aircraft with a traced drawing may be public; nothing else unapproved.
+  const siteA = readJson<{ id: string; status: string; notes: string | null; drawing: { traced: boolean } | null }[]>(p("public/data/aircraft.json"), []);
+  if (meta.build === "public") for (const s of siteA) {
+    if (s.status !== "approved" && !(s.status === "draft" && s.drawing?.traced)) errors.push(`public build contains ${s.status} aircraft ${s.id}`);
+    if (s.notes) errors.push(`public build contains review notes for aircraft ${s.id}`);
+  }
 } catch { /* not built yet */ }
 
 for (const w of warnings) console.warn(`warning: ${w}`);

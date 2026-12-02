@@ -117,21 +117,24 @@ writeJson(p("public/data/airways.json"), mode === "preview" || layers.airways.st
     }
   : { status: layers.airways.status, source: null, airways: [] });
 
-// ---- Aircraft (drafts until reviewed; source drawings copied next to the data) ----
+// ---- Aircraft (source drawings copied next to the data) ----
+// Owner decision 2026-12-02: the public build also shows draft aircraft once they have a traced
+// drawing (with a Draft badge and the unverified-designator mark). Other drafts stay preview-only.
 const aircraftManual = readJson<ManualAircraft[]>(p("data/manual/aircraft.json"), []);
 const drawingManifest = readJson<{ file: string; commons_title: string; page: string; license: string; author: string; checked_on: string }[]>(p("data/aircraft/source/manifest.json"), []);
 const aircraft: SiteAircraft[] = [];
 mkdirSync(p("public/aircraft"), { recursive: true });
 for (const a of aircraftManual) {
-  if (a.status === "excluded" || (mode === "public" && a.status !== "approved")) continue;
+  if (a.status === "excluded") continue;
   const d = a.drawing ? drawingManifest.find((x) => x.file === a.drawing) : undefined;
-  if (d) copyFileSync(p(d.file), p("public/aircraft", basename(d.file)));
   // Traced views (scripts/trace-aircraft.ts), when they exist for this drawing.
+  const traced = d ? (["side", "top", "front"] as const)
+    .map((v) => [v, `data/aircraft/traced/${basename(d.file).replace(/\.[a-z]+$/, "")}--${v}.svg`] as const)
+    .filter(([, t]) => existsSync(p(t))) : [];
+  if (mode === "public" && a.status !== "approved" && !(a.status === "draft" && traced.length)) continue;
+  if (d) copyFileSync(p(d.file), p("public/aircraft", basename(d.file)));
   const views: Record<string, string> = {};
-  if (d) for (const v of ["side", "top", "front"]) {
-    const t = `data/aircraft/traced/${basename(d.file).replace(/\.[a-z]+$/, "")}--${v}.svg`;
-    if (existsSync(p(t))) { copyFileSync(p(t), p("public/aircraft", basename(t))); views[v] = `aircraft/${basename(t)}`; }
-  }
+  for (const [v, t] of traced) { copyFileSync(p(t), p("public/aircraft", basename(t))); views[v] = `aircraft/${basename(t)}`; }
   aircraft.push({
     id: a.id, name: a.name, designator: a.designator, designator_status: a.designator_status, status: a.status,
     tags: a.tags ?? {}, tag_sources: a.tag_sources ?? {}, notes: mode === "preview" ? a.notes : null,

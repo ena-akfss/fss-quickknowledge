@@ -85,26 +85,41 @@ describe("every study area prints cleanly (all matched records)", () => {
   }
 });
 
-describe("approximate study-area outlines", async () => {
-  const { buildAreaOutlines } = await import("../../scripts/lib/area-outlines.ts");
-  const envelope = load("data/manual/forecast-envelope.json").ring as [number, number][];
-  it("covers each area out over the water, inside the traced forecast-zone envelope", () => {
-    const pts = [
-      { lat: 61.17, lon: -150.0, area: "AB" }, { lat: 61.6, lon: -149.1, area: "AB" },
-      { lat: 64.8, lon: -147.9, area: "FC" }, { lat: 64.0, lon: -145.7, area: "FC" },
-      { lat: 57.75, lon: -152.5, area: "AE" },
-    ];
-    const g = buildAreaOutlines(pts, envelope, { AB: "Cook Inlet and Susitna Valley" });
-    expect(g.features.map((f) => f.properties?.code)).toEqual(["AB", "AE", "FC"]);
-    expect(g.features[0].properties?.name).toBe("Cook Inlet and Susitna Valley");
-    // Kodiak's area reaches well offshore into the Gulf of Alaska (south and east of the island).
-    const ae = (g.features[1].geometry as GeoJSON.MultiPolygon).coordinates.flat(2);
-    expect(Math.min(...ae.map(([, lat]) => lat))).toBeLessThan(56);
-    // Nothing leaves the envelope.
-    const lats = envelope.map(([, y]) => y);
-    for (const f of g.features) for (const [, lat] of (f.geometry as GeoJSON.MultiPolygon).coordinates.flat(2)) {
-      expect(lat).toBeLessThanOrEqual(Math.max(...lats) + 1e-6);
-      expect(lat).toBeGreaterThanOrEqual(Math.min(...lats) - 1e-6);
+describe("traced forecast zones", () => {
+  const zones = load("data/manual/forecast-zones.json") as GeoJSON.FeatureCollection<GeoJSON.MultiPolygon, { code: string }>;
+  const codes = (load("data/manual/study-areas.json").areas as { code: string }[]).map((a) => a.code).sort();
+  it("has exactly one zone per study area, with simple straight edges", () => {
+    expect(zones.features.map((f) => f.properties.code).sort()).toEqual(codes);
+    for (const f of zones.features) {
+      const verts = f.geometry.coordinates.flat(2).length;
+      expect(verts, f.properties.code).toBeLessThan(80);
     }
+  });
+  it("shares borders exactly between neighbouring zones", () => {
+    // Every vertex of a zone is either on the outer edge or also a vertex of another zone.
+    const count = new Map<string, number>();
+    for (const f of zones.features) for (const [x, y] of new Set(f.geometry.coordinates.flat(2).map((c) => c.join(",")).map((k) => k.split(",").map(Number)) as unknown as number[][]))
+      count.set(`${x},${y}`, (count.get(`${x},${y}`) ?? 0) + 1);
+    const shared = [...count.values()].filter((n) => n > 1).length;
+    expect(shared).toBeGreaterThan(50);
+  });
+  it("puts most study locations inside their own area's zone", () => {
+    const manual = load("data/manual/locations.json") as { id: string; study_area: string | null; status: string }[];
+    const faa = load("data/generated/locations-faa.json").records as { id: string; lat: number; lon: number }[];
+    const inRing = (x: number, y: number, r: number[][]) => {
+      let c = false;
+      for (let i = 0, j = r.length - 1; i < r.length; j = i++) if ((r[i][1] > y) !== (r[j][1] > y) && x < ((r[j][0] - r[i][0]) * (y - r[i][1])) / (r[j][1] - r[i][1]) + r[i][0]) c = !c;
+      return c;
+    };
+    let ok = 0, total = 0;
+    for (const m of manual) {
+      const f = faa.find((x) => x.id === m.id);
+      if (m.status === "excluded" || !m.study_area || !f) continue;
+      total++;
+      const lon = f.lon > 0 ? f.lon - 360 : f.lon;
+      const z = zones.features.find((z0) => z0.geometry.coordinates.some((poly) => inRing(lon, f.lat, poly[0])));
+      if (z?.properties.code === m.study_area) ok++;
+    }
+    expect(ok / total).toBeGreaterThan(0.93);
   });
 });

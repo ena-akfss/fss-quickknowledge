@@ -3,28 +3,16 @@ import { useEffect, useState } from "preact/hooks";
 export type Route = "home" | "map" | "practice" | "aircraft" | "terrain" | "reference";
 export const ROUTES: Route[] = ["home", "map", "practice", "aircraft", "terrain", "reference"];
 
-function parse(): Route {
+export function parseRoute(): Route {
   const h = location.hash.replace(/^#\/?/, "").split(/[/?]/)[0];
   return (ROUTES as string[]).includes(h) ? (h as Route) : "home";
 }
 
-const reduceMotion = () => window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-
-/** Current route. Page changes cross-fade with the View Transitions API where supported. */
+/** The route in the address bar (changes immediately on navigation). */
 export function useRoute(): Route {
-  const [r, setR] = useState<Route>(parse);
+  const [r, setR] = useState<Route>(parseRoute);
   useEffect(() => {
-    let current = parse();
-    const on = () => {
-      const next = parse();
-      if (next === current) return; // query changes inside a page (e.g. ?loc=) are not page changes
-      current = next;
-      const doc = document as Document & { startViewTransition?: (cb: () => Promise<void>) => unknown };
-      if (doc.startViewTransition && !reduceMotion()) {
-        // Resolve after Preact has rendered the new page so the browser can snapshot it.
-        doc.startViewTransition(() => new Promise<void>((done) => { setR(next); requestAnimationFrame(() => requestAnimationFrame(() => done())); }));
-      } else setR(next);
-    };
+    const on = () => setR(parseRoute());
     addEventListener("hashchange", on);
     return () => removeEventListener("hashchange", on);
   }, []);

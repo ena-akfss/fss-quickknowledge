@@ -1,4 +1,6 @@
+import { usePageReady, signalPageReady } from "../lib/pageReady.ts";
 export function Placeholder({ title, phase, text }: { title: string; phase: number; text: string }) {
+  usePageReady(true);
   return (
     <div class="page">
       <h1>{title}</h1>

@@ -8,12 +8,12 @@ import { ChartModal } from "./ChartModal.tsx";
 import { useState } from "preact/hooks";
 
 /** Detail panel: name, codes, area and cue first, then the Chart Supplement link. */
-export function LocationPanel({ loc, meta, onClose }: { loc: SiteLocation; meta: SiteMeta; onClose: () => void }) {
+export function LocationPanel({ loc, meta, onClose, phase = "in" }: { loc: SiteLocation; meta: SiteMeta; onClose: () => void; phase?: "in" | "out" }) {
   const today = new Date().toISOString().slice(0, 10);
   const [chartOpen, setChartOpen] = useState(false);
   const state = loc.chart ? chartState(meta.chart_supplement, today) : null;
   return (
-    <aside class="panel" aria-labelledby="panel-title" onKeyDown={(e) => e.key === "Escape" && onClose()}>
+    <aside class={`panel ${phase}`} aria-labelledby="panel-title" onKeyDown={(e) => e.key === "Escape" && onClose()}>
       <div class="sheet-handle" aria-hidden="true" />
       <div class="panel-head">
         <div>

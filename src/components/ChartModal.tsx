@@ -4,19 +4,25 @@
  */
 import { useEffect, useRef, useState } from "preact/hooks";
 import { Icon } from "./Icon.tsx";
+import { reduced } from "../lib/presence.ts";
 
 export function ChartModal({ url, title, subtitle, onClose }: { url: string; title: string; subtitle: string; onClose: () => void }) {
   const dlg = useRef<HTMLDialogElement>(null);
   const pagesRef = useRef<HTMLDivElement>(null);
   const [state, setState] = useState<"loading" | "ready" | "error">("loading");
   const [count, setCount] = useState(0);
+  const [closing, setClosing] = useState(false);
+  // Fade out, then close the dialog.
+  const close = () => { if (closing) return; setClosing(true); window.setTimeout(() => dlg.current?.close(), reduced() ? 0 : 180); };
 
   useEffect(() => {
     const d = dlg.current!;
     if (!d.open) d.showModal?.();
-    const close = () => onClose();
-    d.addEventListener("close", close);
-    return () => d.removeEventListener("close", close);
+    const onClosed = () => onClose();
+    const onCancel = (e: Event) => { e.preventDefault(); close(); }; // Esc
+    d.addEventListener("close", onClosed);
+    d.addEventListener("cancel", onCancel);
+    return () => { d.removeEventListener("close", onClosed); d.removeEventListener("cancel", onCancel); };
   }, []);
 
   useEffect(() => {
@@ -58,9 +64,9 @@ export function ChartModal({ url, title, subtitle, onClose }: { url: string; tit
   }, [url]);
 
   return (
-    <dialog ref={dlg} class="chart-modal" aria-labelledby="chart-modal-title"
+    <dialog ref={dlg} class={`chart-modal${closing ? " closing" : ""}`} aria-labelledby="chart-modal-title"
       onKeyDown={(e) => { if (e.key === "Escape") e.stopPropagation(); /* close only the preview, not the panel behind it */ }}
-      onClick={(e) => { if (e.target === dlg.current) dlg.current?.close(); }}>
+      onClick={(e) => { if (e.target === dlg.current) close(); }}>
       <div class="chart-modal-inner">
         <header class="chart-modal-head">
           <div style="min-width:0">
@@ -69,7 +75,7 @@ export function ChartModal({ url, title, subtitle, onClose }: { url: string; tit
           </div>
           <div class="row" style="flex-wrap:nowrap">
             <a class="btn" href={url} target="_blank" rel="noopener" aria-label="Open in new tab"><Icon name="external" /> <span class="hide-narrow" aria-hidden="true">Open in new tab</span></a>
-            <button class="icon-btn" onClick={() => dlg.current?.close()} aria-label="Close preview" autoFocus><Icon name="x" /></button>
+            <button class="icon-btn" onClick={close} aria-label="Close preview" autoFocus><Icon name="x" /></button>
           </div>
         </header>
         <div class="chart-modal-body">

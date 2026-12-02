@@ -1,43 +1,35 @@
-import home from "@tabler/icons/outline/home.svg?raw";
-import map2 from "@tabler/icons/outline/map-2.svg?raw";
-import cards from "@tabler/icons/outline/cards.svg?raw";
-import plane from "@tabler/icons/outline/plane.svg?raw";
-import mountain from "@tabler/icons/outline/mountain.svg?raw";
-import book from "@tabler/icons/outline/book.svg?raw";
-import sun from "@tabler/icons/outline/sun.svg?raw";
-import moon from "@tabler/icons/outline/moon.svg?raw";
-import desktop from "@tabler/icons/outline/device-desktop.svg?raw";
-import collapse from "@tabler/icons/outline/layout-sidebar-left-collapse.svg?raw";
-import expand from "@tabler/icons/outline/layout-sidebar-left-expand.svg?raw";
-import x from "@tabler/icons/outline/x.svg?raw";
-import search from "@tabler/icons/outline/search.svg?raw";
-import filter from "@tabler/icons/outline/filter.svg?raw";
-import fileText from "@tabler/icons/outline/file-text.svg?raw";
-import alert from "@tabler/icons/outline/alert-triangle.svg?raw";
-import menu from "@tabler/icons/outline/menu-2.svg?raw";
-import world from "@tabler/icons/outline/world.svg?raw";
-import map from "@tabler/icons/outline/map.svg?raw";
-import external from "@tabler/icons/outline/external-link.svg?raw";
-import check from "@tabler/icons/outline/check.svg?raw";
-import printer from "@tabler/icons/outline/printer.svg?raw";
-import download from "@tabler/icons/outline/download.svg?raw";
-import upload from "@tabler/icons/outline/upload.svg?raw";
-import target from "@tabler/icons/outline/target.svg?raw";
-import adjustments from "@tabler/icons/outline/adjustments-horizontal.svg?raw";
-import cardsPrint from "@tabler/icons/outline/id.svg?raw";
+/**
+ * Icons: Font Awesome Free (icons CC BY 4.0, https://fontawesome.com/license/free),
+ * rendered as inline SVG from the icon definitions (no web font, no network).
+ */
+import {
+  faHouse, faMap as faMapSolid, faLayerGroup, faPlane, faMountain, faBook, faSun, faMoon, faDesktop,
+  faAnglesLeft, faAnglesRight, faXmark, faMagnifyingGlass, faFilter, faFilePdf, faTriangleExclamation, faBars,
+  faEarthAmericas, faArrowUpRightFromSquare, faCheck, faPrint, faDownload, faUpload, faBullseye, faSliders,
+  faIdCard, faArrowRight, faArrowLeft, faPlus, faMinus, faCircleInfo,
+} from "@fortawesome/free-solid-svg-icons";
+import { faMap } from "@fortawesome/free-regular-svg-icons";
+import type { IconDefinition } from "@fortawesome/free-solid-svg-icons";
 
-const ICONS = { home, map2, cards, plane, mountain, book, sun, moon, desktop, collapse, expand, x, search, filter, fileText, alert, menu, world, map, external, check, printer, download, upload, target, adjustments, cardsPrint };
+const ICONS = {
+  home: faHouse, map2: faMapSolid, cards: faLayerGroup, plane: faPlane, mountain: faMountain, book: faBook,
+  sun: faSun, moon: faMoon, desktop: faDesktop, collapse: faAnglesLeft, expand: faAnglesRight, x: faXmark,
+  search: faMagnifyingGlass, filter: faFilter, fileText: faFilePdf, alert: faTriangleExclamation, menu: faBars,
+  world: faEarthAmericas, map: faMap, external: faArrowUpRightFromSquare, check: faCheck, printer: faPrint,
+  download: faDownload, upload: faUpload, target: faBullseye, adjustments: faSliders, cardsPrint: faIdCard,
+  arrowRight: faArrowRight, arrowLeft: faArrowLeft, plus: faPlus, minus: faMinus, info: faCircleInfo,
+} satisfies Record<string, IconDefinition>;
 export type IconName = keyof typeof ICONS;
 
-/** Tabler outline icon, thin stroke, decorative unless a label is given. */
-export function Icon({ name, size = 20, label }: { name: IconName; size?: number; label?: string }) {
-  const svg = ICONS[name]
-    .replace(/width="24"/, `width="${size}"`)
-    .replace(/height="24"/, `height="${size}"`)
-    .replace(/stroke-width="2"/, 'stroke-width="1.5"')
-    .replace(/class="[^"]*"/, 'class="icon"');
+/** Decorative unless a label is given. Sized to the text by default. */
+export function Icon({ name, size = 18, label }: { name: IconName; size?: number; label?: string }) {
+  const [w, h, , , path] = ICONS[name].icon;
+  const d = Array.isArray(path) ? path.join(" ") : path;
   return (
-    <span class="icon-wrap" aria-hidden={label ? undefined : "true"} role={label ? "img" : undefined} aria-label={label}
-      dangerouslySetInnerHTML={{ __html: svg }} />
+    <span class="icon-wrap" aria-hidden={label ? undefined : "true"} role={label ? "img" : undefined} aria-label={label}>
+      <svg class="icon" viewBox={`0 0 ${w} ${h}`} width={size} height={size} fill="currentColor" focusable="false">
+        <path d={d} />
+      </svg>
+    </span>
   );
 }

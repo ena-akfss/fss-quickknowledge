@@ -140,33 +140,63 @@ test("printable maps: shaded relief loads and its attribution is printed", async
   await expect(geoNames).toHaveCount(0);
 });
 
-test("index cards: fronts and backs line up for long-edge duplex", async ({ page }) => {
+test("index cards: fronts and backs line up for long-edge duplex, 3 to 8 per page", async ({ page }) => {
   await page.goto("#/practice");
   await page.getByRole("button", { name: /Print index cards/ }).click();
-  const pages = page.locator(".ic-page");
-  const n = await page.locator(".ic-page[data-side=front] .ic-slot").count();
-  await expect(pages).toHaveCount(Math.ceil(n / 3) * 2);
-  const geom = await page.evaluate(() => [...document.querySelectorAll(".ic-page")].map((pg) => {
-    const q = pg.getBoundingClientRect();
-    return { side: (pg as HTMLElement).dataset.side, w: q.width, slots: [...pg.querySelectorAll(".ic-slot")].map((s) => { const r = s.getBoundingClientRect(); return [r.left - q.left, r.top - q.top, r.width]; }) };
-  }));
-  for (let i = 0; i < geom.length; i += 2) {
-    const [f, b] = [geom[i], geom[i + 1]];
+  for (const per of [3, 4, 6, 8]) {
+    await page.locator("label", { hasText: new RegExp(`^${per}$`) }).click();
+    const pages = page.locator(".ic-page");
+    const n = await page.locator(".ic-page[data-side=front] .ic-slot").count();
+    await expect(pages).toHaveCount(Math.ceil(n / per) * 2);
+    const geom = await page.evaluate(() => [...document.querySelectorAll(".ic-page")].slice(0, 2).map((pg) => {
+      const q = pg.getBoundingClientRect();
+      return { side: (pg as HTMLElement).dataset.side, w: q.width,
+        cards: Object.fromEntries([...pg.querySelectorAll<HTMLElement>(".ic-slot")].map((s) => { const r = s.getBoundingClientRect(); return [s.dataset.card, [r.left - q.left, r.top - q.top, r.width, r.height]]; })) };
+    }));
+    const [f, b] = geom;
     expect([f.side, b.side]).toEqual(["front", "back"]);
-    expect(b.slots).toEqual(f.slots);                                   // same positions on both sides
-    for (const [x, , w] of f.slots) expect(Math.abs(x + w / 2 - f.w / 2)).toBeLessThanOrEqual(1.5); // 1 px preview border // centred: survives a long-edge flip
+    expect(Object.keys(f.cards).length).toBeLessThanOrEqual(per);
+    for (const [num, [x, y, w, h]] of Object.entries(f.cards) as [string, number[]][]) {
+      const [bx, by, bw, bh] = b.cards[num];
+      // A long-edge flip mirrors left to right: the back must sit at the mirrored position, same row.
+      expect(Math.abs(bx + bw / 2 - (f.w - (x + w / 2)))).toBeLessThanOrEqual(2.5); // 1 px preview border each side
+      expect(Math.abs(by - y)).toBeLessThanOrEqual(0.5);
+      expect([bw, bh]).toEqual([w, h]);
+    }
+    await expect(pages.nth(1)).toContainText("Unofficial study aid. Not for operational use.");
   }
-  await expect(pages.first()).toContainText("Unofficial study aid. Not for operational use.");
-  await expect(pages.nth(1)).toContainText("Unofficial study aid. Not for operational use.");
 });
 
-test("flash cards: All areas selects every study area", async ({ page }) => {
+test("study areas: pick on the left, Add moves them right, Remove moves them back", async ({ page }) => {
   await page.goto("#/practice");
-  const all = page.getByText("All areas", { exact: true });
-  const before = await page.getByText(/^\d+ locations ·/).textContent();
-  await all.click();
-  const after = await page.getByText(/^\d+ locations ·/).textContent();
-  expect(parseInt(after!)).toBeGreaterThan(parseInt(before!));
-  await all.click();
+  const left = page.getByTestId("dl-available"), right = page.getByTestId("dl-selected");
+  await expect(right.getByRole("option")).toHaveCount(1); // AB by default
+  const count = () => page.getByText(/^\d+ locations ·/).textContent().then((t) => parseInt(t!));
+  const before = await count();
+  await left.getByRole("option", { name: /Tanana Valley/ }).click();
+  await left.getByRole("option", { name: /Kodiak Island/ }).click();
+  await page.getByRole("button", { name: "Add", exact: true }).click();
+  await expect(right.getByRole("option")).toHaveCount(3);
+  expect(await count()).toBeGreaterThan(before);
+  await right.getByRole("option", { name: /Kodiak Island/ }).click();
+  await page.getByRole("button", { name: "Remove", exact: true }).click();
+  await expect(right.getByRole("option")).toHaveCount(2);
+  await expect(left.getByRole("option", { name: /Kodiak Island/ })).toHaveCount(1);
+  await page.getByRole("button", { name: "Remove all" }).click();
   await expect(page.getByText(/^0 locations ·/)).toBeVisible();
+});
+
+test("custom set: search by name or identifier, add to set, study it", async ({ page }) => {
+  await page.goto("#/practice");
+  await page.getByText("Custom set", { exact: true }).click();
+  const search = page.getByLabel("Search locations by name, FAA ID or ICAO ID");
+  await search.fill("PANC");
+  await page.getByRole("button", { name: /Add to set/ }).first().click();
+  await search.fill("Kotzebue");
+  await page.getByRole("button", { name: /Add to set/ }).first().click();
+  await expect(page.getByTestId("custom-set").locator("li")).toHaveCount(2);
+  await expect(page.getByText(/^2 locations ·/)).toBeVisible();
+  await page.getByRole("button", { name: "Start" }).click();
+  await expect(page.getByTestId("flashcard")).toBeVisible();
+  await expect(page.getByText("0 of 2")).toBeVisible();
 });

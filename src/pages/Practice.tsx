@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
+import { usePageReady, signalPageReady } from "../lib/pageReady.ts";
 import type { SiteLocation } from "../data/types.ts";
 import { loadData, type SiteMeta } from "../lib/data.ts";
 import { cardKey, deckLocations, locationsInAreas, type Direction } from "../lib/deck.ts";
@@ -10,6 +11,8 @@ import { PrintSheets } from "../print/PrintSheets.tsx";
 import { IndexCards } from "../print/IndexCards.tsx";
 import { Icon } from "../components/Icon.tsx";
 import { AreaName, byAreaName } from "../components/AreaName.tsx";
+import { DualList } from "../components/DualList.tsx";
+import { CustomSet } from "../components/CustomSet.tsx";
 
 type Tab = "cards" | "map" | "print";
 const TABS: { id: Tab; label: string; icon: "cards" | "target" | "printer" }[] = [
@@ -18,8 +21,8 @@ const TABS: { id: Tab; label: string; icon: "cards" | "target" | "printer" }[] =
   { id: "print", label: "Printable maps", icon: "printer" },
 ];
 
-export interface PracticeSettings { areas: string[]; direction: Direction; showCue: boolean; size: number; quiz: QuizMode; quizCount: number; secondary: boolean }
-const DEFAULTS: PracticeSettings = { areas: ["AB"], direction: "forward", showCue: false, size: 10, quiz: "find", quizCount: 10, secondary: false };
+export interface PracticeSettings { areas: string[]; direction: Direction; showCue: boolean; size: number; quiz: QuizMode; quizCount: number; secondary: boolean; source: "areas" | "custom"; custom: string[] }
+const DEFAULTS: PracticeSettings = { areas: ["AB"], direction: "forward", showCue: false, size: 10, quiz: "find", quizCount: 10, secondary: false, source: "areas", custom: [] };
 
 export function loadSettings(): PracticeSettings {
   try { return { ...DEFAULTS, ...JSON.parse(storage.get("practice") ?? "{}") }; } catch { return DEFAULTS; }
@@ -41,6 +44,7 @@ export function Practice() {
   const [printCards, setPrintCards] = useState(false);
 
   useEffect(() => { loadData().then(setData); }, []);
+  usePageReady(!!data);
   useEffect(() => { const on = () => { setTab(tabFromHash()); setRunning(false); setPrintCards(false); }; addEventListener("hashchange", on); return () => removeEventListener("hashchange", on); }, []);
   useEffect(() => { storage.set("practice", JSON.stringify(s)); }, [s]);
   useEffect(() => { saveProgress(progress); }, [progress]);
@@ -48,14 +52,15 @@ export function Practice() {
   const onRate = (key: string, r: Rating) => setProgress((p) => ({ ...p, cards: { ...p.cards, [key]: rate(p.cards[key], r) } }));
 
   const areaCodes = useMemo(() => [...new Set((data?.locations ?? []).map((l) => l.study_area).filter(Boolean) as string[])].sort(byAreaName(data?.meta)), [data]);
-  const deck = useMemo(() => (data ? deckLocations(data.locations, s.areas, s.secondary) : []), [data, s.areas, s.secondary]);
-  const quizLocs = useMemo(() => (data ? locationsInAreas(data.locations, s.areas, s.secondary) : []), [data, s.areas, s.secondary]);
+  // A custom set is used exactly as chosen (supplementary locations included).
+  const customLocs = useMemo(() => (data ? s.custom.map((id) => data.locations.find((l) => l.id === id)).filter(Boolean) as SiteLocation[] : []), [data, s.custom]);
+  const deck = useMemo(() => (!data ? [] : s.source === "custom" ? customLocs.filter((l) => l.faa_id || l.icao_id) : deckLocations(data.locations, s.areas, s.secondary)), [data, s.areas, s.secondary, s.source, customLocs]);
+  const quizLocs = useMemo(() => (!data ? [] : s.source === "custom" ? customLocs : locationsInAreas(data.locations, s.areas, s.secondary)), [data, s.areas, s.secondary, s.source, customLocs]);
+  const areaCount = (a: string) => (data ? deckLocations(data.locations, [a], s.secondary).length : 0);
   const hasSecondary = (data?.locations ?? []).some((l) => l.tier === "secondary" && l.study_area && s.areas.includes(l.study_area));
-  const allAreas = areaCodes.length > 0 && areaCodes.every((a) => s.areas.includes(a));
   const cuesAvailable = deck.some((l) => l.cue);
   const m = mastery(deck.map((l) => cardKey(l.id, s.direction)), progress);
 
-  const toggleArea = (a: string) => setS((x) => ({ ...x, areas: x.areas.includes(a) ? x.areas.filter((y) => y !== a) : [...x.areas, a] }));
 
   async function onImport(e: Event) {
     const input = e.currentTarget as HTMLInputElement;
@@ -79,22 +84,23 @@ export function Practice() {
 
   const areaPicker = (
     <fieldset>
-      <div class="row" style="justify-content:space-between;align-items:center">
-        <legend style="float:left">Study areas</legend>
-        <label class="switch" style="min-height:36px">
-          <input type="checkbox" checked={allAreas} onChange={() => setS({ ...s, areas: allAreas ? [] : [...areaCodes] })} />
-          <span>All areas</span>
-        </label>
+      <legend>Study from</legend>
+      <div class="seg" style="margin-bottom:12px">
+        <label><input type="radio" name="src" checked={s.source === "areas"} onChange={() => setS({ ...s, source: "areas" })} />Study areas</label>
+        <label><input type="radio" name="src" checked={s.source === "custom"} onChange={() => setS({ ...s, source: "custom" })} />Custom set</label>
       </div>
-      {areaCodes.map((a) => (
-        <label class="chip" key={a}>
-          <input type="checkbox" checked={s.areas.includes(a)} onChange={() => toggleArea(a)} />
-          <AreaName code={a} meta={data?.meta} />
-        </label>
-      ))}
+      <div class="swap" key={s.source}>
+        {s.source === "areas" ? (
+          <DualList all={areaCodes} selected={s.areas} onChange={(areas) => setS({ ...s, areas })}
+            render={(a) => <AreaName code={a} meta={data?.meta} />} count={areaCount}
+            leftTitle="Available areas" rightTitle="Studying" />
+        ) : (
+          <CustomSet locations={data?.locations ?? []} set={s.custom} onChange={(custom) => setS({ ...s, custom })} />
+        )}
+      </div>
     </fieldset>
   );
-  const secondarySwitch = (
+  const secondarySwitch = s.source === "areas" && (
     <label class="switch">
       <input type="checkbox" checked={s.secondary} disabled={!hasSecondary && !s.secondary} onChange={(e) => setS({ ...s, secondary: e.currentTarget.checked })} />
       <span>Supplementary locations{!hasSecondary && <span class="muted"> (none in these areas)</span>}</span>

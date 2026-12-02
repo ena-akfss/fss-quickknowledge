@@ -1,4 +1,5 @@
 import { useEffect, useState } from "preact/hooks";
+import { usePageReady, signalPageReady } from "../lib/pageReady.ts";
 import { loadData, type SiteMeta } from "../lib/data.ts";
 import { chartState } from "../lib/rules.ts";
 import { storage } from "../lib/storage.ts";
@@ -14,6 +15,7 @@ export function Home() {
   const [data, setData] = useState<{ locations: SiteLocation[]; meta: SiteMeta } | null>(null);
   const [err, setErr] = useState(false);
   useEffect(() => { loadData().then(setData, () => setErr(true)); }, []);
+  usePageReady(!!data || err);
   const today = new Date().toISOString().slice(0, 10);
   const cs = data?.meta.chart_supplement;
   const state = cs ? chartState(cs, today) : null;

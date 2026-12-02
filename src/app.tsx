@@ -1,5 +1,6 @@
 import { useEffect, useState } from "preact/hooks";
 import { href, useRoute, type Route } from "./lib/router.ts";
+import { reduced } from "./lib/presence.ts";
 import { applyTheme, getThemePref, type ThemePref } from "./lib/theme.ts";
 import { storage } from "./lib/storage.ts";
 import { Icon, type IconName } from "./components/Icon.tsx";
@@ -35,8 +36,34 @@ function ThemeButton({ showLabel }: { showLabel?: boolean }) {
   );
 }
 
+const MAX_WAIT: Partial<Record<Route, number>> = { map: 8000 };
+
+/**
+ * Page switching: the old page fades out, a "Loading…" screen covers the switch,
+ * and it fades away when the new page signals it is ready (or after a time limit).
+ */
+function usePageTransition(target: Route): { shown: Route; loading: boolean } {
+  const [shown, setShown] = useState<Route>(target);
+  const [loading, setLoading] = useState(true);
+  useEffect(() => {
+    let done = false;
+    const finish = () => { if (!done) { done = true; setLoading(false); } };
+    const onReady = () => finish();
+    addEventListener("qk:page-ready", onReady);
+    const limit = window.setTimeout(finish, MAX_WAIT[target] ?? 2500);
+    let swap = 0;
+    if (target !== shown) {
+      setLoading(true);
+      swap = window.setTimeout(() => setShown(target), reduced() ? 0 : 160); // let the loading screen fade in first
+    }
+    return () => { done = true; removeEventListener("qk:page-ready", onReady); clearTimeout(limit); clearTimeout(swap); };
+  }, [target]);
+  return { shown, loading };
+}
+
 export function App() {
-  const route = useRoute();
+  const target = useRoute();
+  const { shown: route, loading } = usePageTransition(target);
   const [collapsed, setCollapsed] = useState(() => storage.get("sidebar") === "collapsed");
   const [drawer, setDrawer] = useState(false);
   useEffect(() => setDrawer(false), [route]);
@@ -67,7 +94,7 @@ export function App() {
         </div>
         <div class="nav">
           {NAV.map((n) => (
-            <a key={n.route} href={href(n.route)} aria-current={route === n.route ? "page" : undefined} title={collapsed ? n.label : undefined}>
+            <a key={n.route} href={href(n.route)} aria-current={target === n.route ? "page" : undefined} title={collapsed ? n.label : undefined}>
               <Icon name={n.icon} /><span class="label">{n.label}</span>
             </a>
           ))}
@@ -85,12 +112,15 @@ export function App() {
           <Icon name="alert" size={16} /><span><strong>{DISCLAIMER}</strong></span>
           {__QK_BUILD__ === "preview" && <span class="badge draft">Preview build: includes drafts</span>}
         </div>
-        <main class="content" id="main" style={route === "map" || route === "practice" ? "overflow:hidden" : undefined}>
-          <div class="route" key={route}>{page}</div>
+        <main class="content" id="main" style={route === "map" || route === "practice" ? "overflow:hidden" : undefined} aria-busy={loading}>
+          <div class={`route${loading ? " is-loading" : ""}`} key={route}>{page}</div>
+          <div class={`page-loading${loading ? " show" : ""}`} role={loading ? "status" : undefined} aria-hidden={!loading}>
+            {loading && <><span class="spinner" aria-hidden="true" /><span>Loading…</span></>}
+          </div>
         </main>
         <nav class="bottom-nav" aria-label="Main">
           {NAV.map((n) => (
-            <a key={n.route} href={href(n.route)} aria-current={route === n.route ? "page" : undefined}>
+            <a key={n.route} href={href(n.route)} aria-current={target === n.route ? "page" : undefined}>
               <Icon name={n.icon} size={22} /><span class="label">{n.label}</span>
             </a>
           ))}

@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
+import { usePageReady, signalPageReady } from "../lib/pageReady.ts";
 import type { Map as MlMap } from "maplibre-gl";
 import { createAlaskaMap, type AlaskaMap } from "../lib/map.ts";
 import type { SiteLocation } from "../data/types.ts";
@@ -6,6 +7,7 @@ import { FACILITY_LABEL, loadData, type SiteMeta } from "../lib/data.ts";
 import { continuousLon } from "../lib/rules.ts";
 import { effectiveTheme } from "../lib/theme.ts";
 import { storage } from "../lib/storage.ts";
+import { useLast, usePresence } from "../lib/presence.ts";
 import { Icon } from "../components/Icon.tsx";
 import { LocationPanel } from "../components/LocationPanel.tsx";
 import { AreaName, byAreaName } from "../components/AreaName.tsx";
@@ -37,7 +39,7 @@ export function MapPage() {
   const [showSecondary, setShowSecondary] = useState(() => storage.get("map.secondary") === "1");
   useEffect(() => storage.set("map.secondary", showSecondary ? "1" : "0"), [showSecondary]);
 
-  useEffect(() => { loadData().then(setData, (e) => setError(String(e))); }, []);
+  useEffect(() => { loadData().then(setData, (e) => { setError(String(e)); signalPageReady(); }); }, []);
 
   const visible = useMemo(() => {
     if (!data) return [];
@@ -74,6 +76,8 @@ export function MapPage() {
         return l ? { name: l.label, code: l.faa_id ?? l.icao_id } : null;
       });
       setReady((n) => n + 1);
+      // The map is ready once its first frame with pins has drawn.
+      am.map.once("idle", () => signalPageReady());
     });
     return () => { cancelled = true; };
   }, [data]);
@@ -113,6 +117,10 @@ export function MapPage() {
   }, [globe, ready]);
 
   const loc = data?.locations.find((l) => l.id === selected) ?? null;
+  // Panels animate out: keep them mounted (with their last content) until the exit transition ends.
+  const optsP = usePresence(showOptions);
+  const detP = usePresence(!!loc);
+  const shownLoc = useLast(loc);
   const areaCodes = useMemo(() => [...new Set((data?.locations ?? []).map((l) => l.study_area).filter(Boolean) as string[])].sort(byAreaName(data?.meta)), [data]);
   const toggle = <T,>(set: Set<T>, v: T) => { const n = new Set(set); n.has(v) ? n.delete(v) : n.add(v); return n; };
 
@@ -147,8 +155,8 @@ export function MapPage() {
           </button>
         </div>
       </div>
-      {showOptions && (
-        <aside id="map-options" class="map-options" aria-label="Map options">
+      {optsP.mounted && (
+        <aside id="map-options" class={`map-options ${optsP.phase}`} aria-label="Map options">
           <div class="sheet-handle" aria-hidden="true" />
           <div class="panel-head">
             <h2>Map options</h2>
@@ -201,7 +209,7 @@ export function MapPage() {
           <p class="muted small" role="status">{visible.length} of {data?.locations.length ?? 0} locations shown</p>
         </aside>
       )}
-      {loc && data && <LocationPanel loc={loc} meta={data.meta} onClose={() => setSelected(null)} />}
+      {detP.mounted && shownLoc && data && <LocationPanel loc={shownLoc} meta={data.meta} phase={detP.phase} onClose={() => setSelected(null)} />}
     </div>
   );
 }

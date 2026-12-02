@@ -1,10 +1,12 @@
 import { useEffect, useState } from "preact/hooks";
+import { usePageReady, signalPageReady } from "../lib/pageReady.ts";
 import { loadData, type SiteMeta } from "../lib/data.ts";
 import { TERRAIN_ATTRIBUTION } from "../print/relief.ts";
 
 export function Reference() {
   const [meta, setMeta] = useState<SiteMeta | null>(null);
-  useEffect(() => { loadData().then((d) => setMeta(d.meta), () => {}); }, []);
+  useEffect(() => { loadData().then((d) => setMeta(d.meta), () => signalPageReady()); }, []);
+  usePageReady(!!meta);
   return (
     <div class="page">
       <h1>Reference</h1>
@@ -17,6 +19,8 @@ export function Reference() {
             <li><a href={meta.chart_supplement.source_url} target="_blank" rel="noopener">FAA Chart Supplement Alaska</a>, effective {meta.chart_supplement.effective} to {meta.chart_supplement.expires}, checked {meta.chart_supplement.checked_on}. Location pages are republished unmodified.</li>
             {meta.study_areas_source && <li>Study area names: <a href={meta.study_areas_source.url} target="_blank" rel="noopener">{meta.study_areas_source.title}</a> area names, used as study groupings (not official forecast zone boundaries), checked {meta.study_areas_source.checked_on}.</li>}
             <li>Basemap, water body, lake, mountain range and peak names: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> 1:10m (public domain).</li>
+            <li>Study area outlines on the map: traced from the Alaska Aviation Weather Unit's AIRMET zone map. They are approximate; use official products for boundaries.</li>
+            <li>Icons: <a href="https://fontawesome.com/" target="_blank" rel="noopener">Font Awesome Free</a> by Fonticons, Inc. (icons CC BY 4.0).</li>
             <li>Shaded relief on printable maps: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">AWS Terrain Tiles</a>. {TERRAIN_ATTRIBUTION.replace(/^Elevation: AWS Terrain Tiles\. /, "")}</li>
           </ul>
         ) : <p class="muted">Data not built yet.</p>}

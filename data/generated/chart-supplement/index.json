@@ -2,13 +2,17 @@
   "edition": {
     "effective": "2026-10-29",
     "expires": "2026-12-24",
-    "source_file": "CS_AK_20261029.pdf",
-    "source_url": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dafd/",
+    "source_file": "cs_ak.pdf",
+    "source_url": "https://aeronav.faa.gov/Upload_313-d/supplements/CS_AK_20261029.pdf",
     "sha256": "d4aed0ef2830d732fb8033f2d200af110bd31819395c7d4199f07429b68cdbc2",
     "page_count": 533,
     "directory_entries": 500,
     "entries_hash": "c15e631e41a38fc5e76c3c756e906127244d68b1231cb04a7faadf5a23f4b6a8",
-    "bundle": null,
+    "bundle": {
+      "tag": "chart-supplement-2026-10-29",
+      "asset": "charts-2026-10-29-c15e631e.zip",
+      "sha256": "759b3bc4c56736360c95a549506e5508d32ed8b1e6768ce48839a9da67462a7d"
+    },
     "checked_on": "2026-12-02"
   },
   "entries": {

@@ -33,8 +33,8 @@ export interface AlaskaMap {
   setRing(id: string | null, tone?: "accent" | "good" | "bad"): void;
   /** Topographic shading (elevation tint + hillshade) on or off. */
   setTopo(on: boolean): void;
-  /** Water and mountain names (seas, lakes, ranges, peaks). */
-  setNames(on: boolean): void;
+  /** Water and mountain names (seas, lakes, ranges, peaks), minus any names already shown another way. */
+  setNames(on: boolean, exclude?: Set<string>): void;
   /** Approximate study-area outlines with name labels (GeoJSON from the build). */
   setAreaOutlines(data: GeoJSON.FeatureCollection | null, on: boolean): void;
   /** Fit the view to these locations. */
@@ -148,11 +148,12 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
         })),
       });
     },
-    setNames(on) {
+    setNames(on, exclude) {
       for (const m of nameMarkers) m.remove();
       nameMarkers = [];
       if (!on) return;
       for (const g of geoNames()) {
+        if (exclude?.has(g.name.toLowerCase())) continue;
         const el = document.createElement("div");
         el.className = `geo-name ${g.kind}${g.rank <= 3 ? " major" : ""}`;
         el.setAttribute("aria-hidden", "true");

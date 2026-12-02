@@ -9,7 +9,9 @@
     "NAV_BASE.csv",
     "AWOS.csv",
     "COM.csv",
-    "WXL_BASE.csv"
+    "WXL_BASE.csv",
+    "AWY_SEG_ALT.csv",
+    "FIX_BASE.csv"
   ],
   "counts": {
     "airports": 777,
@@ -17,6 +19,7 @@
     "navaids": 79,
     "weather": 154,
     "wxl": 224,
-    "comms": 194
+    "comms": 194,
+    "airways": 140
   }
 }

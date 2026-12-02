@@ -126,3 +126,40 @@ export interface SiteLocation {
   sources: Source[];
   checked_on: string;
 }
+
+/** Terrain study features (data/manual/terrain.json): which features to study; positions come from GNIS. */
+export type TerrainKind = "pass" | "peak" | "range" | "water" | "lake" | "river" | "place";
+export interface ManualTerrain {
+  id: string;
+  kind: TerrainKind;
+  /** Display name (GNIS spelling unless the owner chooses otherwise). */
+  name: string;
+  /** GNIS names to search, in order. */
+  gnis_names: string[];
+  /** Map frame used only to narrow GNIS candidates. */
+  region: string;
+  /** Pin a GNIS feature when the name is ambiguous. */
+  gnis_id?: string;
+  /** Airstrips GNIS doesn't list: take the position from FAA NASR by identifier. */
+  nasr_faa_id?: string;
+  /** Spelling on the AAWU Area Forecast and AIRMET reference maps, when the feature is named there. */
+  aawu_name?: string;
+  status: "draft" | "approved" | "needs_review" | "excluded";
+  notes?: string;
+}
+
+/** A terrain feature as the site sees it (public/data/terrain.json). */
+export interface SiteTerrain {
+  id: string;
+  kind: TerrainKind;
+  name: string;
+  aawu_name: string | null;
+  lat: number;
+  lon: number;
+  line: [number, number][][] | null;
+  elevation_ft: number | null;
+  elevation_source: "natural_earth" | "terrain_model" | null;
+  study_area: string | null;
+  status: "draft" | "approved" | "needs_review";
+  sources: { title: string; url: string; checked_on: string }[];
+}

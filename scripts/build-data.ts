@@ -8,7 +8,7 @@
  */
 import { p, readJson, today, writeJson } from "./lib/paths.ts";
 import { displayCase } from "../src/lib/rules.ts";
-import type { CueFile, FaaLocation, ManualLocation, MatchResult, SiteLocation } from "../src/data/types.ts";
+import type { CueFile, FaaLocation, ManualLocation, ManualTerrain, MatchResult, SiteLocation, SiteTerrain } from "../src/data/types.ts";
 
 const mode = process.env.QK_BUILD === "preview" ? "preview" : "public";
 const manual = readJson<ManualLocation[]>(p("data/manual/locations.json"));
@@ -74,6 +74,47 @@ writeJson(p("public/data/area-outlines.json"), {
   features: zones.features.map((f) => ({ ...f, properties: { code: f.properties?.code, name: areas.areas.find((a) => a.code === f.properties?.code)?.name ?? null } })),
 });
 
+// ---- Terrain features (positions from GNIS / NASR; see scripts/build-terrain.ts) ----
+type Ring = [number, number][];
+const zoneRings = zones.features.flatMap((f) => (f.geometry as GeoJSON.MultiPolygon).coordinates.map((poly) => ({ code: String(f.properties?.code), ring: poly[0] as Ring })));
+const insideRing = (x: number, y: number, r: Ring) => {
+  let c = false;
+  for (let i = 0, j = r.length - 1; i < r.length; j = i++) if ((r[i][1] > y) !== (r[j][1] > y) && x < ((r[j][0] - r[i][0]) * (y - r[i][1])) / (r[j][1] - r[i][1]) + r[i][0]) c = !c;
+  return c;
+};
+const AAWU_SOURCE = { title: "NWS Alaska Aviation Weather Unit, Area Forecast and AIRMET reference maps", url: "https://www.weather.gov/media/aawu/aawu_reference_maps.pdf", checked_on: areas.source?.checked_on ?? today() };
+const terrainManual = readJson<ManualTerrain[]>(p("data/manual/terrain.json"));
+const terrainGen = readJson<{ features: Record<string, { lat: number; lon: number; line?: Ring[]; elevation_ft?: number; elevation_source?: SiteTerrain["elevation_source"]; sources: SiteTerrain["sources"] }> }>(
+  p("data/generated/terrain/features.json"), { features: {} },
+);
+const terrain: SiteTerrain[] = [];
+for (const m of terrainManual) {
+  const g = terrainGen.features[m.id];
+  if (m.status === "excluded" || !g) continue;
+  if (mode === "public" && m.status !== "approved") continue;
+  terrain.push({
+    id: m.id, kind: m.kind, name: m.name, aawu_name: m.aawu_name ?? null,
+    lat: g.lat, lon: g.lon, line: g.line ?? null,
+    elevation_ft: g.elevation_ft ?? null, elevation_source: g.elevation_source ?? null,
+    // Approximate: the traced forecast zones.
+    study_area: zoneRings.find((z) => insideRing(g.lon, g.lat, z.ring))?.code ?? null,
+    status: m.status,
+    sources: [...g.sources, ...(m.aawu_name ? [AAWU_SOURCE] : [])],
+  });
+}
+writeJson(p("public/data/terrain.json"), terrain);
+
+// ---- Airways (FAA NASR), shown once the layer is approved ----
+const layers = readJson<{ airways: { status: string } }>(p("data/manual/terrain-layers.json"));
+const airways = readJson<{ id: string; parts: [number, number][][] }[]>(p("data/generated/nasr/airways.json"), []);
+writeJson(p("public/data/airways.json"), mode === "preview" || layers.airways.status === "approved"
+  ? {
+      status: layers.airways.status,
+      source: { title: `FAA NASR ${nasrMeta.cycle}, airway segments`, url: nasrMeta.source_url, checked_on: nasrMeta.checked_on },
+      airways: airways.map((a) => ({ id: a.id, parts: a.parts.map((pt) => pt.map(([x, y]) => [x > 0 ? x - 360 : x, y])) })),
+    }
+  : { status: layers.airways.status, source: null, airways: [] });
+
 writeJson(p("public/data/meta.json"), {
   build: mode,
   generated_on: today(),
@@ -85,4 +126,4 @@ writeJson(p("public/data/meta.json"), {
   study_areas_source: areas.status === "approved" ? areas.source ?? null : null,
   suggested_order: areas.suggested_order,
 });
-console.log(`Built ${mode} data: ${out.length} locations${withheld.length ? `, ${withheld.length} withheld (unmatched)` : ""}.`);
+console.log(`Built ${mode} data: ${out.length} locations, ${terrain.length} terrain features${withheld.length ? `, ${withheld.length} withheld (unmatched)` : ""}.`);

@@ -2,7 +2,7 @@
 
 Questions waiting on Liam. Each has a suggested answer. Answer here (editing this file on GitHub works) or in chat. "Use the suggestions" is fine too.
 
-Last updated 2026-12-02. FAA data: NASR cycle 2026-11-26.
+Last updated 2026-12-02 (terrain added). FAA data: NASR cycle 2026-11-26.
 
 ## 1. Study areas I picked for two section 6 additions
 
@@ -80,6 +80,28 @@ The map's study-area outlines are approximate: the outer edge is traced from you
 ## 7. Cues for the newly approved locations
 
 Cues ("Show approximate location") exist only for AB so far, and a few new AB locations have draft cues. **Suggested:** I draft cues for every area from map position, for your approval.
+
+## 8. Terrain (Phase 4)
+
+All 216 terrain features are **drafts**: they show in the preview build only. The list comes from the AAWU reference maps (every pass and non-airport place name), plus the major ranges, peaks, waters and rivers. Positions come from USGS GNIS. To publish them: "approve terrain" (or name the ones to drop or add).
+
+| # | Question | Suggested |
+| --- | --- | --- |
+| 8a | Approve the 216 resolved features? | Yes, after a look in the preview |
+| 8b | Approve the airways layer (low-altitude airways from FAA NASR, lines only)? | Yes |
+| 8c | I added four features that aren't on the AAWU maps: Thompson Pass, Broad Pass, Portage Pass (Whittier) and Indian Mountain. Keep them? | Keep |
+| 8d | The Explore panel shows only computed facts (elevation, AAWU name, area, distance from nearby locations). Want short written notes on passes (for example typical weather)? I'd need public references you're happy with, and you'd approve each note. | Later, pass by pass |
+| 8e | Airspace layer: the FAA airspace shapes aren't in the NASR files you gave me. If you want it, download "Class Airspace" and "Special Use Airspace" (shapefile or GeoJSON) from the FAA ADDS open data site and attach them. | Download when convenient |
+
+These nine couldn't be placed from GNIS or NASR and stay hidden. Give me a position source or tell me to drop them:
+
+| Feature | Why |
+| --- | --- |
+| Windy Pass, Chilkoot Pass, White Pass | Not in the GNIS Alaska file as passes (Chilkoot and White Pass sit on the border) |
+| Unimak Pass | Not in GNIS as a channel |
+| Misty Fjords | No point feature; it's a large area |
+| Yukon River Bridge, Steese Hwy, Taylor Hwy | Road points on the AAWU map with no GNIS feature |
+| Hot Springs (Seward Peninsula) | More than one possible hot springs; I can't tell which one the AAWU map means |
 
 ## Answered
 

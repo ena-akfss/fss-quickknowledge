@@ -9,6 +9,7 @@ import { MapPage } from "./pages/MapPage.tsx";
 import { Reference } from "./pages/Reference.tsx";
 import { Placeholder } from "./pages/Placeholder.tsx";
 import { Practice } from "./pages/Practice.tsx";
+import { TerrainPage } from "./pages/TerrainPage.tsx";
 
 import { DISCLAIMER } from "./lib/disclaimer.ts";
 
@@ -77,7 +78,7 @@ export function App() {
     route === "reference" ? <Reference /> :
     route === "practice" ? <Practice /> :
     route === "aircraft" ? <Placeholder title="Aircraft" phase={5} text="Aircraft recognition starts with a four-type pilot: C172, C185, C208 and DHC2." /> :
-    route === "terrain" ? <Placeholder title="Terrain" phase={4} text="2D terrain layers and feature quizzes first, then optional 3D." /> :
+    route === "terrain" ? <TerrainPage /> :
     <Home />;
 
   return (
@@ -112,7 +113,7 @@ export function App() {
           <Icon name="alert" size={16} /><span><strong>{DISCLAIMER}</strong></span>
           {__QK_BUILD__ === "preview" && <span class="badge draft">Preview build: includes drafts</span>}
         </div>
-        <main class="content" id="main" style={route === "map" || route === "practice" ? "overflow:hidden" : undefined} aria-busy={loading}>
+        <main class="content" id="main" style={route === "map" || route === "practice" || route === "terrain" ? "overflow:hidden" : undefined} aria-busy={loading}>
           <div class={`route${loading ? " is-loading" : ""}`} key={route}>{page}</div>
           <div class={`page-loading${loading ? " show" : ""}`} role={loading ? "status" : undefined} aria-hidden={!loading}>
             {loading && <><span class="spinner" aria-hidden="true" /><span>Loading…</span></>}

@@ -1,0 +1,4 @@
+{
+  "_note": "Review status of whole map layers that come straight from FAA data. The public build shows a layer only once it is approved.",
+  "airways": { "status": "draft", "notes": "Low-altitude airways (Victor, T-routes and colored airways) in Alaska, drawn point to point from FAA NASR. No altitudes or courses." }
+}

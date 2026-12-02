@@ -20,7 +20,10 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): study area AJ. Confirmed although far from the Unalaska cluster."
+    ],
+    "area_confirmed": true
   },
   {
     "id": "akutan",
@@ -66,13 +69,16 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): study area AJ. Confirmed although far from the Unalaska cluster."
+    ],
+    "area_confirmed": true
   },
   {
     "id": "bear-lake-johnsons-landing",
     "input_row": 4,
     "input": {
-      "name": "Bear Lake - Johnson\u2019s Landing",
+      "name": "Bear Lake - Johnson’s Landing",
       "lookup_code": "Z52",
       "study_area": "AI",
       "review_note": ""
@@ -285,7 +291,7 @@
       "review_note": ""
     },
     "display_name": null,
-    "study_area": "AI",
+    "study_area": "AJ",
     "tier": "secondary",
     "notes": "",
     "status": "draft",
@@ -296,7 +302,10 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): study area AJ."
+    ],
+    "area_confirmed": true
   },
   {
     "id": "perryville",
@@ -1001,10 +1010,12 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "needs_review",
+    "status": "excluded",
     "match": null,
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): removed from the core list."
+    ]
   },
   {
     "id": "marshall-don-hunter-sr",
@@ -1327,7 +1338,7 @@
     "id": "st-marys",
     "input_row": 59,
     "input": {
-      "name": "St. Mary\u2019s",
+      "name": "St. Mary’s",
       "lookup_code": "KSM",
       "study_area": "AG",
       "review_note": ""
@@ -1382,10 +1393,17 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "needs_review",
-    "match": null,
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50698.71",
+      "method": "manual",
+      "proposed_on": "2026-12-02"
+    },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): accept SXP NUNAM IQUA."
+    ]
   },
   {
     "id": "toksook-bay",
@@ -1515,7 +1533,7 @@
     "study_area": "AF",
     "tier": "primary",
     "notes": "",
-    "status": "needs_review",
+    "status": "draft",
     "match": {
       "dataset": "APT",
       "key": "50467.",
@@ -1538,7 +1556,7 @@
     "study_area": "AF",
     "tier": "secondary",
     "notes": "",
-    "status": "needs_review",
+    "status": "draft",
     "match": {
       "dataset": "APT",
       "key": "50467.1",
@@ -2067,10 +2085,12 @@
     "study_area": "AF",
     "tier": "secondary",
     "notes": "",
-    "status": "needs_review",
+    "status": "excluded",
     "match": null,
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): removed from the core list."
+    ]
   },
   {
     "id": "tazlina",
@@ -2082,7 +2102,7 @@
       "review_note": ""
     },
     "display_name": null,
-    "study_area": "AF",
+    "study_area": "AC",
     "tier": "secondary",
     "notes": "",
     "status": "draft",
@@ -2093,7 +2113,10 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): study area AC."
+    ],
+    "area_confirmed": true
   },
   {
     "id": "tazlina-smokey-lake-seaplane",
@@ -2105,7 +2128,7 @@
       "review_note": ""
     },
     "display_name": null,
-    "study_area": "AF",
+    "study_area": "AC",
     "tier": "secondary",
     "notes": "",
     "status": "draft",
@@ -2116,7 +2139,10 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): study area AC."
+    ],
+    "area_confirmed": true
   },
   {
     "id": "telida",
@@ -2568,10 +2594,12 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "needs_review",
+    "status": "excluded",
     "match": null,
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): removed from the core list."
+    ]
   },
   {
     "id": "levelock",
@@ -2793,10 +2821,17 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "needs_review",
-    "match": null,
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50610.82",
+      "method": "manual",
+      "proposed_on": "2026-12-02"
+    },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): Port Alsworth has two strips, TPO and 05K; keep both. This row is 05K WILDER RUNWAY."
+    ]
   },
   {
     "id": "port-heiden",
@@ -3064,10 +3099,12 @@
     "study_area": "AC",
     "tier": "secondary",
     "notes": "",
-    "status": "needs_review",
+    "status": "excluded",
     "match": null,
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): removed from the core list."
+    ]
   },
   {
     "id": "copper-center-2",
@@ -3355,10 +3392,10 @@
       "review_note": "confirm study area"
     },
     "display_name": null,
-    "study_area": null,
+    "study_area": "AC",
     "tier": "primary",
     "notes": "",
-    "status": "needs_review",
+    "status": "draft",
     "match": {
       "dataset": "APT",
       "key": "50709.",
@@ -3366,7 +3403,10 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): study area AC."
+    ],
+    "area_confirmed": true
   },
   {
     "id": "tahneta-pass-rco",
@@ -3487,7 +3527,7 @@
     "id": "bootleggers-cove",
     "input_row": 154,
     "input": {
-      "name": "Bootlegger\u2019s Cove",
+      "name": "Bootlegger’s Cove",
       "lookup_code": "2AK4",
       "study_area": "AB",
       "review_note": ""
@@ -3688,7 +3728,8 @@
     "review_notes": [
       "2026-12-01: Owner: use AK53, STONY MOUNTAIN LODGE (Lime Village); the FAA name is shown.",
       "2026-12-01: Owner: study area AF (Stony Mountain Lodge, Lime Village)."
-    ]
+    ],
+    "area_confirmed": true
   },
   {
     "id": "finger-lake-seaplane",
@@ -4175,7 +4216,8 @@
     "related": [],
     "review_notes": [
       "2026-12-01: Owner: study area AB (input listed AB|FC)."
-    ]
+    ],
+    "area_confirmed": true
   },
   {
     "id": "cooper-landing-quartz-creek",
@@ -4454,7 +4496,8 @@
     "review_notes": [
       "2026-12-01: withdrawn from approval: FAA position is 173 nm from the rest of AB (study_area_far). Confirm the study area.",
       "2026-12-01: Owner: study area AC (input listed AB). Approve with the AC set in Phase 3."
-    ]
+    ],
+    "area_confirmed": true
   },
   {
     "id": "moose-pass-summit-lake-seaplane",
@@ -4640,7 +4683,8 @@
     "related": [],
     "review_notes": [
       "2026-12-01: Owner: study area AD (input listed AB|AD)."
-    ]
+    ],
+    "area_confirmed": true
   },
   {
     "id": "lawing",
@@ -5127,7 +5171,7 @@
     "id": "wasilla-gannons-landing",
     "input_row": 225,
     "input": {
-      "name": "Wasilla/Gannon\u2019s Landing",
+      "name": "Wasilla/Gannon’s Landing",
       "lookup_code": "AK83",
       "study_area": "AB",
       "review_note": ""
@@ -5173,7 +5217,7 @@
     "id": "wasilla-greens-strip",
     "input_row": 227,
     "input": {
-      "name": "Wasilla/Green\u2019s Strip",
+      "name": "Wasilla/Green’s Strip",
       "lookup_code": "AK65",
       "study_area": "AB",
       "review_note": ""
@@ -5311,7 +5355,7 @@
     "id": "browns-homestead-big-lake",
     "input_row": 233,
     "input": {
-      "name": "Brown\u2019s Homestead, Big Lake",
+      "name": "Brown’s Homestead, Big Lake",
       "lookup_code": "95AK",
       "study_area": "AB",
       "review_note": ""
@@ -5685,10 +5729,10 @@
       "review_note": "confirm study area"
     },
     "display_name": null,
-    "study_area": null,
+    "study_area": "AI",
     "tier": "primary",
     "notes": "",
-    "status": "needs_review",
+    "status": "draft",
     "match": {
       "dataset": "APT",
       "key": "50097.53",
@@ -5696,7 +5740,10 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): study area AI."
+    ],
+    "area_confirmed": true
   },
   {
     "id": "chignik-bay-seaplane",
@@ -5708,7 +5755,7 @@
       "review_note": ""
     },
     "display_name": null,
-    "study_area": "AE",
+    "study_area": "AI",
     "tier": "secondary",
     "notes": "",
     "status": "draft",
@@ -5719,7 +5766,10 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): study area AI."
+    ],
+    "area_confirmed": true
   },
   {
     "id": "chignik-flats-lagoon",
@@ -5731,7 +5781,7 @@
       "review_note": ""
     },
     "display_name": null,
-    "study_area": "AE",
+    "study_area": "AI",
     "tier": "secondary",
     "notes": "",
     "status": "draft",
@@ -5742,7 +5792,10 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): study area AI."
+    ],
+    "area_confirmed": true
   },
   {
     "id": "chignik-lake",
@@ -5754,7 +5807,7 @@
       "review_note": ""
     },
     "display_name": null,
-    "study_area": "AE",
+    "study_area": "AI",
     "tier": "secondary",
     "notes": "",
     "status": "draft",
@@ -5765,7 +5818,10 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): study area AI."
+    ],
+    "area_confirmed": true
   },
   {
     "id": "karluk",
@@ -5849,7 +5905,7 @@
     "study_area": "AE",
     "tier": "secondary",
     "notes": "",
-    "status": "needs_review",
+    "status": "draft",
     "match": {
       "dataset": "APT",
       "key": "50424.",
@@ -6581,19 +6637,21 @@
       "study_area": "AD",
       "review_note": ""
     },
-    "display_name": null,
+    "display_name": "Cordova",
     "study_area": "AD",
     "tier": "primary",
     "notes": "",
-    "status": "needs_review",
+    "status": "draft",
     "match": {
       "dataset": "APT",
       "key": "50124.",
-      "method": "auto",
-      "proposed_on": "2026-12-01"
+      "method": "manual",
+      "proposed_on": "2026-12-02"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): accept the FAA match; display the list name \"Cordova\"."
+    ]
   },
   {
     "id": "middleton-island",
@@ -7018,19 +7076,21 @@
       "study_area": "FF",
       "review_note": ""
     },
-    "display_name": null,
+    "display_name": "Galena",
     "study_area": "FF",
     "tier": "primary",
     "notes": "",
-    "status": "needs_review",
+    "status": "draft",
     "match": {
       "dataset": "APT",
       "key": "50258.",
-      "method": "auto",
-      "proposed_on": "2026-12-01"
+      "method": "manual",
+      "proposed_on": "2026-12-02"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): accept the FAA match; display the list name \"Galena\"."
+    ]
   },
   {
     "id": "ruby",
@@ -7179,19 +7239,21 @@
       "study_area": "FC",
       "review_note": ""
     },
-    "display_name": null,
+    "display_name": "Delta Junction Ft. Greeley",
     "study_area": "FC",
     "tier": "primary",
     "notes": "",
-    "status": "needs_review",
+    "status": "draft",
     "match": {
       "dataset": "APT",
       "key": "50146.",
-      "method": "auto",
-      "proposed_on": "2026-12-01"
+      "method": "manual",
+      "proposed_on": "2026-12-02"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): accept the FAA match; display the list name \"Delta Junction Ft. Greeley\"."
+    ]
   },
   {
     "id": "northway",
@@ -7248,19 +7310,21 @@
       "study_area": "FB",
       "review_note": ""
     },
-    "display_name": null,
+    "display_name": "Tanana",
     "study_area": "FB",
     "tier": "primary",
     "notes": "",
-    "status": "needs_review",
+    "status": "draft",
     "match": {
       "dataset": "APT",
       "key": "50746.",
-      "method": "auto",
-      "proposed_on": "2026-12-01"
+      "method": "manual",
+      "proposed_on": "2026-12-02"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): accept the FAA match; display the list name \"Tanana\"."
+    ]
   },
   {
     "id": "eagle",
@@ -7593,19 +7657,21 @@
       "study_area": "FI",
       "review_note": ""
     },
-    "display_name": null,
+    "display_name": "Kotzebue",
     "study_area": "FI",
     "tier": "primary",
     "notes": "",
-    "status": "needs_review",
+    "status": "draft",
     "match": {
       "dataset": "APT",
       "key": "50429.",
-      "method": "auto",
-      "proposed_on": "2026-12-01"
+      "method": "manual",
+      "proposed_on": "2026-12-02"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): accept the FAA match; display the list name \"Kotzebue\"."
+    ]
   },
   {
     "id": "noatak",
@@ -7850,10 +7916,17 @@
     "study_area": "FG",
     "tier": "primary",
     "notes": "",
-    "status": "needs_review",
-    "match": null,
+    "status": "draft",
+    "match": {
+      "dataset": "APT",
+      "key": "50054.3",
+      "method": "manual",
+      "proposed_on": "2026-12-02"
+    },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): accept BRW WILEY POST-WILL ROGERS MEML (Utqiagvik)."
+    ]
   },
   {
     "id": "umiat",
@@ -7910,19 +7983,21 @@
       "study_area": "FG",
       "review_note": ""
     },
-    "display_name": null,
+    "display_name": "Nuiqsut",
     "study_area": "FG",
     "tier": "secondary",
     "notes": "",
-    "status": "needs_review",
+    "status": "draft",
     "match": {
       "dataset": "APT",
       "key": "50140.72",
-      "method": "auto",
-      "proposed_on": "2026-12-01"
+      "method": "manual",
+      "proposed_on": "2026-12-02"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): accept the FAA match; display the list name \"Nuiqsut\"."
+    ]
   },
   {
     "id": "kuparuk",
@@ -8003,10 +8078,10 @@
       "review_note": "assign study area"
     },
     "display_name": null,
-    "study_area": null,
+    "study_area": "FC",
     "tier": "secondary",
     "notes": "",
-    "status": "needs_review",
+    "status": "draft",
     "match": {
       "dataset": "APT",
       "key": "50308.",
@@ -8014,7 +8089,10 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): study area FC."
+    ],
+    "area_confirmed": true
   },
   {
     "id": "minchumina",
@@ -8026,10 +8104,10 @@
       "review_note": "assign study area"
     },
     "display_name": null,
-    "study_area": null,
+    "study_area": "FC",
     "tier": "primary",
     "notes": "",
-    "status": "needs_review",
+    "status": "draft",
     "match": {
       "dataset": "APT",
       "key": "50497.",
@@ -8037,7 +8115,10 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): study area FC."
+    ],
+    "area_confirmed": true
   },
   {
     "id": "shaktoolik",
@@ -8049,10 +8130,10 @@
       "review_note": "assign study area"
     },
     "display_name": null,
-    "study_area": null,
+    "study_area": "FJ",
     "tier": "secondary",
     "notes": "",
-    "status": "needs_review",
+    "status": "draft",
     "match": {
       "dataset": "APT",
       "key": "50697.",
@@ -8060,7 +8141,10 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): study area FJ."
+    ],
+    "area_confirmed": true
   },
   {
     "id": "white-mountain",
@@ -8072,10 +8156,10 @@
       "review_note": "assign study area"
     },
     "display_name": null,
-    "study_area": null,
+    "study_area": "FJ",
     "tier": "secondary",
     "notes": "",
-    "status": "needs_review",
+    "status": "draft",
     "match": {
       "dataset": "APT",
       "key": "50874.",
@@ -8083,7 +8167,10 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): study area FJ."
+    ],
+    "area_confirmed": true
   },
   {
     "id": "big-river-lakes",
@@ -8095,10 +8182,10 @@
       "review_note": "assign study area"
     },
     "display_name": null,
-    "study_area": null,
+    "study_area": "AB",
     "tier": "secondary",
     "notes": "",
-    "status": "needs_review",
+    "status": "draft",
     "match": {
       "dataset": "AWOS",
       "key": "LVR",
@@ -8106,7 +8193,10 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): study area AB."
+    ],
+    "area_confirmed": true
   },
   {
     "id": "merrill-pass-west",
@@ -8118,10 +8208,10 @@
       "review_note": "assign study area"
     },
     "display_name": null,
-    "study_area": null,
+    "study_area": "AB",
     "tier": "primary",
     "notes": "",
-    "status": "needs_review",
+    "status": "draft",
     "match": {
       "dataset": "AWOS",
       "key": "ERW",
@@ -8129,6 +8219,9 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): study area AB."
+    ],
+    "area_confirmed": true
   }
 ]

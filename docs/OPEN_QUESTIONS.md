@@ -1,80 +1,48 @@
 # Open questions
 
-Questions waiting on Liam. Each has a suggested answer. Reply "use the suggestions", or give any changes, and the answer moves to the "Answered" section.
+Questions waiting on Liam. Each has a suggested answer. Answer here (editing this file on GitHub works) or in chat. "Use the suggestions" is fine too.
 
-Last updated 2026-12-01. FAA data: NASR cycle 2026-11-26.
+Last updated 2026-12-02. FAA data: NASR cycle 2026-11-26.
 
-## 1. Section 6 locations that aren't in the core list
+## 1. Approve the cleanly matched locations
 
-Primary locations are now the core locations in section 6 of your study guide (144). The other 208 are supplementary. These section 6 entries aren't in the core list. Should any be added as primary locations?
+244 core locations matched FAA data with no open question. They are drafts until approved; the review report (`reports/review-report.html`) lists them by study area.
+
+**Suggested:** approve all of them. Answer "approve all", or name areas to hold back.
+
+## 2. Two locations still need a decision
+
+| # | Your list | Question | Suggested |
+| --- | --- | --- | --- |
+| 2a | Newtok (EWU) | You deleted this row from the last round, so I didn't guess. FAA's EWU is MERTARVIK, where the village relocated. FAA's NEWTOK is the seaplane base WWT, which is already its own row. | Keep this row as EWU Mertarvik, or remove it? |
+| 2b | Northway (ORT), FC | 184 nm from the middle of the other FC locations, out by the Canadian border. It's in your list as FC and is probably right. | Keep FC |
+
+## 3. Section 6 locations that aren't in the core list
+
+Primary locations are the core locations that appear in section 6 of your study guide: 144 locations. Everything else is supplementary and hidden by default. These section 6 entries aren't in the core list:
 
 | # | Section 6 entry | FAA data today | Suggested |
 | --- | --- | --- | --- |
-| 1a | Chandalar Lake (WCR) | Airport WCR, ICAO PALR; also a weather reporting location | Add |
-| 1b | Hayes River (HZZ) | Weather reporting location (SAWRS) | Add |
-| 1c | Nabesna (IBN) | Devils Mountain Lodge airport IBN; also a weather reporting location | Add |
-| 1d | Sutton (JVM) | Not in current FAA data. This is the code of the "Jonesville Mine" row you removed. | Leave out unless FAA lists it again |
-| 1e | Snowshoe Lake (LLK) | Not in current FAA data (FAA has a different Snowshoe Lake, 5AK4, near Glennallen) | Leave out |
-| 1f | Healy River | Section 6 gives an identifier that doesn't match FAA's HRR | Keep HRR (already a core location), as supplementary or primary? |
-| 1g | R-2205 Yukon Test Range, R-2211 Blair Lake | Restricted areas, not locations | Cover with airspace in phase 6 |
-| 1h | Canadian and Russian sites (Whitehorse, Dawson, Old Crow, Anadyr and others) | Outside Alaska, which the brief leaves out of version 1 | Leave out |
+| 3a | Chandalar Lake (WCR) | Airport WCR, ICAO PALR; also a weather reporting location | Add as primary |
+| 3b | Hayes River (HZZ) | Weather reporting location (SAWRS) | Add as primary |
+| 3c | Nabesna (IBN) | Devils Mountain Lodge airport IBN; also a weather reporting location | Add as primary |
+| 3d | Sutton (JVM) | Not in current FAA data. It's the code of the "Jonesville Mine" row you removed. | Leave out unless FAA lists it again |
+| 3e | Snowshoe Lake (LLK) | Not in current FAA data. FAA has a different Snowshoe Lake, 5AK4, near Glennallen. | Leave out |
+| 3f | Healy River | Section 6 gives an identifier that doesn't match FAA's HRR | Make the core location HRR primary |
+| 3g | R-2205 Yukon Test Range, R-2211 Blair Lake | Restricted areas, not locations | Cover with airspace in phase 6 |
+| 3h | Canadian and Russian sites (Whitehorse, Dawson, Old Crow, Anadyr and others) | Outside Alaska, which the brief leaves out of version 1 | Leave out |
 
-## 2. Study areas
+## 4. Cues for the other study areas
 
-| # | Location (FAA ID) | Your list | Question | Suggested |
-| --- | --- | --- | --- | --- |
-| 2a | Healy River (HRR) | none | No study area given | FC |
-| 2b | Minchumina (MHM) | none | No study area given | FC |
-| 2c | Shaktoolik (2C7) | none | No study area given | FJ |
-| 2d | White Mountain (WMO) | none | No study area given | FJ |
-| 2e | Big River Lakes (LVR), a weather reporting location | none | No study area given | AB  |
-| 2f | Merrill Pass West (ERW), a weather reporting location | none | No study area given | AB |
-| 2g | Slana/Duffys Tavern (DDT) | none |  | AC |
-| 2h | Chignik (AJC) | none |  | AI |
-| 2i | Tazlina (Z14), Tazlina/Smokey Lake (5AK) |  |  | AC (34 nm) |
-| 2j | Chignik Bay (Z78), Chignik Lagoon (KCL), Chignik Lake (A79) |  |  | AI |
-| 2k | Nikolski (IKO) |  | On Umnak Island, 314 nm from the other AI locations | AJ |
-| 2l | Adak (ADK), Atka (AKA) | AJ | About 300–385 nm from the Unalaska cluster. Adak is approved but held back until confirmed | Keep AJ |
-
-"Nearest" means the closest middle of each area's other locations, measured from FAA coordinates.
-
-## 3. Renamed places: FAA uses the new name
-
-| # | Your list | FAA data | Suggested |
-| --- | --- | --- | --- |
-| 3b | Sheldon Point & Seaplane (SXP) | SXP is NUNAM IQUA (the village's current name) | Accept |
-| 3c | Barrow (BRW) | BRW is WILEY POST-WILL ROGERS MEML, Utqiagvik | Accept |
-
-## 4. FAA's official airport name differs from the town
-
-The code and town match, but FAA names the airport after a person or a base.
-
-| # | Your list | FAA name |
-| --- | --- | --- |
-| 4a | Cordova (CDV) | MERLE K (MUDHOLE) SMITH |
-| 4b | Galena (GAL) | EDWARD G PITKA SR |
-| 4c | Delta Junction Ft. Greeley (BIG) | ALLEN AAF |
-| 4d | Tanana (TAL) | RALPH M CALHOUN MEML |
-| 4e | Kotzebue (OTZ) | RALPH WIEN MEML |
-| 4f | Nuiqsut (AK15) | ALPINE AIRSTRIP (matches your earlier note) |
-
-ACTION: USE MY LIST NAMES - LOCATIONS
-
-Display question: with FAA names as-is, Cordova's flash card would read "Merle K (Mudhole) Smith". **Suggested:** add the town whenever FAA's name doesn't contain it, for example "Merle K (Mudhole) Smith · Cordova".
-
-## 5. Codes that point somewhere else, or nowhere
-
-| # | Your list | What FAA data shows | Suggested |
-| --- | --- | --- | --- |
-| 5a | Taylor Mountain Mine (AK64) | AK64 is SCOOTERS, in Skwentna. TAYLOR MOUNTAIN is ATM, city "Taylor Mountain Mine". | Use ATM |
-| 5b | Port Alsworth/Natwick (AK51) | AK51 is BIG CREEK, King Salmon. No "Natwick" in FAA data. Port Alsworth has TPO (its own row already) and 05K WILDER RUNWAY. | Remove, or use 05K if that's the strip you mean |
-| 5c | Kwigillingok Seaplane (KWK) | KWK is not in FAA data. Kwigillingok airport GGV is already its own row. | Remove |
-| 5d | Kvichak (Diamond J) (9Z7) | Not in FAA data, and no Kvichak or Diamond J facility found | Remove |
-| 5e | Clearwater (Z86) | Not in FAA data, and no Clearwater facility found | Remove |
-
-REMOVE ALL THESE
-Port Alsworth has two strips, TPO and 05K - I want both retained.
+Cues ("Show approximate location") exist only for AB so far. **Suggested:** I draft cues for the other areas the same way, from map position, for your approval.
 
 ## Answered
 
-Owner decisions so far are in `data/manual/locations.json` (`review_notes`) and summarized in `CLAUDE.md`.
+- **2026-12-02:**
+  - **Study areas:** Healy River FC; Minchumina FC; Shaktoolik FJ; White Mountain FJ; Big River Lakes AB; Merrill Pass West AB; Slana/Duffys Tavern AC; Chignik AI; Tazlina and Tazlina/Smokey Lake AC; Chignik Bay, Chignik Lagoon and Chignik Lake AI; Nikolski AJ; Adak and Atka stay AJ.
+  - **Renamed places:** Sheldon Point is SXP Nunam Iqua; Barrow is BRW (Utqiagvik).
+  - **Display names:** Cordova, Galena, Delta Junction Ft. Greeley, Tanana, Kotzebue and Nuiqsut show your list's names rather than FAA's airport names. FAA spells the base "Ft Greely".
+  - **Port Alsworth:** both strips kept, TPO and 05K Wilder Runway (the "Port Alsworth/Natwick" row).
+  - **Removed:** Taylor Mountain Mine, Kwigillingok Seaplane (KWK), Kvichak (Diamond J) and Clearwater.
+  - **Primary locations:** the core locations in section 6 of your study guide. The guide stays out of the repo, and only identifiers were used.
+- **2026-12-01:** see `review_notes` in `data/manual/locations.json`.

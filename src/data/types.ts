@@ -24,6 +24,8 @@ export interface ManualLocation {
   study_area: string | null;
   /** Owner's choice; secondary locations are hidden by default. */
   tier: "primary" | "secondary";
+  /** Owner confirmed the study area (silences the far-from-area check). */
+  area_confirmed?: boolean;
   notes: string;
   status: RecordStatus;
   match: { dataset: Dataset; key: string; method: "auto" | "manual"; proposed_on: string } | null;

@@ -21,6 +21,7 @@
       },
       "display_name": { "type": ["string", "null"] },
       "study_area": { "type": ["string", "null"], "pattern": "^[A-Z]{2}$" },
+      "area_confirmed": { "type": "boolean", "description": "Owner confirmed the study area; silences the far-from-area check." },
       "tier": { "enum": ["primary", "secondary"], "description": "Owner's choice. Secondary locations are hidden by default on the map, in practice and on printouts." },
       "notes": { "type": "string" },
       "status": { "enum": ["draft", "approved", "needs_review", "excluded"] },

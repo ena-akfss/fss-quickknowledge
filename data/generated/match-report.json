@@ -1,6 +1,6 @@
 {
   "nasr_cycle": "2026-11-26",
-  "generated_on": "2026-12-01",
+  "generated_on": "2026-12-02",
   "scope": "all",
   "results": [
     {
@@ -12,11 +12,6 @@
           "code": "name_differs",
           "blocking": false,
           "detail": "Input \"Adak Island\" vs FAA \"ADAK\" (ADAK ISLAND, airport)."
-        },
-        {
-          "code": "study_area_far",
-          "blocking": true,
-          "detail": "385 nm from the middle of the other AJ locations (most are within 70 nm). Confirm the study area."
         }
       ],
       "candidates": [
@@ -56,13 +51,7 @@
       "id": "atka",
       "result": "matched",
       "name_score": 1,
-      "flags": [
-        {
-          "code": "study_area_far",
-          "blocking": true,
-          "detail": "294 nm from the middle of the other AJ locations (most are within 70 nm). Confirm the study area."
-        }
-      ],
+      "flags": [],
       "candidates": [
         {
           "dataset": "APT",
@@ -270,13 +259,7 @@
       "id": "nikolski-as",
       "result": "matched",
       "name_score": 1,
-      "flags": [
-        {
-          "code": "study_area_far",
-          "blocking": true,
-          "detail": "314 nm from the middle of the other AI locations (most are within 48 nm). Confirm the study area."
-        }
-      ],
+      "flags": [],
       "candidates": [
         {
           "dataset": "APT",
@@ -892,19 +875,6 @@
       ]
     },
     {
-      "id": "kwigillingok-seaplane",
-      "result": "unmatched",
-      "name_score": null,
-      "flags": [
-        {
-          "code": "code_not_found",
-          "blocking": true,
-          "detail": "KWK is not in the current NASR airport, navaid, weather, communications or identifier data."
-        }
-      ],
-      "candidates": []
-    },
-    {
       "id": "marshall-don-hunter-sr",
       "result": "matched",
       "name_score": 1,
@@ -1268,13 +1238,13 @@
     },
     {
       "id": "sheldon-point-and-seaplane",
-      "result": "unmatched",
+      "result": "matched",
       "name_score": 0,
       "flags": [
         {
-          "code": "code_name_mismatch",
-          "blocking": true,
-          "detail": "SXP is FAA \"NUNAM IQUA\" (NUNAM IQUA); input name is \"Sheldon Point & Seaplane\"."
+          "code": "owner_confirmed",
+          "blocking": false,
+          "detail": "Match confirmed by the owner on 2026-12-02."
         }
       ],
       "candidates": [
@@ -1873,57 +1843,10 @@
       ]
     },
     {
-      "id": "taylor-mountain-mine",
-      "result": "unmatched",
-      "name_score": 0,
-      "flags": [
-        {
-          "code": "code_name_mismatch",
-          "blocking": true,
-          "detail": "AK64 is FAA \"SCOOTERS\" (SKWENTNA); input name is \"Taylor Mountain Mine\"."
-        },
-        {
-          "code": "better_name_match",
-          "blocking": true,
-          "detail": "Name matches ATM \"TAYLOR MOUNTAIN\" better than AK64."
-        }
-      ],
-      "candidates": [
-        {
-          "dataset": "APT",
-          "key": "50708.06",
-          "code": "AK64",
-          "name": "SCOOTERS",
-          "city": "SKWENTNA",
-          "facility_type": "airport",
-          "score": 0,
-          "lat": 61.94842222,
-          "lon": -151.52418611
-        },
-        {
-          "dataset": "APT",
-          "key": "50753.",
-          "code": "ATM",
-          "name": "TAYLOR MOUNTAIN",
-          "city": "TAYLOR MOUNTAIN MINE",
-          "facility_type": "airport",
-          "score": 1,
-          "lat": 60.86777777,
-          "lon": -157.39194444
-        }
-      ]
-    },
-    {
       "id": "tazlina",
       "result": "matched",
       "name_score": 1,
-      "flags": [
-        {
-          "code": "study_area_far",
-          "blocking": true,
-          "detail": "233 nm from the middle of the other AF locations (most are within 58 nm). Confirm the study area."
-        }
-      ],
+      "flags": [],
       "candidates": [
         {
           "dataset": "APT",
@@ -1947,11 +1870,6 @@
           "code": "name_differs",
           "blocking": false,
           "detail": "Input \"Tazlina/Smokey Lake Seaplane\" vs FAA \"TAZLINA/SMOKEY LAKE\" (TAZLINA, seaplane base)."
-        },
-        {
-          "code": "study_area_far",
-          "blocking": true,
-          "detail": "234 nm from the middle of the other AF locations (most are within 58 nm). Confirm the study area."
         }
       ],
       "candidates": [
@@ -2365,19 +2283,6 @@
       ]
     },
     {
-      "id": "kvichak",
-      "result": "unmatched",
-      "name_score": null,
-      "flags": [
-        {
-          "code": "code_not_found",
-          "blocking": true,
-          "detail": "9Z7 is not in the current NASR airport, navaid, weather, communications or identifier data."
-        }
-      ],
-      "candidates": []
-    },
-    {
       "id": "levelock",
       "result": "matched",
       "name_score": 1,
@@ -2561,13 +2466,13 @@
     },
     {
       "id": "port-alsworth-natwick",
-      "result": "unmatched",
+      "result": "matched",
       "name_score": 0,
       "flags": [
         {
-          "code": "code_name_mismatch",
-          "blocking": true,
-          "detail": "AK51 is FAA \"BIG CREEK\" (KING SALMON); input name is \"Port Alsworth/Natwick\"."
+          "code": "owner_confirmed",
+          "blocking": false,
+          "detail": "Match confirmed by the owner on 2026-12-02."
         }
       ],
       "candidates": [
@@ -2808,42 +2713,6 @@
           "score": 1,
           "lat": 61.58320277,
           "lon": -144.42980277
-        }
-      ]
-    },
-    {
-      "id": "clearwater",
-      "result": "unmatched",
-      "name_score": null,
-      "flags": [
-        {
-          "code": "code_not_found",
-          "blocking": true,
-          "detail": "Z86 is not in the current NASR airport, navaid, weather, communications or identifier data."
-        }
-      ],
-      "candidates": [
-        {
-          "dataset": "APT",
-          "key": "50109.01",
-          "code": "Z84",
-          "name": "CLEAR",
-          "city": "CLEAR",
-          "facility_type": "airport",
-          "score": 0.75,
-          "lat": 64.30038888,
-          "lon": -149.11652777
-        },
-        {
-          "dataset": "APT",
-          "key": "50216.31",
-          "code": "2AK2",
-          "name": "CLEAR CREEK",
-          "city": "FAIRBANKS /FT WAINWRIGHT/",
-          "facility_type": "military_airfield",
-          "score": 0.75,
-          "lat": 64.45345861,
-          "lon": -147.56349194
         }
       ]
     },
@@ -3117,14 +2986,9 @@
     },
     {
       "id": "slana-duffys-tavern",
-      "result": "matched_with_notes",
+      "result": "matched",
       "name_score": 1,
       "flags": [
-        {
-          "code": "study_area_conflict",
-          "blocking": true,
-          "detail": "Input lists FC or AC."
-        },
         {
           "code": "name_differs",
           "blocking": false,
@@ -5368,15 +5232,9 @@
     },
     {
       "id": "chignik",
-      "result": "matched_with_notes",
+      "result": "matched",
       "name_score": 1,
-      "flags": [
-        {
-          "code": "study_area_conflict",
-          "blocking": true,
-          "detail": "Input lists AE or AI."
-        }
-      ],
+      "flags": [],
       "candidates": [
         {
           "dataset": "APT",
@@ -5400,11 +5258,6 @@
           "code": "name_differs",
           "blocking": false,
           "detail": "Input \"Chignik Bay Seaplane\" vs FAA \"CHIGNIK BAY\" (CHIGNIK, seaplane base)."
-        },
-        {
-          "code": "study_area_far",
-          "blocking": true,
-          "detail": "169 nm from the middle of the other AE locations (most are within 50 nm). Confirm the study area."
         }
       ],
       "candidates": [
@@ -5430,11 +5283,6 @@
           "code": "name_differs",
           "blocking": false,
           "detail": "Input \"Chignik Flats/Lagoon\" vs FAA \"CHIGNIK LAGOON\" (CHIGNIK LAGOON, airport)."
-        },
-        {
-          "code": "study_area_far",
-          "blocking": true,
-          "detail": "172 nm from the middle of the other AE locations (most are within 50 nm). Confirm the study area."
         }
       ],
       "candidates": [
@@ -5455,13 +5303,7 @@
       "id": "chignik-lake",
       "result": "matched",
       "name_score": 1,
-      "flags": [
-        {
-          "code": "study_area_far",
-          "blocking": true,
-          "detail": "181 nm from the middle of the other AE locations (most are within 50 nm). Confirm the study area."
-        }
-      ],
+      "flags": [],
       "candidates": [
         {
           "dataset": "APT",
@@ -6227,13 +6069,13 @@
     },
     {
       "id": "cordova",
-      "result": "matched_with_notes",
+      "result": "matched",
       "name_score": 1,
       "flags": [
         {
-          "code": "name_differs",
-          "blocking": true,
-          "detail": "Input \"Cordova\" vs FAA \"MERLE K (MUDHOLE) SMITH\" (CORDOVA, airport)."
+          "code": "owner_confirmed",
+          "blocking": false,
+          "detail": "Match confirmed by the owner on 2026-12-02."
         }
       ],
       "candidates": [
@@ -6635,13 +6477,13 @@
     },
     {
       "id": "galena",
-      "result": "matched_with_notes",
+      "result": "matched",
       "name_score": 1,
       "flags": [
         {
-          "code": "name_differs",
-          "blocking": true,
-          "detail": "Input \"Galena\" vs FAA \"EDWARD G PITKA SR\" (GALENA, airport)."
+          "code": "owner_confirmed",
+          "blocking": false,
+          "detail": "Match confirmed by the owner on 2026-12-02."
         }
       ],
       "candidates": [
@@ -6798,13 +6640,13 @@
     },
     {
       "id": "delta-junction-ft-greeley",
-      "result": "matched_with_notes",
+      "result": "matched",
       "name_score": 0.75,
       "flags": [
         {
-          "code": "name_differs",
-          "blocking": true,
-          "detail": "Input \"Delta Junction Ft. Greeley\" vs FAA \"ALLEN AAF\" (DELTA JUNCTION FT GREELY, military airfield)."
+          "code": "owner_confirmed",
+          "blocking": false,
+          "detail": "Match confirmed by the owner on 2026-12-02."
         }
       ],
       "candidates": [
@@ -6825,7 +6667,13 @@
       "id": "northway",
       "result": "matched",
       "name_score": 1,
-      "flags": [],
+      "flags": [
+        {
+          "code": "study_area_far",
+          "blocking": true,
+          "detail": "184 nm from the middle of the other FC locations (most are within 56 nm). Confirm the study area."
+        }
+      ],
       "candidates": [
         {
           "dataset": "APT",
@@ -6861,13 +6709,13 @@
     },
     {
       "id": "tanana",
-      "result": "matched_with_notes",
+      "result": "matched",
       "name_score": 1,
       "flags": [
         {
-          "code": "name_differs",
-          "blocking": true,
-          "detail": "Input \"Tanana\" vs FAA \"RALPH M CALHOUN MEML\" (TANANA, airport)."
+          "code": "owner_confirmed",
+          "blocking": false,
+          "detail": "Match confirmed by the owner on 2026-12-02."
         }
       ],
       "candidates": [
@@ -7152,13 +7000,13 @@
     },
     {
       "id": "kotzebue",
-      "result": "matched_with_notes",
+      "result": "matched",
       "name_score": 1,
       "flags": [
         {
-          "code": "name_differs",
-          "blocking": true,
-          "detail": "Input \"Kotzebue\" vs FAA \"RALPH WIEN MEML\" (KOTZEBUE, airport)."
+          "code": "owner_confirmed",
+          "blocking": false,
+          "detail": "Match confirmed by the owner on 2026-12-02."
         }
       ],
       "candidates": [
@@ -7385,13 +7233,13 @@
     },
     {
       "id": "barrow",
-      "result": "unmatched",
+      "result": "matched",
       "name_score": 0,
       "flags": [
         {
-          "code": "code_name_mismatch",
-          "blocking": true,
-          "detail": "BRW is FAA \"WILEY POST-WILL ROGERS MEML\" (UTQIAGVIK); input name is \"Barrow\"."
+          "code": "owner_confirmed",
+          "blocking": false,
+          "detail": "Match confirmed by the owner on 2026-12-02."
         }
       ],
       "candidates": [
@@ -7448,13 +7296,13 @@
     },
     {
       "id": "nuiqsut-2",
-      "result": "matched_with_notes",
+      "result": "matched",
       "name_score": 1,
       "flags": [
         {
-          "code": "name_differs",
-          "blocking": true,
-          "detail": "Input \"Nuiqsut\" vs FAA \"ALPINE AIRSTRIP\" (NUIQSUT, airport)."
+          "code": "owner_confirmed",
+          "blocking": false,
+          "detail": "Match confirmed by the owner on 2026-12-02."
         }
       ],
       "candidates": [
@@ -7542,15 +7390,9 @@
     },
     {
       "id": "healy-river",
-      "result": "matched_with_notes",
+      "result": "matched",
       "name_score": 1,
-      "flags": [
-        {
-          "code": "study_area_unassigned",
-          "blocking": true,
-          "detail": "No study area in input list."
-        }
-      ],
+      "flags": [],
       "candidates": [
         {
           "dataset": "APT",
@@ -7567,15 +7409,9 @@
     },
     {
       "id": "minchumina",
-      "result": "matched_with_notes",
+      "result": "matched",
       "name_score": 1,
-      "flags": [
-        {
-          "code": "study_area_unassigned",
-          "blocking": true,
-          "detail": "No study area in input list."
-        }
-      ],
+      "flags": [],
       "candidates": [
         {
           "dataset": "APT",
@@ -7592,15 +7428,9 @@
     },
     {
       "id": "shaktoolik",
-      "result": "matched_with_notes",
+      "result": "matched",
       "name_score": 1,
-      "flags": [
-        {
-          "code": "study_area_unassigned",
-          "blocking": true,
-          "detail": "No study area in input list."
-        }
-      ],
+      "flags": [],
       "candidates": [
         {
           "dataset": "APT",
@@ -7617,15 +7447,9 @@
     },
     {
       "id": "white-mountain",
-      "result": "matched_with_notes",
+      "result": "matched",
       "name_score": 1,
-      "flags": [
-        {
-          "code": "study_area_unassigned",
-          "blocking": true,
-          "detail": "No study area in input list."
-        }
-      ],
+      "flags": [],
       "candidates": [
         {
           "dataset": "APT",
@@ -7642,14 +7466,9 @@
     },
     {
       "id": "big-river-lakes",
-      "result": "matched_with_notes",
+      "result": "matched",
       "name_score": 1,
       "flags": [
-        {
-          "code": "study_area_unassigned",
-          "blocking": true,
-          "detail": "No study area in input list."
-        },
         {
           "code": "non_airport",
           "blocking": false,
@@ -7672,14 +7491,9 @@
     },
     {
       "id": "merrill-pass-west",
-      "result": "matched_with_notes",
+      "result": "matched",
       "name_score": 1,
       "flags": [
-        {
-          "code": "study_area_unassigned",
-          "blocking": true,
-          "detail": "No study area in input list."
-        },
         {
           "code": "non_airport",
           "blocking": false,

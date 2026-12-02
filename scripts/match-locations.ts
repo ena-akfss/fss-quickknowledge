@@ -296,7 +296,7 @@ for (const code of new Set(manual.map((m) => m.study_area).filter(Boolean) as st
   const dists = members.map(({ f }) => distanceNm(cLat, cLon, f!.lat, f!.lon));
   const limit = Math.max(150, 3 * median(dists));
   members.forEach(({ m }, i) => {
-    if (dists[i] > limit) report.find((r) => r.id === m.id)?.flags.push({
+    if (dists[i] > limit && !m.area_confirmed) report.find((r) => r.id === m.id)?.flags.push({
       code: "study_area_far", blocking: true,
       detail: `${Math.round(dists[i])} nm from the middle of the other ${code} locations (most are within ${Math.round(median(dists))} nm). Confirm the study area.`,
     });

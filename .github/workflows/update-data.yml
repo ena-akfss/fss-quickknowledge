@@ -1,10 +1,17 @@
-# Scheduled FAA data update. Proposes changes as a pull request for review;
-# it never publishes. If any step fails, nothing is committed and the site
-# keeps the last good data (pages show the data dates and a stale warning).
+# Daily FAA data check. Proposes changes as a pull request for review; it never publishes.
+# - NASR (every 28 days) and the Chart Supplement (every 56 days) are fetched for the edition
+#   in effect today.
+# - When the Chart Supplement edition (or the set of pages) changes, the per-location pages are
+#   split, zipped and attached to a GitHub Release "chart-supplement-<effective date>". The page
+#   index records that exact zip (name + sha256) so the deploy publishes exactly what was reviewed.
+# - Merging the PR deploys the site (see deploy.yml), which swaps in the new pages at the same
+#   charts/<location id>.pdf paths.
+# If any step fails, nothing is committed and the site keeps the last good data (pages show the
+# data dates and warn when the Chart Supplement edition has expired).
 name: Update FAA data
 on:
   schedule:
-    - cron: "17 14 * * 4" # Thursdays (NASR cycles start on Thursdays)
+    - cron: "17 14 * * *" # daily; editions take effect at 0901Z on their effective date
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,30 +24,53 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
-      - run: sudo apt-get update && sudo apt-get install -y poppler-utils unzip
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils unzip zip
       - run: npm ci
       - name: Download current NASR and Chart Supplement
         run: npx tsx scripts/fetch-faa.ts --out "$RUNNER_TEMP/faa"
-      - name: Extract and match
+      - name: Extract, match and split pages
         run: |
           mkdir -p "$RUNNER_TEMP/nasr" && unzip -q -o "$RUNNER_TEMP/faa/nasr.zip" -d "$RUNNER_TEMP/nasr"
           npm run data:nasr -- --dir "$RUNNER_TEMP/nasr" --source-url "$(jq -r .nasr_page "$RUNNER_TEMP/faa/fetch.json")"
-          npm run data:match
+          npm run data:match -- --all
           npm run data:charts -- --pdf "$RUNNER_TEMP/faa/cs_ak.pdf" --source-url "$(jq -r .cs_url "$RUNNER_TEMP/faa/fetch.json")" --split "$RUNNER_TEMP/charts"
           npm run validate
           npm run report
-      - name: Open a pull request if anything changed
+      - name: Store the pages as a release asset (only when they changed)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet; then echo "No changes."; exit 0; fi
+          IDX=data/generated/chart-supplement/index.json
+          if [ "$(jq -r '.edition.bundle // empty | .asset' $IDX)" != "" ]; then echo "Pages unchanged; keeping $(jq -r .edition.bundle.asset $IDX)."; exit 0; fi
+          EFF=$(jq -r .edition.effective $IDX); EXP=$(jq -r .edition.expires $IDX)
+          TAG="chart-supplement-$EFF"; ASSET="charts-$EFF-$(jq -r .edition.entries_hash $IDX | cut -c1-8).zip"
+          (cd "$RUNNER_TEMP/charts" && zip -q -X -r "$RUNNER_TEMP/$ASSET" .)
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --target "${{ github.event.repository.default_branch }}" \
+            --title "Chart Supplement Alaska $EFF" \
+            --notes "Per-location pages split from the FAA Chart Supplement Alaska, effective $EFF to $EXP (source: FAA, public). Used by the site deploy to publish charts/<location id>.pdf. Unofficial study aid. Not for operational use."
+          gh release upload "$TAG" "$RUNNER_TEMP/$ASSET" --clobber
+          SHA=$(sha256sum "$RUNNER_TEMP/$ASSET" | cut -d' ' -f1)
+          jq --arg t "$TAG" --arg a "$ASSET" --arg s "$SHA" '.edition.bundle = {tag: $t, asset: $a, sha256: $s}' $IDX > "$RUNNER_TEMP/idx.json" && mv "$RUNNER_TEMP/idx.json" $IDX
+      - name: Open a pull request if anything meaningful changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Ignore runs where only "checked on" dates moved.
+          if [ -z "$(git diff -U0 -- data reports | grep -E '^[+-]' | grep -vE '^(\+\+\+|---)' | grep -vE 'checked_on|generated_on|Generated 20')" ]; then echo "No changes."; exit 0; fi
+          IDX=data/generated/chart-supplement/index.json
+          EFF=$(jq -r .edition.effective $IDX); EXP=$(jq -r .edition.expires $IDX); PAGES=$(jq '.entries | length' $IDX)
           BRANCH="data/faa-$(date -u +%Y%m%d)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$BRANCH"
           git add data reports
-          git commit -m "Update FAA data ($(jq -r '.nasr_cycle + ", CS " + .cs_date' "$RUNNER_TEMP/faa/fetch.json"))"
+          git commit -m "FAA data update: NASR $(jq -r .nasr_cycle "$RUNNER_TEMP/faa/fetch.json"), Chart Supplement $EFF"
           git push -u origin "$BRANCH"
-          gh api "repos/${{ github.repository }}/pulls" -f title="FAA data update $(date -u +%Y-%m-%d)" \
-            -f head="$BRANCH" -f base="${{ github.event.repository.default_branch }}" \
-            -f body="Automated FAA data update. Review reports/review-report.md before merging."
+          printf '%s\n' \
+            "Automated FAA data update." "" \
+            "- NASR cycle: $(jq -r .nasr_cycle "$RUNNER_TEMP/faa/fetch.json")" \
+            "- Chart Supplement Alaska: effective $EFF to $EXP, $PAGES location pages ($(jq -r .edition.bundle.asset $IDX))" "" \
+            "Review \`reports/review-report.md\`. Merging deploys the site and replaces the Chart Supplement pages at the same paths." > "$RUNNER_TEMP/body.md"
+          gh pr create --base "${{ github.event.repository.default_branch }}" --head "$BRANCH" \
+            --title "FAA data update $(date -u +%Y-%m-%d) (Chart Supplement $EFF)" --body-file "$RUNNER_TEMP/body.md" \
+            || echo "::warning::Could not open the pull request. Allow GitHub Actions to create pull requests (Settings > Actions > General), or open one from branch $BRANCH."

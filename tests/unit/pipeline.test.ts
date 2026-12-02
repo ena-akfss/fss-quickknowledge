@@ -55,7 +55,8 @@ describe("chart supplement parsing", () => {
       "                CONTINUED ON NEXT PAGE",
     ),
     page("                CONTINUED FROM PRECEDING PAGE", "      more remarks", "   BOLD (A13) 30 ENE UTC–9(–8DT) N61º20.48´ W148º59.93´   ANCHORAGE"),
-    page('    WARREN "BUD" WOODS PALMER MUNI (PAQ)(PAAQ) 1 SE UTC–9(–8DT) N61º35.70´ W149º05.32´', "   (LHD) mentioned in a remark, not a header"),
+    page('    WARREN "BUD" WOODS PALMER MUNI (PAQ)(PAAQ) 1 SE UTC–9(–8DT) N61º35.70´ W149º05.32´', "   (LHD) mentioned in a remark, not a header",
+      "    MERLE K (MUDHOLE) SMITH (CDV)(PACV) 11 SE UTC–9(–8DT) N60º29.50´ W145º28.65´        ANCHORAGE"),
   ];
   const text = pages.join("\f") + "\f";
 
@@ -64,7 +65,8 @@ describe("chart supplement parsing", () => {
   });
   it("finds headers, wrapped longitudes and multi-page entries", () => {
     const e = parseEntries(splitPages(text));
-    expect(e.map((x) => x.faa_id)).toEqual(["ANC", "A13", "PAQ"]);
+    expect(e.map((x) => x.faa_id)).toEqual(["ANC", "A13", "PAQ", "CDV"]);
+    expect(e[3].name).toBe("MERLE K (MUDHOLE) SMITH"); // names can contain parentheses
     const anc = e[0];
     expect([anc.start_page, anc.end_page, anc.end_page_by_next_header]).toEqual([2, 3, 3]);
     expect(anc.icao_id).toBe("PANC");

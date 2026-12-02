@@ -15,7 +15,7 @@ export interface CsEntry {
   lon: number | null;
 }
 
-const HEADER = /^\s*([A-Z0-9"][A-Z0-9 .'’"\-–\/&]*?)\s+\(([A-Z0-9]{2,4})\)\s*(?:\(([A-Z0-9]{4})\))?.*?UTC/;
+const HEADER = /^\s*([A-Z0-9"][A-Z0-9 .'’"\-–\/&()]*?)\s+\(([A-Z0-9]{2,4})\)\s*(?:\(([A-Z0-9]{4})\))?.*?UTC/;
 const LAT = /([NS])(\d{1,2})º\s*([\d.]+)´/;
 const LON = /([EW])(\d{1,3})º\s*([\d.]+)´/;
 const CONT_NEXT = /CONTINUED ON NEXT PAGE/;

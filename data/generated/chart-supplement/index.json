@@ -6,8 +6,10 @@
     "source_url": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dafd/",
     "sha256": "d4aed0ef2830d732fb8033f2d200af110bd31819395c7d4199f07429b68cdbc2",
     "page_count": 533,
-    "directory_entries": 497,
-    "checked_on": "2026-12-01"
+    "directory_entries": 500,
+    "entries_hash": "c15e631e41a38fc5e76c3c756e906127244d68b1231cb04a7faadf5a23f4b6a8",
+    "bundle": null,
+    "checked_on": "2026-12-02"
   },
   "entries": {
     "adak-island": {
@@ -20,6 +22,39 @@
       "cs_lat": 51.8835,
       "cs_lon": -176.6425,
       "coord_diff_nm": 0.005
+    },
+    "akutan": {
+      "faa_id": "7AK",
+      "cs_name": "AKUTAN",
+      "start_page": 39,
+      "end_page": 39,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 54.144666666666666,
+      "cs_lon": -165.60416666666666,
+      "coord_diff_nm": 0.004
+    },
+    "atka": {
+      "faa_id": "AKA",
+      "cs_name": "ATKA",
+      "start_page": 61,
+      "end_page": 61,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 52.220666666666666,
+      "cs_lon": -174.20616666666666,
+      "coord_diff_nm": 0.005
+    },
+    "bear-lake-johnsons-landing": {
+      "faa_id": "Z52",
+      "cs_name": "JOHNSONS LANDING",
+      "start_page": 65,
+      "end_page": 65,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 56.03666666666667,
+      "cs_lon": -160.26616666666666,
+      "coord_diff_nm": 0.002
     },
     "cape-sarichef": {
       "faa_id": "26AK",
@@ -43,6 +78,17 @@
       "cs_lon": 173.1755,
       "coord_diff_nm": 0.003
     },
+    "cold-bay": {
+      "faa_id": "CDB",
+      "cs_name": "COLD BAY",
+      "start_page": 94,
+      "end_page": 94,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 55.206,
+      "cs_lon": -162.72633333333334,
+      "coord_diff_nm": 0.006
+    },
     "eareckson-as-shemya": {
       "faa_id": "SYA",
       "cs_name": "EARECKSON AS",
@@ -53,6 +99,402 @@
       "cs_lat": 52.71233333333333,
       "cs_lon": 174.11366666666666,
       "coord_diff_nm": 0.005
+    },
+    "false-pass": {
+      "faa_id": "KFP",
+      "cs_name": "FALSE PASS",
+      "start_page": 119,
+      "end_page": 119,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 54.847833333333334,
+      "cs_lon": -163.40716666666665,
+      "coord_diff_nm": 0.003
+    },
+    "herendeen-bay": {
+      "faa_id": "AK33",
+      "cs_name": "HERENDEEN BAY",
+      "start_page": 133,
+      "end_page": 133,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 55.80133333333333,
+      "cs_lon": -160.89933333333335,
+      "coord_diff_nm": 0.005
+    },
+    "king-cove": {
+      "faa_id": "KVC",
+      "cs_name": "KING COVE",
+      "start_page": 159,
+      "end_page": 159,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 55.11633333333333,
+      "cs_lon": -162.2665,
+      "coord_diff_nm": 0.003
+    },
+    "nelson-lagoon": {
+      "faa_id": "OUL",
+      "cs_name": "NELSON LAGOON",
+      "start_page": 194,
+      "end_page": 194,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 56.0075,
+      "cs_lon": -161.16033333333334,
+      "coord_diff_nm": 0.002
+    },
+    "nikolski-as": {
+      "faa_id": "IKO",
+      "cs_name": "NIKOLSKI AS",
+      "start_page": 197,
+      "end_page": 197,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 52.9415,
+      "cs_lon": -168.849,
+      "coord_diff_nm": 0.003
+    },
+    "perryville": {
+      "faa_id": "PEV",
+      "cs_name": "PERRYVILLE",
+      "start_page": 213,
+      "end_page": 213,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 55.906666666666666,
+      "cs_lon": -159.16083333333333,
+      "coord_diff_nm": 0.003
+    },
+    "port-moller": {
+      "faa_id": "1AK3",
+      "cs_name": "PORT MOLLER",
+      "start_page": 94,
+      "end_page": 94,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 56.006,
+      "cs_lon": -160.56083333333333,
+      "coord_diff_nm": 0.002
+    },
+    "st-george": {
+      "faa_id": "PBV",
+      "cs_name": "ST GEORGE",
+      "start_page": 230,
+      "end_page": 230,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 56.577333333333335,
+      "cs_lon": -169.66366666666667,
+      "coord_diff_nm": 0.002
+    },
+    "st-paul-island": {
+      "faa_id": "SNP",
+      "cs_name": "ST PAUL ISLAND",
+      "start_page": 232,
+      "end_page": 232,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 57.166333333333334,
+      "cs_lon": -170.2225,
+      "coord_diff_nm": 0.002
+    },
+    "sand-point": {
+      "faa_id": "SDP",
+      "cs_name": "SAND POINT",
+      "start_page": 233,
+      "end_page": 233,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 55.31366666666667,
+      "cs_lon": -160.5215,
+      "coord_diff_nm": 0.003
+    },
+    "squaw-harbor-seaplane": {
+      "faa_id": "36H",
+      "cs_name": "SQUAW HARBOR SPB",
+      "start_page": 248,
+      "end_page": 248,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 55.233333333333334,
+      "cs_lon": -160.552,
+      "coord_diff_nm": 0.001
+    },
+    "unalaska-dutch-harbor": {
+      "faa_id": "DUT",
+      "cs_name": "UNALASKA",
+      "start_page": 273,
+      "end_page": 273,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 53.899,
+      "cs_lon": -166.545,
+      "coord_diff_nm": 0.003
+    },
+    "akiachak": {
+      "faa_id": "Z13",
+      "cs_name": "AKIACHAK",
+      "start_page": 37,
+      "end_page": 37,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.913833333333336,
+      "cs_lon": -161.49333333333334,
+      "coord_diff_nm": 0.001
+    },
+    "akiachak-seaplane-base": {
+      "faa_id": "KKI",
+      "cs_name": "AKIACHAK SPB",
+      "start_page": 38,
+      "end_page": 38,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.907833333333336,
+      "cs_lon": -161.435,
+      "coord_diff_nm": 0.003
+    },
+    "akiak": {
+      "faa_id": "AKI",
+      "cs_name": "AKIAK",
+      "start_page": 38,
+      "end_page": 38,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.902833333333334,
+      "cs_lon": -161.23066666666668,
+      "coord_diff_nm": 0.005
+    },
+    "alakanuk": {
+      "faa_id": "AUK",
+      "cs_name": "ALAKANUK",
+      "start_page": 39,
+      "end_page": 39,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.683,
+      "cs_lon": -164.72216666666668,
+      "coord_diff_nm": 0.003
+    },
+    "atmautluak": {
+      "faa_id": "4A2",
+      "cs_name": "ATMAUTLUAK",
+      "start_page": 62,
+      "end_page": 62,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.86783333333333,
+      "cs_lon": -162.27433333333335,
+      "coord_diff_nm": 0.003
+    },
+    "bethel": {
+      "faa_id": "BET",
+      "cs_name": "BETHEL",
+      "start_page": 68,
+      "end_page": 68,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.7785,
+      "cs_lon": -161.83716666666666,
+      "coord_diff_nm": 0.003
+    },
+    "bethel-seaplane": {
+      "faa_id": "Z59",
+      "cs_name": "BETHEL SPB",
+      "start_page": 68,
+      "end_page": 68,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.782,
+      "cs_lon": -161.74316666666667,
+      "coord_diff_nm": 0.002
+    },
+    "hangar-lake-seaplane": {
+      "faa_id": "Z58",
+      "cs_name": "HANGAR LAKE SPB",
+      "start_page": 69,
+      "end_page": 69,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.8045,
+      "cs_lon": -161.72066666666666,
+      "coord_diff_nm": 0.001
+    },
+    "cape-newenham-lrrs": {
+      "faa_id": "EHM",
+      "cs_name": "CAPE NEWENHAM LRRS",
+      "start_page": 80,
+      "end_page": 80,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 58.64816666666667,
+      "cs_lon": -162.06383333333332,
+      "coord_diff_nm": 0.001
+    },
+    "cape-romanzof-lrrs": {
+      "faa_id": "CZF",
+      "cs_name": "CAPE ROMANZOF LRRS",
+      "start_page": 81,
+      "end_page": 81,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.781,
+      "cs_lon": -166.0395,
+      "coord_diff_nm": 0.002
+    },
+    "chefornak": {
+      "faa_id": "CFK",
+      "cs_name": "CHEFORNAK",
+      "start_page": 85,
+      "end_page": 85,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.136833333333335,
+      "cs_lon": -164.279,
+      "coord_diff_nm": 0.003
+    },
+    "chevak": {
+      "faa_id": "VAK",
+      "cs_name": "CHEVAK",
+      "start_page": 86,
+      "end_page": 86,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.54083333333333,
+      "cs_lon": -165.60083333333333,
+      "coord_diff_nm": 0.002
+    },
+    "eek": {
+      "faa_id": "EEK",
+      "cs_name": "EEK",
+      "start_page": 107,
+      "end_page": 107,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.21366666666667,
+      "cs_lon": -162.04383333333334,
+      "coord_diff_nm": 0.002
+    },
+    "emmonak": {
+      "faa_id": "ENM",
+      "cs_name": "EMMONAK",
+      "start_page": 113,
+      "end_page": 113,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.78616666666667,
+      "cs_lon": -164.49083333333334,
+      "coord_diff_nm": 0.003
+    },
+    "goodnews": {
+      "faa_id": "GNU",
+      "cs_name": "GOODNEWS",
+      "start_page": 127,
+      "end_page": 127,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.11783333333333,
+      "cs_lon": -161.57366666666667,
+      "coord_diff_nm": 0.002
+    },
+    "hooper-bay": {
+      "faa_id": "HPB",
+      "cs_name": "HOOPER BAY",
+      "start_page": 138,
+      "end_page": 138,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.523833333333336,
+      "cs_lon": -166.14666666666668,
+      "coord_diff_nm": 0.003
+    },
+    "kalskag": {
+      "faa_id": "KLG",
+      "cs_name": "KALSKAG",
+      "start_page": 149,
+      "end_page": 149,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.536,
+      "cs_lon": -160.34566666666666,
+      "coord_diff_nm": 0.003
+    },
+    "kasigluk": {
+      "faa_id": "Z09",
+      "cs_name": "KASIGLUK",
+      "start_page": 152,
+      "end_page": 152,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.873333333333335,
+      "cs_lon": -162.52433333333335,
+      "coord_diff_nm": 0.001
+    },
+    "kipnuk": {
+      "faa_id": "IIK",
+      "cs_name": "KIPNUK",
+      "start_page": 161,
+      "end_page": 161,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.931666666666665,
+      "cs_lon": -164.02816666666666,
+      "coord_diff_nm": 0.004
+    },
+    "kongiganak": {
+      "faa_id": "DUY",
+      "cs_name": "KONGIGANAK",
+      "start_page": 167,
+      "end_page": 167,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.961666666666666,
+      "cs_lon": -162.88066666666666,
+      "coord_diff_nm": 0.003
+    },
+    "kotlik": {
+      "faa_id": "2A9",
+      "cs_name": "KOTLIK",
+      "start_page": 167,
+      "end_page": 167,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 63.03066666666667,
+      "cs_lon": -163.53266666666667,
+      "coord_diff_nm": 0.005
+    },
+    "kwethluk": {
+      "faa_id": "KWT",
+      "cs_name": "KWETHLUK",
+      "start_page": 171,
+      "end_page": 171,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.790333333333336,
+      "cs_lon": -161.44366666666667,
+      "coord_diff_nm": 0.001
+    },
+    "kwigillingok": {
+      "faa_id": "GGV",
+      "cs_name": "KWIGILLINGOK",
+      "start_page": 171,
+      "end_page": 171,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.87566666666667,
+      "cs_lon": -163.16816666666668,
+      "coord_diff_nm": 0.003
+    },
+    "marshall-don-hunter-sr": {
+      "faa_id": "MDM",
+      "cs_name": "MARSHALL DON HUNTER SR",
+      "start_page": 180,
+      "end_page": 180,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.86416666666667,
+      "cs_lon": -162.02616666666665,
+      "coord_diff_nm": 0.002
     },
     "mekoryuk": {
       "faa_id": "MYU",
@@ -65,6 +507,50 @@
       "cs_lon": -166.27016666666665,
       "coord_diff_nm": 0.003
     },
+    "mountain-village": {
+      "faa_id": "MOU",
+      "cs_name": "MOUNTAIN VILLAGE",
+      "start_page": 190,
+      "end_page": 190,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.094833333333334,
+      "cs_lon": -163.68283333333332,
+      "coord_diff_nm": 0.003
+    },
+    "napakiak": {
+      "faa_id": "WNA",
+      "cs_name": "NAPAKIAK",
+      "start_page": 193,
+      "end_page": 193,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.690333333333335,
+      "cs_lon": -161.9785,
+      "coord_diff_nm": 0
+    },
+    "napaskiak-airport-and-seaplane": {
+      "faa_id": "PKA",
+      "cs_name": "NAPASKIAK",
+      "start_page": 193,
+      "end_page": 193,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.70283333333333,
+      "cs_lon": -161.77833333333334,
+      "coord_diff_nm": 0.005
+    },
+    "nightmute": {
+      "faa_id": "IGT",
+      "cs_name": "NIGHTMUTE",
+      "start_page": 196,
+      "end_page": 196,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.469166666666666,
+      "cs_lon": -164.704,
+      "coord_diff_nm": 0.001
+    },
     "nunapitchuk-and-seaplane": {
       "faa_id": "16A",
       "cs_name": "NUNAPITCHUK",
@@ -75,6 +561,171 @@
       "cs_lat": 60.906,
       "cs_lon": -162.44066666666666,
       "coord_diff_nm": 0.002
+    },
+    "pilot-station": {
+      "faa_id": "0AK",
+      "cs_name": "PILOT STATION",
+      "start_page": 216,
+      "end_page": 216,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.9615,
+      "cs_lon": -162.94233333333332,
+      "coord_diff_nm": 0.002
+    },
+    "platinum": {
+      "faa_id": "PTU",
+      "cs_name": "PLATINUM",
+      "start_page": 217,
+      "end_page": 217,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.017833333333336,
+      "cs_lon": -161.82716666666667,
+      "coord_diff_nm": 0.001
+    },
+    "quinhagak": {
+      "faa_id": "AQH",
+      "cs_name": "QUINHAGAK",
+      "start_page": 226,
+      "end_page": 226,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.75516666666667,
+      "cs_lon": -161.84533333333334,
+      "coord_diff_nm": 0.005
+    },
+    "russian-mission-kako": {
+      "faa_id": "9AK2",
+      "cs_name": "KAKO",
+      "start_page": 229,
+      "end_page": 229,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.899,
+      "cs_lon": -161.43966666666665,
+      "coord_diff_nm": 0.002
+    },
+    "russian-mission-and-seaplane": {
+      "faa_id": "RSH",
+      "cs_name": "RUSSIAN MISSION",
+      "start_page": 229,
+      "end_page": 229,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.77483333333333,
+      "cs_lon": -161.31933333333333,
+      "coord_diff_nm": 0.004
+    },
+    "st-marys": {
+      "faa_id": "KSM",
+      "cs_name": "ST MARY'S",
+      "start_page": 231,
+      "end_page": 231,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.060833333333335,
+      "cs_lon": -163.30183333333332,
+      "coord_diff_nm": 0.001
+    },
+    "scammon-bay-and-seaplane": {
+      "faa_id": "SCM",
+      "cs_name": "SCAMMON BAY",
+      "start_page": 234,
+      "end_page": 234,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.8445,
+      "cs_lon": -165.57383333333334,
+      "coord_diff_nm": 0.003
+    },
+    "sheldon-point-and-seaplane": {
+      "faa_id": "SXP",
+      "cs_name": "NUNAM IQUA",
+      "start_page": 205,
+      "end_page": 205,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.52033333333333,
+      "cs_lon": -164.84766666666667,
+      "coord_diff_nm": 0.005
+    },
+    "toksook-bay": {
+      "faa_id": "OOK",
+      "cs_name": "TOKSOOK BAY",
+      "start_page": 265,
+      "end_page": 265,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.541333333333334,
+      "cs_lon": -165.08716666666666,
+      "coord_diff_nm": 0.001
+    },
+    "tuluksak": {
+      "faa_id": "TLT",
+      "cs_name": "TULUKSAK",
+      "start_page": 267,
+      "end_page": 267,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.087666666666664,
+      "cs_lon": -160.92333333333335,
+      "coord_diff_nm": 0.004
+    },
+    "tuntutuliak": {
+      "faa_id": "A61",
+      "cs_name": "TUNTUTULIAK",
+      "start_page": 267,
+      "end_page": 267,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.351166666666664,
+      "cs_lon": -162.65466666666666,
+      "coord_diff_nm": 0.004
+    },
+    "tuntutuliak-seaplane": {
+      "faa_id": "Z20",
+      "cs_name": "TUNTUTULIAK SPB",
+      "start_page": 268,
+      "end_page": 268,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.3415,
+      "cs_lon": -162.66566666666665,
+      "coord_diff_nm": 0.003
+    },
+    "tununak": {
+      "faa_id": "4KA",
+      "cs_name": "TUNUNAK",
+      "start_page": 268,
+      "end_page": 268,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.5695,
+      "cs_lon": -165.24633333333333,
+      "coord_diff_nm": 0.002
+    },
+    "mcgrath": {
+      "faa_id": "MCG",
+      "cs_name": "MC GRATH",
+      "start_page": 181,
+      "end_page": 181,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.95283333333333,
+      "cs_lon": -155.607,
+      "coord_diff_nm": 0.003
+    },
+    "mcgrath-seaplane": {
+      "faa_id": "16Z",
+      "cs_name": "MC GRATH SPB",
+      "start_page": 182,
+      "end_page": 182,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.958,
+      "cs_lon": -155.59316666666666,
+      "coord_diff_nm": 0.001
     },
     "aniak": {
       "faa_id": "ANI",
@@ -87,6 +738,325 @@
       "cs_lon": -159.54533333333333,
       "coord_diff_nm": 0.004
     },
+    "anvik": {
+      "faa_id": "ANV",
+      "cs_name": "ANVIK",
+      "start_page": 59,
+      "end_page": 59,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.647333333333336,
+      "cs_lon": -160.19,
+      "coord_diff_nm": 0.002
+    },
+    "anvik-seaplane": {
+      "faa_id": "K40",
+      "cs_name": "ANVIK SPB",
+      "start_page": 60,
+      "end_page": 60,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.656166666666664,
+      "cs_lon": -160.2055,
+      "coord_diff_nm": 0.004
+    },
+    "chuathbaluk": {
+      "faa_id": "9A3",
+      "cs_name": "CHUATHBALUK",
+      "start_page": 90,
+      "end_page": 90,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.579,
+      "cs_lon": -159.21566666666666,
+      "coord_diff_nm": 0.003
+    },
+    "crooked-creek": {
+      "faa_id": "CJX",
+      "cs_name": "CROOKED CREEK",
+      "start_page": 100,
+      "end_page": 100,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.87116666666667,
+      "cs_lon": -158.138,
+      "coord_diff_nm": 0.003
+    },
+    "farewell": {
+      "faa_id": "0AA4",
+      "cs_name": "FAREWELL",
+      "start_page": 119,
+      "end_page": 120,
+      "pages": 2,
+      "methods_agree": true,
+      "cs_lat": 62.509166666666665,
+      "cs_lon": -153.89066666666668,
+      "coord_diff_nm": 0.001
+    },
+    "farewell-lake-spb": {
+      "faa_id": "FKK",
+      "cs_name": "FAREWELL LAKE SPB",
+      "start_page": 120,
+      "end_page": 120,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.5425,
+      "cs_lon": -153.6225,
+      "coord_diff_nm": 0.003
+    },
+    "farewell-lake-tin-creek": {
+      "faa_id": "TNW",
+      "cs_name": "TIN CREEK",
+      "start_page": 120,
+      "end_page": 120,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.53216666666667,
+      "cs_lon": -153.61283333333333,
+      "coord_diff_nm": 0.003
+    },
+    "flat": {
+      "faa_id": "FLT",
+      "cs_name": "FLAT",
+      "start_page": 121,
+      "end_page": 121,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.45283333333333,
+      "cs_lon": -157.98666666666668,
+      "coord_diff_nm": 0.004
+    },
+    "grayling": {
+      "faa_id": "KGX",
+      "cs_name": "GRAYLING",
+      "start_page": 128,
+      "end_page": 128,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.89216666666667,
+      "cs_lon": -160.06633333333335,
+      "coord_diff_nm": 0.005
+    },
+    "holy-cross": {
+      "faa_id": "HCA",
+      "cs_name": "HOLY CROSS",
+      "start_page": 134,
+      "end_page": 134,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.18833333333333,
+      "cs_lon": -159.775,
+      "coord_diff_nm": 0.002
+    },
+    "lime-village": {
+      "faa_id": "2AK",
+      "cs_name": "LIME VILLAGE",
+      "start_page": 177,
+      "end_page": 177,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.35916666666667,
+      "cs_lon": -155.44033333333334,
+      "coord_diff_nm": 0.003
+    },
+    "nixon-fork-mine": {
+      "faa_id": "AK40",
+      "cs_name": "NIXON FORK MINE",
+      "start_page": 182,
+      "end_page": 182,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 63.229166666666664,
+      "cs_lon": -154.76033333333334,
+      "coord_diff_nm": 0.001
+    },
+    "nikolai": {
+      "faa_id": "FSP",
+      "cs_name": "NIKOLAI",
+      "start_page": 197,
+      "end_page": 197,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 63.0185,
+      "cs_lon": -154.3585,
+      "coord_diff_nm": 0.004
+    },
+    "ophir": {
+      "faa_id": "Z17",
+      "cs_name": "OPHIR",
+      "start_page": 207,
+      "end_page": 207,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 63.146,
+      "cs_lon": -156.52883333333332,
+      "coord_diff_nm": 0.005
+    },
+    "red-devil": {
+      "faa_id": "RDV",
+      "cs_name": "RED DEVIL",
+      "start_page": 228,
+      "end_page": 228,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.788,
+      "cs_lon": -157.35033333333334,
+      "coord_diff_nm": 0.004
+    },
+    "shageluk": {
+      "faa_id": "SHX",
+      "cs_name": "SHAGELUK",
+      "start_page": 238,
+      "end_page": 238,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.69233333333333,
+      "cs_lon": -159.56916666666666,
+      "coord_diff_nm": 0.002
+    },
+    "sleetmute": {
+      "faa_id": "SLQ",
+      "cs_name": "SLEETMUTE",
+      "start_page": 245,
+      "end_page": 245,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.7005,
+      "cs_lon": -157.16583333333332,
+      "coord_diff_nm": 0.001
+    },
+    "sparrevohn-lrrs": {
+      "faa_id": "SVW",
+      "cs_name": "SPARREVOHN LRRS",
+      "start_page": 247,
+      "end_page": 248,
+      "pages": 2,
+      "methods_agree": true,
+      "cs_lat": 61.097166666666666,
+      "cs_lon": -155.57483333333334,
+      "coord_diff_nm": 0.003
+    },
+    "stony-river-2": {
+      "faa_id": "SRV",
+      "cs_name": "STONY RIVER 2",
+      "start_page": 250,
+      "end_page": 250,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.789833333333334,
+      "cs_lon": -156.5885,
+      "coord_diff_nm": 0.005
+    },
+    "tatalina-lrrs": {
+      "faa_id": "TLJ",
+      "cs_name": "TATALINA LRRS",
+      "start_page": 256,
+      "end_page": 256,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.89483333333333,
+      "cs_lon": -155.978,
+      "coord_diff_nm": 0.005
+    },
+    "tatitna": {
+      "faa_id": "8KA",
+      "cs_name": "TATITNA",
+      "start_page": 258,
+      "end_page": 258,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.29333333333334,
+      "cs_lon": -153.362,
+      "coord_diff_nm": 0.003
+    },
+    "tazlina": {
+      "faa_id": "Z14",
+      "cs_name": "TAZLINA",
+      "start_page": 259,
+      "end_page": 259,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.06483333333333,
+      "cs_lon": -146.4605,
+      "coord_diff_nm": 0.003
+    },
+    "tazlina-smokey-lake-seaplane": {
+      "faa_id": "5AK",
+      "cs_name": "TAZLINA/SMOKEY LAKE SPB",
+      "start_page": 260,
+      "end_page": 260,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.0635,
+      "cs_lon": -146.4495,
+      "coord_diff_nm": 0.003
+    },
+    "telida": {
+      "faa_id": "2K5",
+      "cs_name": "TELIDA",
+      "start_page": 260,
+      "end_page": 260,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 63.379,
+      "cs_lon": -153.28416666666666,
+      "coord_diff_nm": 0.002
+    },
+    "yankee-creek": {
+      "faa_id": "A77",
+      "cs_name": "YANKEE CREEK 2",
+      "start_page": 293,
+      "end_page": 293,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 63.00183333333333,
+      "cs_lon": -156.36733333333333,
+      "coord_diff_nm": 0.002
+    },
+    "aleknagik-mission-school": {
+      "faa_id": "4AK7",
+      "cs_name": "ALEKNAGIK MISSION STRIP",
+      "start_page": 40,
+      "end_page": 40,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.281,
+      "cs_lon": -158.59716666666668,
+      "coord_diff_nm": 0.005
+    },
+    "aleknagik-seaplane": {
+      "faa_id": "Z33",
+      "cs_name": "ALEKNAGIK SPB",
+      "start_page": 40,
+      "end_page": 40,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.274,
+      "cs_lon": -158.62366666666668,
+      "coord_diff_nm": 0.003
+    },
+    "aleknagik-new": {
+      "faa_id": "5A8",
+      "cs_name": "ALEKNAGIK /NEW",
+      "start_page": 40,
+      "end_page": 40,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.2825,
+      "cs_lon": -158.61783333333332,
+      "coord_diff_nm": 0.003
+    },
+    "big-mountain": {
+      "faa_id": "37AK",
+      "cs_name": "BIG MOUNTAIN",
+      "start_page": 71,
+      "end_page": 71,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.36116666666667,
+      "cs_lon": -155.25883333333334,
+      "coord_diff_nm": 0.005
+    },
     "clarks-point": {
       "faa_id": "CLP",
       "cs_name": "CLARKS POINT",
@@ -98,6 +1068,127 @@
       "cs_lon": -158.52933333333334,
       "coord_diff_nm": 0.002
     },
+    "dillingham": {
+      "faa_id": "DLG",
+      "cs_name": "DILLINGHAM",
+      "start_page": 103,
+      "end_page": 103,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.044666666666664,
+      "cs_lon": -158.5055,
+      "coord_diff_nm": 0
+    },
+    "egegik": {
+      "faa_id": "EII",
+      "cs_name": "EGEGIK",
+      "start_page": 107,
+      "end_page": 107,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 58.1855,
+      "cs_lon": -157.3755,
+      "coord_diff_nm": 0.002
+    },
+    "ekuk": {
+      "faa_id": "KKU",
+      "cs_name": "EKUK",
+      "start_page": 109,
+      "end_page": 109,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 58.811166666666665,
+      "cs_lon": -158.55883333333333,
+      "coord_diff_nm": 0.002
+    },
+    "ekwok": {
+      "faa_id": "KEK",
+      "cs_name": "EKWOK",
+      "start_page": 109,
+      "end_page": 109,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.356833333333334,
+      "cs_lon": -157.47116666666668,
+      "coord_diff_nm": 0.001
+    },
+    "fort-jensen": {
+      "faa_id": "AK60",
+      "cs_name": "FORT JENSEN",
+      "start_page": 145,
+      "end_page": 145,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 57.88516666666666,
+      "cs_lon": -157.09683333333334,
+      "coord_diff_nm": 0.004
+    },
+    "igiugig": {
+      "faa_id": "IGG",
+      "cs_name": "IGIUGIG",
+      "start_page": 143,
+      "end_page": 143,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.324,
+      "cs_lon": -155.90183333333334,
+      "coord_diff_nm": 0.003
+    },
+    "iliamna": {
+      "faa_id": "ILI",
+      "cs_name": "ILIAMNA",
+      "start_page": 143,
+      "end_page": 144,
+      "pages": 2,
+      "methods_agree": true,
+      "cs_lat": 59.7555,
+      "cs_lon": -154.91783333333333,
+      "coord_diff_nm": 0.005
+    },
+    "katmai-national-park-lake-brooks-seaplane": {
+      "faa_id": "5Z9",
+      "cs_name": "LAKE BROOKS SPB",
+      "start_page": 153,
+      "end_page": 153,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 58.554833333333335,
+      "cs_lon": -155.77733333333333,
+      "coord_diff_nm": 0.002
+    },
+    "king-salmon-and-seaplane": {
+      "faa_id": "AKN",
+      "cs_name": "KING SALMON",
+      "start_page": 160,
+      "end_page": 160,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 58.6765,
+      "cs_lon": -156.64866666666666,
+      "coord_diff_nm": 0.001
+    },
+    "kokhanok": {
+      "faa_id": "9K2",
+      "cs_name": "KOKHANOK",
+      "start_page": 166,
+      "end_page": 166,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.43333333333333,
+      "cs_lon": -154.80266666666665,
+      "coord_diff_nm": 0.004
+    },
+    "koliganek": {
+      "faa_id": "JZZ",
+      "cs_name": "KOLIGANEK",
+      "start_page": 166,
+      "end_page": 166,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.72683333333333,
+      "cs_lon": -157.26033333333334,
+      "coord_diff_nm": 0.006
+    },
     "kulik-lake": {
       "faa_id": "LKK",
       "cs_name": "KULIK LAKE",
@@ -108,6 +1199,391 @@
       "cs_lat": 58.965,
       "cs_lon": -155.09566666666666,
       "coord_diff_nm": 0.002
+    },
+    "levelock": {
+      "faa_id": "9Z8",
+      "cs_name": "LEVELOCK",
+      "start_page": 177,
+      "end_page": 177,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.12716666666667,
+      "cs_lon": -156.85983333333334,
+      "coord_diff_nm": 0.005
+    },
+    "manokotak": {
+      "faa_id": "MBA",
+      "cs_name": "MANOKOTAK",
+      "start_page": 179,
+      "end_page": 179,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 58.932,
+      "cs_lon": -158.90183333333334,
+      "coord_diff_nm": 0.004
+    },
+    "nakeen": {
+      "faa_id": "76Z",
+      "cs_name": "NAKEEN",
+      "start_page": 191,
+      "end_page": 191,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 58.92766666666667,
+      "cs_lon": -157.04716666666667,
+      "coord_diff_nm": 0.004
+    },
+    "naknek-and-seaplane": {
+      "faa_id": "5NK",
+      "cs_name": "NAKNEK",
+      "start_page": 191,
+      "end_page": 191,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 58.73466666666667,
+      "cs_lon": -157.02516666666668,
+      "coord_diff_nm": 0.001
+    },
+    "new-stuyahok": {
+      "faa_id": "KNW",
+      "cs_name": "NEW STUYAHOK",
+      "start_page": 195,
+      "end_page": 195,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.4515,
+      "cs_lon": -157.37316666666666,
+      "coord_diff_nm": 0.002
+    },
+    "nondalton": {
+      "faa_id": "5NN",
+      "cs_name": "NONDALTON",
+      "start_page": 200,
+      "end_page": 200,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.98016666666667,
+      "cs_lon": -154.83916666666667,
+      "coord_diff_nm": 0.004
+    },
+    "nushagak": {
+      "faa_id": "AK21",
+      "cs_name": "NUSHAGAK",
+      "start_page": 104,
+      "end_page": 104,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.132666666666665,
+      "cs_lon": -157.77716666666666,
+      "coord_diff_nm": 0.005
+    },
+    "pedro-bay": {
+      "faa_id": "4K0",
+      "cs_name": "PEDRO BAY",
+      "start_page": 212,
+      "end_page": 212,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.797,
+      "cs_lon": -154.13,
+      "coord_diff_nm": 0.003
+    },
+    "pilot-point": {
+      "faa_id": "PNP",
+      "cs_name": "PILOT POINT",
+      "start_page": 215,
+      "end_page": 215,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 57.580333333333336,
+      "cs_lon": -157.572,
+      "coord_diff_nm": 0.003
+    },
+    "port-alsworth-natwick": {
+      "faa_id": "05K",
+      "cs_name": "WILDER RUNWAY",
+      "start_page": 220,
+      "end_page": 220,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.1985,
+      "cs_lon": -154.323,
+      "coord_diff_nm": 0.002
+    },
+    "port-heiden": {
+      "faa_id": "PTH",
+      "cs_name": "PORT HEIDEN",
+      "start_page": 222,
+      "end_page": 222,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 56.95916666666667,
+      "cs_lon": -158.63333333333333,
+      "coord_diff_nm": 0.004
+    },
+    "portage-creek": {
+      "faa_id": "A14",
+      "cs_name": "PORTAGE CREEK",
+      "start_page": 224,
+      "end_page": 224,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 58.9065,
+      "cs_lon": -157.71116666666666,
+      "coord_diff_nm": 0.002
+    },
+    "shannons-pond-seaplane": {
+      "faa_id": "AA15",
+      "cs_name": "SHANNONS POND SPB",
+      "start_page": 104,
+      "end_page": 104,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.059,
+      "cs_lon": -158.57716666666667,
+      "coord_diff_nm": 0.002
+    },
+    "south-naknek-nr-2": {
+      "faa_id": "WSN",
+      "cs_name": "SOUTH NAKNEK NR 2",
+      "start_page": 247,
+      "end_page": 247,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 58.70216666666666,
+      "cs_lon": -157.00266666666667,
+      "coord_diff_nm": 0.006
+    },
+    "tibbetts": {
+      "faa_id": "4AK9",
+      "cs_name": "TIBBETTS",
+      "start_page": 192,
+      "end_page": 192,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 58.73433333333333,
+      "cs_lon": -157.00716666666668,
+      "coord_diff_nm": 0.004
+    },
+    "togiak-village": {
+      "faa_id": "TOG",
+      "cs_name": "TOGIAK",
+      "start_page": 264,
+      "end_page": 264,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.0535,
+      "cs_lon": -160.39683333333332,
+      "coord_diff_nm": 0.004
+    },
+    "twin-hills": {
+      "faa_id": "A63",
+      "cs_name": "TWIN HILLS",
+      "start_page": 269,
+      "end_page": 269,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.0745,
+      "cs_lon": -160.275,
+      "coord_diff_nm": 0.002
+    },
+    "ugashik-bay": {
+      "faa_id": "UGB",
+      "cs_name": "UGASHIK BAY",
+      "start_page": 216,
+      "end_page": 216,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 57.425333333333334,
+      "cs_lon": -157.73983333333334,
+      "coord_diff_nm": 0.002
+    },
+    "ugashik-new": {
+      "faa_id": "9A8",
+      "cs_name": "UGASHIK",
+      "start_page": 271,
+      "end_page": 271,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 57.5235,
+      "cs_lon": -157.396,
+      "coord_diff_nm": 0.005
+    },
+    "chistochina": {
+      "faa_id": "CZO",
+      "cs_name": "CHISTOCHINA",
+      "start_page": 89,
+      "end_page": 89,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.562333333333335,
+      "cs_lon": -144.6725,
+      "coord_diff_nm": 0.002
+    },
+    "chitina": {
+      "faa_id": "CXC",
+      "cs_name": "CHITINA",
+      "start_page": 90,
+      "end_page": 90,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.58316666666666,
+      "cs_lon": -144.42983333333333,
+      "coord_diff_nm": 0.002
+    },
+    "copper-center-2": {
+      "faa_id": "Z93",
+      "cs_name": "COPPER CENTER 2",
+      "start_page": 96,
+      "end_page": 96,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.94116666666667,
+      "cs_lon": -145.294,
+      "coord_diff_nm": 0.003
+    },
+    "glacier-creek": {
+      "faa_id": "KGZ",
+      "cs_name": "GLACIER CREEK",
+      "start_page": 126,
+      "end_page": 126,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.45516666666666,
+      "cs_lon": -142.381,
+      "coord_diff_nm": 0.002
+    },
+    "gulkana": {
+      "faa_id": "GKN",
+      "cs_name": "GULKANA",
+      "start_page": 128,
+      "end_page": 129,
+      "pages": 2,
+      "methods_agree": true,
+      "cs_lat": 62.154333333333334,
+      "cs_lon": -145.45533333333333,
+      "coord_diff_nm": 0.001
+    },
+    "lake-louise": {
+      "faa_id": "Z55",
+      "cs_name": "LAKE LOUISE",
+      "start_page": 174,
+      "end_page": 174,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.291666666666664,
+      "cs_lon": -146.57733333333334,
+      "coord_diff_nm": 0.003
+    },
+    "lake-louise-seaplane": {
+      "faa_id": "13S",
+      "cs_name": "LAKE LOUISE SPB",
+      "start_page": 174,
+      "end_page": 174,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.282833333333336,
+      "cs_lon": -146.51883333333333,
+      "coord_diff_nm": 0.002
+    },
+    "may-creek": {
+      "faa_id": "MYK",
+      "cs_name": "MAY CREEK",
+      "start_page": 180,
+      "end_page": 180,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.336166666666664,
+      "cs_lon": -142.68583333333333,
+      "coord_diff_nm": 0.002
+    },
+    "mccarthy-jakes-bar": {
+      "faa_id": "AK0",
+      "cs_name": "JAKES BAR",
+      "start_page": 183,
+      "end_page": 183,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.218833333333336,
+      "cs_lon": -142.89116666666666,
+      "coord_diff_nm": 0.003
+    },
+    "mccarthy": {
+      "faa_id": "15Z",
+      "cs_name": "MCCARTHY",
+      "start_page": 183,
+      "end_page": 183,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.43783333333333,
+      "cs_lon": -142.9025,
+      "coord_diff_nm": 0.001
+    },
+    "swift-creek": {
+      "faa_id": "AK31",
+      "cs_name": "SWIFT CREEK",
+      "start_page": 183,
+      "end_page": 183,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.41116666666667,
+      "cs_lon": -143.00116666666668,
+      "coord_diff_nm": 0.004
+    },
+    "paxson": {
+      "faa_id": "PXK",
+      "cs_name": "PAXSON",
+      "start_page": 211,
+      "end_page": 211,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 63.0245,
+      "cs_lon": -145.5005,
+      "coord_diff_nm": 0.005
+    },
+    "sheep-mountain": {
+      "faa_id": "SMU",
+      "cs_name": "SHEEP MOUNTAIN",
+      "start_page": 239,
+      "end_page": 239,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.81133333333333,
+      "cs_lon": -147.509,
+      "coord_diff_nm": 0.003
+    },
+    "slana-duffys-tavern": {
+      "faa_id": "DDT",
+      "cs_name": "DUFFYS TAVERN",
+      "start_page": 244,
+      "end_page": 244,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.724666666666664,
+      "cs_lon": -143.9205,
+      "coord_diff_nm": 0.003
+    },
+    "tolsona-lake-seaplane": {
+      "faa_id": "58A",
+      "cs_name": "TOLSONA LAKE SPB",
+      "start_page": 266,
+      "end_page": 266,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.11333333333334,
+      "cs_lon": -146.041,
+      "coord_diff_nm": 0.005
+    },
+    "whittier": {
+      "faa_id": "IEM",
+      "cs_name": "WHITTIER",
+      "start_page": 284,
+      "end_page": 285,
+      "pages": 2,
+      "methods_agree": true,
+      "cs_lat": 60.777166666666666,
+      "cs_lon": -148.71966666666665,
+      "coord_diff_nm": 0
     },
     "homer": {
       "faa_id": "HOM",
@@ -262,6 +1738,17 @@
       "cs_lat": 62.31333333333333,
       "cs_lon": -150.06933333333333,
       "coord_diff_nm": 0.005
+    },
+    "alaska-regional-hospital-heliport": {
+      "faa_id": "2OK",
+      "cs_name": "ALASKA RGNL HOSPITAL HELIPORT",
+      "start_page": 44,
+      "end_page": 44,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.212666666666664,
+      "cs_lon": -149.82666666666665,
+      "coord_diff_nm": 0.003
     },
     "bold": {
       "faa_id": "A13",
@@ -604,6 +2091,17 @@
       "cs_lon": -149.284,
       "coord_diff_nm": 0.003
     },
+    "rainy-pass-lodge": {
+      "faa_id": "6AK",
+      "cs_name": "RAINY PASS LODGE",
+      "start_page": 227,
+      "end_page": 227,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.08416666666667,
+      "cs_lon": -152.7175,
+      "coord_diff_nm": 0.002
+    },
     "providence-seward-med-ctr-heliport": {
       "faa_id": "01AK",
       "cs_name": "PROVIDENCE SEWARD MEDICAL CENTER HELIPORT",
@@ -624,6 +2122,17 @@
       "methods_agree": true,
       "cs_lat": 60.12983333333333,
       "cs_lon": -149.41666666666666,
+      "coord_diff_nm": 0.003
+    },
+    "lawing": {
+      "faa_id": "9Z9",
+      "cs_name": "LAWING",
+      "start_page": 175,
+      "end_page": 175,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.411833333333334,
+      "cs_lon": -149.36933333333334,
       "coord_diff_nm": 0.003
     },
     "skwentna": {
@@ -1066,6 +2575,215 @@
       "cs_lon": -150.05966666666666,
       "coord_diff_nm": 0.003
     },
+    "akhiok": {
+      "faa_id": "AKK",
+      "cs_name": "AKHIOK",
+      "start_page": 37,
+      "end_page": 37,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 56.93866666666667,
+      "cs_lon": -154.1825,
+      "coord_diff_nm": 0.002
+    },
+    "chignik": {
+      "faa_id": "AJC",
+      "cs_name": "CHIGNIK",
+      "start_page": 87,
+      "end_page": 87,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 56.3115,
+      "cs_lon": -158.37316666666666,
+      "coord_diff_nm": 0.003
+    },
+    "chignik-bay-seaplane": {
+      "faa_id": "Z78",
+      "cs_name": "CHIGNIK BAY SPB",
+      "start_page": 88,
+      "end_page": 88,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 56.29566666666667,
+      "cs_lon": -158.4015,
+      "coord_diff_nm": 0.003
+    },
+    "chignik-flats-lagoon": {
+      "faa_id": "KCL",
+      "cs_name": "CHIGNIK LAGOON",
+      "start_page": 88,
+      "end_page": 88,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 56.311,
+      "cs_lon": -158.5345,
+      "coord_diff_nm": 0.002
+    },
+    "chignik-lake": {
+      "faa_id": "A79",
+      "cs_name": "CHIGNIK LAKE",
+      "start_page": 88,
+      "end_page": 88,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 56.2555,
+      "cs_lon": -158.77783333333332,
+      "coord_diff_nm": 0.003
+    },
+    "karluk": {
+      "faa_id": "KYK",
+      "cs_name": "KARLUK",
+      "start_page": 151,
+      "end_page": 151,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 57.566,
+      "cs_lon": -154.45383333333334,
+      "coord_diff_nm": 0.003
+    },
+    "karluk-lake-seaplane": {
+      "faa_id": "KKL",
+      "cs_name": "KARLUK LAKE SPB",
+      "start_page": 151,
+      "end_page": 151,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 57.367,
+      "cs_lon": -154.02766666666668,
+      "coord_diff_nm": 0.003
+    },
+    "kodiak": {
+      "faa_id": "ADQ",
+      "cs_name": "KODIAK",
+      "start_page": 164,
+      "end_page": 165,
+      "pages": 2,
+      "methods_agree": true,
+      "cs_lat": 57.749833333333335,
+      "cs_lon": -152.494,
+      "coord_diff_nm": 0.003
+    },
+    "kodiak-seaplane": {
+      "faa_id": "9Z3",
+      "cs_name": "KODIAK/LILLY LAKE SPB",
+      "start_page": 165,
+      "end_page": 165,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 57.80266666666667,
+      "cs_lon": -152.38266666666667,
+      "coord_diff_nm": 0.005
+    },
+    "kodiak-muni": {
+      "faa_id": "KDK",
+      "cs_name": "KODIAK MUNI",
+      "start_page": 165,
+      "end_page": 165,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 57.806,
+      "cs_lon": -152.37383333333332,
+      "coord_diff_nm": 0.005
+    },
+    "trident-basin-seaplane": {
+      "faa_id": "T44",
+      "cs_name": "TRIDENT BASIN SPB",
+      "start_page": 166,
+      "end_page": 166,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 57.780833333333334,
+      "cs_lon": -152.39133333333334,
+      "coord_diff_nm": 0.002
+    },
+    "larsen-bay": {
+      "faa_id": "2A3",
+      "cs_name": "LARSEN BAY",
+      "start_page": 175,
+      "end_page": 175,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 57.53516666666667,
+      "cs_lon": -153.97666666666666,
+      "coord_diff_nm": 0.005
+    },
+    "lazy-bay-alitak-seaplane": {
+      "faa_id": "ALZ",
+      "cs_name": "ALITAK SPB",
+      "start_page": 176,
+      "end_page": 176,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 56.896166666666666,
+      "cs_lon": -154.24683333333334,
+      "coord_diff_nm": 0.003
+    },
+    "moser-bay-seaplane": {
+      "faa_id": "KMY",
+      "cs_name": "MOSER BAY SPB",
+      "start_page": 189,
+      "end_page": 189,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 57.025666666666666,
+      "cs_lon": -154.146,
+      "coord_diff_nm": 0.006
+    },
+    "old-harbor": {
+      "faa_id": "6R7",
+      "cs_name": "OLD HARBOR",
+      "start_page": 206,
+      "end_page": 206,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 57.218333333333334,
+      "cs_lon": -153.26983333333334,
+      "coord_diff_nm": 0.002
+    },
+    "ouzinkie": {
+      "faa_id": "4K5",
+      "cs_name": "OUZINKIE",
+      "start_page": 207,
+      "end_page": 207,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 57.942166666666665,
+      "cs_lon": -152.465,
+      "coord_diff_nm": 0.001
+    },
+    "port-bailey-seaplane": {
+      "faa_id": "KPY",
+      "cs_name": "PORT BAILEY SPB",
+      "start_page": 220,
+      "end_page": 220,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 57.930166666666665,
+      "cs_lon": -153.0405,
+      "coord_diff_nm": 0.004
+    },
+    "port-lions": {
+      "faa_id": "ORI",
+      "cs_name": "PORT LIONS",
+      "start_page": 222,
+      "end_page": 222,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 57.885,
+      "cs_lon": -152.8475,
+      "coord_diff_nm": 0.005
+    },
+    "west-point-village-seaplane": {
+      "faa_id": "KWP",
+      "cs_name": "WEST POINT VILLAGE SPB",
+      "start_page": 283,
+      "end_page": 283,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 57.77016666666667,
+      "cs_lon": -153.549,
+      "coord_diff_nm": 0.004
+    },
     "annette": {
       "faa_id": "ANN",
       "cs_name": "ANNETTE ISLAND",
@@ -1076,9 +2794,968 @@
       "cs_lat": 55.04233333333333,
       "cs_lon": -131.57083333333333,
       "coord_diff_nm": 0.003
+    },
+    "metlakatla": {
+      "faa_id": "MTM",
+      "cs_name": "METLAKATLA SPB",
+      "start_page": 186,
+      "end_page": 186,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 55.130833333333335,
+      "cs_lon": -131.57433333333333,
+      "coord_diff_nm": 0.004
+    },
+    "ketchikan": {
+      "faa_id": "KTN",
+      "cs_name": "KETCHIKAN INTL",
+      "start_page": 157,
+      "end_page": 157,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 55.354166666666664,
+      "cs_lon": -131.71116666666666,
+      "coord_diff_nm": 0.005
+    },
+    "hydaburg": {
+      "faa_id": "HYG",
+      "cs_name": "HYDABURG SPB",
+      "start_page": 141,
+      "end_page": 141,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 55.20633333333333,
+      "cs_lon": -132.82833333333335,
+      "coord_diff_nm": 0.001
+    },
+    "klawock": {
+      "faa_id": "AKW",
+      "cs_name": "KLAWOCK",
+      "start_page": 162,
+      "end_page": 162,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 55.579166666666666,
+      "cs_lon": -133.076,
+      "coord_diff_nm": 0.003
+    },
+    "wrangell": {
+      "faa_id": "WRG",
+      "cs_name": "WRANGELL",
+      "start_page": 287,
+      "end_page": 288,
+      "pages": 2,
+      "methods_agree": true,
+      "cs_lat": 56.48433333333333,
+      "cs_lon": -132.36983333333333,
+      "coord_diff_nm": 0
+    },
+    "petersburg": {
+      "faa_id": "PSG",
+      "cs_name": "PETERSBURG JAMES A JOHNSON",
+      "start_page": 214,
+      "end_page": 215,
+      "pages": 2,
+      "methods_agree": true,
+      "cs_lat": 56.8015,
+      "cs_lon": -132.94616666666667,
+      "coord_diff_nm": 0.002
+    },
+    "kake": {
+      "faa_id": "AFE",
+      "cs_name": "KAKE",
+      "start_page": 147,
+      "end_page": 147,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 56.961333333333336,
+      "cs_lon": -133.91033333333334,
+      "coord_diff_nm": 0.003
+    },
+    "angoon": {
+      "faa_id": "AGN",
+      "cs_name": "ANGOON SPB",
+      "start_page": 56,
+      "end_page": 56,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 57.5035,
+      "cs_lon": -134.58516666666668,
+      "coord_diff_nm": 0.004
+    },
+    "hoonah": {
+      "faa_id": "HNH",
+      "cs_name": "HOONAH",
+      "start_page": 137,
+      "end_page": 137,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 58.09616666666667,
+      "cs_lon": -135.40883333333332,
+      "coord_diff_nm": 0.003
+    },
+    "hoonah-spb": {
+      "faa_id": "OOH",
+      "cs_name": "HOONAH SPB",
+      "start_page": 138,
+      "end_page": 138,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 58.11216666666667,
+      "cs_lon": -135.45183333333333,
+      "coord_diff_nm": 0.001
+    },
+    "juneau": {
+      "faa_id": "JNU",
+      "cs_name": "JUNEAU INTL",
+      "start_page": 146,
+      "end_page": 147,
+      "pages": 2,
+      "methods_agree": true,
+      "cs_lat": 58.35466666666667,
+      "cs_lon": -134.5785,
+      "coord_diff_nm": 0.003
+    },
+    "sitka": {
+      "faa_id": "SIT",
+      "cs_name": "SITKA ROCKY GUTIERREZ",
+      "start_page": 242,
+      "end_page": 242,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 57.04683333333333,
+      "cs_lon": -135.361,
+      "coord_diff_nm": 0.002
+    },
+    "port-alexander": {
+      "faa_id": "AHP",
+      "cs_name": "PORT ALEXANDER SPB",
+      "start_page": 219,
+      "end_page": 219,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 56.246833333333335,
+      "cs_lon": -134.64816666666667,
+      "coord_diff_nm": 0.001
+    },
+    "funter-bay": {
+      "faa_id": "FNR",
+      "cs_name": "FUNTER BAY SPB",
+      "start_page": 123,
+      "end_page": 123,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 58.254333333333335,
+      "cs_lon": -134.89783333333332,
+      "coord_diff_nm": 0.004
+    },
+    "elfin-cove": {
+      "faa_id": "ELV",
+      "cs_name": "ELFIN COVE SPB",
+      "start_page": 110,
+      "end_page": 110,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 58.195166666666665,
+      "cs_lon": -136.34733333333332,
+      "coord_diff_nm": 0.002
+    },
+    "gustavus": {
+      "faa_id": "GST",
+      "cs_name": "GUSTAVUS",
+      "start_page": 129,
+      "end_page": 130,
+      "pages": 2,
+      "methods_agree": true,
+      "cs_lat": 58.425333333333334,
+      "cs_lon": -135.7075,
+      "coord_diff_nm": 0.004
+    },
+    "haines": {
+      "faa_id": "HNS",
+      "cs_name": "HAINES",
+      "start_page": 130,
+      "end_page": 131,
+      "pages": 2,
+      "methods_agree": true,
+      "cs_lat": 59.243833333333335,
+      "cs_lon": -135.5235,
+      "coord_diff_nm": 0.001
+    },
+    "skagway": {
+      "faa_id": "SGY",
+      "cs_name": "SKAGWAY",
+      "start_page": 243,
+      "end_page": 243,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.460166666666666,
+      "cs_lon": -135.31683333333334,
+      "coord_diff_nm": 0.002
+    },
+    "yakutat": {
+      "faa_id": "YAK",
+      "cs_name": "YAKUTAT",
+      "start_page": 292,
+      "end_page": 292,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.50333333333333,
+      "cs_lon": -139.66033333333334,
+      "coord_diff_nm": 0.002
+    },
+    "cordova": {
+      "faa_id": "CDV",
+      "cs_name": "MERLE K (MUDHOLE) SMITH",
+      "start_page": 98,
+      "end_page": 98,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 60.49166666666667,
+      "cs_lon": -145.4775,
+      "coord_diff_nm": 0.002
+    },
+    "middleton-island": {
+      "faa_id": "MDO",
+      "cs_name": "MIDDLETON ISLAND",
+      "start_page": 187,
+      "end_page": 187,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 59.45,
+      "cs_lon": -146.30716666666666,
+      "coord_diff_nm": 0.004
+    },
+    "valdez": {
+      "faa_id": "VDZ",
+      "cs_name": "VALDEZ PIONEER FLD",
+      "start_page": 275,
+      "end_page": 275,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 61.134166666666665,
+      "cs_lon": -146.24483333333333,
+      "coord_diff_nm": 0.004
+    },
+    "gambell": {
+      "faa_id": "GAM",
+      "cs_name": "GAMBELL",
+      "start_page": 124,
+      "end_page": 124,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 63.766666666666666,
+      "cs_lon": -171.73283333333333,
+      "coord_diff_nm": 0.003
+    },
+    "savoonga": {
+      "faa_id": "SVA",
+      "cs_name": "SAVOONGA",
+      "start_page": 233,
+      "end_page": 233,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 63.68633333333333,
+      "cs_lon": -170.49316666666667,
+      "coord_diff_nm": 0.003
+    },
+    "wales": {
+      "faa_id": "IWK",
+      "cs_name": "WALES",
+      "start_page": 277,
+      "end_page": 277,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 65.6225,
+      "cs_lon": -168.095,
+      "coord_diff_nm": 0.003
+    },
+    "tin-city-lrrs": {
+      "faa_id": "TNC",
+      "cs_name": "TIN CITY LRRS",
+      "start_page": 263,
+      "end_page": 263,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 65.564,
+      "cs_lon": -167.9225,
+      "coord_diff_nm": 0.002
+    },
+    "teller": {
+      "faa_id": "TER",
+      "cs_name": "TELLER",
+      "start_page": 261,
+      "end_page": 261,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 65.24033333333334,
+      "cs_lon": -166.33933333333334,
+      "coord_diff_nm": 0.004
+    },
+    "nome": {
+      "faa_id": "OME",
+      "cs_name": "NOME",
+      "start_page": 199,
+      "end_page": 199,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 64.5125,
+      "cs_lon": -165.44433333333333,
+      "coord_diff_nm": 0.004
+    },
+    "golovin": {
+      "faa_id": "GLV",
+      "cs_name": "GOLOVIN",
+      "start_page": 126,
+      "end_page": 126,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 64.5505,
+      "cs_lon": -163.00716666666668,
+      "coord_diff_nm": 0.002
+    },
+    "koyuk": {
+      "faa_id": "KKA",
+      "cs_name": "KOYUK ALFRED ADAMS",
+      "start_page": 169,
+      "end_page": 169,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 64.9395,
+      "cs_lon": -161.15433333333334,
+      "coord_diff_nm": 0.002
+    },
+    "unalakleet": {
+      "faa_id": "UNK",
+      "cs_name": "UNALAKLEET",
+      "start_page": 272,
+      "end_page": 272,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 63.8885,
+      "cs_lon": -160.79916666666668,
+      "coord_diff_nm": 0.001
+    },
+    "st-michael": {
+      "faa_id": "SMK",
+      "cs_name": "ST MICHAEL",
+      "start_page": 231,
+      "end_page": 231,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 63.49,
+      "cs_lon": -162.11033333333333,
+      "coord_diff_nm": 0.004
+    },
+    "kaltag": {
+      "faa_id": "KAL",
+      "cs_name": "KALTAG",
+      "start_page": 149,
+      "end_page": 149,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 64.319,
+      "cs_lon": -158.74133333333333,
+      "coord_diff_nm": 0.001
+    },
+    "nulato": {
+      "faa_id": "NUL",
+      "cs_name": "NULATO",
+      "start_page": 204,
+      "end_page": 204,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 64.72933333333333,
+      "cs_lon": -158.07416666666666,
+      "coord_diff_nm": 0.001
+    },
+    "galena": {
+      "faa_id": "GAL",
+      "cs_name": "EDWARD G PITKA SR",
+      "start_page": 124,
+      "end_page": 124,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 64.73616666666666,
+      "cs_lon": -156.9345,
+      "coord_diff_nm": 0.002
+    },
+    "ruby": {
+      "faa_id": "RBY",
+      "cs_name": "RUBY",
+      "start_page": 229,
+      "end_page": 229,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 64.72716666666666,
+      "cs_lon": -155.46983333333333,
+      "coord_diff_nm": 0.004
+    },
+    "nenana": {
+      "faa_id": "ENN",
+      "cs_name": "NENANA MUNI",
+      "start_page": 195,
+      "end_page": 195,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 64.54733333333333,
+      "cs_lon": -149.074,
+      "coord_diff_nm": 0.003
+    },
+    "mckinley-park": {
+      "faa_id": "INR",
+      "cs_name": "MC KINLEY NTL PARK",
+      "start_page": 184,
+      "end_page": 184,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 63.73266666666667,
+      "cs_lon": -148.91066666666666,
+      "coord_diff_nm": 0.004
+    },
+    "fairbanks": {
+      "faa_id": "FAI",
+      "cs_name": "FAIRBANKS INTL",
+      "start_page": 116,
+      "end_page": 117,
+      "pages": 2,
+      "methods_agree": true,
+      "cs_lat": 64.81533333333333,
+      "cs_lon": -147.85666666666665,
+      "coord_diff_nm": 0.001
+    },
+    "ft-wainwright-ladd-aaf": {
+      "faa_id": "FBK",
+      "cs_name": "LADD AAF",
+      "start_page": 172,
+      "end_page": 173,
+      "pages": 2,
+      "methods_agree": true,
+      "cs_lat": 64.83766666666666,
+      "cs_lon": -147.6145,
+      "coord_diff_nm": 0.003
+    },
+    "eielson-afb": {
+      "faa_id": "EIL",
+      "cs_name": "EIELSON AFB",
+      "start_page": 108,
+      "end_page": 109,
+      "pages": 2,
+      "methods_agree": true,
+      "cs_lat": 64.66566666666667,
+      "cs_lon": -147.1015,
+      "coord_diff_nm": 0.002
+    },
+    "delta-junction-ft-greeley": {
+      "faa_id": "BIG",
+      "cs_name": "ALLEN AAF",
+      "start_page": 42,
+      "end_page": 42,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 63.99516666666667,
+      "cs_lon": -145.72,
+      "coord_diff_nm": 0.001
+    },
+    "northway": {
+      "faa_id": "ORT",
+      "cs_name": "NORTHWAY",
+      "start_page": 202,
+      "end_page": 202,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 62.961166666666664,
+      "cs_lon": -141.92816666666667,
+      "coord_diff_nm": 0.002
+    },
+    "manley-hot-springs": {
+      "faa_id": "MLY",
+      "cs_name": "MANLEY HOT SPRINGS",
+      "start_page": 179,
+      "end_page": 179,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 64.988,
+      "cs_lon": -150.64766666666668,
+      "coord_diff_nm": 0.004
+    },
+    "tanana": {
+      "faa_id": "TAL",
+      "cs_name": "RALPH M CALHOUN MEML",
+      "start_page": 255,
+      "end_page": 255,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 65.17433333333334,
+      "cs_lon": -152.10816666666668,
+      "coord_diff_nm": 0.004
+    },
+    "eagle": {
+      "faa_id": "EAA",
+      "cs_name": "EAGLE",
+      "start_page": 105,
+      "end_page": 105,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 64.77816666666666,
+      "cs_lon": -141.14966666666666,
+      "coord_diff_nm": 0.005
+    },
+    "fort-yukon": {
+      "faa_id": "FYU",
+      "cs_name": "FORT YUKON",
+      "start_page": 122,
+      "end_page": 122,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 66.5725,
+      "cs_lon": -145.24633333333333,
+      "coord_diff_nm": 0.005
+    },
+    "arctic-village": {
+      "faa_id": "ARC",
+      "cs_name": "ARCTIC VILLAGE",
+      "start_page": 61,
+      "end_page": 61,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 68.11466666666666,
+      "cs_lon": -145.57933333333332,
+      "coord_diff_nm": 0.002
+    },
+    "central": {
+      "faa_id": "CEM",
+      "cs_name": "CENTRAL",
+      "start_page": 83,
+      "end_page": 83,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 65.574,
+      "cs_lon": -144.78083333333333,
+      "coord_diff_nm": 0.004
+    },
+    "ambler": {
+      "faa_id": "AFM",
+      "cs_name": "AMBLER",
+      "start_page": 43,
+      "end_page": 43,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 67.10616666666667,
+      "cs_lon": -157.85716666666667,
+      "coord_diff_nm": 0.002
+    },
+    "shungnak": {
+      "faa_id": "SHG",
+      "cs_name": "SHUNGNAK",
+      "start_page": 240,
+      "end_page": 240,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 66.88816666666666,
+      "cs_lon": -157.1625,
+      "coord_diff_nm": 0.005
+    },
+    "huslia": {
+      "faa_id": "HLA",
+      "cs_name": "HUSLIA",
+      "start_page": 140,
+      "end_page": 140,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 65.69783333333334,
+      "cs_lon": -156.35133333333334,
+      "coord_diff_nm": 0.002
+    },
+    "indian-mountain-lrrs": {
+      "faa_id": "UTO",
+      "cs_name": "INDIAN MOUNTAIN LRRS",
+      "start_page": 144,
+      "end_page": 144,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 65.99283333333334,
+      "cs_lon": -153.7035,
+      "coord_diff_nm": 0.004
+    },
+    "bettles": {
+      "faa_id": "BTT",
+      "cs_name": "BETTLES",
+      "start_page": 69,
+      "end_page": 69,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 66.914,
+      "cs_lon": -151.529,
+      "coord_diff_nm": 0.004
+    },
+    "prospect-creek": {
+      "faa_id": "PPC",
+      "cs_name": "PROSPECT CREEK",
+      "start_page": 224,
+      "end_page": 224,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 66.814,
+      "cs_lon": -150.64366666666666,
+      "coord_diff_nm": 0.004
+    },
+    "shishmaref": {
+      "faa_id": "SHH",
+      "cs_name": "SHISHMAREF",
+      "start_page": 239,
+      "end_page": 239,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 66.24966666666667,
+      "cs_lon": -166.08933333333334,
+      "coord_diff_nm": 0.005
+    },
+    "deering": {
+      "faa_id": "DEE",
+      "cs_name": "DEERING",
+      "start_page": 102,
+      "end_page": 102,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 66.06916666666666,
+      "cs_lon": -162.767,
+      "coord_diff_nm": 0.004
+    },
+    "buckland": {
+      "faa_id": "BVK",
+      "cs_name": "BUCKLAND",
+      "start_page": 77,
+      "end_page": 77,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 65.9815,
+      "cs_lon": -161.14916666666667,
+      "coord_diff_nm": 0.003
+    },
+    "selawik": {
+      "faa_id": "WLK",
+      "cs_name": "SELAWIK",
+      "start_page": 235,
+      "end_page": 235,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 66.60016666666667,
+      "cs_lon": -159.98583333333335,
+      "coord_diff_nm": 0.003
+    },
+    "kotzebue": {
+      "faa_id": "OTZ",
+      "cs_name": "RALPH WIEN MEML",
+      "start_page": 168,
+      "end_page": 168,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 66.88483333333333,
+      "cs_lon": -162.59816666666666,
+      "coord_diff_nm": 0.002
+    },
+    "noatak": {
+      "faa_id": "WTK",
+      "cs_name": "NOATAK",
+      "start_page": 198,
+      "end_page": 198,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 67.56116666666667,
+      "cs_lon": -162.9805,
+      "coord_diff_nm": 0.002
+    },
+    "kivalina": {
+      "faa_id": "KVL",
+      "cs_name": "KIVALINA",
+      "start_page": 161,
+      "end_page": 161,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 67.73616666666666,
+      "cs_lon": -164.5635,
+      "coord_diff_nm": 0.002
+    },
+    "red-dog": {
+      "faa_id": "DGG",
+      "cs_name": "RED DOG",
+      "start_page": 228,
+      "end_page": 228,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 68.03216666666667,
+      "cs_lon": -162.89916666666667,
+      "coord_diff_nm": 0.003
+    },
+    "point-hope": {
+      "faa_id": "PHO",
+      "cs_name": "POINT HOPE",
+      "start_page": 218,
+      "end_page": 218,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 68.34816666666667,
+      "cs_lon": -166.79916666666668,
+      "coord_diff_nm": 0.002
+    },
+    "anaktuvuk-pass": {
+      "faa_id": "AKP",
+      "cs_name": "ANAKTUVUK PASS",
+      "start_page": 43,
+      "end_page": 43,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 68.13366666666667,
+      "cs_lon": -151.74333333333334,
+      "coord_diff_nm": 0.003
+    },
+    "galbraith-lake": {
+      "faa_id": "GBH",
+      "cs_name": "GALBRAITH LAKE",
+      "start_page": 123,
+      "end_page": 123,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 68.47966666666667,
+      "cs_lon": -149.49,
+      "coord_diff_nm": 0.002
+    },
+    "cape-lisburne": {
+      "faa_id": "LUR",
+      "cs_name": "CAPE LISBURNE LRRS",
+      "start_page": 79,
+      "end_page": 79,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 68.87516666666667,
+      "cs_lon": -166.111,
+      "coord_diff_nm": 0.003
+    },
+    "point-lay": {
+      "faa_id": "PIZ",
+      "cs_name": "POINT LAY LRRS",
+      "start_page": 218,
+      "end_page": 218,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 69.73283333333333,
+      "cs_lon": -163.00533333333334,
+      "coord_diff_nm": 0.003
+    },
+    "wainwright": {
+      "faa_id": "AWI",
+      "cs_name": "WAINWRIGHT",
+      "start_page": 276,
+      "end_page": 276,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 70.638,
+      "cs_lon": -159.99483333333333,
+      "coord_diff_nm": 0.002
+    },
+    "atqasuk": {
+      "faa_id": "ATK",
+      "cs_name": "ATQASUK EDWARD BURNELL SR MEML",
+      "start_page": 62,
+      "end_page": 62,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 70.46716666666667,
+      "cs_lon": -157.43566666666666,
+      "coord_diff_nm": 0.003
+    },
+    "barrow": {
+      "faa_id": "BRW",
+      "cs_name": "WILEY POST–WILL ROGERS MEML",
+      "start_page": 274,
+      "end_page": 274,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 71.28483333333334,
+      "cs_lon": -156.76866666666666,
+      "coord_diff_nm": 0.002
+    },
+    "umiat": {
+      "faa_id": "UMT",
+      "cs_name": "UMIAT",
+      "start_page": 271,
+      "end_page": 271,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 69.37116666666667,
+      "cs_lon": -152.135,
+      "coord_diff_nm": 0.003
+    },
+    "nuiqsut": {
+      "faa_id": "AQT",
+      "cs_name": "NUIQSUT",
+      "start_page": 204,
+      "end_page": 204,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 70.20983333333334,
+      "cs_lon": -151.0065,
+      "coord_diff_nm": 0.001
+    },
+    "nuiqsut-2": {
+      "faa_id": "AK15",
+      "cs_name": "ALPINE AIRSTRIP",
+      "start_page": 203,
+      "end_page": 203,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 70.34433333333334,
+      "cs_lon": -150.94483333333332,
+      "coord_diff_nm": 0.004
+    },
+    "kuparuk": {
+      "faa_id": "UBW",
+      "cs_name": "UGNU–KUPARUK",
+      "start_page": 170,
+      "end_page": 170,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 70.33066666666667,
+      "cs_lon": -149.598,
+      "coord_diff_nm": 0.001
+    },
+    "deadhorse": {
+      "faa_id": "SCC",
+      "cs_name": "DEADHORSE",
+      "start_page": 101,
+      "end_page": 101,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 70.19483333333334,
+      "cs_lon": -148.46516666666668,
+      "coord_diff_nm": 0.005
+    },
+    "barter-island-lrrs": {
+      "faa_id": "BTI",
+      "cs_name": "BARTER ISLAND",
+      "start_page": 64,
+      "end_page": 64,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 70.11316666666667,
+      "cs_lon": -143.65366666666668,
+      "coord_diff_nm": 0.004
+    },
+    "healy-river": {
+      "faa_id": "HRR",
+      "cs_name": "HEALY RIVER",
+      "start_page": 132,
+      "end_page": 132,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 63.867666666666665,
+      "cs_lon": -148.96883333333332,
+      "coord_diff_nm": 0.005
+    },
+    "minchumina": {
+      "faa_id": "MHM",
+      "cs_name": "MINCHUMINA",
+      "start_page": 187,
+      "end_page": 187,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 63.886,
+      "cs_lon": -152.30183333333332,
+      "coord_diff_nm": 0.002
+    },
+    "shaktoolik": {
+      "faa_id": "2C7",
+      "cs_name": "SHAKTOOLIK",
+      "start_page": 238,
+      "end_page": 238,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 64.37116666666667,
+      "cs_lon": -161.224,
+      "coord_diff_nm": 0.005
+    },
+    "white-mountain": {
+      "faa_id": "WMO",
+      "cs_name": "WHITE MOUNTAIN",
+      "start_page": 284,
+      "end_page": 284,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 64.68916666666667,
+      "cs_lon": -163.41283333333334,
+      "coord_diff_nm": 0.003
+    },
+    "chandalar-lake": {
+      "faa_id": "WCR",
+      "cs_name": "CHANDALAR LAKE",
+      "start_page": 84,
+      "end_page": 84,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 67.5045,
+      "cs_lon": -148.48316666666668,
+      "coord_diff_nm": 0.002
+    },
+    "port-clarence": {
+      "faa_id": "KPC",
+      "cs_name": "PORT CLARENCE CGS",
+      "start_page": 221,
+      "end_page": 221,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 65.2535,
+      "cs_lon": -166.85766666666666,
+      "coord_diff_nm": 0.003
+    },
+    "beaver": {
+      "faa_id": "WBQ",
+      "cs_name": "BEAVER",
+      "start_page": 66,
+      "end_page": 66,
+      "pages": 1,
+      "methods_agree": true,
+      "cs_lat": 66.36216666666667,
+      "cs_lon": -147.4065,
+      "coord_diff_nm": 0.003
     }
   },
   "missing": [
+    {
+      "id": "kwigillingok-seaplane",
+      "faa_id": null,
+      "reason": "No accepted FAA match yet."
+    },
+    {
+      "id": "newtok",
+      "faa_id": null,
+      "reason": "No accepted FAA match yet."
+    },
+    {
+      "id": "newtok-seaplane",
+      "faa_id": null,
+      "reason": "No accepted FAA match yet."
+    },
+    {
+      "id": "taylor-mountain-mine",
+      "faa_id": null,
+      "reason": "No accepted FAA match yet."
+    },
+    {
+      "id": "kvichak",
+      "faa_id": null,
+      "reason": "No accepted FAA match yet."
+    },
+    {
+      "id": "clearwater",
+      "faa_id": null,
+      "reason": "No accepted FAA match yet."
+    },
+    {
+      "id": "eureka",
+      "faa_id": "AZK",
+      "reason": "AZK has no airport-directory entry in this edition."
+    },
     {
       "id": "tahneta-pass-rco",
       "faa_id": "HNE",
@@ -1091,13 +3768,8 @@
     },
     {
       "id": "downwind-landing",
-      "faa_id": null,
-      "reason": "No accepted FAA match yet."
-    },
-    {
-      "id": "alaska-regional-hospital-heliport",
-      "faa_id": null,
-      "reason": "No accepted FAA match yet."
+      "faa_id": "AK53",
+      "reason": "AK53 has no airport-directory entry in this edition."
     },
     {
       "id": "mankomen-lake",
@@ -1120,6 +3792,11 @@
       "reason": "95AK has no airport-directory entry in this edition."
     },
     {
+      "id": "biorka-island",
+      "faa_id": "BKA",
+      "reason": "BKA has no airport-directory entry in this edition."
+    },
+    {
       "id": "portage-glacier",
       "faa_id": "POR",
       "reason": "POR has no airport-directory entry in this edition."
@@ -1128,6 +3805,56 @@
       "id": "chulitna",
       "faa_id": "IEC",
       "reason": "IEC has no airport-directory entry in this edition."
+    },
+    {
+      "id": "port-alsworth",
+      "faa_id": "TPO",
+      "reason": "TPO has no airport-directory entry in this edition."
+    },
+    {
+      "id": "puntilla-lake",
+      "faa_id": "PTI",
+      "reason": "PTI has no airport-directory entry in this edition."
+    },
+    {
+      "id": "big-river-lakes",
+      "faa_id": "LVR",
+      "reason": "LVR has no airport-directory entry in this edition."
+    },
+    {
+      "id": "merrill-pass-west",
+      "faa_id": "ERW",
+      "reason": "ERW has no airport-directory entry in this edition."
+    },
+    {
+      "id": "hayes-river",
+      "faa_id": "HZZ",
+      "reason": "HZZ has no airport-directory entry in this edition."
+    },
+    {
+      "id": "nabesna",
+      "faa_id": "IBN",
+      "reason": "IBN has no airport-directory entry in this edition."
+    },
+    {
+      "id": "lazy-mountain",
+      "faa_id": "IZY",
+      "reason": "IZY has no airport-directory entry in this edition."
+    },
+    {
+      "id": "port-alsworth-weather",
+      "faa_id": "PJA",
+      "reason": "PJA has no airport-directory entry in this edition."
+    },
+    {
+      "id": "snowshoe-lake",
+      "faa_id": null,
+      "reason": "No accepted FAA match yet."
+    },
+    {
+      "id": "sutton",
+      "faa_id": null,
+      "reason": "No accepted FAA match yet."
     }
   ]
 }

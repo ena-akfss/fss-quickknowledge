@@ -67,14 +67,25 @@ for (const m of manual) {
   };
 }
 
+// The page bundle (a zip of charts/<id>.pdf on a GitHub Release) is reused when neither the
+// edition nor the set of pages changed; otherwise it is cleared and CI builds a new one.
+const entriesHash = createHash("sha256").update(JSON.stringify(Object.entries(out).map(([id, e]) => [id, e.start_page, e.end_page]))).digest("hex");
+const pdfSha = createHash("sha256").update(pdfBytes).digest("hex");
+type Bundle = { tag: string; asset: string; sha256: string };
+let previous: { edition?: { sha256?: string; entries_hash?: string; bundle?: Bundle | null } } = {};
+try { previous = readJson(indexPath); } catch { /* first run */ }
+const keepBundle = previous.edition?.sha256 === pdfSha && previous.edition?.entries_hash === entriesHash ? previous.edition?.bundle ?? null : null;
+
 const edition = {
   effective, expires,
   source_file: basename(pdfPath),
   source_url: arg("source-url") ?? "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dafd/",
-  sha256: createHash("sha256").update(pdfBytes).digest("hex"),
+  sha256: pdfSha,
   page_count: pages.length,
   directory_entries: entries.length,
-  checked_on: today(),
+  entries_hash: entriesHash,
+  bundle: keepBundle as Bundle | null,
+  checked_on: previous.edition?.sha256 === pdfSha ? (previous as { edition: { checked_on?: string } }).edition.checked_on ?? today() : today(),
 };
 writeJson(indexPath, { edition, entries: out, missing });
 

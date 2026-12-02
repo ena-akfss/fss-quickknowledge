@@ -23,9 +23,24 @@ public/charts/<id>.pdf                  split Chart Supplement pages (not commit
 4. Flags marked **blocking** put a record on the review list. The public build withholds it even if it was approved.
 5. Each Chart Supplement entry's coordinates are compared with NASR, as a second FAA source.
 
+## Chart Supplement pages
+
+Each location's pages are published at `charts/<location id>.pdf`, a path that never changes. 337 of 353 locations have an entry; weather stations, radio outlets and unlisted private strips don't.
+
+**Storage.** The PDFs are not in git. Each edition's pages are zipped and attached to a GitHub Release named `chart-supplement-<effective date>`. A new zip, `charts-<date>-<hash>.zip`, is added whenever the set of pages changes. The page index (`data/generated/chart-supplement/index.json`, committed) records the edition's dates and the PDF's sha256. It also records the exact zip (`edition.bundle`: release tag, asset name and sha256). One edition is about 20 MB, so many editions fit easily within release and Pages limits.
+
+**When a new edition is published:**
+
+1. **Daily check** (`.github/workflows/update-data.yml`, 14:17 UTC): it downloads the edition that is in effect today.
+2. **New pages:** if the edition or the set of locations changed, it splits the pages, uploads the zip to the edition's release, writes the bundle into the index, and opens a pull request.
+3. **Review and merge:** check `reports/review-report.md`, then merge. Merging to `main` runs `.github/workflows/deploy.yml`, which downloads the zip named in the index, checks its sha256, and publishes the pages at the same paths, replacing the old edition.
+4. **Until it's merged:** the site keeps the previous edition, and Home and each detail panel warn once its expiry date passes.
+
+If a deploy runs before any zip exists, it splits the current FAA edition directly, but only if that PDF matches the approved sha256.
+
 ## Updates
 
-`.github/workflows/update-data.yml` runs every Thursday and on demand:
+`.github/workflows/update-data.yml` runs daily and on demand:
 1. It downloads the current NASR CSV and the Chart Supplement Alaska PDF.
 2. It regenerates `data/generated/`, validates the result and writes the review report.
 3. It opens a pull request.

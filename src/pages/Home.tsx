@@ -4,6 +4,7 @@ import { chartState } from "../lib/rules.ts";
 import { storage } from "../lib/storage.ts";
 import { href } from "../lib/router.ts";
 import { Icon } from "../components/Icon.tsx";
+import { AreaName } from "../components/AreaName.tsx";
 import type { SiteLocation } from "../data/types.ts";
 import { cardKey, deckLocations } from "../lib/deck.ts";
 import { loadProgress, mastery } from "../lib/progress.ts";
@@ -49,8 +50,8 @@ export function Home() {
                 {practised.length > 0 && (
                   <ul class="area-list" aria-label="Progress by study area">
                     {practised.map(({ a, m }) => (
-                      <li key={a} style="display:grid;grid-template-columns:3em 1fr auto;gap:8px;align-items:center">
-                        <span class="mono">{a}</span>
+                      <li key={a} style="display:grid;grid-template-columns:minmax(0,1.4fr) 1fr auto;gap:8px;align-items:center">
+                        <AreaName code={a} meta={data.meta} />
                         <span class="bar" role="progressbar" aria-label={`${a} cards known`} aria-valuemin={0} aria-valuemax={m.total} aria-valuenow={m.known}><span style={{ width: `${Math.round((m.known / m.total) * 100)}%` }} /></span>
                         <span class="muted" style="font-size:13px">{m.known}/{m.total}</span>
                       </li>
@@ -67,7 +68,8 @@ export function Home() {
           <ol class="area-list">
             {order.map((code, i) => {
               const a = data?.meta.study_areas.find((x) => x.code === code);
-              return <li key={code}><span class="muted">{i + 1}.</span><span><span class="mono">{code}</span>{a?.name ? ` ${a.name}` : ""}</span></li>;
+              void a;
+              return <li key={code}><span class="muted">{i + 1}.</span><AreaName code={code} meta={data?.meta} /></li>;
             })}
           </ol>
           <p class="muted" style="margin:8px 0 0;font-size:13px">You can study any area in any order.</p>

@@ -9,6 +9,7 @@ import { MapQuiz, type QuizMode } from "../components/MapQuiz.tsx";
 import { PrintSheets } from "../print/PrintSheets.tsx";
 import { IndexCards } from "../print/IndexCards.tsx";
 import { Icon } from "../components/Icon.tsx";
+import { AreaName, byAreaName } from "../components/AreaName.tsx";
 
 type Tab = "cards" | "map" | "print";
 const TABS: { id: Tab; label: string; icon: "cards" | "target" | "printer" }[] = [
@@ -46,8 +47,7 @@ export function Practice() {
 
   const onRate = (key: string, r: Rating) => setProgress((p) => ({ ...p, cards: { ...p.cards, [key]: rate(p.cards[key], r) } }));
 
-  const areaCodes = useMemo(() => [...new Set((data?.locations ?? []).map((l) => l.study_area).filter(Boolean) as string[])].sort(), [data]);
-  const areaName = (c: string) => data?.meta.study_areas.find((a) => a.code === c)?.name;
+  const areaCodes = useMemo(() => [...new Set((data?.locations ?? []).map((l) => l.study_area).filter(Boolean) as string[])].sort(byAreaName(data?.meta)), [data]);
   const deck = useMemo(() => (data ? deckLocations(data.locations, s.areas, s.secondary) : []), [data, s.areas, s.secondary]);
   const quizLocs = useMemo(() => (data ? locationsInAreas(data.locations, s.areas, s.secondary) : []), [data, s.areas, s.secondary]);
   const hasSecondary = (data?.locations ?? []).some((l) => l.tier === "secondary" && l.study_area && s.areas.includes(l.study_area));
@@ -89,7 +89,7 @@ export function Practice() {
       {areaCodes.map((a) => (
         <label class="chip" key={a}>
           <input type="checkbox" checked={s.areas.includes(a)} onChange={() => toggleArea(a)} />
-          <span class="mono">{a}</span>{areaName(a) ? <span>{areaName(a)}</span> : null}
+          <AreaName code={a} meta={data?.meta} />
         </label>
       ))}
     </fieldset>

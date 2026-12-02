@@ -38,7 +38,7 @@
     "study_area": "AJ",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50022.1",
@@ -61,7 +61,7 @@
     "study_area": "AJ",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50040.5",
@@ -87,7 +87,7 @@
     "study_area": "AI",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50057.4",
@@ -156,7 +156,7 @@
     "study_area": "AI",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50114.",
@@ -202,7 +202,7 @@
     "study_area": "AI",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50221.5",
@@ -225,7 +225,7 @@
     "study_area": "AI",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50310.15",
@@ -248,7 +248,7 @@
     "study_area": "AI",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50414.1",
@@ -271,7 +271,7 @@
     "study_area": "AI",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50523.35",
@@ -294,7 +294,7 @@
     "study_area": "AJ",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50530.",
@@ -318,9 +318,9 @@
     },
     "display_name": null,
     "study_area": "AI",
-    "tier": "secondary",
+    "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50588.61",
@@ -343,7 +343,7 @@
     "study_area": "AI",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50114.02",
@@ -366,7 +366,7 @@
     "study_area": "AL",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50680.4",
@@ -389,7 +389,7 @@
     "study_area": "AL",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50682.",
@@ -412,7 +412,7 @@
     "study_area": "AI",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50684.4",
@@ -435,7 +435,7 @@
     "study_area": "AI",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50717.1",
@@ -458,7 +458,7 @@
     "study_area": "AJ",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50801.",
@@ -481,7 +481,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50017.",
@@ -504,7 +504,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50017.1",
@@ -527,7 +527,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50020.",
@@ -550,7 +550,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50024.1",
@@ -573,7 +573,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50044.",
@@ -596,7 +596,7 @@
     "study_area": "AG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50061.1",
@@ -619,7 +619,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50060.2",
@@ -642,7 +642,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50060.1",
@@ -665,7 +665,7 @@
     "study_area": "AG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50084.",
@@ -688,7 +688,7 @@
     "study_area": "AG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50088.",
@@ -711,7 +711,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50095.12",
@@ -732,9 +732,9 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "secondary",
+    "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50096.22",
@@ -757,7 +757,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50177.",
@@ -780,7 +780,7 @@
     "study_area": "AG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50198.61",
@@ -803,7 +803,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50277.",
@@ -826,7 +826,7 @@
     "study_area": "AG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50322.",
@@ -849,7 +849,7 @@
     "study_area": "AG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50397.",
@@ -872,7 +872,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50405.5",
@@ -895,7 +895,7 @@
     "study_area": "AG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50416.31",
@@ -918,7 +918,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50426.6",
@@ -941,7 +941,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50427.61",
@@ -964,7 +964,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50438.5",
@@ -985,9 +985,9 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "secondary",
+    "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50438.61",
@@ -1030,7 +1030,7 @@
     "study_area": "AG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50480.01",
@@ -1076,7 +1076,7 @@
     "study_area": "AG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50502.",
@@ -1099,7 +1099,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50520.01",
@@ -1122,7 +1122,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50520.18",
@@ -1145,10 +1145,12 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "needs_review",
+    "status": "excluded",
     "match": null,
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner: remove Newtok entirely."
+    ]
   },
   {
     "id": "newtok-seaplane",
@@ -1163,15 +1165,12 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
-    "match": {
-      "dataset": "APT",
-      "key": "50529.01",
-      "method": "auto",
-      "proposed_on": "2026-12-01"
-    },
+    "status": "excluded",
+    "match": null,
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner: remove Newtok entirely."
+    ]
   },
   {
     "id": "nightmute",
@@ -1186,7 +1185,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50529.75",
@@ -1232,7 +1231,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50594.7",
@@ -1255,7 +1254,7 @@
     "study_area": "AG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50598.",
@@ -1278,7 +1277,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50623.4",
@@ -1301,7 +1300,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50672.01",
@@ -1324,7 +1323,7 @@
     "study_area": "AG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50672.",
@@ -1347,7 +1346,7 @@
     "study_area": "AG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50680.8",
@@ -1370,7 +1369,7 @@
     "study_area": "AG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50690.",
@@ -1393,7 +1392,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50698.71",
@@ -1418,7 +1417,7 @@
     "study_area": "AG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50766.4",
@@ -1441,7 +1440,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50771.",
@@ -1464,7 +1463,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50772.6",
@@ -1487,7 +1486,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50772.4",
@@ -1510,7 +1509,7 @@
     "study_area": "AG",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50773.",
@@ -1533,7 +1532,7 @@
     "study_area": "AF",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50467.",
@@ -1556,7 +1555,7 @@
     "study_area": "AF",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50467.1",
@@ -1602,7 +1601,7 @@
     "study_area": "FF",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50039.1",
@@ -1625,7 +1624,7 @@
     "study_area": "FF",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50039.11",
@@ -1648,7 +1647,7 @@
     "study_area": "AF",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50104.37",
@@ -1671,7 +1670,7 @@
     "study_area": "AF",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50132.1",
@@ -1694,7 +1693,7 @@
     "study_area": "AF",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50222.",
@@ -1717,7 +1716,7 @@
     "study_area": "AF",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50223.1",
@@ -1740,7 +1739,7 @@
     "study_area": "AF",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50223.",
@@ -1763,7 +1762,7 @@
     "study_area": "FF",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50230.",
@@ -1786,7 +1785,7 @@
     "study_area": "FF",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50280.69",
@@ -1809,7 +1808,7 @@
     "study_area": "FF",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50318.",
@@ -1832,7 +1831,7 @@
     "study_area": "AF",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50449.5",
@@ -1855,7 +1854,7 @@
     "study_area": "AF",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50467.01",
@@ -1878,7 +1877,7 @@
     "study_area": "AF",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50529.9",
@@ -1901,7 +1900,7 @@
     "study_area": "FF",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50575.",
@@ -1924,7 +1923,7 @@
     "study_area": "AF",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50648.",
@@ -1947,7 +1946,7 @@
     "study_area": "FF",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50696.7",
@@ -1970,7 +1969,7 @@
     "study_area": "AF",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50711.",
@@ -1993,7 +1992,7 @@
     "study_area": "AF",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50714.6",
@@ -2016,7 +2015,7 @@
     "study_area": "AF",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50722.01",
@@ -2039,7 +2038,7 @@
     "study_area": "AF",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50736.",
@@ -2062,7 +2061,7 @@
     "study_area": "AF",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50750.",
@@ -2105,7 +2104,7 @@
     "study_area": "AC",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50754.",
@@ -2131,7 +2130,7 @@
     "study_area": "AC",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50754.1",
@@ -2157,7 +2156,7 @@
     "study_area": "AF",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50755.",
@@ -2180,7 +2179,7 @@
     "study_area": "FF",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50925.1",
@@ -2203,7 +2202,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50027.6",
@@ -2226,7 +2225,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50027.52",
@@ -2249,7 +2248,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50027.53",
@@ -2272,7 +2271,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50068.7",
@@ -2318,7 +2317,7 @@
     "study_area": "AH",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50153.",
@@ -2341,7 +2340,7 @@
     "study_area": "AH",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50178.1",
@@ -2364,7 +2363,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50181.7",
@@ -2387,7 +2386,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50182.",
@@ -2410,7 +2409,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50363.",
@@ -2433,7 +2432,7 @@
     "study_area": "AH",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50338.",
@@ -2456,7 +2455,7 @@
     "study_area": "AH",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50340.",
@@ -2479,7 +2478,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50407.3",
@@ -2502,7 +2501,7 @@
     "study_area": "AH",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50416.",
@@ -2525,7 +2524,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50426.25",
@@ -2548,7 +2547,7 @@
     "study_area": "AH",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50426.4",
@@ -2614,7 +2613,7 @@
     "study_area": "AE",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50449.01",
@@ -2637,7 +2636,7 @@
     "study_area": "AH",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50476.",
@@ -2660,7 +2659,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50516.7",
@@ -2683,7 +2682,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50517.4",
@@ -2706,7 +2705,7 @@
     "study_area": "AH",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50528.7",
@@ -2729,7 +2728,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50540.1",
@@ -2752,7 +2751,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50153.01",
@@ -2775,7 +2774,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50587.7",
@@ -2798,7 +2797,7 @@
     "study_area": "AH",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50593.",
@@ -2821,7 +2820,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50610.82",
@@ -2846,7 +2845,7 @@
     "study_area": "AH",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50615.",
@@ -2869,7 +2868,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50609.31",
@@ -2892,7 +2891,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50154.",
@@ -2915,7 +2914,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50714.45",
@@ -2938,7 +2937,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50517.5",
@@ -2961,7 +2960,7 @@
     "study_area": "AH",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50764.4",
@@ -2984,7 +2983,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50776.",
@@ -3007,7 +3006,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50594.51",
@@ -3030,7 +3029,7 @@
     "study_area": "AH",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50790.1",
@@ -3053,7 +3052,7 @@
     "study_area": "AC",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50101.",
@@ -3076,7 +3075,7 @@
     "study_area": "AC",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50103.",
@@ -3119,7 +3118,7 @@
     "study_area": "AC",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50122.1",
@@ -3142,7 +3141,7 @@
     "study_area": "AC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "AWOS",
       "key": "AZK",
@@ -3165,7 +3164,7 @@
     "study_area": "AC",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50272.",
@@ -3188,7 +3187,7 @@
     "study_area": "AC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50281.",
@@ -3211,7 +3210,7 @@
     "study_area": "AC",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50439.",
@@ -3234,7 +3233,7 @@
     "study_area": "AC",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50439.1",
@@ -3257,7 +3256,7 @@
     "study_area": "AC",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50482.",
@@ -3280,7 +3279,7 @@
     "study_area": "AC",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50465.",
@@ -3303,7 +3302,7 @@
     "study_area": "AC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50464.01",
@@ -3326,7 +3325,7 @@
     "study_area": "AC",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50464.1",
@@ -3349,7 +3348,7 @@
     "study_area": "AC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50587.",
@@ -3372,7 +3371,7 @@
     "study_area": "AC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50698.",
@@ -3395,7 +3394,7 @@
     "study_area": "AC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50709.",
@@ -3444,7 +3443,7 @@
     "study_area": "AC",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50767.3",
@@ -3467,7 +3466,7 @@
     "study_area": "AD",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50875.",
@@ -4485,7 +4484,7 @@
     "study_area": "AC",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50474.",
@@ -4627,7 +4626,7 @@
     "study_area": "AF",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50642.1",
@@ -4699,7 +4698,7 @@
     "study_area": "AD",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50447.",
@@ -5709,7 +5708,7 @@
     "study_area": "AE",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50016.1",
@@ -5732,7 +5731,7 @@
     "study_area": "AI",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50097.53",
@@ -5758,7 +5757,7 @@
     "study_area": "AI",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50097.5",
@@ -5784,7 +5783,7 @@
     "study_area": "AI",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50097.51",
@@ -5810,7 +5809,7 @@
     "study_area": "AI",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50097.54",
@@ -5836,7 +5835,7 @@
     "study_area": "AE",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50399.7",
@@ -5859,7 +5858,7 @@
     "study_area": "AE",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50399.71",
@@ -5882,7 +5881,7 @@
     "study_area": "AE",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50425.",
@@ -5905,7 +5904,7 @@
     "study_area": "AE",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50424.",
@@ -5928,7 +5927,7 @@
     "study_area": "AE",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50423.",
@@ -5951,7 +5950,7 @@
     "study_area": "AE",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50425.1",
@@ -5974,7 +5973,7 @@
     "study_area": "AE",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50439.71",
@@ -5997,7 +5996,7 @@
     "study_area": "AE",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50448.",
@@ -6020,7 +6019,7 @@
     "study_area": "AE",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50500.7",
@@ -6043,7 +6042,7 @@
     "study_area": "AE",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50558.1",
@@ -6066,7 +6065,7 @@
     "study_area": "AE",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50580.1",
@@ -6089,7 +6088,7 @@
     "study_area": "AE",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50612.3",
@@ -6112,7 +6111,7 @@
     "study_area": "AE",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50615.2",
@@ -6135,7 +6134,7 @@
     "study_area": "AE",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50873.3",
@@ -6181,7 +6180,7 @@
     "study_area": "JD",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50489.",
@@ -6204,7 +6203,7 @@
     "study_area": "JD",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50412.03",
@@ -6227,7 +6226,7 @@
     "study_area": "JD",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50335.",
@@ -6250,7 +6249,7 @@
     "study_area": "JD",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50420.01",
@@ -6273,7 +6272,7 @@
     "study_area": "JD",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50905.2",
@@ -6296,7 +6295,7 @@
     "study_area": "JC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50590.2",
@@ -6319,7 +6318,7 @@
     "study_area": "JC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50393.01",
@@ -6342,7 +6341,7 @@
     "study_area": "JC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50037.6",
@@ -6365,7 +6364,7 @@
     "study_area": "JC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50321.01",
@@ -6386,9 +6385,9 @@
     },
     "display_name": null,
     "study_area": "JC",
-    "tier": "secondary",
+    "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50321.",
@@ -6411,7 +6410,7 @@
     "study_area": "JC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50385.",
@@ -6434,7 +6433,7 @@
     "study_area": "JF",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50703.",
@@ -6457,7 +6456,7 @@
     "study_area": "JF",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50610.",
@@ -6478,9 +6477,9 @@
     },
     "display_name": null,
     "study_area": "JF",
-    "tier": "secondary",
+    "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "NAV",
       "key": "BKA:VORTAC",
@@ -6501,9 +6500,9 @@
     },
     "display_name": null,
     "study_area": "JB",
-    "tier": "secondary",
+    "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50250.",
@@ -6526,7 +6525,7 @@
     "study_area": "JB",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50196.3",
@@ -6549,7 +6548,7 @@
     "study_area": "JB",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50284.",
@@ -6572,7 +6571,7 @@
     "study_area": "JB",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50296.",
@@ -6595,7 +6594,7 @@
     "study_area": "JB",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50704.",
@@ -6618,7 +6617,7 @@
     "study_area": "JE",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50920.",
@@ -6641,7 +6640,7 @@
     "study_area": "AD",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50124.",
@@ -6666,7 +6665,7 @@
     "study_area": "AD",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50492.",
@@ -6689,7 +6688,7 @@
     "study_area": "AD",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50825.1",
@@ -6758,7 +6757,7 @@
     "study_area": "AH",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50610.8",
@@ -6781,7 +6780,7 @@
     "study_area": "AF",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "AWOS",
       "key": "PTI",
@@ -6804,7 +6803,7 @@
     "study_area": "FK",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50260.",
@@ -6827,7 +6826,7 @@
     "study_area": "FK",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50687.",
@@ -6848,9 +6847,9 @@
     },
     "display_name": null,
     "study_area": "FK",
-    "tier": "secondary",
+    "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50860.",
@@ -6873,7 +6872,7 @@
     "study_area": "FK",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50760.",
@@ -6894,9 +6893,9 @@
     },
     "display_name": null,
     "study_area": "FJ",
-    "tier": "secondary",
+    "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50756.1",
@@ -6919,7 +6918,7 @@
     "study_area": "FJ",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50540.",
@@ -6942,7 +6941,7 @@
     "study_area": "FJ",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50275.01",
@@ -6965,7 +6964,7 @@
     "study_area": "FJ",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50433.2",
@@ -6988,7 +6987,7 @@
     "study_area": "FJ",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50799.",
@@ -7011,7 +7010,7 @@
     "study_area": "FJ",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50681.11",
@@ -7034,7 +7033,7 @@
     "study_area": "FF",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50398.",
@@ -7055,9 +7054,9 @@
     },
     "display_name": null,
     "study_area": "FF",
-    "tier": "secondary",
+    "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50550.",
@@ -7080,7 +7079,7 @@
     "study_area": "FF",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50258.",
@@ -7105,7 +7104,7 @@
     "study_area": "FF",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50670.",
@@ -7128,7 +7127,7 @@
     "study_area": "FC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50524.",
@@ -7151,7 +7150,7 @@
     "study_area": "FC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50470.",
@@ -7174,7 +7173,7 @@
     "study_area": "FC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50219.",
@@ -7197,7 +7196,7 @@
     "study_area": "FC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50216.",
@@ -7220,7 +7219,7 @@
     "study_area": "FC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50217.",
@@ -7243,7 +7242,7 @@
     "study_area": "FC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50146.",
@@ -7268,7 +7267,7 @@
     "study_area": "FC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50544.",
@@ -7276,7 +7275,10 @@
       "proposed_on": "2026-12-01"
     },
     "related": [],
-    "review_notes": []
+    "review_notes": [
+      "2026-12-02: Owner: approve for now; study area FC as listed."
+    ],
+    "area_confirmed": true
   },
   {
     "id": "manley-hot-springs",
@@ -7291,7 +7293,7 @@
     "study_area": "FC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50475.",
@@ -7314,7 +7316,7 @@
     "study_area": "FB",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50746.",
@@ -7339,7 +7341,7 @@
     "study_area": "FB",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50175.",
@@ -7362,7 +7364,7 @@
     "study_area": "FB",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50235.",
@@ -7385,7 +7387,7 @@
     "study_area": "FB",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50039.8",
@@ -7408,7 +7410,7 @@
     "study_area": "FB",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50090.",
@@ -7431,7 +7433,7 @@
     "study_area": "FE",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50029.61",
@@ -7452,9 +7454,9 @@
     },
     "display_name": null,
     "study_area": "FE",
-    "tier": "secondary",
+    "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50702.1",
@@ -7477,7 +7479,7 @@
     "study_area": "FE",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50330.1",
@@ -7500,7 +7502,7 @@
     "study_area": "FE",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50822.",
@@ -7523,7 +7525,7 @@
     "study_area": "FE",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50062.",
@@ -7544,9 +7546,9 @@
     },
     "display_name": null,
     "study_area": "FE",
-    "tier": "secondary",
+    "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50620.2",
@@ -7569,7 +7571,7 @@
     "study_area": "FI",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50701.01",
@@ -7592,7 +7594,7 @@
     "study_area": "FI",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50145.1",
@@ -7615,7 +7617,7 @@
     "study_area": "FI",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50073.1",
@@ -7638,7 +7640,7 @@
     "study_area": "FI",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50692.",
@@ -7661,7 +7663,7 @@
     "study_area": "FI",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50429.",
@@ -7686,7 +7688,7 @@
     "study_area": "FI",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50536.1",
@@ -7709,7 +7711,7 @@
     "study_area": "FI",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50417.",
@@ -7730,9 +7732,9 @@
     },
     "display_name": null,
     "study_area": "FI",
-    "tier": "secondary",
+    "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50651.",
@@ -7755,7 +7757,7 @@
     "study_area": "FI",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50601.",
@@ -7778,7 +7780,7 @@
     "study_area": "FH",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50032.",
@@ -7799,9 +7801,9 @@
     },
     "display_name": null,
     "study_area": "FH",
-    "tier": "secondary",
+    "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50257.5",
@@ -7824,7 +7826,7 @@
     "study_area": "FG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50082.",
@@ -7847,7 +7849,7 @@
     "study_area": "FG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50601.3",
@@ -7870,7 +7872,7 @@
     "study_area": "FG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50855.2",
@@ -7893,7 +7895,7 @@
     "study_area": "FG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50044.5",
@@ -7916,7 +7918,7 @@
     "study_area": "FG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50054.3",
@@ -7939,9 +7941,9 @@
     },
     "display_name": null,
     "study_area": "FG",
-    "tier": "secondary",
+    "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50795.",
@@ -7964,7 +7966,7 @@
     "study_area": "FG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50548.8",
@@ -7985,9 +7987,9 @@
     },
     "display_name": "Nuiqsut",
     "study_area": "FG",
-    "tier": "secondary",
+    "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50140.72",
@@ -8010,9 +8012,9 @@
     },
     "display_name": null,
     "study_area": "FG",
-    "tier": "secondary",
+    "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50437.51",
@@ -8035,7 +8037,7 @@
     "study_area": "FG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50140.7",
@@ -8058,7 +8060,7 @@
     "study_area": "FG",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50055.5",
@@ -8079,9 +8081,9 @@
     },
     "display_name": null,
     "study_area": "FC",
-    "tier": "secondary",
+    "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50308.",
@@ -8090,7 +8092,8 @@
     },
     "related": [],
     "review_notes": [
-      "2026-12-02: Owner (OPEN_QUESTIONS.md): study area FC."
+      "2026-12-02: Owner (OPEN_QUESTIONS.md): study area FC.",
+      "2026-12-02: Section 6 lists Healy River as HEAA2, which is not an FAA identifier (it looks like a non-FAA weather station ID). FAA data: HRR, HEALY RIVER airport, ICAO PAHV. Kept as HRR, primary."
     ],
     "area_confirmed": true
   },
@@ -8107,7 +8110,7 @@
     "study_area": "FC",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50497.",
@@ -8133,7 +8136,7 @@
     "study_area": "FJ",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50697.",
@@ -8159,7 +8162,7 @@
     "study_area": "FJ",
     "tier": "secondary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "APT",
       "key": "50874.",
@@ -8183,9 +8186,9 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "secondary",
+    "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "AWOS",
       "key": "LVR",
@@ -8211,7 +8214,7 @@
     "study_area": "AB",
     "tier": "primary",
     "notes": "",
-    "status": "draft",
+    "status": "approved",
     "match": {
       "dataset": "AWOS",
       "key": "ERW",
@@ -8222,6 +8225,213 @@
     "review_notes": [
       "2026-12-02: Owner (OPEN_QUESTIONS.md): study area AB."
     ],
+    "area_confirmed": true
+  },
+  {
+    "id": "chandalar-lake",
+    "input_row": 356,
+    "input": {
+      "name": "Chandalar Lake",
+      "lookup_code": "WCR",
+      "study_area": "FH",
+      "review_note": "added from owner's section 6 list 2026-12-02 (study area suggested by Claude)"
+    },
+    "display_name": null,
+    "study_area": "FH",
+    "tier": "primary",
+    "notes": "",
+    "status": "approved",
+    "match": {
+      "dataset": "APT",
+      "key": "50094.3",
+      "method": "auto",
+      "proposed_on": "2026-12-02"
+    },
+    "related": [],
+    "review_notes": [],
+    "area_confirmed": false
+  },
+  {
+    "id": "hayes-river",
+    "input_row": 357,
+    "input": {
+      "name": "Hayes River",
+      "lookup_code": "HZZ",
+      "study_area": "AB",
+      "review_note": "added from owner's section 6 list 2026-12-02"
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "tier": "primary",
+    "notes": "",
+    "status": "approved",
+    "match": {
+      "dataset": "AWOS",
+      "key": "HZZ",
+      "method": "auto",
+      "proposed_on": "2026-12-02"
+    },
+    "related": [],
+    "review_notes": [],
+    "area_confirmed": true
+  },
+  {
+    "id": "nabesna",
+    "input_row": 358,
+    "input": {
+      "name": "Nabesna",
+      "lookup_code": "IBN",
+      "study_area": "AC",
+      "review_note": "added from owner's section 6 list 2026-12-02 (study area suggested by Claude)"
+    },
+    "display_name": "Nabesna",
+    "study_area": "AC",
+    "tier": "primary",
+    "notes": "",
+    "status": "approved",
+    "match": {
+      "dataset": "APT",
+      "key": "50515.1",
+      "method": "manual",
+      "proposed_on": "2026-12-02"
+    },
+    "related": [],
+    "review_notes": [
+      "2026-12-02: Owner (section 6): Nabesna is IBN, FAA DEVILS MOUNTAIN LODGE; display \"Nabesna\"."
+    ],
+    "area_confirmed": false
+  },
+  {
+    "id": "lazy-mountain",
+    "input_row": 359,
+    "input": {
+      "name": "Lazy Mountain",
+      "lookup_code": "IZY",
+      "study_area": "AB",
+      "review_note": "added from owner's section 6 list 2026-12-02"
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "tier": "primary",
+    "notes": "",
+    "status": "approved",
+    "match": {
+      "dataset": "AWOS",
+      "key": "IZY",
+      "method": "auto",
+      "proposed_on": "2026-12-02"
+    },
+    "related": [],
+    "review_notes": [],
+    "area_confirmed": true
+  },
+  {
+    "id": "port-alsworth-weather",
+    "input_row": 360,
+    "input": {
+      "name": "Port Alsworth weather",
+      "lookup_code": "PJA",
+      "study_area": "AH",
+      "review_note": "added from owner's section 6 list 2026-12-02"
+    },
+    "display_name": null,
+    "study_area": "AH",
+    "tier": "primary",
+    "notes": "",
+    "status": "approved",
+    "match": {
+      "dataset": "AWOS",
+      "key": "PJA",
+      "method": "auto",
+      "proposed_on": "2026-12-02"
+    },
+    "related": [],
+    "review_notes": [],
+    "area_confirmed": true
+  },
+  {
+    "id": "port-clarence",
+    "input_row": 361,
+    "input": {
+      "name": "Port Clarence",
+      "lookup_code": "KPC",
+      "study_area": "FK",
+      "review_note": "added from owner's section 6 list 2026-12-02"
+    },
+    "display_name": null,
+    "study_area": "FK",
+    "tier": "primary",
+    "notes": "",
+    "status": "approved",
+    "match": {
+      "dataset": "APT",
+      "key": "50612.6",
+      "method": "auto",
+      "proposed_on": "2026-12-02"
+    },
+    "related": [],
+    "review_notes": [],
+    "area_confirmed": true
+  },
+  {
+    "id": "beaver",
+    "input_row": 362,
+    "input": {
+      "name": "Beaver",
+      "lookup_code": "WBQ",
+      "study_area": "FB",
+      "review_note": "added from owner's section 6 list 2026-12-02"
+    },
+    "display_name": null,
+    "study_area": "FB",
+    "tier": "primary",
+    "notes": "",
+    "status": "approved",
+    "match": {
+      "dataset": "APT",
+      "key": "50058.",
+      "method": "auto",
+      "proposed_on": "2026-12-02"
+    },
+    "related": [],
+    "review_notes": [],
+    "area_confirmed": true
+  },
+  {
+    "id": "snowshoe-lake",
+    "input_row": 363,
+    "input": {
+      "name": "Snowshoe Lake",
+      "lookup_code": "LLK",
+      "study_area": "",
+      "review_note": "added from owner's section 6 list 2026-12-02"
+    },
+    "display_name": null,
+    "study_area": null,
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": null,
+    "related": [],
+    "review_notes": []
+  },
+  {
+    "id": "sutton",
+    "input_row": 364,
+    "input": {
+      "name": "Sutton",
+      "lookup_code": "JVM",
+      "study_area": "AB",
+      "review_note": "added from owner's section 6 list 2026-12-02"
+    },
+    "display_name": null,
+    "study_area": "AB",
+    "tier": "primary",
+    "notes": "",
+    "status": "needs_review",
+    "match": null,
+    "related": [],
+    "review_notes": [],
     "area_confirmed": true
   }
 ]

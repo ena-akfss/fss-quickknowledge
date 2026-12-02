@@ -4,45 +4,62 @@ Questions waiting on Liam. Each has a suggested answer. Answer here (editing thi
 
 Last updated 2026-12-02. FAA data: NASR cycle 2026-11-26.
 
-## 1. Approve the cleanly matched locations
+## 1. Study areas I picked for two section 6 additions
 
-244 core locations matched FAA data with no open question. They are drafts until approved; the review report (`reports/review-report.html`) lists them by study area.
-
-**Suggested:** approve all of them. Answer "approve all", or name areas to hold back.
-
-## 2. Two locations still need a decision
-
-| # | Your list | Question | Suggested |
+| # | Location | Suggested area (nearest) | Note |
 | --- | --- | --- | --- |
-| 2a | Newtok (EWU) | You deleted this row from the last round, so I didn't guess. FAA's EWU is MERTARVIK, where the village relocated. FAA's NEWTOK is the seaplane base WWT, which is already its own row. | Keep this row as EWU Mertarvik, or remove it? |
-| 2b | Northway (ORT), FC | 184 nm from the middle of the other FC locations, out by the Canadian border. It's in your list as FC and is probably right. | Keep FC |
+| 1a | Chandalar Lake (WCR) | FH North Slope of the Brooks Range | 63 nm from the middle of FH; FE is 127 nm |
+| 1b | Nabesna (IBN) | AC Copper River Basin | 67 nm from the middle of AC |
 
-## 3. Section 6 locations that aren't in the core list
+Both are approved and live for now. Tell me if either belongs elsewhere.
 
-Primary locations are the core locations that appear in section 6 of your study guide: 144 locations. Everything else is supplementary and hidden by default. These section 6 entries aren't in the core list:
+## 2. Section 6 entries I can't verify in FAA data
 
-| # | Section 6 entry | FAA data today | Suggested |
+| # | Entry | What I found | Suggested |
 | --- | --- | --- | --- |
-| 3a | Chandalar Lake (WCR) | Airport WCR, ICAO PALR; also a weather reporting location | Add as primary |
-| 3b | Hayes River (HZZ) | Weather reporting location (SAWRS) | Add as primary |
-| 3c | Nabesna (IBN) | Devils Mountain Lodge airport IBN; also a weather reporting location | Add as primary |
-| 3d | Sutton (JVM) | Not in current FAA data. It's the code of the "Jonesville Mine" row you removed. | Leave out unless FAA lists it again |
-| 3e | Snowshoe Lake (LLK) | Not in current FAA data. FAA has a different Snowshoe Lake, 5AK4, near Glennallen. | Leave out |
-| 3f | Healy River | Section 6 gives an identifier that doesn't match FAA's HRR | Make the core location HRR primary |
-| 3g | R-2205 Yukon Test Range, R-2211 Blair Lake | Restricted areas, not locations | Cover with airspace in phase 6 |
-| 3h | Canadian and Russian sites (Whitehorse, Dawson, Old Crow, Anadyr and others) | Outside Alaska, which the brief leaves out of version 1 | Leave out |
+| 2a | Sutton (JVM / PAJV) | JVM is not in current FAA data (airports, navaids, weather, radio outlets or the identifier list) | Keep on the review list, hidden, and recheck each FAA cycle |
+| 2b | Snowshoe Lake (LLK / PALK) | LLK is not in current FAA data. FAA has a different Snowshoe Lake, 5AK4, near Glennallen. | Same as 2a, or tell me if 5AK4 is the one |
 
-## 4. Cues for the other study areas
+## 3. Identifiers in section 6 that differ from FAA data
 
-Cues ("Show approximate location") exist only for AB so far. **Suggested:** I draft cues for the other areas the same way, from map position, for your approval.
+The site uses FAA's identifiers. These are differences between your guide and current FAA data, listed so you can correct the guide.
+
+| Section 6 says | FAA data | Probably |
+| --- | --- | --- |
+| Deadhorse SSC | SCC (ICAO PASC) | Letters swapped in the guide |
+| Golovin GVL | GLV (ICAO PAGL) | Letters swapped in the guide |
+| Kuparuk UUK | UBW, UGNU-KUPARUK (ICAO PAKU) | Old or wrong code in the guide |
+| Central PARL | CEM's ICAO is PACE | Old ICAO in the guide |
+| Anchorage/Lake Hood PAHD | LHD's ICAO is PALH | Typo in the guide |
+| Healy River HEAA2 | HRR, HEALY RIVER airport (ICAO PAHV) | HEAA2 isn't an FAA identifier; it looks like a non-FAA weather station ID. The site uses HRR. |
+| Nabesna PABN, Port Alsworth PALJ, Slana PADT | FAA lists no ICAO code for IBN, TPO or DDT | Weather station IDs, not airport ICAO codes. The site shows only FAA's codes. |
+| Dutch Harbor (PADU only) | DUT, UNALASKA (ICAO PADU) | Fine: the site shows DUT and PADU |
+
+## 4. Study area names
+
+The site now shows names first with the code faded beside them, like "Cook Inlet and Susitna Valley (AB)". I can't open the AAWU site from here, and the reference map PDF doesn't print area names, so I kept the names from your brief. Two differ from the headings in your guide:
+
+- **JF:** the brief says "Southeast Coastal Waters"; the guide says "Coastal Waters".
+- **FK:** the brief says "St. Lawrence Island and West Norton Sound"; the guide says "Lawrence Island and West Norton Sound".
+
+Suggested: keep the brief's names unless the AAWU site says otherwise.
+
+## 5. Cues for the newly approved locations
+
+Cues ("Show approximate location") exist only for AB so far, and a few new AB locations have draft cues. **Suggested:** I draft cues for every area from map position, for your approval.
 
 ## Answered
 
-- **2026-12-02:**
+- **2026-12-02 (second round):**
+  - All cleanly matched locations approved: 353 in total.
+  - Newtok removed entirely, both EWU and the Newtok Seaplane (WWT).
+  - Section 6 locations added: Chandalar Lake, Hayes River, Nabesna, Lazy Mountain, Port Alsworth (weather station PJA), Port Clarence and Beaver. Every section 6 location is now primary: 171 in total.
+  - Healy River stays HRR, now primary.
+  - Northway stays in FC.
+- **2026-12-02 (first round):**
   - **Study areas:** Healy River FC; Minchumina FC; Shaktoolik FJ; White Mountain FJ; Big River Lakes AB; Merrill Pass West AB; Slana/Duffys Tavern AC; Chignik AI; Tazlina and Tazlina/Smokey Lake AC; Chignik Bay, Chignik Lagoon and Chignik Lake AI; Nikolski AJ; Adak and Atka stay AJ.
   - **Renamed places:** Sheldon Point is SXP Nunam Iqua; Barrow is BRW (Utqiagvik).
-  - **Display names:** Cordova, Galena, Delta Junction Ft. Greeley, Tanana, Kotzebue and Nuiqsut show your list's names rather than FAA's airport names. FAA spells the base "Ft Greely".
-  - **Port Alsworth:** both strips kept, TPO and 05K Wilder Runway (the "Port Alsworth/Natwick" row).
+  - **Display names:** Cordova, Galena, Delta Junction Ft. Greeley, Tanana, Kotzebue and Nuiqsut show your list's names rather than FAA's airport names.
+  - **Port Alsworth:** both strips kept, TPO and 05K Wilder Runway.
   - **Removed:** Taylor Mountain Mine, Kwigillingok Seaplane (KWK), Kvichak (Diamond J) and Clearwater.
-  - **Primary locations:** the core locations in section 6 of your study guide. The guide stays out of the repo, and only identifiers were used.
 - **2026-12-01:** see `review_notes` in `data/manual/locations.json`.

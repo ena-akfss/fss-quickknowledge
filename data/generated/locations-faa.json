@@ -974,26 +974,6 @@
       "checked_on": "2026-12-02"
     },
     {
-      "id": "newtok-seaplane",
-      "faa_id": "WWT",
-      "icao_id": null,
-      "faa_name": "NEWTOK",
-      "city": "NEWTOK",
-      "facility_type": "seaplane_base",
-      "lat": 60.92365416,
-      "lon": -164.65621388,
-      "related": [],
-      "nasr_cycle": "2026-11-26",
-      "sources": [
-        {
-          "title": "FAA NASR 2026-11-26, APT_BASE (site 50529.01)",
-          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
-          "checked_on": "2026-12-02"
-        }
-      ],
-      "checked_on": "2026-12-02"
-    },
-    {
       "id": "nightmute",
       "faa_id": "IGT",
       "icao_id": "PAGT",
@@ -7277,6 +7257,146 @@
       "sources": [
         {
           "title": "FAA NASR 2026-11-26, WXL_BASE (ERW) and LID",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-02"
+        }
+      ],
+      "checked_on": "2026-12-02"
+    },
+    {
+      "id": "chandalar-lake",
+      "faa_id": "WCR",
+      "icao_id": "PALR",
+      "faa_name": "CHANDALAR LAKE",
+      "city": "CHANDALAR LAKE",
+      "facility_type": "airport",
+      "lat": 67.50451666,
+      "lon": -148.48322222,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50094.3)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-02"
+        }
+      ],
+      "checked_on": "2026-12-02"
+    },
+    {
+      "id": "hayes-river",
+      "faa_id": "HZZ",
+      "icao_id": null,
+      "faa_name": "HAYES RIVER weather reporting location",
+      "city": "HAYES RIVER",
+      "facility_type": "weather_station",
+      "lat": 61.98277777,
+      "lon": -152.08555555,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, WXL_BASE (HZZ) and LID",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-02"
+        }
+      ],
+      "checked_on": "2026-12-02"
+    },
+    {
+      "id": "nabesna",
+      "faa_id": "IBN",
+      "icao_id": null,
+      "faa_name": "DEVILS MOUNTAIN LODGE",
+      "city": "NABESNA",
+      "facility_type": "airport",
+      "lat": 62.40184611,
+      "lon": -142.99546805,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50515.1)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-02"
+        }
+      ],
+      "checked_on": "2026-12-02"
+    },
+    {
+      "id": "lazy-mountain",
+      "faa_id": "IZY",
+      "icao_id": null,
+      "faa_name": "LAZY MOUNTAIN weather reporting location",
+      "city": "LAZY MOUNTAIN",
+      "facility_type": "weather_station",
+      "lat": 61.63280555,
+      "lon": -149.03555555,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, WXL_BASE (IZY) and LID",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-02"
+        }
+      ],
+      "checked_on": "2026-12-02"
+    },
+    {
+      "id": "port-alsworth-weather",
+      "faa_id": "PJA",
+      "icao_id": null,
+      "faa_name": "PORT ALSWORTH weather reporting location",
+      "city": "PORT ALSWORTH",
+      "facility_type": "weather_station",
+      "lat": 60.19933333,
+      "lon": -154.33552777,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, WXL_BASE (PJA) and LID",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-02"
+        }
+      ],
+      "checked_on": "2026-12-02"
+    },
+    {
+      "id": "port-clarence",
+      "faa_id": "KPC",
+      "icao_id": "PAPC",
+      "faa_name": "PORT CLARENCE CGS",
+      "city": "PORT CLARENCE",
+      "facility_type": "military_airfield",
+      "lat": 65.25345555,
+      "lon": -166.85762777,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50612.6)",
+          "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+          "checked_on": "2026-12-02"
+        }
+      ],
+      "checked_on": "2026-12-02"
+    },
+    {
+      "id": "beaver",
+      "faa_id": "WBQ",
+      "icao_id": "PAWB",
+      "faa_name": "BEAVER",
+      "city": "BEAVER",
+      "facility_type": "airport",
+      "lat": 66.36222222,
+      "lon": -147.4065,
+      "related": [],
+      "nasr_cycle": "2026-11-26",
+      "sources": [
+        {
+          "title": "FAA NASR 2026-11-26, APT_BASE (site 50058.)",
           "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
           "checked_on": "2026-12-02"
         }

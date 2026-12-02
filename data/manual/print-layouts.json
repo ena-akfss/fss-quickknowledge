@@ -92,6 +92,16 @@
             -158.2,
             59.4
           ]
+        },
+        {
+          "id": "iliamna",
+          "title": "Iliamna Lake and Lake Clark",
+          "box": [
+            -155.3,
+            59.55,
+            -153.6,
+            60.4
+          ]
         }
       ],
       "adjustments": {}

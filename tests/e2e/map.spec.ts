@@ -19,14 +19,22 @@ test("search by code opens the detail panel with labelled codes and a stable cha
   await expect(panel.getByText("FAA ID")).toBeVisible();
   await expect(panel.locator(".code-box", { hasText: "FAA ID" }).locator(".val")).toHaveText("ANC");
   await expect(panel.locator(".code-box", { hasText: "ICAO ID" }).locator(".val")).toHaveText("PANC");
-  const link = panel.getByRole("link", { name: /^Chart Supplement page/ });
-  await expect(link).toHaveAttribute("href", "./charts/ted-stevens-anchorage-international.pdf");
+  await expect(panel.getByText("Cook Inlet and Susitna Valley")).toBeVisible(); // area name, code as a faded reference
+  await expect(panel.locator(".area-code")).toHaveText("(AB)");
+  // Chart Supplement opens in a preview modal with an "Open in new tab" link to the stable path.
+  await panel.getByRole("button", { name: /^Chart Supplement page/ }).click();
+  const modal = page.locator("dialog.chart-modal");
+  await expect(modal).toBeVisible();
+  await expect(modal.getByRole("link", { name: /Open in new tab/ })).toHaveAttribute("href", "./charts/ted-stevens-anchorage-international.pdf");
   // Chart PDFs are built from the FAA download, which CI does not have.
   if ((await request.get("charts/edition.json")).ok()) {
     const res = await request.get("charts/ted-stevens-anchorage-international.pdf");
     expect(res.status()).toBe(200);
     expect(res.headers()["content-type"]).toBe("application/pdf");
+    await expect(modal.locator("[data-testid=chart-pages] canvas")).toHaveCount(2, { timeout: 20_000 });
   }
+  await page.keyboard.press("Escape");
+  await expect(modal).toHaveCount(0);
   await expect(page).toHaveURL(/#\/map\?loc=ted-stevens-anchorage-international/);
   await expect(panel).toBeInViewport();
 });

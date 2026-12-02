@@ -216,6 +216,10 @@
       "cue_id": "eastern-kenai",
       "status": "draft"
     },
+    "lazy-mountain": {
+      "cue_id": "lower-mat-su",
+      "status": "draft"
+    },
     "mackeys-lakes-seaplane": {
       "cue_id": "nw-kenai",
       "status": "approved"

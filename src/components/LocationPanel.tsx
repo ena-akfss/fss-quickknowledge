@@ -3,11 +3,14 @@ import { assetUrl, FACILITY_LABEL, type SiteMeta } from "../lib/data.ts";
 import { chartState } from "../lib/rules.ts";
 import { Icon } from "./Icon.tsx";
 import { StatusBadge } from "./StatusBadge.tsx";
+import { AreaName } from "./AreaName.tsx";
+import { ChartModal } from "./ChartModal.tsx";
+import { useState } from "preact/hooks";
 
 /** Detail panel: name, codes, area and cue first, then the Chart Supplement link. */
 export function LocationPanel({ loc, meta, onClose }: { loc: SiteLocation; meta: SiteMeta; onClose: () => void }) {
-  const area = meta.study_areas.find((a) => a.code === loc.study_area);
   const today = new Date().toISOString().slice(0, 10);
+  const [chartOpen, setChartOpen] = useState(false);
   const state = loc.chart ? chartState(meta.chart_supplement, today) : null;
   return (
     <aside class="panel" aria-labelledby="panel-title" onKeyDown={(e) => e.key === "Escape" && onClose()}>
@@ -30,16 +33,19 @@ export function LocationPanel({ loc, meta, onClose }: { loc: SiteLocation; meta:
       )}
       <dl class="kv">
         <dt>Study area</dt>
-        <dd>{loc.study_area ? <><span class="mono">{loc.study_area}</span>{area?.name ? ` · ${area.name}` : ""}</> : <span class="muted">Not assigned yet</span>}</dd>
+        <dd>{loc.study_area ? <AreaName code={loc.study_area} meta={meta} /> : <span class="muted">Not assigned yet</span>}</dd>
         {loc.cue && <><dt>Approximate location</dt><dd>{loc.cue}</dd></>}
       </dl>
       <section>
         <h3 class="sr-only">Chart Supplement</h3>
         {loc.chart ? (
           <>
-            <a class="btn" href={assetUrl(loc.chart.path)} target="_blank" rel="noopener">
+            <button class="btn" onClick={() => setChartOpen(true)}>
               <Icon name="fileText" /> Chart Supplement page{loc.chart.pages > 1 ? `s (${loc.chart.pages})` : ""}
-            </a>
+            </button>
+            {chartOpen && (
+              <ChartModal url={assetUrl(loc.chart.path)} title={loc.label} subtitle={`Chart Supplement Alaska, effective ${meta.chart_supplement.effective}`} onClose={() => setChartOpen(false)} />
+            )}
             <p class="muted" style="margin-top:6px;font-size:13px">
               Edition effective {meta.chart_supplement.effective}, expires {meta.chart_supplement.expires}.
               {state === "expired" && <strong> This edition has expired; the update is pending.</strong>}

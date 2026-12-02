@@ -976,72 +976,6 @@
       ]
     },
     {
-      "id": "newtok",
-      "result": "unmatched",
-      "name_score": 0,
-      "flags": [
-        {
-          "code": "code_name_mismatch",
-          "blocking": true,
-          "detail": "EWU is FAA \"MERTARVIK\" (MERTARVIK); input name is \"Newtok\"."
-        },
-        {
-          "code": "better_name_match",
-          "blocking": true,
-          "detail": "Name matches WWT \"NEWTOK\" better than EWU."
-        }
-      ],
-      "candidates": [
-        {
-          "dataset": "APT",
-          "key": "50488.76",
-          "code": "EWU",
-          "name": "MERTARVIK",
-          "city": "MERTARVIK",
-          "facility_type": "airport",
-          "score": 0,
-          "lat": 60.81040222,
-          "lon": -164.49943972
-        },
-        {
-          "dataset": "APT",
-          "key": "50529.01",
-          "code": "WWT",
-          "name": "NEWTOK",
-          "city": "NEWTOK",
-          "facility_type": "seaplane_base",
-          "score": 1,
-          "lat": 60.92365416,
-          "lon": -164.65621388
-        }
-      ]
-    },
-    {
-      "id": "newtok-seaplane",
-      "result": "matched",
-      "name_score": 1,
-      "flags": [
-        {
-          "code": "name_differs",
-          "blocking": false,
-          "detail": "Input \"Newtok Seaplane\" vs FAA \"NEWTOK\" (NEWTOK, seaplane base)."
-        }
-      ],
-      "candidates": [
-        {
-          "dataset": "APT",
-          "key": "50529.01",
-          "code": "WWT",
-          "name": "NEWTOK",
-          "city": "NEWTOK",
-          "facility_type": "seaplane_base",
-          "score": 1,
-          "lat": 60.92365416,
-          "lon": -164.65621388
-        }
-      ]
-    },
-    {
       "id": "nightmute",
       "result": "matched",
       "name_score": 1,
@@ -6667,13 +6601,7 @@
       "id": "northway",
       "result": "matched",
       "name_score": 1,
-      "flags": [
-        {
-          "code": "study_area_far",
-          "blocking": true,
-          "detail": "184 nm from the middle of the other FC locations (most are within 56 nm). Confirm the study area."
-        }
-      ],
+      "flags": [],
       "candidates": [
         {
           "dataset": "APT",
@@ -7511,6 +7439,246 @@
           "score": 1,
           "lat": 61.266,
           "lon": -153.81894444
+        }
+      ]
+    },
+    {
+      "id": "chandalar-lake",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50094.3",
+          "code": "WCR",
+          "name": "CHANDALAR LAKE",
+          "city": "CHANDALAR LAKE",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 67.50451666,
+          "lon": -148.48322222
+        }
+      ]
+    },
+    {
+      "id": "hayes-river",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "non_airport",
+          "blocking": false,
+          "detail": "Not in the airport dataset. NASR lists HZZ as: WEATHER STATION (SAWRS); WXL."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "AWOS",
+          "key": "HZZ",
+          "code": "HZZ",
+          "name": "HAYES RIVER weather reporting location",
+          "city": "HAYES RIVER",
+          "facility_type": "weather_station",
+          "score": 1,
+          "lat": 61.98277777,
+          "lon": -152.08555555
+        }
+      ]
+    },
+    {
+      "id": "nabesna",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "owner_confirmed",
+          "blocking": false,
+          "detail": "Match confirmed by the owner on 2026-12-02."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50515.1",
+          "code": "IBN",
+          "name": "DEVILS MOUNTAIN LODGE",
+          "city": "NABESNA",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.40184611,
+          "lon": -142.99546805
+        }
+      ]
+    },
+    {
+      "id": "lazy-mountain",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "non_airport",
+          "blocking": false,
+          "detail": "Not in the airport dataset. NASR lists IZY as: WEATHER STATION (AWRS); WXL."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "AWOS",
+          "key": "IZY",
+          "code": "IZY",
+          "name": "LAZY MOUNTAIN weather reporting location",
+          "city": "LAZY MOUNTAIN",
+          "facility_type": "weather_station",
+          "score": 1,
+          "lat": 61.63280555,
+          "lon": -149.03555555
+        }
+      ]
+    },
+    {
+      "id": "port-alsworth-weather",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "non_airport",
+          "blocking": false,
+          "detail": "Not in the airport dataset. NASR lists PJA as: WEATHER STATION (SAWRS); WXL."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "AWOS",
+          "key": "PJA",
+          "code": "PJA",
+          "name": "PORT ALSWORTH weather reporting location",
+          "city": "PORT ALSWORTH",
+          "facility_type": "weather_station",
+          "score": 1,
+          "lat": 60.19933333,
+          "lon": -154.33552777
+        }
+      ]
+    },
+    {
+      "id": "port-clarence",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [
+        {
+          "code": "name_differs",
+          "blocking": false,
+          "detail": "Input \"Port Clarence\" vs FAA \"PORT CLARENCE CGS\" (PORT CLARENCE, military airfield)."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50612.6",
+          "code": "KPC",
+          "name": "PORT CLARENCE CGS",
+          "city": "PORT CLARENCE",
+          "facility_type": "military_airfield",
+          "score": 1,
+          "lat": 65.25345555,
+          "lon": -166.85762777
+        }
+      ]
+    },
+    {
+      "id": "beaver",
+      "result": "matched",
+      "name_score": 1,
+      "flags": [],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50058.",
+          "code": "WBQ",
+          "name": "BEAVER",
+          "city": "BEAVER",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 66.36222222,
+          "lon": -147.4065
+        }
+      ]
+    },
+    {
+      "id": "snowshoe-lake",
+      "result": "unmatched",
+      "name_score": null,
+      "flags": [
+        {
+          "code": "study_area_unassigned",
+          "blocking": true,
+          "detail": "No study area in input list."
+        },
+        {
+          "code": "code_not_found",
+          "blocking": true,
+          "detail": "LLK is not in the current NASR airport, navaid, weather, communications or identifier data."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50272.36",
+          "code": "5AK4",
+          "name": "SNOWSHOE LAKE",
+          "city": "GLENNALLEN",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 62.03280555,
+          "lon": -146.67496666
+        }
+      ]
+    },
+    {
+      "id": "sutton",
+      "result": "unmatched",
+      "name_score": null,
+      "flags": [
+        {
+          "code": "code_not_found",
+          "blocking": true,
+          "detail": "JVM is not in the current NASR airport, navaid, weather, communications or identifier data."
+        }
+      ],
+      "candidates": [
+        {
+          "dataset": "APT",
+          "key": "50730.02",
+          "code": "AK59",
+          "name": "KING RANCH",
+          "city": "SUTTON",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.79070041,
+          "lon": -148.35269208
+        },
+        {
+          "dataset": "APT",
+          "key": "50730.03",
+          "code": "52AK",
+          "name": "CRAG MOUNTAIN",
+          "city": "SUTTON",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.70403055,
+          "lon": -148.90878888
+        },
+        {
+          "dataset": "APT",
+          "key": "50730.04",
+          "code": "04AN",
+          "name": "NORTH 40",
+          "city": "SUTTON",
+          "facility_type": "airport",
+          "score": 1,
+          "lat": 61.73751111,
+          "lon": -148.70072361
         }
       ]
     }

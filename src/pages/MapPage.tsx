@@ -8,6 +8,7 @@ import { effectiveTheme } from "../lib/theme.ts";
 import { storage } from "../lib/storage.ts";
 import { Icon } from "../components/Icon.tsx";
 import { LocationPanel } from "../components/LocationPanel.tsx";
+import { AreaName, byAreaName } from "../components/AreaName.tsx";
 import { PIN_GROUP, PIN_STYLE, shapePath, type PinGroup } from "../components/pins.ts";
 
 function selectedFromHash(): string | null {
@@ -107,7 +108,7 @@ export function MapPage() {
   }, [globe, ready]);
 
   const loc = data?.locations.find((l) => l.id === selected) ?? null;
-  const areaCodes = useMemo(() => [...new Set((data?.locations ?? []).map((l) => l.study_area).filter(Boolean) as string[])].sort(), [data]);
+  const areaCodes = useMemo(() => [...new Set((data?.locations ?? []).map((l) => l.study_area).filter(Boolean) as string[])].sort(byAreaName(data?.meta)), [data]);
   const toggle = <T,>(set: Set<T>, v: T) => { const n = new Set(set); n.has(v) ? n.delete(v) : n.add(v); return n; };
 
   if (error) return <div class="page"><h1>Map</h1><p>Could not load location data ({error}). Run <code>npm run data:build</code>.</p></div>;
@@ -172,7 +173,7 @@ export function MapPage() {
             <fieldset class="chips">
               <legend class="sr-only">Study areas</legend>
               {areaCodes.map((a) => (
-                <label class="chip" key={a} title={data?.meta.study_areas.find((x) => x.code === a)?.name ?? undefined}><input type="checkbox" checked={areas.has(a)} onChange={() => setAreas(toggle(areas, a))} /><span class="mono">{a}</span></label>
+                <label class="chip area-chip" key={a}><input type="checkbox" checked={areas.has(a)} onChange={() => setAreas(toggle(areas, a))} /><AreaName code={a} meta={data?.meta} /></label>
               ))}
             </fieldset>
             <p class="muted small">None selected shows every area.</p>

@@ -4,6 +4,7 @@ import type { SiteLocation } from "../data/types.ts";
 import type { SiteMeta } from "../lib/data.ts";
 import { shapePath, PIN_GROUP, PIN_STYLE } from "../components/pins.ts";
 import { Icon } from "../components/Icon.tsx";
+import { areaLabel, byAreaName } from "../components/AreaName.tsx";
 import { DISCLAIMER } from "../lib/disclaimer.ts";
 import layouts from "../../data/manual/print-layouts.json";
 import geoData from "../assets/geo-labels.json";
@@ -179,7 +180,7 @@ class Path2DBounds {
 }
 
 export function PrintSheets({ locations, meta, initialArea }: { locations: SiteLocation[]; meta: SiteMeta; initialArea: string }) {
-  const areaCodes = useMemo(() => [...new Set(locations.map((l) => l.study_area).filter(Boolean) as string[])].sort(), [locations]);
+  const areaCodes = useMemo(() => [...new Set(locations.map((l) => l.study_area).filter(Boolean) as string[])].sort(byAreaName(meta)), [locations, meta]);
   const [area, setArea] = useState(areaCodes.includes(initialArea) ? initialArea : areaCodes[0] ?? "AB");
   const [version, setVersion] = useState<Version>("blank");
   const [paper, setPaper] = useState<Paper>("letter");
@@ -197,8 +198,7 @@ export function PrintSheets({ locations, meta, initialArea }: { locations: SiteL
   const nums = useMemo(() => numbering(sheets), [sheets]);
   const unplaced = sheets.flatMap((s) => s.layout.unplaced);
   const far = useMemo(() => outliers(areaLocs), [areaLocs]);
-  const areaName = meta.study_areas.find((a) => a.code === area)?.name;
-  const title = `Study area ${area}${areaName ? ` · ${areaName}` : ""}`;
+  const title = areaLabel(area, meta);
 
   // Shaded relief per sheet (depends on area and paper, not on the version).
   const reliefKey = (s: SheetPlan) => `${area}|${paper}|${s.id}|${s.frame.h.toFixed(0)}`;
@@ -231,7 +231,7 @@ export function PrintSheets({ locations, meta, initialArea }: { locations: SiteL
           <label style="display:grid;gap:4px">
             <span style="font-weight:600;font-size:14px">Study area</span>
             <select class="field" style="width:auto" value={area} onChange={(e) => setArea(e.currentTarget.value)}>
-              {areaCodes.map((c) => <option key={c} value={c}>{c}{meta.study_areas.find((a) => a.code === c)?.name ? ` · ${meta.study_areas.find((a) => a.code === c)?.name}` : ""}</option>)}
+              {areaCodes.map((c) => <option key={c} value={c}>{areaLabel(c, meta)}</option>)}
             </select>
           </label>
           <fieldset>

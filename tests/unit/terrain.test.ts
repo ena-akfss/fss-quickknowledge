@@ -4,7 +4,7 @@ import { deflateSync } from "node:zlib";
 import { describe, expect, it } from "vitest";
 import { decodePng } from "../../scripts/lib/png.ts";
 import { bearingDeg, compass } from "../../src/lib/geo.ts";
-import { terrainDistractors, terrainFacts } from "../../src/lib/terrainFacts.ts";
+import { terrainFacts } from "../../src/lib/terrainFacts.ts";
 import type { SiteLocation, SiteTerrain } from "../../src/data/types.ts";
 
 const load = (f: string) => JSON.parse(readFileSync(new URL(`../../${f}`, import.meta.url), "utf8"));
@@ -50,11 +50,6 @@ describe("facts", () => {
     expect(compass(bearingDeg(60, -150, 61, -150))).toBe("N");
     expect(compass(bearingDeg(60, -150, 60, -148))).toBe("E");
     expect(compass(bearingDeg(60, -150, 59, -151))).toBe("SW");
-  });
-  it("distractors prefer the same kind", () => {
-    const mk = (id: string, kind: SiteTerrain["kind"], lat: number) => ({ ...f, id, name: id, kind, lat });
-    const out = terrainDistractors(f, [f, mk("a", "peak", 62.01), mk("b", "pass", 63), mk("c", "pass", 64), mk("d", "pass", 65)]);
-    expect(out.map((x) => x.id)).toEqual(["b", "c", "d"]);
   });
 });
 

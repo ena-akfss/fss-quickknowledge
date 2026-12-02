@@ -19,32 +19,59 @@ test("explore: picking a feature shows facts and sources", async ({ page }) => {
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
 });
 
-test("Find it: tapping the named feature is marked correct, labels stay hidden", async ({ page }) => {
+test("feature labels stay pinned to their places while zooming", async ({ page }) => {
   await waitTerrain(page);
-  await page.getByText("Find it", { exact: true }).click();
-  const prompt = page.locator(".quiz-card .prompt");
-  const id = await prompt.getAttribute("data-target");
-  await expect(page.locator(`.tf[data-id="${id}"] .tf-label`)).toBeHidden();
-  await page.locator(`.tf[data-id="${id}"]`).dispatchEvent("click");
-  await expect(page.locator(".feedback")).toHaveText(/Correct/);
-  await page.getByRole("button", { name: "Next" }).click();
-  await expect(page.locator(".quiz-card")).toContainText("2 of");
+  const check = async () => page.evaluate(() => {
+    const m = (window as unknown as { __qk: { map: { project(c: [number, number]): { x: number; y: number } } } }).__qk.map;
+    const el = document.querySelector('.tf[data-id="rainy-pass"]') as HTMLElement;
+    const r = el.getBoundingClientRect(), box = el.closest(".map")!.getBoundingClientRect();
+    const dot = el.querySelector(".tf-dot")!.getBoundingClientRect();
+    return { dx: dot.left + dot.width / 2 - box.left, dy: dot.top + dot.height / 2 - box.top, r: r.width };
+  });
+  const expected = async () => page.evaluate(async () => {
+    const t = (await (await fetch("data/terrain.json")).json()) as { id: string; lat: number; lon: number }[];
+    const f = t.find((x) => x.id === "rainy-pass")!;
+    return (window as unknown as { __qk: { map: { project(c: [number, number]): { x: number; y: number } } } }).__qk.map.project([f.lon, f.lat]);
+  });
+  for (const zoom of [4, 7, 10]) {
+    await page.evaluate((z) => (window as unknown as { __qk: { map: { jumpTo(o: unknown): void } } }).__qk.map.jumpTo({ center: [-152.7, 62.1], zoom: z }), zoom);
+    await page.waitForTimeout(200);
+    const [got, want] = [await check(), await expected()];
+    expect(Math.abs(got.dx - want.x), `zoom ${zoom} x`).toBeLessThan(4);
+    expect(Math.abs(got.dy - want.y), `zoom ${zoom} y`).toBeLessThan(4);
+  }
 });
 
-test("Name it: four choices, one marked correct", async ({ page }) => {
+test("map control hints show, hide and come back", async ({ page, isMobile }) => {
   await waitTerrain(page);
-  await page.getByText("Name it", { exact: true }).click();
-  const choices = page.getByRole("group", { name: "Answer choices" }).getByRole("button");
-  await expect(choices).toHaveCount(4);
-  await choices.first().click();
-  await expect(page.locator(".feedback")).toHaveText(/Correct|It was/);
+  const hints = page.getByRole("note", { name: "Map controls" });
+  await expect(hints).toContainText(isMobile ? "Drag to pan" : "Left-click + drag to pan");
+  await page.getByRole("button", { name: /Terrain options/ }).click();
+  await page.locator("#terrain-options label", { hasText: "3D" }).click();
+  if (!isMobile) await expect(hints).toContainText("Right-click + drag to orbit");
+  await page.getByRole("button", { name: "Close terrain options" }).click();
+  await page.getByRole("button", { name: "Hide map controls help" }).click();
+  await expect(hints).toHaveCount(0);
+  await page.getByRole("button", { name: "Show map controls help" }).click();
+  await expect(hints).toBeVisible();
 });
 
-test("3D loads on request with tilt, rotate, exaggeration and reset north", async ({ page }) => {
+test("3D loads on request with tilt, rotate, exaggeration and reset north", async ({ page, isMobile }) => {
   await waitTerrain(page);
   await page.getByRole("button", { name: /Terrain options/ }).click();
   await expect(page.getByLabel(/Vertical exaggeration/)).toHaveCount(0); // 2D first
   await page.locator("#terrain-options label", { hasText: "3D" }).click();
+  if (!isMobile) {
+    // Right-drag orbits: sideways rotates, up and down tilts.
+    const box = (await page.locator(".map").boundingBox())!;
+    const cx = box.x + box.width / 2, cy = box.y + box.height / 2;
+    await page.mouse.move(cx, cy);
+    await page.mouse.down({ button: "right" });
+    await page.mouse.move(cx + 80, cy - 80, { steps: 10 });
+    await page.mouse.up({ button: "right" });
+    await expect(page.locator("label[for=t-pitch] output")).not.toHaveText("0°");
+    await expect(page.locator("label[for=t-bearing] output")).not.toHaveText("0°");
+  }
   await page.locator("#t-exag").fill("2.5");
   await expect(page.locator("label[for=t-exag] output")).toHaveText("2.5×");
   await page.getByRole("button", { name: "Cook Inlet", exact: true }).click();

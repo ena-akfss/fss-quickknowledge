@@ -558,5 +558,9 @@ kbd { font-family: var(--mono); font-size: 12px; border: 1px solid var(--border)
 .facts { padding-left: 18px; margin: 6px 0 0; display: grid; gap: 6px; }
 /* After an answer, the highlighted feature shows its name. */
 .tf-quiz .tf.sel.good .tf-label, .tf-quiz .tf.sel.bad .tf-label { visibility: visible !important; }
-.tf { position: relative; }
 @media (pointer: coarse) { .tf::before { content: ""; position: absolute; left: -10px; top: -10px; width: 30px; height: 30px; } }
+.map-hints { position: absolute; left: 12px; bottom: 12px; z-index: 2; display: flex; align-items: flex-start; gap: 4px; max-width: calc(100% - 80px);
+  background: color-mix(in srgb, var(--surface) 92%, transparent); border: 1px solid var(--border); border-radius: var(--radius-control); padding: 6px 4px 6px 12px; font-size: 12.5px; box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+.map-hints ul { list-style: none; margin: 0; padding: 4px 0; display: grid; gap: 2px; }
+.map-hints .icon-btn { min-width: 44px; min-height: 44px; margin: -6px 0; }
+.map-hints-show { position: absolute; left: 12px; bottom: 12px; z-index: 2; background: var(--surface); border: 1px solid var(--border); }

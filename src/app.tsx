@@ -7,9 +7,9 @@ import { Icon, type IconName } from "./components/Icon.tsx";
 import { Home } from "./pages/Home.tsx";
 import { MapPage } from "./pages/MapPage.tsx";
 import { Reference } from "./pages/Reference.tsx";
-import { Placeholder } from "./pages/Placeholder.tsx";
 import { Practice } from "./pages/Practice.tsx";
 import { TerrainPage } from "./pages/TerrainPage.tsx";
+import { AircraftPage } from "./pages/AircraftPage.tsx";
 
 import { DISCLAIMER } from "./lib/disclaimer.ts";
 
@@ -77,7 +77,7 @@ export function App() {
     route === "map" ? <MapPage /> :
     route === "reference" ? <Reference /> :
     route === "practice" ? <Practice /> :
-    route === "aircraft" ? <Placeholder title="Aircraft" phase={5} text="Aircraft recognition starts with a four-type pilot: C172, C185, C208 and DHC2." /> :
+    route === "aircraft" ? <AircraftPage /> :
     route === "terrain" ? <TerrainPage /> :
     <Home />;
 

@@ -564,3 +564,22 @@ kbd { font-family: var(--mono); font-size: 12px; border: 1px solid var(--border)
 .map-hints ul { list-style: none; margin: 0; padding: 4px 0; display: grid; gap: 2px; }
 .map-hints .icon-btn { min-width: 44px; min-height: 44px; margin: -6px 0; }
 .map-hints-show { position: absolute; left: 12px; bottom: 12px; z-index: 2; background: var(--surface); border: 1px solid var(--border); }
+
+/* ---- Aircraft ------------------------------------------------------------ */
+.small-h { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 16px 0 8px; font-weight: 600; }
+.ac-grid { list-style: none; padding: 0; margin: 16px 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.ac-card { width: 100%; min-height: 44px; display: grid; gap: 4px; justify-items: start; text-align: left; padding: 10px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-card); cursor: pointer; font: inherit; color: inherit; }
+.ac-card:hover { background: var(--hover); }
+.ac-card.open { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.ac-thumb { width: 100%; aspect-ratio: 4 / 3; display: grid; place-items: center; background: #fff; border-radius: 6px; overflow: hidden; color: var(--muted); }
+.ac-thumb img { width: 100%; height: 100%; object-fit: contain; }
+.ac-name { font-weight: 600; }
+.ac-des { font-size: 14px; }
+.unverified { margin-left: 4px; font-size: 11px; color: var(--warn-text); background: var(--warn-bg); border-radius: 999px; padding: 0 5px; }
+.ac-detail { margin-top: 8px; }
+.ac-figure { margin: 12px 0 0; }
+.ac-figure img { display: block; max-width: 100%; max-height: 70vh; margin: 0 auto; background: #fff; border-radius: 6px; }
+.tag-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.chip.static { cursor: default; }
+.review-note { display: flex; gap: 6px; margin-top: 12px; }
+.ac-view { display: block; width: 100%; max-height: 60vh; object-fit: contain; margin: 10px auto 0; background: #fff; border-radius: 6px; padding: 8px; box-sizing: border-box; }

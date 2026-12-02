@@ -101,6 +101,34 @@ These nine couldn't be placed from GNIS or NASR and stay hidden. Give me a posit
 | Yukon River Bridge, Steese Hwy, Taylor Hwy | Road points on the AAWU map with no GNIS feature |
 | Hot Springs (Seward Peninsula) | More than one possible hot springs; I can't tell which one the AAWU map means |
 
+## 9. Aircraft (Phase 5)
+
+All 25 aircraft are drafts. Nothing is published until you approve them, and approval needs a checked FAA designator.
+
+- **9a. Downloads I need from you.** Two kinds of file, for different reasons:
+  - **FAA designators and engine type.** Please download FAA Order JO 7360.1 (Aircraft Type Designators, current edition, PDF) from faa.gov. The FAA Aircraft Characteristics Database (Excel, from faa.gov's Airport Design page) would also help. Every designator below is unverified until I've checked it against JO 7360.1.
+  - **Drawings.** Wikimedia Commons now refuses automated downloads from my connection. Please open each page listed by `npm run aircraft:import -- --dir <any empty folder>` and save the original file ("Original file" link). Put them all in one folder and send me the folder. The import keeps only files on the vetted list.
+- **9b. Designators you listed that look wrong.** Please confirm:
+  - **Skywagon:** you wrote C182, but the Cessna Skywagon is the 180/185 (C185). I've drafted it as C185. The 182 is the Skylane, which is already on the list.
+  - **Tri-Pacer:** you wrote PA20, but the Tri-Pacer is the PA-22 (PA-20 is the Pacer, the tailwheel version). I've drafted it as PA22.
+  - **Spellings:** "Curtis" is Curtiss, and "Maul" is Maule.
+  - **Turbine Beaver and Otter:** these have their own designators (DH2T, DH3T). Should they be included?
+- **9c. Suggested additions.** I added Cessna 206, Cessna 207, Cessna 208 Caravan, Piper PA-31 Navajo, Piper PA-32, DHC-6 Twin Otter, BN-2 Islander and Pilatus PC-12. Keep or remove?
+- **9d. No reuse-licensed drawing found** for the Robinson R44, GlaStar, Maule M-5, Tecnam P2012, DHC-6 Twin Otter, BN-2 Islander or Pilatus PC-12. Options:
+  1. A drawing you know of with a public-domain or CC BY/BY-SA license.
+  2. A manufacturer's permission.
+  3. Leave them without a drawing, showing features only.
+- **9e. Model versions.** Some drawings show a variant, not the exact model:
+  - The Skywagon drawing is a 180E.
+  - The Tri-Pacer drawing is a PA-22-108 Colt (no rear wheel fairing).
+  - The Beaver drawing is the military L-20A.
+  - The Otter drawing is the military U-1A.
+  - The Super King Air drawing is a B200.
+  - The Bonanza drawing is a G35, a V-tail.
+
+  Is that close enough for recognition?
+- **9f. Features** (high wing, struts, gear and tail) are read from the drawing and labelled "seen on the drawing". Engine type (piston or turboprop) and retractable gear will come from FAA data once you've sent the files in 9a.
+
 ## Answered
 
 - **2026-12-02 (second round):**

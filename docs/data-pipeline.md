@@ -45,6 +45,20 @@ If a deploy runs before any zip exists, it splits the current FAA edition direct
 - `npm run data:nasr` also writes `data/generated/nasr/airways.json` (Alaska low-altitude airways: point identifiers and positions only).
 - `npm run data:build` writes `public/data/terrain.json` (approved features only in the public build) and `public/data/airways.json` (empty publicly until the layer is approved in `data/manual/terrain-layers.json`).
 
+## Aircraft drawings
+
+1. `data/aircraft/source/candidates.json` lists the vetted three-view drawings from Wikimedia Commons. Each entry records the license and author from the file page. Only public-domain and CC BY/BY-SA files are listed.
+2. Download the files by hand from their pages. Commons refuses automated downloads from the build environment.
+3. Run `npm run aircraft:import -- --dir <folder>`. It copies matching files to `data/aircraft/source/<aircraft id>--<n>.<ext>` and records them in `manifest.json` with the check date.
+4. Add crop and erase boxes for each view to `data/manual/aircraft-views.json`.
+5. Run `npm run aircraft:trace` (needs ImageMagick and potrace), then check every tracing against the source drawing and its printed dimensions.
+6. `npm run data:build` copies the drawing and its tracings to `public/aircraft/`. That folder is not committed.
+
+`npm run validate` checks:
+- every drawing's license, source page and check date;
+- that every feature tag has a source;
+- that an approved aircraft has a verified designator.
+
 ## Updates
 
 `.github/workflows/update-data.yml` runs daily and on demand:

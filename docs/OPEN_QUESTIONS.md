@@ -4,9 +4,20 @@ Questions waiting on Liam. Each has a suggested answer. Reply "use the suggestio
 
 Last updated 2026-12-01. FAA data: NASR cycle 2026-11-26.
 
-## 1. Secondary locations (waiting for your list)
+## 1. Section 6 locations that aren't in the core list
 
-Secondary locations stay hidden by default on the map, in flash cards and quizzes, and on printouts, with a switch to show them. Please send the list: either the secondary ones or the ones to keep primary. The names from your core list are fine.
+Primary locations are now the core locations in section 6 of your study guide (144). The other 208 are supplementary. These section 6 entries aren't in the core list. Should any be added as primary locations?
+
+| # | Section 6 entry | FAA data today | Suggested |
+| --- | --- | --- | --- |
+| 1a | Chandalar Lake (WCR) | Airport WCR, ICAO PALR; also a weather reporting location | Add |
+| 1b | Hayes River (HZZ) | Weather reporting location (SAWRS) | Add |
+| 1c | Nabesna (IBN) | Devils Mountain Lodge airport IBN; also a weather reporting location | Add |
+| 1d | Sutton (JVM) | Not in current FAA data. This is the code of the "Jonesville Mine" row you removed. | Leave out unless FAA lists it again |
+| 1e | Snowshoe Lake (LLK) | Not in current FAA data (FAA has a different Snowshoe Lake, 5AK4, near Glennallen) | Leave out |
+| 1f | Healy River | Section 6 gives an identifier that doesn't match FAA's HRR | Keep HRR (already a core location), as supplementary or primary? |
+| 1g | R-2205 Yukon Test Range, R-2211 Blair Lake | Restricted areas, not locations | Cover with airspace in phase 6 |
+| 1h | Canadian and Russian sites (Whitehorse, Dawson, Old Crow, Anadyr and others) | Outside Alaska, which the brief leaves out of version 1 | Leave out |
 
 ## 2. Study areas
 

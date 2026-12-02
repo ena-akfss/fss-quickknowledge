@@ -61,6 +61,9 @@ export function FlashCards({ deck, direction, showCue, size, progress, onRate, o
   const cardRef = useRef<HTMLButtonElement>(null);
 
   const key = queue[0];
+  const [revealed, setRevealed] = useState(false);
+  useEffect(() => setRevealed(false), [key]);
+  useEffect(() => { if (flipped) setRevealed(true); }, [flipped]);
   const loc = key ? byKey.get(key) : undefined;
 
   function answer(r: Rating) {
@@ -121,11 +124,22 @@ export function FlashCards({ deck, direction, showCue, size, progress, onRate, o
         <div class="bar" role="progressbar" aria-valuemin={0} aria-valuemax={total.current} aria-valuenow={done} aria-label="Session progress"><span style={{ width: `${pct}%` }} /></div>
         <button class="btn" onClick={onExit}>End</button>
       </div>
-      <button ref={cardRef} class="flashcard" onClick={() => setFlipped((f) => !f)} aria-label={flipped ? "Card answer. Activate to see the question again." : "Card question. Activate to flip."} data-testid="flashcard">
-        <span class="side">{flipped ? "Answer" : direction === "forward" ? "Name" : "Identifiers"}</span>
-        <span aria-live="polite" style="display:contents">{flipped ? back : front}</span>
-        {!flipped && <span class="hint">Tap or press <kbd>Space</kbd> to flip</span>}
-        {missedIds.has(key) && !flipped && <span class="badge review">Missed earlier</span>}
+      <button ref={cardRef} class="flashcard3d" onClick={() => setFlipped((f) => !f)} aria-label={flipped ? "Card answer. Activate to see the question again." : "Card question. Activate to flip."} data-testid="flashcard">
+        {/* Keyed per card so a new card starts face up without spinning. The back is only rendered once revealed. */}
+        <div key={key} class={`fc-inner${flipped ? " flipped" : ""}`}>
+          <div class="flashcard face front" aria-hidden={flipped}>
+            <span class="side">{direction === "forward" ? "Name" : "Identifiers"}</span>
+            {front}
+            <span class="hint">Tap or press <kbd>Space</kbd> to flip</span>
+            {missedIds.has(key) && <span class="badge review">Missed earlier</span>}
+          </div>
+          {revealed && (
+            <div class="flashcard face back" aria-hidden={!flipped} aria-live="polite">
+              <span class="side">Answer</span>
+              {back}
+            </div>
+          )}
+        </div>
       </button>
       {flipped ? (
         <div class="rate" role="group" aria-label="How did you do?">

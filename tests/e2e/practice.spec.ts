@@ -112,14 +112,14 @@ test("printable maps: every version lays out without problems and prints one pag
   for (const v of ["Blank labels", "Numbered", "Answer key"]) {
     await page.getByText(v, { exact: true }).click();
     await expect(page.getByRole("alert")).toHaveCount(0); // no "labels did not fit"
-    await expect(sheets).toHaveCount(6);
+    expect(await sheets.count()).toBeGreaterThan(1); // overview plus inset sheets
     await expect(sheets.first()).toContainText("Unofficial study aid. Not for operational use.");
   }
   test.skip(browserName !== "chromium" || info.project.name !== "desktop", "PDF output checked once");
   await page.getByText("Answer key", { exact: true }).click();
   const pdf = await page.pdf({ preferCSSPageSize: true, printBackground: true });
   const pages = (pdf.toString("latin1").match(/\/Type\s*\/Page[^s]/g) ?? []).length;
-  expect(pages).toBe(6);
+  expect(pages).toBe(await sheets.count());
 });
 
 test("printable maps: shaded relief loads and its attribution is printed", async ({ page }, info) => {
@@ -129,7 +129,7 @@ test("printable maps: shaded relief loads and its attribution is printed", async
   await expect(page.getByText("Preparing shaded relief")).toHaveCount(0, { timeout: 60_000 });
   const failed = await page.getByText("could not be loaded").count();
   test.skip(failed > 0, "terrain tiles unreachable from this network");
-  expect(await page.evaluate(() => document.querySelectorAll("svg.sheet image").length)).toBe(6);
+  expect(await page.evaluate(() => document.querySelectorAll("svg.sheet image").length)).toBe(await page.locator("svg.sheet").count());
   await expect(page.locator("svg.sheet").first()).toContainText("courtesy of the U.S. Geological Survey");
   await expect(page.locator("svg.sheet").first()).toContainText("Natural Earth");
   // Names can be switched off.
@@ -138,4 +138,35 @@ test("printable maps: shaded relief loads and its attribution is printed", async
   await expect(page.locator("svg.sheet").first()).toContainText("Cook Inlet");
   await page.getByText("Water and mountain names").click();
   await expect(geoNames).toHaveCount(0);
+});
+
+test("index cards: fronts and backs line up for long-edge duplex", async ({ page }) => {
+  await page.goto("#/practice");
+  await page.getByRole("button", { name: /Print index cards/ }).click();
+  const pages = page.locator(".ic-page");
+  const n = await page.locator(".ic-page[data-side=front] .ic-slot").count();
+  await expect(pages).toHaveCount(Math.ceil(n / 3) * 2);
+  const geom = await page.evaluate(() => [...document.querySelectorAll(".ic-page")].map((pg) => {
+    const q = pg.getBoundingClientRect();
+    return { side: (pg as HTMLElement).dataset.side, w: q.width, slots: [...pg.querySelectorAll(".ic-slot")].map((s) => { const r = s.getBoundingClientRect(); return [r.left - q.left, r.top - q.top, r.width]; }) };
+  }));
+  for (let i = 0; i < geom.length; i += 2) {
+    const [f, b] = [geom[i], geom[i + 1]];
+    expect([f.side, b.side]).toEqual(["front", "back"]);
+    expect(b.slots).toEqual(f.slots);                                   // same positions on both sides
+    for (const [x, , w] of f.slots) expect(Math.abs(x + w / 2 - f.w / 2)).toBeLessThanOrEqual(1.5); // 1 px preview border // centred: survives a long-edge flip
+  }
+  await expect(pages.first()).toContainText("Unofficial study aid. Not for operational use.");
+  await expect(pages.nth(1)).toContainText("Unofficial study aid. Not for operational use.");
+});
+
+test("flash cards: All areas selects every study area", async ({ page }) => {
+  await page.goto("#/practice");
+  const all = page.getByText("All areas", { exact: true });
+  const before = await page.getByText(/^\d+ locations ·/).textContent();
+  await all.click();
+  const after = await page.getByText(/^\d+ locations ·/).textContent();
+  expect(parseInt(after!)).toBeGreaterThan(parseInt(before!));
+  await all.click();
+  await expect(page.getByText(/^0 locations ·/)).toBeVisible();
 });

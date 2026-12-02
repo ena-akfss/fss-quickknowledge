@@ -20,7 +20,7 @@ export function LocationPanel({ loc, meta, onClose }: { loc: SiteLocation; meta:
         <button class="icon-btn" onClick={onClose} aria-label="Close details"><Icon name="x" /></button>
       </div>
       {(loc.status !== "approved" || loc.tier === "secondary") && (
-        <p class="row" style="margin-top:8px;gap:6px"><StatusBadge status={loc.status} />{loc.tier === "secondary" && <span class="badge neutral">Secondary</span>}</p>
+        <p class="row" style="margin-top:8px;gap:6px"><StatusBadge status={loc.status} />{loc.tier === "secondary" && <span class="badge neutral">Supplementary</span>}</p>
       )}
       {(loc.faa_id || loc.icao_id) && (
         <div class="codes">

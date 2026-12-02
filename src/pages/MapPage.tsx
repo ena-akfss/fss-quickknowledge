@@ -22,7 +22,10 @@ export function MapPage() {
   const [error, setError] = useState<string | null>(null);
   const [selected, setSelected] = useState<string | null>(selectedFromHash);
   const [query, setQuery] = useState("");
-  const [showFilters, setShowFilters] = useState(false);
+  const [showOptions, setShowOptions] = useState(() => storage.get("map.options") === "open" && window.matchMedia("(min-width: 1024px)").matches);
+  const [topo, setTopo] = useState(() => storage.get("map.topo") !== "0");
+  useEffect(() => storage.set("map.topo", topo ? "1" : "0"), [topo]);
+  useEffect(() => storage.set("map.options", showOptions ? "open" : "closed"), [showOptions]);
   const [areas, setAreas] = useState<Set<string>>(new Set());
   const [groups, setGroups] = useState<Set<PinGroup>>(new Set());
   const [globe, setGlobe] = useState(false);
@@ -56,11 +59,11 @@ export function MapPage() {
   useEffect(() => {
     if (!data || !el.current || amRef.current) return;
     let cancelled = false;
-    createAlaskaMap(el.current).then((am) => {
+    createAlaskaMap(el.current, { topo }).then((am) => {
       if (cancelled) { am.destroy(); return; }
       amRef.current = am;
       mapRef.current = am.map;
-      am.onPick((id) => { if (id) setSelected(id); });
+      am.onPick((id) => { if (id) openDetails(id); });
       am.enableHoverTags((id) => {
         const l = data.locations.find((x) => x.id === id);
         return l ? { name: l.label, code: l.faa_id ?? l.icao_id } : null;
@@ -90,8 +93,12 @@ export function MapPage() {
     }
   }, [selected, ready, data]);
 
-  // Resize the map when the side panel opens or closes.
-  useEffect(() => { requestAnimationFrame(() => mapRef.current?.resize()); }, [selected]);
+  // Resize the map when a side panel opens or closes.
+  useEffect(() => { requestAnimationFrame(() => mapRef.current?.resize()); }, [selected, showOptions]);
+  useEffect(() => { if (ready) amRef.current?.setTopo(topo); }, [topo, ready]);
+  // On narrow screens only one sheet at a time: options and details share the bottom of the screen.
+  const narrowNow = () => window.matchMedia("(max-width: 1023px)").matches;
+  const openDetails = (id: string | null) => { if (id && narrowNow()) setShowOptions(false); setSelected(id); };
 
   useEffect(() => {
     const map = mapRef.current;
@@ -106,7 +113,7 @@ export function MapPage() {
   if (error) return <div class="page"><h1>Map</h1><p>Could not load location data ({error}). Run <code>npm run data:build</code>.</p></div>;
 
   return (
-    <div class={`map-layout${loc ? " has-panel" : ""}`} data-theme-hint={effectiveTheme()}>
+    <div class={`map-layout${loc ? " has-panel" : ""}${showOptions ? " has-options" : ""}`} data-theme-hint={effectiveTheme()}>
       <div class="map-wrap">
         <div ref={el} class="map" role="region" aria-label="Map of Alaska study locations" />
         <div class="map-tools">
@@ -115,12 +122,12 @@ export function MapPage() {
             <label class="sr-only" for="map-q">Search by name, FAA ID or ICAO ID</label>
             <input id="map-q" class="field" type="search" placeholder="Name, FAA or ICAO ID" value={query} autocomplete="off"
               onInput={(e) => setQuery(e.currentTarget.value)}
-              onKeyDown={(e) => { if (e.key === "Enter" && results[0]) { setSelected(results[0].id); setQuery(""); } }} />
+              onKeyDown={(e) => { if (e.key === "Enter" && results[0]) { openDetails(results[0].id); setQuery(""); } }} />
             {results.length > 0 && (
               <ul class="search-results" role="listbox" aria-label="Search results">
                 {results.map((r) => (
                   <li key={r.id}>
-                    <button role="option" aria-selected="false" onClick={() => { setSelected(r.id); setQuery(""); }}>
+                    <button role="option" aria-selected="false" onClick={() => { openDetails(r.id); setQuery(""); }}>
                       <span style="flex:1">{r.label}<span class="muted" style="display:block;font-size:12px">{FACILITY_LABEL[r.facility_type]}</span></span>
                       <span class="mono">{r.faa_id}</span>
                     </button>
@@ -129,43 +136,63 @@ export function MapPage() {
               </ul>
             )}
           </div>
-          <button class="btn" aria-expanded={showFilters} aria-controls="map-filters" onClick={() => setShowFilters(!showFilters)}>
-            <Icon name="filter" /> Filters{areas.size + groups.size ? ` (${areas.size + groups.size})` : ""}
+          <button class="btn map-options-btn" aria-expanded={showOptions} aria-controls="map-options" onClick={() => { if (!showOptions && narrowNow()) setSelected(null); setShowOptions(!showOptions); }}>
+            <Icon name="adjustments" /> Map options{areas.size + groups.size ? ` (${areas.size + groups.size})` : ""}
           </button>
-          <button class="btn" aria-pressed={globe} onClick={() => setGlobe(!globe)} title="Switch between flat and globe view">
-            <Icon name={globe ? "map" : "world"} /> {globe ? "Flat" : "Globe"}
-          </button>
-          {showFilters && (
-            <div id="map-filters" class="filters">
-              <fieldset>
-                <legend>Study area</legend>
-                {areaCodes.map((a) => (
-                  <label class="chip" key={a}><input type="checkbox" checked={areas.has(a)} onChange={() => setAreas(toggle(areas, a))} /><span class="mono">{a}</span></label>
-                ))}
-                {areaCodes.length === 0 && <span class="muted">No areas assigned yet</span>}
-              </fieldset>
-              <fieldset>
-                <legend>Facility type</legend>
-                {(Object.keys(PIN_STYLE) as PinGroup[]).map((g) => (
-                  <label class="chip" key={g}><input type="checkbox" checked={groups.has(g)} onChange={() => setGroups(toggle(groups, g))} />{PIN_STYLE[g].label}</label>
-                ))}
-              </fieldset>
-              {secondaryCount > 0 && (
-                <label class="switch"><input type="checkbox" checked={showSecondary} onChange={(e) => setShowSecondary(e.currentTarget.checked)} />Show secondary locations ({secondaryCount})</label>
-              )}
-              <p class="muted" style="margin:0;font-size:13px">{visible.length} of {data?.locations.length ?? 0} shown</p>
-            </div>
-          )}
-        </div>
-        <div class="legend" aria-label="Map legend">
-          {(Object.keys(PIN_STYLE) as PinGroup[]).map((g) => (
-            <span key={g}>
-              <svg viewBox="0 0 16 16" aria-hidden="true"><path d={shapePath(PIN_STYLE[g].shape)} fill={PIN_STYLE[g].shape === "ring" ? "none" : PIN_STYLE[g].color} stroke={PIN_STYLE[g].color} stroke-width={PIN_STYLE[g].shape === "ring" ? 2 : 0} /></svg>
-              {PIN_STYLE[g].label}
-            </span>
-          ))}
         </div>
       </div>
+      {showOptions && (
+        <aside id="map-options" class="map-options" aria-label="Map options">
+          <div class="sheet-handle" aria-hidden="true" />
+          <div class="panel-head">
+            <h2>Map options</h2>
+            <button class="icon-btn" onClick={() => setShowOptions(false)} aria-label="Close map options"><Icon name="x" /></button>
+          </div>
+          <section>
+            <h3>Layers</h3>
+            <label class="switch"><input type="checkbox" checked={topo} onChange={(e) => setTopo(e.currentTarget.checked)} />Topographic shading</label>
+            {secondaryCount > 0 && (
+              <label class="switch"><input type="checkbox" checked={showSecondary} onChange={(e) => setShowSecondary(e.currentTarget.checked)} />Supplementary locations ({secondaryCount})</label>
+            )}
+          </section>
+          <section>
+            <h3>View</h3>
+            <div class="seg" role="radiogroup" aria-label="Projection">
+              <label><input type="radio" name="proj" checked={!globe} onChange={() => setGlobe(false)} /><Icon name="map" /> Flat</label>
+              <label><input type="radio" name="proj" checked={globe} onChange={() => setGlobe(true)} /><Icon name="world" /> Globe</label>
+            </div>
+          </section>
+          <section>
+            <div class="row" style="justify-content:space-between">
+              <h3>Study areas</h3>
+              <button class="link-btn" onClick={() => setAreas(areas.size === areaCodes.length ? new Set() : new Set(areaCodes))}>
+                {areas.size === areaCodes.length ? "Clear" : "All areas"}
+              </button>
+            </div>
+            <fieldset class="chips">
+              <legend class="sr-only">Study areas</legend>
+              {areaCodes.map((a) => (
+                <label class="chip" key={a} title={data?.meta.study_areas.find((x) => x.code === a)?.name ?? undefined}><input type="checkbox" checked={areas.has(a)} onChange={() => setAreas(toggle(areas, a))} /><span class="mono">{a}</span></label>
+              ))}
+            </fieldset>
+            <p class="muted small">None selected shows every area.</p>
+          </section>
+          <section>
+            <h3>Facility types</h3>
+            <fieldset class="chips">
+              <legend class="sr-only">Facility types</legend>
+              {(Object.keys(PIN_STYLE) as PinGroup[]).map((g) => (
+                <label class="chip" key={g}>
+                  <input type="checkbox" checked={groups.has(g)} onChange={() => setGroups(toggle(groups, g))} />
+                  <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d={shapePath(PIN_STYLE[g].shape)} fill={PIN_STYLE[g].shape === "ring" ? "none" : PIN_STYLE[g].color} stroke={PIN_STYLE[g].color} stroke-width={PIN_STYLE[g].shape === "ring" ? 2 : 0} /></svg>
+                  {PIN_STYLE[g].label}
+                </label>
+              ))}
+            </fieldset>
+          </section>
+          <p class="muted small" role="status">{visible.length} of {data?.locations.length ?? 0} locations shown</p>
+        </aside>
+      )}
       {loc && data && <LocationPanel loc={loc} meta={data.meta} onClose={() => setSelected(null)} />}
     </div>
   );

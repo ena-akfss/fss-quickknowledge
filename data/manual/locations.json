@@ -33,7 +33,7 @@
     },
     "display_name": null,
     "study_area": "AJ",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -72,14 +72,14 @@
     "id": "bear-lake-johnsons-landing",
     "input_row": 4,
     "input": {
-      "name": "Bear Lake - Johnson’s Landing",
+      "name": "Bear Lake - Johnson\u2019s Landing",
       "lookup_code": "Z52",
       "study_area": "AI",
       "review_note": ""
     },
     "display_name": null,
     "study_area": "AI",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -102,7 +102,7 @@
     },
     "display_name": null,
     "study_area": "AJ",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -125,7 +125,7 @@
     },
     "display_name": null,
     "study_area": "AK",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -194,7 +194,7 @@
     },
     "display_name": null,
     "study_area": "AI",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -217,7 +217,7 @@
     },
     "display_name": null,
     "study_area": "AI",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -286,7 +286,7 @@
     },
     "display_name": null,
     "study_area": "AI",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -309,7 +309,7 @@
     },
     "display_name": null,
     "study_area": "AI",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -332,7 +332,7 @@
     },
     "display_name": null,
     "study_area": "AI",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -424,7 +424,7 @@
     },
     "display_name": null,
     "study_area": "AI",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -470,7 +470,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -493,7 +493,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -516,7 +516,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -539,7 +539,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -562,7 +562,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -608,7 +608,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -631,7 +631,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -700,7 +700,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -723,7 +723,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -746,7 +746,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -792,7 +792,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -861,7 +861,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -907,7 +907,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -930,7 +930,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -953,7 +953,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -976,7 +976,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -999,7 +999,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "needs_review",
     "match": null,
@@ -1086,7 +1086,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1109,7 +1109,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1132,7 +1132,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "needs_review",
     "match": null,
@@ -1150,7 +1150,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1173,7 +1173,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1196,7 +1196,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -1219,7 +1219,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1265,7 +1265,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1288,7 +1288,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1327,7 +1327,7 @@
     "id": "st-marys",
     "input_row": 59,
     "input": {
-      "name": "St. Mary’s",
+      "name": "St. Mary\u2019s",
       "lookup_code": "KSM",
       "study_area": "AG",
       "review_note": ""
@@ -1380,7 +1380,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "needs_review",
     "match": null,
@@ -1421,7 +1421,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1444,7 +1444,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1467,7 +1467,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1490,7 +1490,7 @@
     },
     "display_name": null,
     "study_area": "AG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1536,7 +1536,7 @@
     },
     "display_name": null,
     "study_area": "AF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "needs_review",
     "match": {
@@ -1605,7 +1605,7 @@
     },
     "display_name": null,
     "study_area": "FF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1628,7 +1628,7 @@
     },
     "display_name": null,
     "study_area": "AF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1651,7 +1651,7 @@
     },
     "display_name": null,
     "study_area": "AF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1674,7 +1674,7 @@
     },
     "display_name": null,
     "study_area": "AF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1720,7 +1720,7 @@
     },
     "display_name": null,
     "study_area": "AF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1743,7 +1743,7 @@
     },
     "display_name": null,
     "study_area": "FF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1766,7 +1766,7 @@
     },
     "display_name": null,
     "study_area": "FF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1812,7 +1812,7 @@
     },
     "display_name": null,
     "study_area": "AF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1835,7 +1835,7 @@
     },
     "display_name": null,
     "study_area": "AF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1881,7 +1881,7 @@
     },
     "display_name": null,
     "study_area": "FF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1904,7 +1904,7 @@
     },
     "display_name": null,
     "study_area": "AF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1927,7 +1927,7 @@
     },
     "display_name": null,
     "study_area": "FF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -1996,7 +1996,7 @@
     },
     "display_name": null,
     "study_area": "AF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2042,7 +2042,7 @@
     },
     "display_name": null,
     "study_area": "AF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2065,7 +2065,7 @@
     },
     "display_name": null,
     "study_area": "AF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "needs_review",
     "match": null,
@@ -2083,7 +2083,7 @@
     },
     "display_name": null,
     "study_area": "AF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2106,7 +2106,7 @@
     },
     "display_name": null,
     "study_area": "AF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2129,7 +2129,7 @@
     },
     "display_name": null,
     "study_area": "AF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2152,7 +2152,7 @@
     },
     "display_name": null,
     "study_area": "FF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2175,7 +2175,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2198,7 +2198,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2221,7 +2221,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2244,7 +2244,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2267,7 +2267,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -2336,7 +2336,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2359,7 +2359,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2382,7 +2382,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2451,7 +2451,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2497,7 +2497,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2543,7 +2543,7 @@
     },
     "display_name": null,
     "study_area": "AE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -2566,7 +2566,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "needs_review",
     "match": null,
@@ -2584,7 +2584,7 @@
     },
     "display_name": null,
     "study_area": "AE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2630,7 +2630,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2653,7 +2653,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2699,7 +2699,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2722,7 +2722,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2745,7 +2745,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2791,7 +2791,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "needs_review",
     "match": null,
@@ -2832,7 +2832,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2855,7 +2855,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2878,7 +2878,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2901,7 +2901,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2947,7 +2947,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2970,7 +2970,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -2993,7 +2993,7 @@
     },
     "display_name": null,
     "study_area": "AH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -3016,7 +3016,7 @@
     },
     "display_name": null,
     "study_area": "AC",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -3039,7 +3039,7 @@
     },
     "display_name": null,
     "study_area": "AC",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -3062,7 +3062,7 @@
     },
     "display_name": null,
     "study_area": "AC",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "needs_review",
     "match": null,
@@ -3080,7 +3080,7 @@
     },
     "display_name": null,
     "study_area": "AC",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -3126,7 +3126,7 @@
     },
     "display_name": null,
     "study_area": "AC",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -3172,7 +3172,7 @@
     },
     "display_name": null,
     "study_area": "AC",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -3195,7 +3195,7 @@
     },
     "display_name": null,
     "study_area": "AC",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -3218,7 +3218,7 @@
     },
     "display_name": null,
     "study_area": "AC",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -3241,7 +3241,7 @@
     },
     "display_name": null,
     "study_area": "AC",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -3287,7 +3287,7 @@
     },
     "display_name": null,
     "study_area": "AC",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -3379,7 +3379,7 @@
     },
     "display_name": null,
     "study_area": "AC",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -3402,7 +3402,7 @@
     },
     "display_name": null,
     "study_area": "AC",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -3471,7 +3471,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -3487,14 +3487,14 @@
     "id": "bootleggers-cove",
     "input_row": 154,
     "input": {
-      "name": "Bootlegger’s Cove",
+      "name": "Bootlegger\u2019s Cove",
       "lookup_code": "2AK4",
       "study_area": "AB",
       "review_note": ""
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -3517,7 +3517,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -3560,7 +3560,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -3583,7 +3583,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -3606,7 +3606,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -3652,7 +3652,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -3675,7 +3675,7 @@
     },
     "display_name": null,
     "study_area": "AF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -3701,7 +3701,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -3747,7 +3747,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -3793,7 +3793,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -3816,7 +3816,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -3841,7 +3841,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -3864,7 +3864,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -3887,7 +3887,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -3956,7 +3956,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4002,7 +4002,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4025,7 +4025,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4048,7 +4048,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4071,7 +4071,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4094,7 +4094,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4188,7 +4188,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4211,7 +4211,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4257,7 +4257,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4280,7 +4280,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4303,7 +4303,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4326,7 +4326,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4349,7 +4349,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4372,7 +4372,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4395,7 +4395,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4441,7 +4441,7 @@
     },
     "display_name": null,
     "study_area": "AC",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -4467,7 +4467,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4490,7 +4490,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4513,7 +4513,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4536,7 +4536,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4559,7 +4559,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4582,7 +4582,7 @@
     },
     "display_name": null,
     "study_area": "AF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -4605,7 +4605,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4653,7 +4653,7 @@
     },
     "display_name": null,
     "study_area": "AD",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -4699,7 +4699,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4722,7 +4722,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4768,7 +4768,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4791,7 +4791,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4814,7 +4814,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4837,7 +4837,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4860,7 +4860,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4883,7 +4883,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4926,7 +4926,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4971,7 +4971,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -4994,7 +4994,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5019,7 +5019,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5042,7 +5042,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5065,7 +5065,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5088,7 +5088,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5111,7 +5111,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5127,14 +5127,14 @@
     "id": "wasilla-gannons-landing",
     "input_row": 225,
     "input": {
-      "name": "Wasilla/Gannon’s Landing",
+      "name": "Wasilla/Gannon\u2019s Landing",
       "lookup_code": "AK83",
       "study_area": "AB",
       "review_note": ""
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5157,7 +5157,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5173,14 +5173,14 @@
     "id": "wasilla-greens-strip",
     "input_row": 227,
     "input": {
-      "name": "Wasilla/Green’s Strip",
+      "name": "Wasilla/Green\u2019s Strip",
       "lookup_code": "AK65",
       "study_area": "AB",
       "review_note": ""
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5203,7 +5203,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5226,7 +5226,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5249,7 +5249,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5272,7 +5272,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5295,7 +5295,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5311,14 +5311,14 @@
     "id": "browns-homestead-big-lake",
     "input_row": 233,
     "input": {
-      "name": "Brown’s Homestead, Big Lake",
+      "name": "Brown\u2019s Homestead, Big Lake",
       "lookup_code": "95AK",
       "study_area": "AB",
       "review_note": ""
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5341,7 +5341,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5364,7 +5364,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5387,7 +5387,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5410,7 +5410,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5433,7 +5433,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5456,7 +5456,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5479,7 +5479,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5525,7 +5525,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5548,7 +5548,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5571,7 +5571,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5594,7 +5594,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5640,7 +5640,7 @@
     },
     "display_name": null,
     "study_area": "AB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "approved",
     "match": {
@@ -5709,7 +5709,7 @@
     },
     "display_name": null,
     "study_area": "AE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -5732,7 +5732,7 @@
     },
     "display_name": null,
     "study_area": "AE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -5755,7 +5755,7 @@
     },
     "display_name": null,
     "study_area": "AE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -5778,7 +5778,7 @@
     },
     "display_name": null,
     "study_area": "AE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -5801,7 +5801,7 @@
     },
     "display_name": null,
     "study_area": "AE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -5847,7 +5847,7 @@
     },
     "display_name": null,
     "study_area": "AE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "needs_review",
     "match": {
@@ -5870,7 +5870,7 @@
     },
     "display_name": null,
     "study_area": "AE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -5893,7 +5893,7 @@
     },
     "display_name": null,
     "study_area": "AE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -5916,7 +5916,7 @@
     },
     "display_name": null,
     "study_area": "AE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -5939,7 +5939,7 @@
     },
     "display_name": null,
     "study_area": "AE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -5962,7 +5962,7 @@
     },
     "display_name": null,
     "study_area": "AE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -5985,7 +5985,7 @@
     },
     "display_name": null,
     "study_area": "AE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -6008,7 +6008,7 @@
     },
     "display_name": null,
     "study_area": "AE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -6031,7 +6031,7 @@
     },
     "display_name": null,
     "study_area": "AE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -6054,7 +6054,7 @@
     },
     "display_name": null,
     "study_area": "AE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -6077,7 +6077,7 @@
     },
     "display_name": null,
     "study_area": "AE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -6330,7 +6330,7 @@
     },
     "display_name": null,
     "study_area": "JC",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -6422,7 +6422,7 @@
     },
     "display_name": null,
     "study_area": "JF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -6445,7 +6445,7 @@
     },
     "display_name": null,
     "study_area": "JB",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -6790,7 +6790,7 @@
     },
     "display_name": null,
     "study_area": "FK",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -6836,7 +6836,7 @@
     },
     "display_name": null,
     "study_area": "FJ",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -6997,7 +6997,7 @@
     },
     "display_name": null,
     "study_area": "FF",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -7388,7 +7388,7 @@
     },
     "display_name": null,
     "study_area": "FE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -7480,7 +7480,7 @@
     },
     "display_name": null,
     "study_area": "FE",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -7664,7 +7664,7 @@
     },
     "display_name": null,
     "study_area": "FI",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -7733,7 +7733,7 @@
     },
     "display_name": null,
     "study_area": "FH",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -7866,7 +7866,7 @@
     },
     "display_name": null,
     "study_area": "FG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -7912,7 +7912,7 @@
     },
     "display_name": null,
     "study_area": "FG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "needs_review",
     "match": {
@@ -7935,7 +7935,7 @@
     },
     "display_name": null,
     "study_area": "FG",
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "draft",
     "match": {
@@ -8004,7 +8004,7 @@
     },
     "display_name": null,
     "study_area": null,
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "needs_review",
     "match": {
@@ -8050,7 +8050,7 @@
     },
     "display_name": null,
     "study_area": null,
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "needs_review",
     "match": {
@@ -8073,7 +8073,7 @@
     },
     "display_name": null,
     "study_area": null,
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "needs_review",
     "match": {
@@ -8096,7 +8096,7 @@
     },
     "display_name": null,
     "study_area": null,
-    "tier": "primary",
+    "tier": "secondary",
     "notes": "",
     "status": "needs_review",
     "match": {

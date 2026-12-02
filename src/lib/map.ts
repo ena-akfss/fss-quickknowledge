@@ -6,6 +6,19 @@ import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import type { SiteLocation } from "../data/types.ts";
 import { continuousLon } from "./rules.ts";
 import { PIN_GROUP, PIN_STYLE, pinImage, type PinGroup } from "../components/pins.ts";
+import { TERRAIN_ATTRIBUTION } from "../print/relief.ts";
+
+const DEM_TILES = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png";
+/** Pale elevation tint for the on-screen topographic layer (light and dark themes). */
+function reliefColors(dark: boolean): unknown[] {
+  const water = dark ? "#1e2a36" : "#d6e2ee";
+  const stops = dark
+    ? [0, "#2c3329", 300, "#333628", 900, "#3a3529", 1800, "#3f3a33", 3000, "#4a4846", 5000, "#5c5c5c"]
+    : [0, "#eaf1df", 300, "#e3ecd2", 900, "#ece5cc", 1800, "#e7dcc6", 3000, "#efedea", 5000, "#ffffff"];
+  return ["interpolate", ["linear"], ["elevation"], -11000, water, -0.5, water, ...stops];
+}
+/** Alaska with a little padding: the map never zooms out or pans beyond this. */
+export const ALASKA_MAX_BOUNDS: [[number, number], [number, number]] = [[-196, 47.5], [-122, 74.5]];
 
 // Continuous longitudes: the western Aleutians (east of 180°) sit at < -180.
 export const ALASKA_BOUNDS: [[number, number], [number, number]] = [[-189, 50.5], [-129, 71.8]];
@@ -17,6 +30,8 @@ export interface AlaskaMap {
   setPins(locs: SiteLocation[]): void;
   /** Ring around one pin. tone: accent (selected), good, bad. */
   setRing(id: string | null, tone?: "accent" | "good" | "bad"): void;
+  /** Topographic shading (elevation tint + hillshade) on or off. */
+  setTopo(on: boolean): void;
   /** Fit the view to these locations. */
   fit(locs: SiteLocation[], padding?: number | { top: number; bottom: number; left: number; right: number }): void;
   /** Nearest pin within `tolerance` px of a click, or null. */
@@ -26,7 +41,7 @@ export interface AlaskaMap {
   destroy(): void;
 }
 
-export async function createAlaskaMap(container: HTMLElement, opts: { attribution?: string } = {}): Promise<AlaskaMap> {
+export async function createAlaskaMap(container: HTMLElement, opts: { attribution?: string; topo?: boolean } = {}): Promise<AlaskaMap> {
   const [maplibregl, basemap] = await Promise.all([
     import("maplibre-gl"),
     import("../assets/basemap.json").then((m) => m.default),
@@ -50,6 +65,23 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
   await new Promise<void>((resolve) => map.on("load", () => resolve()));
   map.addSource("land", { type: "geojson", data: basemap as unknown as GeoJSON.FeatureCollection });
   map.addLayer({ id: "land", type: "fill", source: "land", paint: { "fill-color": ["case", ["get", "alaska"], cssVar("--map-land"), cssVar("--map-land-other")], "fill-outline-color": "rgba(0,0,0,0)" } });
+  // Topographic layer: AWS Terrain Tiles (CORS-enabled, no key).
+  map.addSource("dem", { type: "raster-dem", tiles: [DEM_TILES], tileSize: 256, encoding: "terrarium", maxzoom: 12, attribution: TERRAIN_ATTRIBUTION });
+  const dark = () => document.documentElement.dataset.theme === "dark" || (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
+  map.addLayer({ id: "relief", type: "color-relief", source: "dem", layout: { visibility: "none" }, paint: { "color-relief-color": reliefColors(dark()) as never } } as never);
+  map.addLayer({ id: "hillshade", type: "hillshade", source: "dem", layout: { visibility: "none" }, paint: { "hillshade-exaggeration": 0.35, "hillshade-shadow-color": "rgba(60,50,40,0.55)", "hillshade-highlight-color": "rgba(255,255,255,0.35)" } });
+  // Never zoom out past Alaska (with a little padding), whatever the screen size.
+  map.setMaxBounds(ALASKA_MAX_BOUNDS);
+  const limitZoom = () => {
+    const cam = map.cameraForBounds(ALASKA_BOUNDS, { padding: 12 });
+    if (cam?.zoom != null) map.setMinZoom(Math.max(0, cam.zoom - 0.15));
+  };
+  limitZoom();
+  map.on("resize", limitZoom);
+  // Credits start collapsed behind the (i) button; the full text is also on the Reference page.
+  const collapseCredits = () => container.querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
+  collapseCredits();
+  map.once("idle", collapseCredits);
   for (const g of Object.keys(PIN_STYLE) as PinGroup[]) map.addImage(`pin-${g}`, pinImage(g), { pixelRatio: 2 });
   map.addSource("locs", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
   map.addLayer({
@@ -81,6 +113,7 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
     if (!map.getLayer("land")) return;
     map.setPaintProperty("bg", "background-color", cssVar("--map-water"));
     map.setPaintProperty("land", "fill-color", ["case", ["get", "alaska"], cssVar("--map-land"), cssVar("--map-land-other")]);
+    map.setPaintProperty("relief", "color-relief-color", reliefColors(dark()) as never);
     map.setPaintProperty("sel", "circle-stroke-color", cssVar(ringTone === "accent" ? "--accent" : ringTone === "good" ? "--good" : "--bad"));
   };
   const obs = new MutationObserver(restyle);
@@ -88,7 +121,7 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
   const mq = window.matchMedia("(prefers-color-scheme: dark)");
   mq.addEventListener?.("change", restyle);
 
-  return {
+  const api: AlaskaMap = {
     map,
     setPins(locs) {
       (map.getSource("locs") as GeoJSONSource).setData({
@@ -99,6 +132,11 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
           geometry: { type: "Point", coordinates: [continuousLon(l.lon), l.lat] },
         })),
       });
+    },
+    setTopo(on) {
+      map.setLayoutProperty("relief", "visibility", on ? "visible" : "none");
+      map.setLayoutProperty("hillshade", "visibility", on ? "visible" : "none");
+      map.setPaintProperty("land", "fill-opacity", on ? 0 : 1);
     },
     setRing(id, tone = "accent") {
       ringTone = tone;
@@ -143,4 +181,6 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
     },
     destroy() { obs.disconnect(); mq.removeEventListener?.("change", restyle); map.remove(); },
   };
+  api.setTopo(opts.topo ?? false);
+  return api;
 }

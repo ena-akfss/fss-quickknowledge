@@ -7,6 +7,7 @@ import { storage } from "../lib/storage.ts";
 import { FlashCards } from "../components/FlashCards.tsx";
 import { MapQuiz, type QuizMode } from "../components/MapQuiz.tsx";
 import { PrintSheets } from "../print/PrintSheets.tsx";
+import { IndexCards } from "../print/IndexCards.tsx";
 import { Icon } from "../components/Icon.tsx";
 
 type Tab = "cards" | "map" | "print";
@@ -36,9 +37,10 @@ export function Practice() {
   const [running, setRunning] = useState(false);
   const [progress, setProgress] = useState<ProgressData>(loadProgress);
   const [msg, setMsg] = useState<string | null>(null);
+  const [printCards, setPrintCards] = useState(false);
 
   useEffect(() => { loadData().then(setData); }, []);
-  useEffect(() => { const on = () => { setTab(tabFromHash()); setRunning(false); }; addEventListener("hashchange", on); return () => removeEventListener("hashchange", on); }, []);
+  useEffect(() => { const on = () => { setTab(tabFromHash()); setRunning(false); setPrintCards(false); }; addEventListener("hashchange", on); return () => removeEventListener("hashchange", on); }, []);
   useEffect(() => { storage.set("practice", JSON.stringify(s)); }, [s]);
   useEffect(() => { saveProgress(progress); }, [progress]);
 
@@ -49,6 +51,7 @@ export function Practice() {
   const deck = useMemo(() => (data ? deckLocations(data.locations, s.areas, s.secondary) : []), [data, s.areas, s.secondary]);
   const quizLocs = useMemo(() => (data ? locationsInAreas(data.locations, s.areas, s.secondary) : []), [data, s.areas, s.secondary]);
   const hasSecondary = (data?.locations ?? []).some((l) => l.tier === "secondary" && l.study_area && s.areas.includes(l.study_area));
+  const allAreas = areaCodes.length > 0 && areaCodes.every((a) => s.areas.includes(a));
   const cuesAvailable = deck.some((l) => l.cue);
   const m = mastery(deck.map((l) => cardKey(l.id, s.direction)), progress);
 
@@ -76,7 +79,13 @@ export function Practice() {
 
   const areaPicker = (
     <fieldset>
-      <legend>Study areas</legend>
+      <div class="row" style="justify-content:space-between;align-items:center">
+        <legend style="float:left">Study areas</legend>
+        <label class="switch" style="min-height:36px">
+          <input type="checkbox" checked={allAreas} onChange={() => setS({ ...s, areas: allAreas ? [] : [...areaCodes] })} />
+          <span>All areas</span>
+        </label>
+      </div>
       {areaCodes.map((a) => (
         <label class="chip" key={a}>
           <input type="checkbox" checked={s.areas.includes(a)} onChange={() => toggleArea(a)} />
@@ -85,16 +94,17 @@ export function Practice() {
       ))}
     </fieldset>
   );
-  const secondarySwitch = hasSecondary && (
+  const secondarySwitch = (
     <label class="switch">
-      <input type="checkbox" checked={s.secondary} onChange={(e) => setS({ ...s, secondary: e.currentTarget.checked })} />
-      <span>Include secondary locations</span>
+      <input type="checkbox" checked={s.secondary} disabled={!hasSecondary && !s.secondary} onChange={(e) => setS({ ...s, secondary: e.currentTarget.checked })} />
+      <span>Supplementary locations{!hasSecondary && <span class="muted"> (none in these areas)</span>}</span>
     </label>
   );
 
   let body;
   if (!data) body = <div class="page"><p class="muted">Loading…</p></div>;
   else if (tab === "print") body = <PrintSheets locations={data.locations} meta={data.meta} initialArea={s.areas[0] ?? "AB"} />;
+  else if (printCards && tab === "cards") body = <IndexCards deck={deck} showCue={s.showCue} onBack={() => setPrintCards(false)} />;
   else if (running && tab === "cards") body = <FlashCards deck={deck} direction={s.direction} showCue={s.showCue} size={s.size} progress={progress} onRate={onRate} onExit={() => setRunning(false)} />;
   else if (running && tab === "map") body = <MapQuiz locations={quizLocs} mode={s.quiz} count={s.quizCount} onRate={onRate} onExit={() => setRunning(false)} />;
   else body = (
@@ -139,6 +149,7 @@ export function Practice() {
         )}
         <div class="row">
           <button class="btn primary" disabled={tab === "cards" ? deck.length === 0 : quizLocs.length < 4} onClick={() => setRunning(true)}>Start</button>
+          {tab === "cards" && <button class="btn" disabled={deck.length === 0} onClick={() => setPrintCards(true)}><Icon name="cardsPrint" /> Print index cards</button>}
         </div>
       </div>
       <section class="card" style="margin-top:12px">

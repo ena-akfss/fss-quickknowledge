@@ -85,7 +85,9 @@ export function App() {
           <Icon name="alert" size={16} /><span><strong>{DISCLAIMER}</strong></span>
           {__QK_BUILD__ === "preview" && <span class="badge draft">Preview build: includes drafts</span>}
         </div>
-        <main class="content" id="main" style={route === "map" || route === "practice" ? "overflow:hidden" : undefined}>{page}</main>
+        <main class="content" id="main" style={route === "map" || route === "practice" ? "overflow:hidden" : undefined}>
+          <div class="route" key={route}>{page}</div>
+        </main>
         <nav class="bottom-nav" aria-label="Main">
           {NAV.map((n) => (
             <a key={n.route} href={href(n.route)} aria-current={route === n.route ? "page" : undefined}>

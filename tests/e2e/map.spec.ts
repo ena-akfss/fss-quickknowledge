@@ -43,8 +43,19 @@ test("a location with no ICAO code shows only its FAA ID, with no placeholder", 
 test("Aleutian locations either side of 180° render together, in order", async ({ page }) => {
   await page.goto("#/map");
   await waitForPins(page);
+  // Attu and Shemya are supplementary locations: show them.
+  await page.getByRole("button", { name: /Map options/ }).click();
+  await page.getByText(/^Supplementary locations/).click();
+  await page.getByRole("button", { name: "Close map options" }).click();
+  await page.waitForTimeout(500);
   for (const projection of ["Flat", "Globe"]) {
-    if (projection === "Globe") { await page.getByRole("button", { name: "Globe" }).click(); await page.waitForTimeout(800); }
+    if (projection === "Globe") {
+      await page.getByRole("button", { name: /Map options/ }).click();
+      await page.waitForTimeout(300);
+      await page.locator("#map-options").getByText("Globe").click();
+      await page.getByRole("button", { name: "Close map options" }).click();
+      await page.waitForTimeout(800);
+    }
     await page.evaluate(() => (window as unknown as QkWindow).__qk!.map.jumpTo({ center: [-182, 52.3], zoom: 4.2 }));
     await page.waitForTimeout(800);
     const r = await page.evaluate(() => {
@@ -86,4 +97,22 @@ test("hovering a pin shows a name tag near the cursor; clicking opens the panel"
   await expect(page.locator(".panel .code-box", { hasText: "FAA ID" }).locator(".val")).toHaveText("MRI");
   await page.mouse.move(box.x + 5, box.y + box.height - 5);
   await expect(tag).toBeHidden();
+});
+
+test("map: topographic layer toggles, and you cannot zoom out past Alaska", async ({ page }) => {
+  await page.goto("#/map");
+  await waitForPins(page);
+  type M = { getLayoutProperty(l: string, p: string): string; getZoom(): number; getMinZoom(): number; zoomTo(z: number, o: unknown): void; getBounds(): { getWest(): number; getEast(): number; getNorth(): number; getSouth(): number } };
+  const m = () => (window as unknown as { __qk: { map: M } }).__qk.map;
+  expect(await page.evaluate(() => (window as unknown as { __qk: { map: M } }).__qk.map.getLayoutProperty("relief", "visibility"))).toBe("visible");
+  await page.getByRole("button", { name: /Map options/ }).click();
+  await page.getByText("Topographic shading").click();
+  await expect.poll(() => page.evaluate(() => (window as unknown as { __qk: { map: M } }).__qk.map.getLayoutProperty("relief", "visibility"))).toBe("none");
+  await page.evaluate(() => (window as unknown as { __qk: { map: M } }).__qk.map.zoomTo(0, { duration: 0 }));
+  await page.waitForTimeout(300);
+  const r = await page.evaluate(() => { const map = (window as unknown as { __qk: { map: M } }).__qk.map; const b = map.getBounds(); return { z: map.getZoom(), min: map.getMinZoom(), w: b.getWest(), e: b.getEast(), n: b.getNorth(), s: b.getSouth() }; });
+  expect(r.z).toBeGreaterThanOrEqual(r.min);
+  expect(r.w).toBeGreaterThan(-200);   // never the whole world
+  expect(r.e).toBeLessThan(-115);
+  void m;
 });

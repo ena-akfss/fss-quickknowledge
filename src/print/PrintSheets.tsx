@@ -245,7 +245,7 @@ export function PrintSheets({ locations, meta, initialArea }: { locations: SiteL
         </div>
         <div class="row">
           <label class="switch"><input type="checkbox" checked={showRelief} onChange={(e) => setShowRelief(e.currentTarget.checked)} />Shaded relief</label>
-          {hasSecondary && <label class="switch"><input type="checkbox" checked={secondary} onChange={(e) => setSecondary(e.currentTarget.checked)} />Include secondary locations</label>}
+          {hasSecondary && <label class="switch"><input type="checkbox" checked={secondary} onChange={(e) => setSecondary(e.currentTarget.checked)} />Include supplementary locations</label>}
           <label class="switch"><input type="checkbox" checked={names} onChange={(e) => setNames(e.currentTarget.checked)} />Water and mountain names</label>
         </div>
         <div class="row">

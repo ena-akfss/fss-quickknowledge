@@ -23,8 +23,10 @@ import printer from "@tabler/icons/outline/printer.svg?raw";
 import download from "@tabler/icons/outline/download.svg?raw";
 import upload from "@tabler/icons/outline/upload.svg?raw";
 import target from "@tabler/icons/outline/target.svg?raw";
+import adjustments from "@tabler/icons/outline/adjustments-horizontal.svg?raw";
+import cardsPrint from "@tabler/icons/outline/id.svg?raw";
 
-const ICONS = { home, map2, cards, plane, mountain, book, sun, moon, desktop, collapse, expand, x, search, filter, fileText, alert, menu, world, map, external, check, printer, download, upload, target };
+const ICONS = { home, map2, cards, plane, mountain, book, sun, moon, desktop, collapse, expand, x, search, filter, fileText, alert, menu, world, map, external, check, printer, download, upload, target, adjustments, cardsPrint };
 export type IconName = keyof typeof ICONS;
 
 /** Tabler outline icon, thin stroke, decorative unless a label is given. */

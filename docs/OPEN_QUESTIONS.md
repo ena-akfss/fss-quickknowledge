@@ -44,7 +44,7 @@ The site now shows names first with the code faded beside them, like "Cook Inlet
 
 Suggested: keep the brief's names unless the AAWU site says otherwise.
 
-## 5. Exact forecast-zone boundaries (optional)
+## 5. Exact forecast-zone boundaries (optional, lower priority now)
 
 The map's study-area outlines are approximate: the outer edge is traced from your AAWU screenshot, and the lines between areas are drawn from the study locations. For the exact lines, save the zone data the AAWU page loads:
 
@@ -54,7 +54,30 @@ The map's study-area outlines are approximate: the outer edge is traced from you
 4. In the Network filter box, type `json`. If that shows nothing, try `geojson`, `zone` or `airmet`.
 5. Click the request whose preview shows polygons or coordinates. Right-click it, choose **Open in new tab**, then save that page (Ctrl+S) and attach the file here.
 
-## 6. Cues for the newly approved locations
+## 6. Locations outside their area's traced zone
+
+337 of 353 locations sit inside their own area's traced zone. Most of these 16 sit right on a zone border, where the tracing is less precise. A few may really belong to the other area. Nothing has been changed; tell me any you want moved.
+
+| Location | Your list | Inside zone |
+| --- | --- | --- |
+| Cape Sarichef | AJ | AI |
+| Yankee Creek | FF | AF |
+| Kulik Lake | AE | AH |
+| Levelock | AE | AH |
+| Rainy Pass Lodge | AF | AB |
+| Providence Seward Med. Ctr. Heliport | AB | AD |
+| Lawing | AD | AB |
+| Sutton/Chickaloon | AB | AC |
+| Funter Bay | JB | JC |
+| Portage Glacier | AD | AB |
+| Puntilla Lake | AF | AB |
+| Teller | FJ | FK |
+| Tanana | FB | FC |
+| Cape Lisburne | FG | FI |
+| Merrill Pass West | AB | AF |
+| Chandalar Lake | FH (my suggestion) | FB |
+
+## 7. Cues for the newly approved locations
 
 Cues ("Show approximate location") exist only for AB so far, and a few new AB locations have draft cues. **Suggested:** I draft cues for every area from map position, for your approval.
 

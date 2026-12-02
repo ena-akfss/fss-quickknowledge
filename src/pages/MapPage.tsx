@@ -28,6 +28,8 @@ export function MapPage() {
   const [showOptions, setShowOptions] = useState(() => storage.get("map.options") === "open" && window.matchMedia("(min-width: 1024px)").matches);
   const [topo, setTopo] = useState(() => storage.get("map.topo") !== "0");
   const [outlines, setOutlines] = useState(() => storage.get("map.outlines") !== "0");
+  const [names, setNames] = useState(() => storage.get("map.names") !== "0");
+  useEffect(() => storage.set("map.names", names ? "1" : "0"), [names]);
   const [outlineData, setOutlineData] = useState<GeoJSON.FeatureCollection | null>(null);
   useEffect(() => storage.set("map.outlines", outlines ? "1" : "0"), [outlines]);
   useEffect(() => { fetch(`${import.meta.env.BASE_URL}data/area-outlines.json`).then((r) => r.ok ? r.json() : null).then(setOutlineData, () => {}); }, []);
@@ -66,7 +68,7 @@ export function MapPage() {
   useEffect(() => {
     if (!data || !el.current || amRef.current) return;
     let cancelled = false;
-    createAlaskaMap(el.current, { topo }).then((am) => {
+    createAlaskaMap(el.current, { topo, names }).then((am) => {
       if (cancelled) { am.destroy(); return; }
       amRef.current = am;
       mapRef.current = am.map;
@@ -105,6 +107,7 @@ export function MapPage() {
   // Resize the map when a side panel opens or closes.
   useEffect(() => { requestAnimationFrame(() => mapRef.current?.resize()); }, [selected, showOptions]);
   useEffect(() => { if (ready) amRef.current?.setTopo(topo); }, [topo, ready]);
+  useEffect(() => { if (ready) amRef.current?.setNames(names); }, [names, ready]);
   useEffect(() => { if (ready) amRef.current?.setAreaOutlines(outlineData, outlines); }, [outlines, outlineData, ready]);
   // On narrow screens only one sheet at a time: options and details share the bottom of the screen.
   const narrowNow = () => window.matchMedia("(max-width: 1023px)").matches;
@@ -165,6 +168,7 @@ export function MapPage() {
           <section>
             <h3>Layers</h3>
             <label class="switch"><input type="checkbox" checked={topo} onChange={(e) => setTopo(e.currentTarget.checked)} />Topographic shading</label>
+            <label class="switch"><input type="checkbox" checked={names} onChange={(e) => setNames(e.currentTarget.checked)} />Water and mountain names</label>
             <label class="switch"><input type="checkbox" checked={outlines} onChange={(e) => setOutlines(e.currentTarget.checked)} />Study area outlines (approximate)</label>
             {outlines && <p class="muted small">General areas drawn from the study locations, not official forecast-zone boundaries.</p>}
             {secondaryCount > 0 && (

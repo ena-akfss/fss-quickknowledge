@@ -62,7 +62,7 @@ export function MapQuiz({ locations, mode, count, onRate, onExit }: Props) {
   useEffect(() => {
     if (!el.current) return;
     let cancelled = false;
-    createAlaskaMap(el.current).then((m) => {
+    createAlaskaMap(el.current, { topo: true, names: true }).then((m) => {
       if (cancelled) { m.destroy(); return; }
       am.current = m;
       m.setPins(locations);

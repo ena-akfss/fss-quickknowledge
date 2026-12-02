@@ -502,3 +502,18 @@ kbd { font-family: var(--mono); font-size: 12px; border: 1px solid var(--border)
 .cs-set .dl-list { height: 220px; }
 .cs-member { cursor: default !important; }
 .swap { animation: rise .22s ease-out; }
+
+/* Water and mountain names on the interactive maps */
+.geo-name { pointer-events: none; white-space: nowrap; font-size: 11px; line-height: 1; text-shadow: 0 0 3px var(--bg), 0 0 3px var(--bg), 0 0 2px var(--bg); transition: opacity .2s; }
+.geo-name.water, .geo-name.lake { color: var(--geo-water); font-style: italic; }
+.geo-name.water.major { font-size: 13px; letter-spacing: .03em; }
+.geo-name.range { color: var(--geo-range); font-size: 10px; font-weight: 600; letter-spacing: .14em; }
+.geo-name.peak { color: var(--geo-range); font-size: 10.5px; }
+.geo-name.peak::before { content: "▲"; font-size: 8px; margin-right: 3px; }
+/* MapLibre sets an inline opacity on markers, so hide with visibility. */
+[data-zoom="far"] .geo-name.lake, [data-zoom="far"] .geo-name.peak,
+[data-zoom="far"] .geo-name.range:not(.major),
+[data-zoom="mid"] .geo-name.peak { visibility: hidden; }
+:root { --geo-water: #2f6690; --geo-range: #6e5236; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --geo-water: #8fb8dc; --geo-range: #d2b48c; } }
+:root[data-theme="dark"] { --geo-water: #8fb8dc; --geo-range: #d2b48c; }

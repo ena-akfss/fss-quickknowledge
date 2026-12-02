@@ -7,6 +7,7 @@ import type { SiteLocation } from "../data/types.ts";
 import { continuousLon } from "./rules.ts";
 import { PIN_GROUP, PIN_STYLE, pinImage, type PinGroup } from "../components/pins.ts";
 import { TERRAIN_ATTRIBUTION } from "../print/relief.ts";
+import { geoNames } from "./geoNames.ts";
 
 const DEM_TILES = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png";
 /** Pale elevation tint for the on-screen topographic layer (light and dark themes). */
@@ -32,6 +33,8 @@ export interface AlaskaMap {
   setRing(id: string | null, tone?: "accent" | "good" | "bad"): void;
   /** Topographic shading (elevation tint + hillshade) on or off. */
   setTopo(on: boolean): void;
+  /** Water and mountain names (seas, lakes, ranges, peaks). */
+  setNames(on: boolean): void;
   /** Approximate study-area outlines with name labels (GeoJSON from the build). */
   setAreaOutlines(data: GeoJSON.FeatureCollection | null, on: boolean): void;
   /** Fit the view to these locations. */
@@ -43,7 +46,7 @@ export interface AlaskaMap {
   destroy(): void;
 }
 
-export async function createAlaskaMap(container: HTMLElement, opts: { attribution?: string; topo?: boolean } = {}): Promise<AlaskaMap> {
+export async function createAlaskaMap(container: HTMLElement, opts: { attribution?: string; topo?: boolean; names?: boolean } = {}): Promise<AlaskaMap> {
   const [maplibregl, basemap] = await Promise.all([
     import("maplibre-gl"),
     import("../assets/basemap.json").then((m) => m.default),
@@ -114,6 +117,11 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
   };
 
   let ringTone: "accent" | "good" | "bad" = "accent";
+  let nameMarkers: { remove(): void }[] = [];
+  // Zoom bands for names: seas and big ranges always, lakes and peaks closer in.
+  const zoomBand = () => container.dataset.zoom = map.getZoom() < 5 ? "far" : map.getZoom() < 7 ? "mid" : "near";
+  zoomBand();
+  map.on("zoomend", zoomBand);
   const restyle = () => {
     if (!map.getLayer("land")) return;
     map.setPaintProperty("bg", "background-color", cssVar("--map-water"));
@@ -139,6 +147,18 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
           geometry: { type: "Point", coordinates: [continuousLon(l.lon), l.lat] },
         })),
       });
+    },
+    setNames(on) {
+      for (const m of nameMarkers) m.remove();
+      nameMarkers = [];
+      if (!on) return;
+      for (const g of geoNames()) {
+        const el = document.createElement("div");
+        el.className = `geo-name ${g.kind}${g.rank <= 3 ? " major" : ""}`;
+        el.setAttribute("aria-hidden", "true");
+        el.textContent = g.kind === "range" ? g.name.toUpperCase() : g.name;
+        nameMarkers.push(new maplibregl.Marker({ element: el, anchor: g.kind === "peak" ? "left" : "center" }).setLngLat([g.lon, g.lat]).addTo(map));
+      }
     },
     setTopo(on) {
       map.setLayoutProperty("relief", "visibility", on ? "visible" : "none");
@@ -204,6 +224,7 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
     },
     destroy() { obs.disconnect(); mq.removeEventListener?.("change", restyle); map.remove(); },
   };
-  api.setTopo(opts.topo ?? false);
+  api.setTopo(opts.topo ?? true);
+  api.setNames(opts.names ?? true);
   return api;
 }

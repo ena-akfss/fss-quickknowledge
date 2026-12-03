@@ -51,7 +51,7 @@
         1288,
         1742
       ],
-      "downloaded": false
+      "downloaded": true
     },
     {
       "aircraft": "cessna-185-skywagon",
@@ -64,7 +64,7 @@
         1285,
         1821
       ],
-      "downloaded": false
+      "downloaded": true
     },
     {
       "aircraft": "curtiss-c46-commando",
@@ -77,7 +77,7 @@
         1876,
         2510
       ],
-      "downloaded": false
+      "downloaded": true
     },
     {
       "aircraft": "piper-pa27-aztec",
@@ -90,7 +90,7 @@
         1078,
         1765
       ],
-      "downloaded": false
+      "downloaded": true
     },
     {
       "aircraft": "piper-pa27-aztec",
@@ -103,7 +103,7 @@
         800,
         550
       ],
-      "downloaded": false
+      "downloaded": true
     },
     {
       "aircraft": "piper-cherokee",
@@ -116,7 +116,7 @@
         1161,
         1680
       ],
-      "downloaded": false
+      "downloaded": true
     },
     {
       "aircraft": "piper-pa18-super-cub",
@@ -129,7 +129,7 @@
         800,
         600
       ],
-      "downloaded": false
+      "downloaded": true
     },
     {
       "aircraft": "piper-pa22-tri-pacer",
@@ -142,7 +142,7 @@
         1198,
         1795
       ],
-      "downloaded": false
+      "downloaded": true
     },
     {
       "aircraft": "piper-pa22-tri-pacer",
@@ -155,7 +155,7 @@
         800,
         570
       ],
-      "downloaded": false
+      "downloaded": true
     },
     {
       "aircraft": "beech-super-king-air",
@@ -168,7 +168,7 @@
         3030,
         1757
       ],
-      "downloaded": false
+      "downloaded": true
     },
     {
       "aircraft": "dhc2-beaver",
@@ -181,7 +181,7 @@
         1052,
         1279
       ],
-      "downloaded": false
+      "downloaded": true
     },
     {
       "aircraft": "dhc3-otter",
@@ -194,7 +194,7 @@
         1866,
         1450
       ],
-      "downloaded": false
+      "downloaded": true
     },
     {
       "aircraft": "beech-bonanza-35",
@@ -207,7 +207,7 @@
         1878,
         2762
       ],
-      "downloaded": false
+      "downloaded": true
     },
     {
       "aircraft": "beech-bonanza-35",
@@ -220,7 +220,7 @@
         1384,
         1530
       ],
-      "downloaded": false
+      "downloaded": true
     },
     {
       "aircraft": "cessna-206-stationair",
@@ -233,7 +233,7 @@
         1305,
         1764
       ],
-      "downloaded": false
+      "downloaded": true
     },
     {
       "aircraft": "cessna-207",
@@ -246,7 +246,7 @@
         1119,
         1751
       ],
-      "downloaded": false
+      "downloaded": true
     },
     {
       "aircraft": "cessna-208-caravan",
@@ -259,7 +259,7 @@
         1400,
         1300
       ],
-      "downloaded": false
+      "downloaded": true
     },
     {
       "aircraft": "piper-pa31-navajo",
@@ -272,7 +272,7 @@
         1443,
         1629
       ],
-      "downloaded": false
+      "downloaded": true
     },
     {
       "aircraft": "piper-pa32",
@@ -285,7 +285,7 @@
         1045,
         1824
       ],
-      "downloaded": false
+      "downloaded": true
     }
   ]
 }

@@ -567,19 +567,59 @@ kbd { font-family: var(--mono); font-size: 12px; border: 1px solid var(--border)
 
 /* ---- Aircraft ------------------------------------------------------------ */
 .small-h { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 16px 0 8px; font-weight: 600; }
-.ac-grid { list-style: none; padding: 0; margin: 16px 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
-.ac-card { width: 100%; min-height: 44px; display: grid; gap: 4px; justify-items: start; text-align: left; padding: 10px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-card); cursor: pointer; font: inherit; color: inherit; }
-.ac-card:hover { background: var(--hover); }
-.ac-card.open { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
-.ac-thumb { width: 100%; aspect-ratio: 4 / 3; display: grid; place-items: center; background: #fff; border-radius: 6px; overflow: hidden; color: var(--muted); }
-.ac-thumb img { width: 100%; height: 100%; object-fit: contain; }
+.narrow { padding: 0 14px; }
+.narrow > summary { display: flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; list-style: none; }
+.narrow > summary::-webkit-details-marker { display: none; }
+.narrow > summary::before { content: ""; width: 7px; height: 7px; border: solid var(--muted); border-width: 0 2px 2px 0; transform: rotate(-45deg); transition: transform .15s; flex: none; }
+.narrow[open] > summary::before { transform: rotate(45deg); }
+.narrow > summary .small-h { margin: 0; }
+.narrow > summary .muted { margin-left: auto; }
+.narrow[open] { padding-bottom: 10px; }
+.narrow .link-btn { margin-top: 4px; }
+.filter-row { border: 0; padding: 0; margin: 8px 0 0; display: grid; grid-template-columns: 110px 1fr; align-items: center; gap: 6px 10px; min-width: 0; }
+.filter-row legend { float: left; font-size: 14px; font-weight: 600; padding: 0; } /* float lets the legend sit in the grid */
+.filter-row .chips { gap: 6px; }
+@media (max-width: 560px) { .filter-row { grid-template-columns: 1fr; } }
+.ac-grid { list-style: none; padding: 0; margin: 16px 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); }
+.ac-grid > li { display: flex; }
+.ac-card { position: relative; width: 100%; display: flex; flex-direction: column; text-align: left; padding: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-card); cursor: pointer; font: inherit; color: inherit; overflow: hidden; transition: border-color .15s, box-shadow .15s, transform .15s; }
+.ac-card:hover { border-color: var(--accent); box-shadow: 0 2px 10px rgba(0,0,0,.08); }
+.ac-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.ac-thumb { position: relative; width: 100%; aspect-ratio: 2.4 / 1; overflow: hidden; display: grid; place-items: center; background: #fff; color: #1a1a1a; border-bottom: 1px solid var(--border); }
+.ac-thumb img { position: absolute; inset: 10px 14px; width: calc(100% - 28px); height: calc(100% - 20px); object-fit: contain; }
+.ac-card-body { display: grid; gap: 2px; padding: 10px 12px 12px; }
+.ac-card-title { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
 .ac-name { font-weight: 600; }
-.ac-des { font-size: 14px; }
+.ac-des { font-size: 14px; white-space: nowrap; }
+.ac-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 22px; }
+.ac-summary { font-size: 13px; }
 .unverified { margin-left: 4px; font-size: 11px; color: var(--warn-text); background: var(--warn-bg); border-radius: 999px; padding: 0 5px; }
-.ac-detail { margin-top: 8px; }
-.ac-figure { margin: 12px 0 0; }
-.ac-figure img { display: block; max-width: 100%; max-height: 70vh; margin: 0 auto; background: #fff; border-radius: 6px; }
-.tag-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
-.chip.static { cursor: default; }
+.ac-modal { width: min(1000px, calc(100vw - 32px)); height: fit-content; /* not auto: a modal dialog is pinned to all four edges */ max-height: min(92dvh, 900px); }
+.ac-modal .chart-modal-inner { height: auto; max-height: inherit; }
+.ac-body { background: var(--surface); padding: 16px; }
+.ac-layout { display: grid; gap: 16px 24px; grid-template-columns: minmax(0, 1fr) 260px; align-items: start; }
+@media (max-width: 760px) { .ac-layout { grid-template-columns: minmax(0, 1fr); } }
+.ac-figure { margin: 0; display: grid; gap: 8px; }
+.ac-figure .seg { justify-self: start; }
+.ac-figure figcaption { overflow-wrap: anywhere; }
+.ac-facts .small-h { margin-top: 0; }
+.ac-features { margin: 0; display: grid; border: 1px solid var(--border); border-radius: var(--radius-control); overflow: hidden; }
+.ac-features > div { display: grid; grid-template-columns: 110px 1fr; gap: 8px; padding: 8px 12px; border-top: 1px solid var(--border); }
+.ac-features > div:first-child { border-top: 0; }
+.ac-features dt { color: var(--muted); font-size: 14px; }
+.ac-features dd { margin: 0; font-weight: 500; }
 .review-note { display: flex; gap: 6px; margin-top: 12px; }
-.ac-view { display: block; width: 100%; max-height: 60vh; object-fit: contain; margin: 10px auto 0; background: #fff; border-radius: 6px; padding: 8px; box-sizing: border-box; }
+.ac-variant { display: flex; gap: 6px; align-items: flex-start; margin: 8px 0 4px; }
+.ac-variant .icon-wrap { flex: none; margin-top: 2px; }
+.ac-view { display: block; width: 100%; height: min(46dvh, 420px); object-fit: contain; background: #fff; color: #1a1a1a; border: 1px solid var(--border); border-radius: 6px; padding: 12px; box-sizing: border-box; }
+.ac-step { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border-top: 1px solid var(--border); flex: none; }
+@media (max-width: 600px) { .ac-modal { height: 100dvh; max-height: none; } .ac-modal .chart-modal-inner { height: 100%; } .ac-view { height: 34dvh; } }
+/* Phones: thumbnail beside the name, so more aircraft fit on screen */
+@media (max-width: 560px) {
+  .ac-card { flex-direction: row; align-items: stretch; }
+  .ac-thumb { width: 46%; flex: none; aspect-ratio: 2 / 1; border-bottom: 0; border-right: 1px solid var(--border); }
+  .ac-thumb img { inset: 6px 8px; width: calc(100% - 16px); height: calc(100% - 12px); }
+  .ac-card-body { align-content: center; min-width: 0; padding: 8px 10px; }
+  .ac-card-title { flex-direction: column; gap: 0; }
+  .ac-meta { flex-wrap: wrap; justify-content: flex-start; gap: 2px 8px; }
+}

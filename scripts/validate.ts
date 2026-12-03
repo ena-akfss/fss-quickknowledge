@@ -140,6 +140,9 @@ for (const a of aircraft) {
     if (!src) errors.push(`aircraft ${a.id}: tag ${k} has no source`);
     else if (src.startsWith("drawing:") && src.slice(8) !== a.drawing) errors.push(`aircraft ${a.id}: tag ${k} cites a drawing that is not this aircraft's`);
   }
+  if (a.variant && (!a.variant.note || !a.variant.source?.startsWith("https://") || !["needs_review", "approved"].includes(a.variant.status))) errors.push(`aircraft ${a.id}: variant note needs text, a source link and a status`);
+  if (a.variant?.status === "approved" && !/^\d{4}-\d{2}-\d{2}$/.test(a.variant.checked_on ?? "")) errors.push(`aircraft ${a.id}: approved variant note needs a check date`);
+  if (a.variant && !a.drawing) errors.push(`aircraft ${a.id}: variant note without a drawing`);
   if (a.status === "approved" && a.designator_status !== "verified") errors.push(`aircraft ${a.id}: approved with an unverified designator`);
 }
 try {

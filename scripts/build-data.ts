@@ -137,7 +137,7 @@ for (const a of aircraftManual) {
   for (const [v, t] of traced) { copyFileSync(p(t), p("public/aircraft", basename(t))); views[v] = `aircraft/${basename(t)}`; }
   aircraft.push({
     id: a.id, name: a.name, designator: a.designator, designator_status: a.designator_status, status: a.status,
-    tags: a.tags ?? {}, tag_sources: a.tag_sources ?? {}, notes: mode === "preview" ? a.notes : null,
+    tags: a.tags ?? {}, tag_sources: a.tag_sources ?? {}, notes: mode === "preview" ? a.notes : null, variant: a.variant ?? null, // owner: unchecked variant notes are public as drafts, with a Draft badge
     drawing: d ? { path: `aircraft/${basename(d.file)}`, title: d.commons_title.replace(/^File:/, ""), page: d.page, license: d.license, author: d.author, checked_on: d.checked_on, traced: Object.keys(views).length > 0, views } : null,
   });
 }

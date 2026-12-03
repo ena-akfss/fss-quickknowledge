@@ -22,20 +22,23 @@ type Box = [number, number, number, number];
  * threshold: grey level (%) below which a pixel is line. keep: drop blobs smaller than keep × the largest.
  * rotate: degrees clockwise, so every top view has the nose down and every front view the fin up.
  * bold: thicken lines by this many pixels (for hairline SVG drawings that trace too faint).
+ * A file-level "_hide" lists SVG element ids (construction lines crossing the drawing) hidden before rendering.
  */
 interface ViewSpec { crop: Box; erase?: number[][]; threshold?: number; keep?: number; rotate?: number; bold?: number }
-const views = readJson<Record<string, Record<string, ViewSpec | string> | string>>(p("data/manual/aircraft-views.json"));
+const views = readJson<Record<string, Record<string, ViewSpec | string | string[]> | string>>(p("data/manual/aircraft-views.json"));
 const only = arg("only");
 const outDir = p("data/aircraft/traced");
 mkdirSync(outDir, { recursive: true });
 const tmp = mkdtempSync(join(tmpdir(), "qk-trace-"));
 
 /** Render an SVG to PNG at `scale` × its natural size (ImageMagick here has no SVG delegate). */
-async function rasterise(svgFile: string, out: string, scale: number) {
+async function rasterise(svgFile: string, out: string, scale: number, hide: string[] = []) {
   const { chromium } = await import("@playwright/test");
   const b = await chromium.launch();
   try {
-    const svg = readFileSync(svgFile, "utf8");
+    // Construction lines (dimension arcs, ground lines) that cross the drawing are hidden by element id.
+    const css = hide.map((id) => `[id="${id}"]`).join(",");
+    const svg = readFileSync(svgFile, "utf8").replace(/(<svg\b[^>]*>)/, css ? `$1<style>${css}{display:none}</style>` : "$1");
     const num = (k: string) => Number(svg.match(new RegExp(`<svg[^>]*?\\s${k}="([\\d.]+)`))?.[1]);
     const [w, h] = [Math.round(num("width")), Math.round(num("height"))];
     const pg = await b.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: scale });
@@ -70,9 +73,9 @@ try {
     // SVGs are rendered at 2x so thin lines survive; their boxes are in SVG pixels and scaled here.
     const k = extname(file) === ".svg" ? 2 : 1;
     const src = k === 2 ? join(tmp, "source.png") : p(file);
-    if (k === 2) await rasterise(p(file), src, k);
+    if (k === 2) await rasterise(p(file), src, k, Array.isArray(spec._hide) ? spec._hide : []);
     for (const [view, v] of Object.entries(spec)) {
-      if (view.startsWith("_") || typeof v === "string") continue; // notes
+      if (view.startsWith("_") || typeof v === "string" || Array.isArray(v)) continue; // notes, _hide
       const [x0, y0, x1, y1] = v.crop.map((n) => n * k);
       const pt = (x: number, y: number) => `${x * k - x0},${y * k - y0}`;
       const draws = (v.erase ?? []).flatMap((e) => e.length === 4

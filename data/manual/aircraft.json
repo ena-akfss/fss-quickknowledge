@@ -107,6 +107,7 @@
    "tail": "conventional"
   },
   "drawing": "data/aircraft/source/cessna-185-skywagon--1.png",
+  "variant": {"note": "The drawing shows a Cessna 180E. The 185 is a strengthened 180 with an extra cabin window and a larger dorsal fin.", "source": "https://www.aopa.org/news-and-media/all-news/1998/june/pilot/a-winged-sport-utility-vehicle", "checked_on": null, "status": "needs_review"},
   "tag_sources": {
    "category": "drawing:data/aircraft/source/cessna-185-skywagon--1.png",
    "wing": "drawing:data/aircraft/source/cessna-185-skywagon--1.png",
@@ -259,6 +260,7 @@
    "tail": "conventional"
   },
   "drawing": "data/aircraft/source/piper-pa22-tri-pacer--1.png",
+  "variant": {"note": "The drawing shows the PA-22-108 Colt, a two-seat version without flaps, rear side windows or a rear door. The four-seat Tri-Pacer has all three.", "source": "https://planeandpilotmag.com/piper-pa-22-108-colt/", "checked_on": null, "status": "needs_review"},
   "tag_sources": {
    "category": "drawing:data/aircraft/source/piper-pa22-tri-pacer--1.png",
    "wing": "drawing:data/aircraft/source/piper-pa22-tri-pacer--1.png",
@@ -452,6 +454,7 @@
    "tail": "conventional"
   },
   "drawing": "data/aircraft/source/cessna-208-caravan--1.png",
+  "variant": {"note": "The drawing shows the original 208 with a cargo pod. The 208B Grand Caravan is about 4 ft longer.", "source": "https://en.wikipedia.org/wiki/Cessna_208_Caravan", "checked_on": null, "status": "needs_review"},
   "tag_sources": {
    "category": "drawing:data/aircraft/source/cessna-208-caravan--1.png",
    "wing": "drawing:data/aircraft/source/cessna-208-caravan--1.png",
@@ -474,14 +477,17 @@
    "wing": "low",
    "strut_braced": false,
    "engines": 2,
+   "gear": "tricycle",
    "tail": "conventional"
   },
   "drawing": "data/aircraft/source/piper-pa31-navajo--1.svg",
+  "variant": {"note": "The drawing shows the PA-31-350 Chieftain, which is 2 ft longer than the Navajo and has an extra cabin window.", "source": "https://en.wikipedia.org/wiki/Piper_PA-31_Navajo", "checked_on": null, "status": "needs_review"},
   "tag_sources": {
    "category": "drawing:data/aircraft/source/piper-pa31-navajo--1.svg",
    "wing": "drawing:data/aircraft/source/piper-pa31-navajo--1.svg",
    "strut_braced": "drawing:data/aircraft/source/piper-pa31-navajo--1.svg",
    "engines": "drawing:data/aircraft/source/piper-pa31-navajo--1.svg",
+   "gear": "drawing:data/aircraft/source/piper-pa31-navajo--1.svg",
    "tail": "drawing:data/aircraft/source/piper-pa31-navajo--1.svg"
   }
  },

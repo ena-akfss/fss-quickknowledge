@@ -118,22 +118,20 @@ All 25 aircraft are drafts. Nothing is published until you approve them, and app
   1. A drawing you know of with a public-domain or CC BY/BY-SA license.
   2. A manufacturer's permission.
   3. Leave them without a drawing, showing features only.
-- **9e. Model versions.** Some drawings show a variant, not the exact model:
-  - The Skywagon drawing is a 180E.
-  - The Tri-Pacer drawing is a PA-22-108 Colt (no rear wheel fairing).
-  - The Beaver drawing is the military L-20A.
-  - The Otter drawing is the military U-1A.
-  - The Super King Air drawing is a B200.
-  - The Bonanza tracing uses the V35B line drawing (the G35 photo-style drawing is kept as a spare).
-  - The Caravan sheet shows several versions; the tracing uses the landplane with a cargo pod.
-  - The Navajo drawing shows the aircraft in flight with the gear up, so it has no gear tag yet.
-  - The Otter drawing's military markings are erased from the tracing.
-
-  Is that close enough for recognition?
+- **9e. Variant notes to check.** Where a drawing shows a structurally different model, the detail view now has a note. They're `needs_review` (preview only) because I couldn't open the source pages from here; the facts come from search results. Please confirm each against its source, then I'll set the check date and status:
+  - **Skywagon (C185):** drawing is a 180E. The 185 adds an extra cabin window and a larger dorsal fin. Source: AOPA Pilot, June 1998, "A winged sport utility vehicle".
+  - **Tri-Pacer:** drawing is the two-seat PA-22-108 Colt, with no flaps, rear side windows or rear door. Source: Plane & Pilot, "Piper PA-22-108 Colt".
+  - **Navajo:** drawing is the PA-31-350 Chieftain, 2 ft longer with an extra cabin window. Source: Wikipedia, "Piper PA-31 Navajo".
+  - **Caravan:** drawing is the original 208 with a cargo pod; the 208B Grand Caravan is about 4 ft longer. Source: Wikipedia, "Cessna 208 Caravan".
+  - No note for the Beaver (L-20A) and Otter (U-1A): I found no documented external difference from the civil aircraft, only markings, which are erased.
+  - No note for the Stationair (TU206A drawing: same right-side cargo doors), Super King Air (B200), Bonanza (V35B, a Model 35) or Cherokee Six (PA-32-260).
 - **9f. Features** (wing, struts, engine count, gear and tail) are read from each drawing; the detail view says so once ("Features read from the drawing above"). Engine type (piston or turboprop) and retractable gear will come from FAA data once you've sent the files in 9a.
-- **9g. Side views face different ways.** The C206, C207 and Navajo drawings show the right side (nose to the right). I haven't mirrored them, since a mirrored view would put doors on the wrong side. Mirror them for consistency, or leave as drawn?
 
 ## Answered
+
+- **2026-12-03:**
+  - Variant drawings are fine; add a note only where the difference is structural (see 9e).
+  - Side views keep their drawn direction where mirroring would move a door. The C206 and C207 have their cargo doors on the right only, and the Navajo drawing shows a cabin door on its visible (right) side, so all three stay as drawn.
 
 - **2026-12-02 (second round):**
   - All cleanly matched locations approved: 353 in total.

@@ -609,6 +609,8 @@ kbd { font-family: var(--mono); font-size: 12px; border: 1px solid var(--border)
 .ac-features dt { color: var(--muted); font-size: 14px; }
 .ac-features dd { margin: 0; font-weight: 500; }
 .review-note { display: flex; gap: 6px; margin-top: 12px; }
+.ac-variant { display: flex; gap: 6px; align-items: flex-start; margin: 8px 0 4px; }
+.ac-variant .icon-wrap { flex: none; margin-top: 2px; }
 .ac-view { display: block; width: 100%; height: min(46dvh, 420px); object-fit: contain; background: #fff; color: #1a1a1a; border: 1px solid var(--border); border-radius: 6px; padding: 12px; box-sizing: border-box; }
 .ac-step { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border-top: 1px solid var(--border); flex: none; }
 @media (max-width: 600px) { .ac-modal { height: 100dvh; max-height: none; } .ac-modal .chart-modal-inner { height: 100%; } .ac-view { height: 34dvh; } }

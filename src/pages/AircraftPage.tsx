@@ -188,6 +188,9 @@ function AircraftDialog({ a, pos, count, onStep, onClose }: { a: SiteAircraft; p
             {a.drawing ? (
               <figure class="ac-figure">
                 {a.drawing.traced ? <TracedViews key={a.id} views={a.drawing.views} name={a.name} /> : <img class="ac-view" src={assetUrl(a.drawing.path)} alt={`Three-view drawing: ${a.drawing.title}`} />}
+                {a.variant && (
+                  <p class="ac-variant small"><Icon name="info" size={14} /> <span>{a.variant.note} <a href={a.variant.source} target="_blank" rel="noopener">Source</a>{a.variant.checked_on ? `, checked ${a.variant.checked_on}` : " (not yet checked)"}.</span></p>
+                )}
                 <figcaption class="muted small">
                   {a.drawing.traced ? "Traced from " : "Source drawing, not yet traced: "}
                   <a href={a.drawing.page} target="_blank" rel="noopener">{a.drawing.title}</a> · {a.drawing.author} · {a.drawing.license} · checked {a.drawing.checked_on}

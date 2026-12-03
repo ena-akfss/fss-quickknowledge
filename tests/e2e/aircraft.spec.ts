@@ -28,7 +28,8 @@ test("aircraft: filter by feature, open a card, switch traced views, step, credi
     await detail.locator(".seg label", { hasText: v }).click();
     await expect(img).toHaveAttribute("src", new RegExp(`--${v.toLowerCase()}\\.svg$`));
   }
-  expect(await img.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth > 0)).toBe(true);
+  // The last view was just switched in: wait for it to load (slow on CI) rather than checking once.
+  await expect.poll(() => img.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth > 0)).toBe(true);
   await expect(detail.getByRole("link", { name: /Cessna 172/ })).toHaveAttribute("href", /commons\.wikimedia\.org/);
   await expect(detail.getByText(/Public domain/)).toBeVisible();
   // Features: one compact row per group, with the source said once.

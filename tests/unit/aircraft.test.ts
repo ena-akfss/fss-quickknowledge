@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync, existsSync } from "node:fs";
-import { tagLabels } from "../../src/pages/AircraftPage.tsx";
+import { featureRows, tagLabels } from "../../src/pages/AircraftPage.tsx";
 
 const read = (f: string) => JSON.parse(readFileSync(f, "utf8"));
 
@@ -8,6 +8,16 @@ describe("aircraft", () => {
   it("labels tags in plain language", () => {
     expect(tagLabels({ wing: "high", strut_braced: true, engines: 2, gear: "tailwheel", tail: "t-tail" }).map((t) => t.label))
       .toEqual(["High wing", "Strut-braced wing", "Twin engine", "Tailwheel (tail dragger)", "T-tail"]);
+  });
+
+  it("groups features into compact rows", () => {
+    expect(featureRows({ category: "airplane", wing: "high", strut_braced: true, engines: 2, gear: "tailwheel", retractable: false, tail: "t-tail" }))
+      .toEqual([
+        { name: "Wing", value: "High, strut-braced" },
+        { name: "Engines", value: "Twin" },
+        { name: "Landing gear", value: "Tailwheel (tail dragger), fixed" },
+        { name: "Tail", value: "T-tail" },
+      ]);
   });
 
   it("every drawing in use is downloaded, reuse-licensed and credited", () => {

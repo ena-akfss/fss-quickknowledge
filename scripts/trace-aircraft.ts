@@ -21,9 +21,10 @@ type Box = [number, number, number, number];
  * crop: [x0, y0, x1, y1]. erase: rectangles (4 numbers) or polygons (x, y pairs) to white out.
  * threshold: grey level (%) below which a pixel is line. keep: drop blobs smaller than keep × the largest.
  * rotate: degrees clockwise, so every top view has the nose down and every front view the fin up.
+ * bold: thicken lines by this many pixels (for hairline SVG drawings that trace too faint).
  */
-interface ViewSpec { crop: Box; erase?: number[][]; threshold?: number; keep?: number; rotate?: number }
-const views = readJson<Record<string, Record<string, ViewSpec> | string>>(p("data/manual/aircraft-views.json"));
+interface ViewSpec { crop: Box; erase?: number[][]; threshold?: number; keep?: number; rotate?: number; bold?: number }
+const views = readJson<Record<string, Record<string, ViewSpec | string> | string>>(p("data/manual/aircraft-views.json"));
 const only = arg("only");
 const outDir = p("data/aircraft/traced");
 mkdirSync(outDir, { recursive: true });
@@ -71,6 +72,7 @@ try {
     const src = k === 2 ? join(tmp, "source.png") : p(file);
     if (k === 2) await rasterise(p(file), src, k);
     for (const [view, v] of Object.entries(spec)) {
+      if (view.startsWith("_") || typeof v === "string") continue; // notes
       const [x0, y0, x1, y1] = v.crop.map((n) => n * k);
       const pt = (x: number, y: number) => `${x * k - x0},${y * k - y0}`;
       const draws = (v.erase ?? []).flatMap((e) => e.length === 4
@@ -83,7 +85,8 @@ try {
       ]);
       if (v.keep) keepLargest(crop, v.threshold ?? 60, v.keep);
       const pbm = join(tmp, `${view}.pbm`);
-      execFileSync("convert", [crop, ...(v.rotate ? ["-background", "white", "-rotate", String(v.rotate)] : []), "-resize", `${200 / k}%`, "-threshold", `${v.threshold ?? 60}%`, pbm]);
+      execFileSync("convert", [crop, ...(v.rotate ? ["-background", "white", "-rotate", String(v.rotate)] : []), "-resize", `${200 / k}%`, "-threshold", `${v.threshold ?? 60}%`,
+        ...(v.bold ? ["-morphology", "Erode", `Disk:${v.bold}`] : []), pbm]);
       const svg = join(tmp, `${view}.svg`);
       execFileSync("potrace", [pbm, "-s", "--flat", "-t", "8", "-O", "0.4", "-o", svg]);
       const name = `${basename(file, extname(file))}--${view}.svg`;

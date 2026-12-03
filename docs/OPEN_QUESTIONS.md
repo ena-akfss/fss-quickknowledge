@@ -107,7 +107,7 @@ All 25 aircraft are drafts. Nothing is published until you approve them, and app
 
 - **9a. Downloads I need from you.** Two kinds of file, for different reasons:
   - **FAA designators and engine type.** Please download FAA Order JO 7360.1 (Aircraft Type Designators, current edition, PDF) from faa.gov. The FAA Aircraft Characteristics Database (Excel, from faa.gov's Airport Design page) would also help. Every designator below is unverified until I've checked it against JO 7360.1.
-  - **Drawings.** Wikimedia Commons now refuses automated downloads from my connection. Please open each page listed by `npm run aircraft:import -- --dir <any empty folder>` and save the original file ("Original file" link). Put them all in one folder and send me the folder. The import keeps only files on the vetted list.
+  - **Drawings:** received 2026-12-03. All 18 aircraft with a vetted drawing are imported, traced (side, top and front) and checked against the source.
 - **9b. Designators you listed that look wrong.** Please confirm:
   - **Skywagon:** you wrote C182, but the Cessna Skywagon is the 180/185 (C185). I've drafted it as C185. The 182 is the Skylane, which is already on the list.
   - **Tri-Pacer:** you wrote PA20, but the Tri-Pacer is the PA-22 (PA-20 is the Pacer, the tailwheel version). I've drafted it as PA22.
@@ -124,10 +124,14 @@ All 25 aircraft are drafts. Nothing is published until you approve them, and app
   - The Beaver drawing is the military L-20A.
   - The Otter drawing is the military U-1A.
   - The Super King Air drawing is a B200.
-  - The Bonanza drawing is a G35, a V-tail.
+  - The Bonanza tracing uses the V35B line drawing (the G35 photo-style drawing is kept as a spare).
+  - The Caravan sheet shows several versions; the tracing uses the landplane with a cargo pod.
+  - The Navajo drawing shows the aircraft in flight with the gear up, so it has no gear tag yet.
+  - The Otter drawing's military markings are erased from the tracing.
 
   Is that close enough for recognition?
-- **9f. Features** (high wing, struts, gear and tail) are read from the drawing and labelled "seen on the drawing". Engine type (piston or turboprop) and retractable gear will come from FAA data once you've sent the files in 9a.
+- **9f. Features** (wing, struts, engine count, gear and tail) are read from each drawing; the detail view says so once ("Features read from the drawing above"). Engine type (piston or turboprop) and retractable gear will come from FAA data once you've sent the files in 9a.
+- **9g. Side views face different ways.** The C206, C207 and Navajo drawings show the right side (nose to the right). I haven't mirrored them, since a mirrored view would put doors on the wrong side. Mirror them for consistency, or leave as drawn?
 
 ## Answered
 

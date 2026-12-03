@@ -1,0 +1,14 @@
+{
+  "_note": "Whole map layers served by outside tile services. Per the owner (2026-12-03) layers are public with a Draft badge until approved with a check date; status excluded hides one.",
+  "sectional": {
+    "status": "needs_review",
+    "title": "FAA VFR Sectional Charts",
+    "tiles": "https://tiles.arcgis.com/tiles/ssFJjBXIUyZDrSYZ/arcgis/rest/services/VFR_Sectional/MapServer/tile/{z}/{y}/{x}",
+    "service": "https://tiles.arcgis.com/tiles/ssFJjBXIUyZDrSYZ/arcgis/rest/services/VFR_Sectional/MapServer",
+    "page": "https://www.faa.gov/air_traffic/flight_info/aeronav/productcatalog/vfrcharts/Sectional/",
+    "attribution": "VFR Sectional Charts: FAA Aeronautical Information Services",
+    "maxzoom": 12,
+    "checked_on": null,
+    "notes": "Not yet confirmed. The FAA's ArcGIS Online host (ssFJjBXIUyZDrSYZ) serves VFR_Terminal, IFR_High and IFR_AreaLow tile services, and an Esri community thread names the sectional service VFR_Sectional, but this session can't reach the host to read it. Open the service link with ?f=pjson and check that it exists, covers Alaska and lists its zoom levels (maxzoom here is a placeholder until then)."
+  }
+}

@@ -32,11 +32,19 @@ test("search by code opens the detail panel with labelled codes and a stable cha
     expect(res.status()).toBe(200);
     expect(res.headers()["content-type"]).toBe("application/pdf");
     await expect(modal.locator("[data-testid=chart-pages] canvas")).toHaveCount(2, { timeout: 20_000 });
+    // Zoom re-renders the pages wider than the modal, which then scrolls sideways.
+    const before = await modal.locator("[data-testid=chart-pages] canvas").first().evaluate((c) => c.getBoundingClientRect().width);
+    await modal.getByRole("button", { name: "Zoom in" }).click();
+    await expect.poll(() => modal.locator("[data-testid=chart-pages] canvas").first().evaluate((c) => c.getBoundingClientRect().width)).toBeGreaterThan(before * 1.4);
   }
   await page.keyboard.press("Escape");
   await expect(modal).toHaveCount(0);
   await expect(page).toHaveURL(/#\/map\?loc=ted-stevens-anchorage-international/);
   await expect(panel).toBeInViewport();
+  // The map stays visible beside (or above) the panel on every layout, phones in landscape included.
+  const box = await page.locator(".map-wrap").boundingBox();
+  expect(box!.width).toBeGreaterThan(200);
+  expect(box!.height).toBeGreaterThan(100);
 });
 
 test("a location with no ICAO code shows only its FAA ID, with no placeholder", async ({ page }) => {

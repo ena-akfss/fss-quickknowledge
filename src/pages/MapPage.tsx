@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { usePageReady, signalPageReady } from "../lib/pageReady.ts";
 import type { Map as MlMap } from "maplibre-gl";
-import { createAlaskaMap, type AlaskaMap } from "../lib/map.ts";
+import { createAlaskaMap, type AlaskaMap, type Basemap } from "../lib/map.ts";
 import type { SiteLocation } from "../data/types.ts";
 import { FACILITY_LABEL, loadData, type SiteMeta } from "../lib/data.ts";
 import { continuousLon } from "../lib/rules.ts";
@@ -28,6 +28,8 @@ export function MapPage() {
   const [showOptions, setShowOptions] = useState(() => storage.get("map.options") === "open" && window.matchMedia("(min-width: 1024px)").matches);
   const [topo, setTopo] = useState(() => storage.get("map.topo") !== "0");
   const [outlines, setOutlines] = useState(() => storage.get("map.outlines") !== "0");
+  const [basemap, setBasemap] = useState<Basemap>(() => (["plain", "streets", "sectional"].includes(storage.get("map.basemap") ?? "") ? storage.get("map.basemap") : "plain") as Basemap);
+  useEffect(() => storage.set("map.basemap", basemap), [basemap]);
   const [names, setNames] = useState(() => storage.get("map.names") !== "0");
   useEffect(() => storage.set("map.names", names ? "1" : "0"), [names]);
   const [outlineData, setOutlineData] = useState<GeoJSON.FeatureCollection | null>(null);
@@ -107,6 +109,10 @@ export function MapPage() {
   // Resize the map when a side panel opens or closes.
   useEffect(() => { requestAnimationFrame(() => mapRef.current?.resize()); }, [selected, showOptions]);
   useEffect(() => { if (ready) amRef.current?.setTopo(topo); }, [topo, ready]);
+  const sectional = data?.meta.map_layers?.sectional ?? null;
+  // A stored "sectional" choice falls back to plain where the layer isn't published.
+  const shownBase: Basemap = basemap === "sectional" && !sectional ? "plain" : basemap;
+  useEffect(() => { if (ready) amRef.current?.setBasemap(shownBase, sectional); }, [shownBase, sectional, ready]);
   useEffect(() => { if (ready) amRef.current?.setNames(names); }, [names, ready]);
   useEffect(() => { if (ready) amRef.current?.setAreaOutlines(outlineData, outlines); }, [outlines, outlineData, ready]);
   // On narrow screens only one sheet at a time: options and details share the bottom of the screen.
@@ -165,6 +171,18 @@ export function MapPage() {
             <h2>Map options</h2>
             <button class="icon-btn" onClick={() => setShowOptions(false)} aria-label="Close map options"><Icon name="x" /></button>
           </div>
+          <section>
+            <h3>Base map</h3>
+            <div class="seg" role="radiogroup" aria-label="Base map" style="align-self:flex-start">
+              <label><input type="radio" name="basemap" checked={shownBase === "plain"} onChange={() => setBasemap("plain")} />Plain</label>
+              <label><input type="radio" name="basemap" checked={shownBase === "streets"} onChange={() => setBasemap("streets")} />Streets</label>
+              {sectional && <label><input type="radio" name="basemap" checked={shownBase === "sectional"} onChange={() => setBasemap("sectional")} />Sectional</label>}
+            </div>
+            {shownBase === "streets" && <p class="muted small">OpenStreetMap, shaded by the topographic layer when it's on. Zoom in for streets.</p>}
+            {shownBase === "sectional" && sectional && (
+              <p class="muted small">{sectional.status !== "approved" && <><span class="badge draft">Draft</span>{" "}</>}<a href={sectional.page} target="_blank" rel="noopener">{sectional.title}</a>, unmodified, for reference. Not for navigation.</p>
+            )}
+          </section>
           <section>
             <h3>Layers</h3>
             <label class="switch"><input type="checkbox" checked={topo} onChange={(e) => setTopo(e.currentTarget.checked)} />Topographic shading</label>

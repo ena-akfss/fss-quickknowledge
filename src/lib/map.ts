@@ -10,6 +10,11 @@ import { TERRAIN_ATTRIBUTION } from "../print/relief.ts";
 import { geoNames } from "./geoNames.ts";
 
 const DEM_TILES = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png";
+/** OpenStreetMap standard tiles (ODbL data, CC BY-SA cartography; light use with credit is allowed by the tile policy). */
+const OSM_TILES = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
+export const OSM_ATTRIBUTION = '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
+export type Basemap = "plain" | "streets" | "sectional";
+export interface RasterLayerSource { tiles: string; attribution: string; maxzoom: number }
 /** Pale elevation tint for the on-screen topographic layer (light and dark themes). */
 function reliefColors(dark: boolean): unknown[] {
   const water = dark ? "#1e2a36" : "#d6e2ee";
@@ -33,6 +38,8 @@ export interface AlaskaMap {
   setRing(id: string | null, tone?: "accent" | "good" | "bad"): void;
   /** Topographic shading (elevation tint + hillshade) on or off. */
   setTopo(on: boolean): void;
+  /** Base map under the pins: plain (Natural Earth), streets (OpenStreetMap, under the topo shading) or a raster chart. */
+  setBasemap(kind: Basemap, sectional?: RasterLayerSource | null): void;
   /** Water and mountain names (seas, lakes, ranges, peaks), minus any names already shown another way. */
   setNames(on: boolean, exclude?: Set<string>): void;
   /** Approximate study-area outlines with name labels (GeoJSON from the build). */
@@ -161,6 +168,21 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
         el.textContent = g.kind === "range" ? g.name.toUpperCase() : g.name;
         nameMarkers.push(new maplibregl.Marker({ element: el, anchor: g.kind === "peak" ? "left" : "center" }).setLngLat([g.lon, g.lat]).addTo(map));
       }
+    },
+    setBasemap(kind, sectional) {
+      // Added on first use, so nothing is fetched until a viewer picks the layer.
+      if (kind === "streets" && !map.getSource("osm")) {
+        map.addSource("osm", { type: "raster", tiles: [OSM_TILES], tileSize: 256, maxzoom: 19, attribution: OSM_ATTRIBUTION });
+        // Between the elevation tint and the hillshade, so the streets are shaded by the terrain.
+        map.addLayer({ id: "osm", type: "raster", source: "osm", paint: { "raster-opacity": 0.85 } }, "hillshade");
+      }
+      if (kind === "sectional" && sectional && !map.getSource("sectional")) {
+        map.addSource("sectional", { type: "raster", tiles: [sectional.tiles], tileSize: 256, maxzoom: sectional.maxzoom, attribution: sectional.attribution });
+        // Above the hillshade: the chart carries its own terrain shading.
+        map.addLayer({ id: "sectional", type: "raster", source: "sectional", paint: { "raster-opacity": 1 } }, "area-fill");
+      }
+      if (map.getLayer("osm")) map.setLayoutProperty("osm", "visibility", kind === "streets" ? "visible" : "none");
+      if (map.getLayer("sectional")) map.setLayoutProperty("sectional", "visibility", kind === "sectional" ? "visible" : "none");
     },
     setTopo(on) {
       map.setLayoutProperty("relief", "visibility", on ? "visible" : "none");

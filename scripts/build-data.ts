@@ -106,17 +106,6 @@ for (const m of terrainManual) {
 }
 writeJson(p("public/data/terrain.json"), terrain);
 
-// ---- Airways (FAA NASR), shown once the layer is approved ----
-const layers = readJson<{ airways: { status: string } }>(p("data/manual/terrain-layers.json"));
-const airways = readJson<{ id: string; parts: [number, number][][] }[]>(p("data/generated/nasr/airways.json"), []);
-writeJson(p("public/data/airways.json"), mode === "preview" || layers.airways.status === "approved"
-  ? {
-      status: layers.airways.status,
-      source: { title: `FAA NASR ${nasrMeta.cycle}, airway segments`, url: nasrMeta.source_url, checked_on: nasrMeta.checked_on },
-      airways: airways.map((a) => ({ id: a.id, parts: a.parts.map((pt) => pt.map(([x, y]) => [x > 0 ? x - 360 : x, y])) })),
-    }
-  : { status: layers.airways.status, source: null, airways: [] });
-
 // ---- Aircraft (source drawings copied next to the data) ----
 // Owner decision 2026-12-02: the public build also shows draft aircraft once they have a traced
 // drawing (with a Draft badge and the unverified-designator mark). Other drafts stay preview-only.
@@ -143,6 +132,13 @@ for (const a of aircraftManual) {
 }
 writeJson(p("public/data/aircraft.json"), aircraft);
 
+// Outside map layers (data/manual/map-layers.json). Owner decision 2026-12-03: the sectional layer is
+// public as a draft (Draft badge) before its service address is confirmed; "excluded" hides a layer.
+type MapLayer = { status: string; title: string; tiles: string; service: string; page: string; attribution: string; maxzoom: number; checked_on: string | null };
+const mapLayers = readJson<{ sectional?: MapLayer }>(p("data/manual/map-layers.json"), {});
+const showLayer = (l?: MapLayer) => !!l && l.status !== "excluded";
+const sectional = mapLayers.sectional;
+
 writeJson(p("public/data/meta.json"), {
   build: mode,
   generated_on: today(),
@@ -153,5 +149,10 @@ writeJson(p("public/data/meta.json"), {
   study_areas_status: areas.status,
   study_areas_source: areas.status === "approved" ? areas.source ?? null : null,
   suggested_order: areas.suggested_order,
+  map_layers: {
+    sectional: sectional && showLayer(sectional)
+      ? { status: sectional.status, title: sectional.title, tiles: sectional.tiles, page: sectional.page, attribution: sectional.attribution, maxzoom: sectional.maxzoom, checked_on: sectional.checked_on }
+      : null,
+  },
 });
 console.log(`Built ${mode} data: ${out.length} locations, ${terrain.length} terrain features, ${aircraft.length} aircraft${withheld.length ? `, ${withheld.length} withheld (unmatched)` : ""}.`);

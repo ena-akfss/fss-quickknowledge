@@ -271,7 +271,8 @@ button, .btn, select, input { font: inherit; color: inherit; }
 
 /* Short, wide screens (phones in landscape): details sit beside the map, not over it. */
 @media (max-width: 1023px) and (max-height: 500px) and (min-width: 600px) {
-  .map-layout.has-panel { grid-template-columns: 1fr minmax(280px, 42%); }
+  /* Name the panel column too: the narrow rule above leaves a single "map" area, which pushed the map into a 0 px column. */
+  .map-layout.has-panel, .map-layout.has-options.has-panel { grid-template-columns: 1fr minmax(280px, 42%); grid-template-areas: "map panel"; }
   .map-layout.has-panel .panel {
     position: static; max-height: none; border-radius: 0; border-top: 0; border-left: 1px solid var(--border);
     box-shadow: none; animation: none; padding: 12px calc(12px + var(--safe-r)) 12px 12px;
@@ -448,6 +449,12 @@ kbd { font-family: var(--mono); font-size: 12px; border: 1px solid var(--border)
 .chart-modal-body { flex: 1; overflow: auto; background: var(--hover); padding: 12px; overscroll-behavior: contain; }
 .chart-pages { display: flex; flex-direction: column; align-items: center; gap: 12px; }
 .chart-pages canvas { background: #fff; box-shadow: 0 1px 4px rgba(0,0,0,.2); max-width: 100%; height: auto; }
+/* Zoomed pages scroll sideways; centring would push their left edge out of reach. */
+.chart-pages.zoomed { align-items: flex-start; width: max-content; min-width: 100%; }
+.chart-pages.zoomed canvas { max-width: none; }
+.zoom-seg { overflow: visible; }
+.zoom-seg .icon-btn { border-radius: 0; }
+.zoom-seg .icon-btn:disabled { opacity: .4; cursor: default; }
 @media (max-width: 600px) {
   .chart-modal { width: 100vw; height: 100dvh; border-radius: 0; border: 0; }
   .hide-narrow { display: none; }
@@ -519,9 +526,6 @@ kbd { font-family: var(--mono); font-size: 12px; border: 1px solid var(--border)
 :root[data-theme="dark"] { --geo-water: #8fb8dc; --geo-range: #d2b48c; }
 
 /* ---- Terrain ------------------------------------------------------------- */
-:root { --airway: #7a4fa0; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --airway: #c3a3e0; } }
-:root[data-theme="dark"] { --airway: #c3a3e0; }
 .mode-seg { background: var(--surface); box-shadow: 0 1px 4px rgba(0,0,0,.12); }
 .mode-seg label { padding: 0 12px; }
 .tf { display: inline-flex; align-items: center; gap: 4px; background: none; border: 0; padding: 4px; margin: 0; cursor: pointer; font: inherit; color: inherit; min-height: 0; }

@@ -83,7 +83,7 @@ Cues ("Show approximate location") exist only for AB so far, and a few new AB lo
 
 ## 8. Terrain (Phase 4)
 
-The 216 resolved terrain features and the airways layer were **approved on 2026-12-02** and are public. The list comes from the AAWU reference maps (every pass and non-airport place name), plus the major ranges, peaks, waters and rivers. Positions come from USGS GNIS. Name any to drop or add.
+The 216 resolved terrain features were **approved on 2026-12-02** and are public (the airways layer was approved too, then removed at the owner's request on 2026-12-03). The list comes from the AAWU reference maps (every pass and non-airport place name), plus the major ranges, peaks, waters and rivers. Positions come from USGS GNIS. Name any to drop or add.
 
 | # | Question | Suggested |
 | --- | --- | --- |
@@ -126,6 +126,12 @@ All 25 aircraft are drafts. Nothing is published until you approve them, and app
   - No note for the Beaver (L-20A) and Otter (U-1A): I found no documented external difference from the civil aircraft, only markings, which are erased.
   - No note for the Stationair (TU206A drawing: same right-side cargo doors), Super King Air (B200), Bonanza (V35B, a Model 35) or Cherokee Six (PA-32-260).
 - **9f. Features** (wing, struts, engine count, gear and tail) are read from each drawing; the detail view says so once ("Features read from the drawing above"). Engine type (piston or turboprop) and retractable gear will come from FAA data once you've sent the files in 9a.
+- **9g. Photo sites.** Each aircraft links to a Wikimedia Commons image search (checked: it returns type photos with licenses). JetPhotos and Airliners.net can't be reached from here, so I couldn't confirm their search links or whether their terms allow more than linking. Want them added once you've checked a search URL? Curated photos (a few vetted Commons photos per type, with credit) are possible as a later step.
+
+## 10. Map layers
+
+- **10a. Sectional base map: confirm the FAA tile service.** The map has a Sectional base-map option (preview build only for now), using the FAA's ArcGIS Online tile service. This session can't reach that host, so the address is inferred: the FAA's host serves `VFR_Terminal`, `IFR_High` and `IFR_AreaLow`, and an Esri forum names the sectional service `VFR_Sectional`. Please open https://tiles.arcgis.com/tiles/ssFJjBXIUyZDrSYZ/arcgis/rest/services/VFR_Sectional/MapServer?f=pjson and tell me (or paste) what it shows, mainly whether it exists, covers Alaska, and its highest level of detail ("lods"). Then I'll set `data/manual/map-layers.json` to approved with the check date and it goes public. Sectionals print frequencies; like the Chart Supplement pages it's an unmodified FAA chart for reference, not study data. OK?
+- **10b. Airways layer removed** from the Terrain page, as asked (2026-12-03).
 
 ## Answered
 

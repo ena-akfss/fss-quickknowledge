@@ -11,8 +11,6 @@ import { Icon } from "../components/Icon.tsx";
 import { StatusBadge } from "../components/StatusBadge.tsx";
 import { AreaName, byAreaName } from "../components/AreaName.tsx";
 
-type Airways = { status: string; source: { title: string; url: string; checked_on: string } | null; airways: { id: string; parts: [number, number][][] }[] };
-
 /** Layer switches, in the order the brief lists them. Water covers bays, sounds and lakes. */
 const LAYERS: { key: TerrainKind | "lake"; label: string }[] = [
   { key: "range", label: "Mountain ranges" },
@@ -41,7 +39,7 @@ export function TerrainPage() {
   const amRef = useRef<AlaskaMap | null>(null);
   const tlRef = useRef<TerrainLayers | null>(null);
   const [ready, setReady] = useState(0);
-  const [data, setData] = useState<{ locations: SiteLocation[]; meta: SiteMeta; terrain: SiteTerrain[]; airways: Airways } | null>(null);
+  const [data, setData] = useState<{ locations: SiteLocation[]; meta: SiteMeta; terrain: SiteTerrain[] } | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   const [selected, setSelected] = useState<string | null>(null);
@@ -58,8 +56,6 @@ export function TerrainPage() {
   useEffect(() => storage.set("terrain.topo", topo ? "1" : "0"), [topo]);
   const [names, setNames] = useState(() => storage.get("terrain.names") !== "0");
   useEffect(() => storage.set("terrain.names", names ? "1" : "0"), [names]);
-  const [airwaysOn, setAirwaysOn] = useState(() => storage.get("terrain.airways") === "1");
-  useEffect(() => storage.set("terrain.airways", airwaysOn ? "1" : "0"), [airwaysOn]);
   const [area, setArea] = useState<string>(() => storage.get("terrain.area") ?? "");
   useEffect(() => storage.set("terrain.area", area), [area]);
 
@@ -71,8 +67,8 @@ export function TerrainPage() {
 
   useEffect(() => {
     const get = (f: string) => fetch(assetUrl(`data/${f}`)).then((r) => (r.ok ? r.json() : Promise.reject(new Error(`${f}: HTTP ${r.status}`))));
-    Promise.all([loadData(), get("terrain.json"), get("airways.json")])
-      .then(([d, terrain, airways]) => setData({ ...d, terrain, airways }), (e) => { setError(String(e)); signalPageReady(); });
+    Promise.all([loadData(), get("terrain.json")])
+      .then(([d, terrain]) => setData({ ...d, terrain }), (e) => { setError(String(e)); signalPageReady(); });
   }, []);
 
   const kinds = useMemo(() => kindsOf(layers), [layers]);
@@ -105,7 +101,6 @@ export function TerrainPage() {
   useEffect(() => { if (ready) amRef.current?.setTopo(topo); }, [topo, ready]);
   // Background names (Natural Earth) skip anything the terrain layers already label.
   useEffect(() => { if (ready) amRef.current?.setNames(names, new Set((data?.terrain ?? []).map((f) => f.name.toLowerCase()))); }, [names, ready]);
-  useEffect(() => { if (ready && data) tlRef.current?.setAirways(data.airways.airways, airwaysOn); }, [airwaysOn, ready]);
   useEffect(() => { if (ready) tlRef.current?.setSelected(selected); }, [selected, ready]);
   useEffect(() => { requestAnimationFrame(() => amRef.current?.map.resize()); }, [selected, showOptions]);
 
@@ -163,9 +158,6 @@ export function TerrainPage() {
               <label class="switch" key={l.key}><input type="checkbox" checked={layers.has(l.key)} onChange={() => toggle(l.key)} />{l.label}</label>
             ))}
             <label class="switch"><input type="checkbox" checked={showLocs} onChange={(e) => setShowLocs(e.currentTarget.checked)} />Study locations</label>
-            {data && data.airways.airways.length > 0 && (
-              <label class="switch"><input type="checkbox" checked={airwaysOn} onChange={(e) => setAirwaysOn(e.currentTarget.checked)} />Airways (low altitude){data.airways.status !== "approved" && <span class="badge draft" style="margin-left:6px">Draft</span>}</label>
-            )}
             <label class="switch"><input type="checkbox" checked={topo} onChange={(e) => setTopo(e.currentTarget.checked)} />Topographic shading</label>
             <label class="switch"><input type="checkbox" checked={names} onChange={(e) => setNames(e.currentTarget.checked)} />Other water and mountain names</label>
           </section>

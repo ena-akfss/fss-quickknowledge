@@ -38,12 +38,12 @@ Each location's pages are published at `charts/<location id>.pdf`, a path that n
 
 If a deploy runs before any zip exists, it splits the current FAA edition directly, but only if that PDF matches the approved sha256.
 
-## Terrain features and airways
+## Terrain features
 
 - `data/manual/terrain.json`: which features to study, with kind, display name, the GNIS names to search, a map frame to narrow the search, the AAWU spelling, and status. Optional `gnis_id` (an ambiguous name) or `nasr_faa_id` (an airstrip GNIS doesn't list).
 - `npm run data:terrain -- --gnis <DomesticNames_AK.txt> [--ne-dir <dir>]` writes `data/generated/terrain/features.json`: position, source and check date for each feature, river lines (Natural Earth), elevations (Natural Earth peaks, or AWS Terrain Tiles, rounded to 100 ft), and a `problems` list for anything it couldn't resolve. It is run by hand when the list changes. GNIS changes rarely.
-- `npm run data:nasr` also writes `data/generated/nasr/airways.json` (Alaska low-altitude airways: point identifiers and positions only).
-- `npm run data:build` writes `public/data/terrain.json` (approved features only in the public build) and `public/data/airways.json` (empty publicly until the layer is approved in `data/manual/terrain-layers.json`).
+- `npm run data:nasr` also writes `data/generated/nasr/airways.json` (Alaska low-altitude airways: point identifiers and positions only). The site no longer shows it: the owner removed the airways layer on 2026-12-03.
+- `npm run data:build` writes `public/data/terrain.json` (approved features only in the public build).
 
 ## Aircraft drawings
 

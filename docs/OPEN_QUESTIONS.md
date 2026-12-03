@@ -107,7 +107,7 @@ All 25 aircraft are drafts. Nothing is published until you approve them, and app
 
 - **9a. Downloads I need from you.** Two kinds of file, for different reasons:
   - **FAA designators and engine type.** Please download FAA Order JO 7360.1 (Aircraft Type Designators, current edition, PDF) from faa.gov. The FAA Aircraft Characteristics Database (Excel, from faa.gov's Airport Design page) would also help. Every designator below is unverified until I've checked it against JO 7360.1.
-  - **Drawings.** Wikimedia Commons now refuses automated downloads from my connection. Please open each page listed by `npm run aircraft:import -- --dir <any empty folder>` and save the original file ("Original file" link). Put them all in one folder and send me the folder. The import keeps only files on the vetted list.
+  - **Drawings:** received 2026-12-03. All 18 aircraft with a vetted drawing are imported, traced (side, top and front) and checked against the source.
 - **9b. Designators you listed that look wrong.** Please confirm:
   - **Skywagon:** you wrote C182, but the Cessna Skywagon is the 180/185 (C185). I've drafted it as C185. The 182 is the Skylane, which is already on the list.
   - **Tri-Pacer:** you wrote PA20, but the Tri-Pacer is the PA-22 (PA-20 is the Pacer, the tailwheel version). I've drafted it as PA22.
@@ -118,18 +118,20 @@ All 25 aircraft are drafts. Nothing is published until you approve them, and app
   1. A drawing you know of with a public-domain or CC BY/BY-SA license.
   2. A manufacturer's permission.
   3. Leave them without a drawing, showing features only.
-- **9e. Model versions.** Some drawings show a variant, not the exact model:
-  - The Skywagon drawing is a 180E.
-  - The Tri-Pacer drawing is a PA-22-108 Colt (no rear wheel fairing).
-  - The Beaver drawing is the military L-20A.
-  - The Otter drawing is the military U-1A.
-  - The Super King Air drawing is a B200.
-  - The Bonanza drawing is a G35, a V-tail.
-
-  Is that close enough for recognition?
-- **9f. Features** (high wing, struts, gear and tail) are read from the drawing and labelled "seen on the drawing". Engine type (piston or turboprop) and retractable gear will come from FAA data once you've sent the files in 9a.
+- **9e. Variant notes to check.** Where a drawing shows a structurally different model, the detail view now has a note. They're public with a Draft badge (`needs_review`) because I couldn't open the source pages from here; the facts come from search results. Please confirm each against its source, then I'll set the check date and status:
+  - **Skywagon (C185):** drawing is a 180E. The 185 adds an extra cabin window and a larger dorsal fin. Source: AOPA Pilot, June 1998, "A winged sport utility vehicle".
+  - **Tri-Pacer:** drawing is the two-seat PA-22-108 Colt, with no flaps, rear side windows or rear door. Source: Plane & Pilot, "Piper PA-22-108 Colt".
+  - **Navajo:** drawing is the PA-31-350 Chieftain, 2 ft longer with an extra cabin window. Source: Wikipedia, "Piper PA-31 Navajo".
+  - **Caravan:** drawing is the original 208 with a cargo pod; the 208B Grand Caravan is about 4 ft longer. Source: Wikipedia, "Cessna 208 Caravan".
+  - No note for the Beaver (L-20A) and Otter (U-1A): I found no documented external difference from the civil aircraft, only markings, which are erased.
+  - No note for the Stationair (TU206A drawing: same right-side cargo doors), Super King Air (B200), Bonanza (V35B, a Model 35) or Cherokee Six (PA-32-260).
+- **9f. Features** (wing, struts, engine count, gear and tail) are read from each drawing; the detail view says so once ("Features read from the drawing above"). Engine type (piston or turboprop) and retractable gear will come from FAA data once you've sent the files in 9a.
 
 ## Answered
+
+- **2026-12-03:**
+  - Variant drawings are fine; add a note only where the difference is structural (see 9e).
+  - Side views keep their drawn direction where mirroring would move a door. The C206 and C207 have their cargo doors on the right only, and the Navajo drawing shows a cabin door on its visible (right) side, so all three stay as drawn.
 
 - **2026-12-02 (second round):**
   - All cleanly matched locations approved: 353 in total.

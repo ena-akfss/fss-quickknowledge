@@ -1,5 +1,5 @@
 {
-  "_note": "Whole map layers served by outside tile services. The public build shows a layer only once it is approved with a check date; preview builds show drafts with a badge.",
+  "_note": "Whole map layers served by outside tile services. Per the owner (2026-12-03) layers are public with a Draft badge until approved with a check date; status excluded hides one.",
   "sectional": {
     "status": "needs_review",
     "title": "FAA VFR Sectional Charts",

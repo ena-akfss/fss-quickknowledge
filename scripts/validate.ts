@@ -154,7 +154,7 @@ try {
 const mapLayers = readJson<Record<string, { status?: string; tiles?: string; page?: string; checked_on?: string | null }>>(p("data/manual/map-layers.json"), {});
 for (const [k, l] of Object.entries(mapLayers)) {
   if (k.startsWith("_") || typeof l !== "object") continue;
-  if (!["needs_review", "draft", "approved"].includes(l.status ?? "")) errors.push(`map layer ${k}: bad status ${l.status}`);
+  if (!["needs_review", "draft", "approved", "excluded"].includes(l.status ?? "")) errors.push(`map layer ${k}: bad status ${l.status}`);
   if (!l.tiles?.startsWith("https://") || !l.page?.startsWith("https://")) errors.push(`map layer ${k}: needs https tile and source page links`);
   if (l.status === "approved" && !/^\d{4}-\d{2}-\d{2}$/.test(l.checked_on ?? "")) errors.push(`map layer ${k}: approved without a check date`);
 }
@@ -165,8 +165,6 @@ try {
   const site = readJson<{ id: string; status: string }[]>(p("public/data/locations.json"));
   if (meta.build === "public") for (const s of site) if (s.status !== "approved") errors.push(`public build contains ${s.status} record ${s.id}`);
   const siteT = readJson<{ id: string; status: string }[]>(p("public/data/terrain.json"), []);
-  const metaL = readJson<{ map_layers?: { sectional: { status: string } | null } }>(p("public/data/meta.json"));
-  if (meta.build === "public" && metaL.map_layers?.sectional && metaL.map_layers.sectional.status !== "approved") errors.push("public build contains an unapproved sectional layer");
   if (meta.build === "public") for (const s of siteT) if (s.status !== "approved") errors.push(`public build contains ${s.status} terrain feature ${s.id}`);
   // Owner decision: draft aircraft with a traced drawing may be public; nothing else unapproved.
   const siteA = readJson<{ id: string; status: string; notes: string | null; drawing: { traced: boolean } | null }[]>(p("public/data/aircraft.json"), []);

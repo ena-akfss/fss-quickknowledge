@@ -132,10 +132,11 @@ for (const a of aircraftManual) {
 }
 writeJson(p("public/data/aircraft.json"), aircraft);
 
-// Outside map layers (data/manual/map-layers.json): public once approved with a check date.
+// Outside map layers (data/manual/map-layers.json). Owner decision 2026-12-03: the sectional layer is
+// public as a draft (Draft badge) before its service address is confirmed; "excluded" hides a layer.
 type MapLayer = { status: string; title: string; tiles: string; service: string; page: string; attribution: string; maxzoom: number; checked_on: string | null };
 const mapLayers = readJson<{ sectional?: MapLayer }>(p("data/manual/map-layers.json"), {});
-const showLayer = (l?: MapLayer) => !!l && (mode === "preview" || (l.status === "approved" && !!l.checked_on));
+const showLayer = (l?: MapLayer) => !!l && l.status !== "excluded";
 const sectional = mapLayers.sectional;
 
 writeJson(p("public/data/meta.json"), {

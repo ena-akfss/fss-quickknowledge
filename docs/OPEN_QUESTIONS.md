@@ -118,7 +118,7 @@ All 25 aircraft are drafts. Nothing is published until you approve them, and app
   1. A drawing you know of with a public-domain or CC BY/BY-SA license.
   2. A manufacturer's permission.
   3. Leave them without a drawing, showing features only.
-- **9e. Variant notes to check.** Where a drawing shows a structurally different model, the detail view now has a note. They're `needs_review` (preview only) because I couldn't open the source pages from here; the facts come from search results. Please confirm each against its source, then I'll set the check date and status:
+- **9e. Variant notes to check.** Where a drawing shows a structurally different model, the detail view now has a note. They're public with a Draft badge (`needs_review`) because I couldn't open the source pages from here; the facts come from search results. Please confirm each against its source, then I'll set the check date and status:
   - **Skywagon (C185):** drawing is a 180E. The 185 adds an extra cabin window and a larger dorsal fin. Source: AOPA Pilot, June 1998, "A winged sport utility vehicle".
   - **Tri-Pacer:** drawing is the two-seat PA-22-108 Colt, with no flaps, rear side windows or rear door. Source: Plane & Pilot, "Piper PA-22-108 Colt".
   - **Navajo:** drawing is the PA-31-350 Chieftain, 2 ft longer with an extra cabin window. Source: Wikipedia, "Piper PA-31 Navajo".

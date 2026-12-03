@@ -193,7 +193,7 @@ export interface ManualAircraft {
   /** When the drawing shows another model: how it differs structurally, with a public source. */
   variant?: AircraftVariant;
 }
-/** Shown publicly only once approved; checked_on is set when the source page has been read. */
+/** Public; shown with a Draft badge until approved. checked_on is set when the source page has been read. */
 export interface AircraftVariant { note: string; source: string; checked_on: string | null; status: "needs_review" | "approved" }
 export interface SiteAircraft {
   id: string;

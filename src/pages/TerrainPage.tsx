@@ -8,6 +8,7 @@ import { assetUrl, loadData, type SiteMeta } from "../lib/data.ts";
 import { storage } from "../lib/storage.ts";
 import { useLast, usePresence } from "../lib/presence.ts";
 import { Icon } from "../components/Icon.tsx";
+import { ReportProblem } from "../components/ReportProblem.tsx";
 import { StatusBadge } from "../components/StatusBadge.tsx";
 import { AreaName } from "../components/AreaName.tsx";
 
@@ -222,6 +223,7 @@ export function TerrainPage() {
               {shown.sources.map((s) => <li key={s.title}><a href={s.url} target="_blank" rel="noopener">{s.title}</a>, checked {s.checked_on}</li>)}
             </ul>
           </section>
+          <ReportProblem subject={{ kind: "terrain", id: shown.id, name: shown.name }} />
           </div>
         </aside>
       )}

@@ -103,3 +103,36 @@ export async function clearSaved() {
 export async function usage(): Promise<number | null> {
   try { return (await navigator.storage?.estimate?.())?.usage ?? null; } catch { return null; }
 }
+
+/**
+ * One save at a time for the whole app. It lives outside any page, so it keeps going while the viewer moves
+ * between pages (the site never reloads between them); closing or reloading the tab stops it.
+ */
+export interface SaveJob { running: boolean; done: number; total: number; error: string | null; saved: SavedState | null }
+let job: SaveJob = { running: false, done: 0, total: 0, error: null, saved: savedState() };
+let controller: AbortController | null = null;
+const listeners = new Set<(j: SaveJob) => void>();
+const emit = (patch: Partial<SaveJob>) => { job = { ...job, ...patch }; for (const l of listeners) l(job); };
+const warnOnLeave = (e: BeforeUnloadEvent) => { e.preventDefault(); e.returnValue = ""; };
+
+export const saveJob = () => job;
+export function onSaveJob(fn: (j: SaveJob) => void) { listeners.add(fn); return () => { listeners.delete(fn); }; }
+
+export async function startSave(charts: boolean) {
+  if (job.running) return;
+  controller = new AbortController();
+  emit({ running: true, done: 0, total: 0, error: null });
+  window.addEventListener("beforeunload", warnOnLeave);
+  try {
+    const saved = await saveForFaster({ charts, signal: controller.signal, onProgress: (done, total) => emit({ done, total }) });
+    emit({ saved });
+  } catch (e) {
+    if ((e as Error).name !== "AbortError") emit({ error: (e as Error).message || "Saving failed. Try again." });
+  } finally {
+    window.removeEventListener("beforeunload", warnOnLeave);
+    controller = null;
+    emit({ running: false });
+  }
+}
+export function stopSave() { controller?.abort(); }
+export async function removeSaved() { await clearSaved(); emit({ saved: null }); }

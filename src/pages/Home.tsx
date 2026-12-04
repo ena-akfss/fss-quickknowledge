@@ -1,8 +1,10 @@
 import { useEffect, useState } from "preact/hooks";
 import { usePageReady } from "../lib/pageReady.ts";
-import { assetUrl, loadData, type SiteMeta } from "../lib/data.ts";
+import { loadData, type SiteMeta } from "../lib/data.ts";
 import { chartState } from "../lib/rules.ts";
 import { storage } from "../lib/storage.ts";
+import { SaveOffline } from "../components/SaveOffline.tsx";
+import appIcon from "../assets/app-icon.svg?raw";
 import type { SiteLocation } from "../data/types.ts";
 
 /** What each part of the site is for (navigation itself lives in the sidebar and bottom bar). */
@@ -26,7 +28,7 @@ export function Home() {
   return (
     <div class="page home">
       <header class="home-hero">
-        <img class="home-icon" src={assetUrl("icons/icon-192.png")} alt="" width={96} height={96} />
+        <span class="home-icon" dangerouslySetInnerHTML={{ __html: appIcon }} />
         <div>
           <h1>Quick Knowledge</h1>
           <p class="home-tag">Alaska locations, terrain and aircraft, in short study sessions.</p>
@@ -49,6 +51,11 @@ export function Home() {
       <dl class="home-sections">
         {SECTIONS.map((s) => <div key={s.name}><dt>{s.name}</dt><dd>{s.text}</dd></div>)}
       </dl>
+
+      <section class="card home-save">
+        <h2>Faster loading</h2>
+        <SaveOffline />
+      </section>
 
       {data && (
         <p class="muted small home-dates">

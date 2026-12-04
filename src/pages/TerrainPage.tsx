@@ -8,9 +8,8 @@ import { assetUrl, loadData, type SiteMeta } from "../lib/data.ts";
 import { storage } from "../lib/storage.ts";
 import { useLast, usePresence } from "../lib/presence.ts";
 import { Icon } from "../components/Icon.tsx";
-import { SaveOffline } from "../components/SaveOffline.tsx";
 import { StatusBadge } from "../components/StatusBadge.tsx";
-import { AreaName, byAreaName } from "../components/AreaName.tsx";
+import { AreaName } from "../components/AreaName.tsx";
 
 /** Layer switches, in the order the brief lists them. Water covers bays, sounds and lakes. */
 const LAYERS: { key: TerrainKind | "lake"; label: string }[] = [
@@ -57,8 +56,6 @@ export function TerrainPage() {
   useEffect(() => storage.set("terrain.topo", topo ? "1" : "0"), [topo]);
   const [names, setNames] = useState(() => storage.get("terrain.names") !== "0");
   useEffect(() => storage.set("terrain.names", names ? "1" : "0"), [names]);
-  const [area, setArea] = useState<string>(() => storage.get("terrain.area") ?? "");
-  useEffect(() => storage.set("terrain.area", area), [area]);
 
   // 3D: loaded only on request.
   const [is3d, setIs3d] = useState(false);
@@ -73,10 +70,9 @@ export function TerrainPage() {
   }, []);
 
   const kinds = useMemo(() => kindsOf(layers), [layers]);
-  const inArea = (f: { study_area: string | null }) => !area || f.study_area === area;
-  const visible = useMemo(() => (data?.terrain ?? []).filter((f) => kinds.has(f.kind) && inArea(f)), [data, kinds, area]);
+  // The whole state, always (the owner removed the study-area filter).
+  const visible = useMemo(() => (data?.terrain ?? []).filter((f) => kinds.has(f.kind)), [data, kinds]);
   const primaryLocs = useMemo(() => (data?.locations ?? []).filter((l) => l.tier !== "secondary"), [data]);
-  const areaCodes = useMemo(() => [...new Set((data?.terrain ?? []).map((f) => f.study_area).filter(Boolean) as string[])].sort(byAreaName(data?.meta)), [data]);
 
   // ---- Map ----
   useEffect(() => {
@@ -88,6 +84,11 @@ export function TerrainPage() {
       const tl = await addTerrainLayers(am);
       tlRef.current = tl;
       tl.onPick((id) => setSelected(id));
+      // Study location pins (when shown) name themselves on hover, as on the Map page.
+      am.enableHoverTags((id) => {
+        const l = data.locations.find((x) => x.id === id);
+        return l ? { name: l.label, code: l.faa_id ?? l.icao_id } : null;
+      }, { clickable: false });
       am.map.on("rotate", () => setBearing(Math.round(am.map.getBearing())));
       am.map.on("pitch", () => setPitch(Math.round(am.map.getPitch())));
       setReady((n) => n + 1);
@@ -98,12 +99,11 @@ export function TerrainPage() {
   useEffect(() => () => { tlRef.current?.destroy(); amRef.current?.destroy(); amRef.current = null; tlRef.current = null; }, []);
 
   useEffect(() => { if (ready) tlRef.current?.setFeatures(visible); }, [visible, ready]);
-  useEffect(() => { if (ready) amRef.current?.setPins(showLocs ? primaryLocs.filter(inArea) : []); }, [showLocs, primaryLocs, area, ready]);
+  useEffect(() => { if (ready) amRef.current?.setPins(showLocs ? primaryLocs : []); }, [showLocs, primaryLocs, ready]);
   useEffect(() => { if (ready) amRef.current?.setTopo(topo); }, [topo, ready]);
   // Background names (Natural Earth) skip anything the terrain layers already label.
   useEffect(() => { if (ready) amRef.current?.setNames(names, new Set((data?.terrain ?? []).map((f) => f.name.toLowerCase()))); }, [names, ready]);
   useEffect(() => { if (ready) tlRef.current?.setSelected(selected); }, [selected, ready]);
-  useEffect(() => { requestAnimationFrame(() => amRef.current?.map.resize()); }, [selected, showOptions]);
 
   // 3D on and off, and the exaggeration.
   useEffect(() => { if (ready) void tlRef.current?.set3d(is3d, exaggeration); }, [is3d, ready]);
@@ -164,15 +164,7 @@ export function TerrainPage() {
             <label class="switch"><input type="checkbox" checked={topo} onChange={(e) => setTopo(e.currentTarget.checked)} />Topographic shading</label>
             <label class="switch"><input type="checkbox" checked={names} onChange={(e) => setNames(e.currentTarget.checked)} />Other water and mountain names</label>
           </section>
-          <section>
-            <h3>Study area</h3>
-            <label class="sr-only" for="terrain-area">Study area</label>
-            <select id="terrain-area" class="field" value={area} onChange={(e) => setArea(e.currentTarget.value)}>
-              <option value="">All areas</option>
-              {areaCodes.map((c) => <option key={c} value={c}>{data?.meta.study_areas.find((a) => a.code === c)?.name ?? c} ({c})</option>)}
-            </select>
             <p class="muted small">{visible.length} features shown</p>
-          </section>
           <section>
             <h3>View</h3>
             <div class="seg" role="radiogroup" aria-label="2D or 3D">
@@ -197,10 +189,6 @@ export function TerrainPage() {
             <div class="row" style="gap:6px;flex-wrap:wrap">
               {(Object.keys(PRESETS) as PresetKey[]).map((k) => <button key={k} class="btn" onClick={() => goPreset(k)}>{PRESETS[k].label}</button>)}
             </div>
-          </section>
-          <section>
-            <h3>Faster loading</h3>
-            <SaveOffline />
           </section>
           </div>
         </aside>

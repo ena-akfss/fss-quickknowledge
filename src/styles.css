@@ -92,6 +92,8 @@ button, .btn, select, input { font: inherit; color: inherit; }
 /* ---- Shell --------------------------------------------------------------- */
 .shell { display: grid; grid-template-columns: var(--sidebar-w) 1fr; height: 100dvh; transition: grid-template-columns .28s cubic-bezier(.2,.7,.2,1); }
 .shell.collapsed { grid-template-columns: 64px 1fr; }
+/* On map pages, collapse the sidebar in one step: animating the column would resize (re-render) the map on every frame. */
+.shell:has(.map-layout) { transition: none; }
 .sidebar {
   background: var(--sidebar); border-right: 1px solid var(--border); display: flex; flex-direction: column;
   padding: calc(12px + var(--safe-t)) 8px 12px calc(8px + var(--safe-l)); overflow-y: auto; min-width: 0;
@@ -169,15 +171,21 @@ button, .btn, select, input { font: inherit; color: inherit; }
 .area-list li { display: flex; gap: 10px; align-items: baseline; }
 
 /* ---- Map ----------------------------------------------------------------- */
-.map-layout { position: relative; display: grid; grid-template-columns: 0px 1fr 0px; grid-template-areas: "options map panel"; height: 100%; min-height: 0;
-  transition: grid-template-columns .28s cubic-bezier(.2,.7,.2,1); }
-.map-layout.has-panel { grid-template-columns: 0px 1fr 360px; }
-.map-layout.has-options { grid-template-columns: 300px 1fr 0px; }
-.map-layout.has-options.has-panel { grid-template-columns: 300px 1fr 360px; }
-.map-wrap { grid-area: map; position: relative; min-height: 0; min-width: 0; }
-.map-layout .panel { grid-area: panel; }
+/* Panels float over a full-size map, so opening or closing them never resizes (and re-renders) the map.
+   --ol / --or are how much of the map the left and right panels cover; floating controls move clear of them. */
+.map-layout { position: relative; height: 100%; min-height: 0; overflow: hidden; overflow: clip; --ol: 0px; --or: 0px; --panel-ease: .28s cubic-bezier(.2,.7,.2,1); }
+@media (min-width: 1024px) {
+  .map-layout.has-options { --ol: 300px; }
+  .map-layout.has-panel { --or: 360px; }
+}
+.map-wrap { position: absolute; inset: 0; min-height: 0; min-width: 0; }
+.map-layout .panel { position: absolute; top: 0; bottom: 0; right: 0; width: 360px; z-index: 5; }
+.map-wrap .map-tools, .map-wrap .map-hints, .map-wrap .map-hints-show, .map-wrap .legend { margin-left: var(--ol); transition: margin-left var(--panel-ease); }
+.map-wrap .maplibregl-ctrl-top-right, .map-wrap .maplibregl-ctrl-bottom-right { margin-right: var(--or); transition: margin-right var(--panel-ease); }
+.map-wrap .map-tools { right: calc(68px + var(--or)); transition: margin-left var(--panel-ease), right var(--panel-ease); }
 .map-options {
-  grid-area: options; border-right: 1px solid var(--border); background: var(--surface); min-height: 0;
+  position: absolute; top: 0; bottom: 0; left: 0; width: 300px; z-index: 6; box-sizing: border-box;
+  border-right: 1px solid var(--border); background: var(--surface); min-height: 0;
   display: flex; flex-direction: column; min-width: 300px;
   transition: transform .28s cubic-bezier(.2,.7,.2,1), opacity .22s ease;
 }
@@ -186,7 +194,7 @@ button, .btn, select, input { font: inherit; color: inherit; }
 .map-options > .sheet-body, .panel > .sheet-body { flex: 1; min-height: 0; overflow-y: auto; padding: 16px; }
 .map-options > .sheet-body { display: flex; flex-direction: column; gap: 18px; }
 .sheet-close { display: none; }
-.map-layout .panel { min-width: 360px; transition: transform .28s cubic-bezier(.2,.7,.2,1), opacity .22s ease; }
+.map-layout .panel { box-sizing: border-box; transition: transform .28s cubic-bezier(.2,.7,.2,1), opacity .22s ease; }
 .map-layout .panel.out { transform: translateX(24px); opacity: 0; }
 .map-options h2 { font-size: 1.1rem; margin: 0; }
 .map-options h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 0 0 8px; font-weight: 600; }
@@ -202,12 +210,48 @@ button, .btn, select, input { font: inherit; color: inherit; }
 .map-options .seg label { justify-content: center; }
 .small { font-size: 13px; margin: 0; }
 .save-offline { display: flex; flex-direction: column; gap: 6px; }
+.home-save { margin: 16px 0; }
+.home-save h2 { font-size: 1.05rem; margin: 0 0 6px; }
+.save-pill {
+  position: fixed; left: 50%; bottom: calc(16px + var(--safe-b)); transform: translateX(-50%); z-index: 20; pointer-events: none; white-space: nowrap;
+  background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 999px; padding: 6px 14px; font-size: 13px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.16);
+}
+@media (max-width: 767px) { .save-pill { bottom: calc(76px + var(--safe-b)); } }
 .save-offline .row { gap: 10px; flex-wrap: wrap; align-items: center; }
 .save-progress progress { flex: 1; min-width: 100px; height: 8px; accent-color: var(--accent); }
-.link-btn { background: none; border: 0; color: var(--accent); cursor: pointer; min-height: 44px; padding: 0 4px; font-size: 14px; }
+.link-btn { background: none; border: 0; color: var(--accent); cursor: pointer; min-height: 44px; min-width: 44px; padding: 0 4px; font-size: 14px; }
 .link-btn:hover { text-decoration: underline; }
 @keyframes slide-right { from { transform: translateX(-16px); opacity: 0; } to { transform: none; opacity: 1; } }
 .map { position: absolute; inset: 0; background: var(--map-water); }
+/* "Zoom in to see the sectional": centred near the top of the map, clear of the search row. */
+.map-note {
+  position: absolute; left: calc(50% + var(--ol) / 2 - var(--or) / 2); top: 112px; transform: translateX(-50%); z-index: 2; min-height: 44px; padding: 0 16px;
+  background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 999px; font-size: 14px; cursor: pointer;
+  box-shadow: 0 1px 4px rgba(0,0,0,.12); white-space: nowrap;
+}
+.map-note:hover { background: var(--hover); }
+/* Base map picker, on the map under the zoom buttons (above them on phones, where zoom sits at the bottom). */
+.basemap-ctl { position: absolute; top: 108px; right: calc(10px + var(--or)); z-index: 3; transition: right var(--panel-ease); display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.basemap-btn {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; min-width: 44px; padding: 0 12px; justify-content: center;
+  background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: var(--radius-control); cursor: pointer; font-size: 14px;
+  box-shadow: 0 1px 2px rgba(0,0,0,.08);
+}
+.basemap-btn:hover, .basemap-ctl.open .basemap-btn { background: var(--hover); }
+.basemap-pop {
+  width: min(300px, calc(100vw - 24px)); box-sizing: border-box; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-card); padding: 10px; display: grid; gap: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.16);
+  animation: pop-in .16s ease-out;
+}
+.basemap-pop .seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; }
+.basemap-pop .seg label { justify-content: center; }
+@keyframes pop-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .basemap-pop { animation: none; } }
+@media (max-width: 767px) {
+  .basemap-ctl { top: auto; bottom: 144px; flex-direction: column-reverse; }
+  .basemap-cur { display: none; }
+}
 .map-tools {
   position: absolute; top: 12px; left: 12px; right: 68px; /* room for the zoom buttons */ z-index: 2; display: flex; gap: 8px; flex-wrap: wrap; pointer-events: none;
 }
@@ -246,8 +290,7 @@ button, .btn, select, input { font: inherit; color: inherit; }
 
 /* Panel slides up from below on tablet portrait and phone */
 @media (max-width: 1023px) {
-  .map-layout, .map-layout.has-panel, .map-layout.has-options, .map-layout.has-options.has-panel { grid-template-columns: 1fr; grid-template-areas: "map"; }
-  .map-layout .panel, .map-options { min-width: 0; }
+  .map-layout .panel, .map-options { min-width: 0; width: auto; top: auto; }
   .map-options.out, .map-layout .panel.out { transform: translateY(105%); opacity: 1; }
   .map-options {
     position: absolute; left: 0; right: 0; bottom: 0; z-index: 6; max-height: 70%; border-right: 0; border-top: 1px solid var(--border);
@@ -295,16 +338,16 @@ button, .btn, select, input { font: inherit; color: inherit; }
 
 /* Short, wide screens (phones in landscape): details sit beside the map, not over it. */
 @media (max-width: 1023px) and (max-height: 500px) and (min-width: 600px) {
-  /* Name the panel column too: the narrow rule above leaves a single "map" area, which pushed the map into a 0 px column. */
-  .map-layout.has-panel, .map-layout.has-options.has-panel { grid-template-columns: 1fr minmax(280px, 42%); grid-template-areas: "map panel"; }
+  /* The panel covers the right of the map; the map itself keeps its size. */
+  .map-layout.has-panel { --or: max(280px, 42%); }
   .map-layout.has-panel .panel {
-    position: static; max-height: none; border-radius: 0; border-top: 0; border-left: 1px solid var(--border);
+    top: 0; left: auto; width: max(280px, 42%); max-height: none; border-radius: 0; border-top: 0; border-left: 1px solid var(--border);
     box-shadow: none; animation: none;
   }
+  .map-layout.has-panel .panel.out { transform: translateX(24px); opacity: 0; }
   .map-layout.has-panel .panel > .sheet-body { padding: 12px calc(12px + var(--safe-r)) 12px 12px; }
   .map-layout.has-panel .sheet-handle { display: none; }
   /* The close button stays pinned to the panel's top corner while its content scrolls. */
-  .map-layout.has-panel .panel { position: relative; }
   .map-layout.has-panel .panel > .sheet-close { top: 8px; right: calc(8px + var(--safe-r)); z-index: 1; }
   .map-layout.has-panel .panel .panel-head { padding-right: 48px; }
 }
@@ -659,7 +702,8 @@ kbd { font-family: var(--mono); font-size: 12px; border: 1px solid var(--border)
 
 /* ---- Home ----------------------------------------------------------------- */
 .home-hero { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; }
-.home-icon { width: 80px; height: 80px; border-radius: 18px; flex: none; box-shadow: 0 1px 4px rgba(0,0,0,.18); }
+.home-icon { width: 72px; height: 72px; flex: none; color: var(--text); display: block; }
+.home-icon svg { width: 100%; height: 100%; display: block; }
 .home-hero h1 { margin: 0; }
 .home-tag { margin: 4px 0 0; color: var(--muted); }
 .home-blurb { font-size: 1.05rem; line-height: 1.55; max-width: 62ch; margin: 0 0 20px; }
@@ -668,4 +712,4 @@ kbd { font-family: var(--mono); font-size: 12px; border: 1px solid var(--border)
 .home-sections dt { font-weight: 600; margin-bottom: 2px; }
 .home-sections dd { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
 .home-dates { margin: 0; }
-@media (max-width: 480px) { .home-icon { width: 64px; height: 64px; border-radius: 14px; } }
+@media (max-width: 480px) { .home-icon { width: 56px; height: 56px; } }

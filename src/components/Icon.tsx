@@ -17,7 +17,7 @@ const ICONS = {
   search: faMagnifyingGlass, filter: faFilter, fileText: faFilePdf, alert: faTriangleExclamation, menu: faBars,
   world: faEarthAmericas, map: faMap, external: faArrowUpRightFromSquare, check: faCheck, printer: faPrint,
   download: faDownload, upload: faUpload, target: faBullseye, adjustments: faSliders, cardsPrint: faIdCard,
-  arrowRight: faArrowRight, arrowLeft: faArrowLeft, plus: faPlus, minus: faMinus, info: faCircleInfo, compass: faCompass,
+  arrowRight: faArrowRight, arrowLeft: faArrowLeft, plus: faPlus, minus: faMinus, info: faCircleInfo, compass: faCompass, layers: faLayerGroup,
 } satisfies Record<string, IconDefinition>;
 export type IconName = keyof typeof ICONS;
 

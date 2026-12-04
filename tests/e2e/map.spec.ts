@@ -79,6 +79,7 @@ test("a location with no ICAO code shows only its FAA ID, with no placeholder", 
 });
 
 test("Aleutian locations either side of 180° render together, in order", async ({ page }) => {
+  test.setTimeout(60_000); // two projections with settle waits; slow CI runners need more than the default 30 s
   await page.goto("#/map");
   await waitForPins(page);
   // Attu and Shemya are supplementary locations: show them.
@@ -195,4 +196,54 @@ test("globe view stays over Alaska", async ({ page }) => {
   expect(r.lat).toBeGreaterThanOrEqual(50);
   expect(r.lat).toBeLessThanOrEqual(72);
   expect(r.z).toBeGreaterThanOrEqual(r.min - 0.01);
+});
+
+test("base map picker sits on the map, not in the options", async ({ page }) => {
+  await page.goto("#/map");
+  await waitForPins(page);
+  type M = { getLayoutProperty(l: string, p: string): string; getLayer(l: string): unknown };
+  await page.locator(".basemap-btn").click();
+  const pop = page.locator(".basemap-pop");
+  await expect(pop).toBeVisible();
+  await pop.getByText("Streets").click();
+  await expect.poll(() => page.evaluate(() => { const m = (window as unknown as { __qk: { map: M } }).__qk.map; return m.getLayer("osm") ? m.getLayoutProperty("osm", "visibility") : "none"; })).toBe("visible");
+  await page.keyboard.press("Escape");
+  await expect(pop).toHaveCount(0);
+  await page.getByRole("button", { name: /Map options/ }).click();
+  await expect(page.locator("#map-options").getByText("Base map")).toHaveCount(0);
+});
+
+test("opening and closing panels never resizes the map", async ({ page }) => {
+  await page.goto("#/map");
+  await waitForPins(page);
+  await page.evaluate(() => { const w = window as unknown as { __rs: number; __qk: { map: { on(e: string, f: () => void): void } } }; w.__rs = 0; w.__qk.map.on("resize", () => { w.__rs++; }); });
+  const before = await page.locator(".map-wrap").boundingBox();
+  await page.getByRole("button", { name: /Map options/ }).click();
+  await page.waitForTimeout(400);
+  await page.getByRole("button", { name: "Close map options" }).click();
+  await page.getByLabel("Search by name, FAA ID or ICAO ID").fill("PANC");
+  await page.getByRole("option").first().click();
+  await expect(page.locator(".panel")).toBeVisible();
+  await page.waitForTimeout(400);
+  expect(await page.evaluate(() => (window as unknown as { __rs: number }).__rs)).toBe(0);
+  expect(await page.locator(".map-wrap").boundingBox()).toEqual(before);
+});
+
+test("sectional: hidden when zoomed far out, and settles on whole zoom levels", async ({ page }) => {
+  await page.goto("#/map");
+  await waitForPins(page);
+  await page.locator(".basemap-btn").click();
+  const opt = page.locator(".basemap-pop").getByText("Sectional");
+  test.skip(await opt.count() === 0, "sectional layer not published in this build");
+  await opt.click();
+  await page.keyboard.press("Escape");
+  const m = "window.__qk.map"; // plain JavaScript: these strings run in the page
+  // Zoomed out: the chart is hidden and a note offers to zoom in.
+  expect(await page.evaluate(`${m}.getLayer("sectional").minzoom`)).toBe(7);
+  await page.getByRole("button", { name: "Zoom in to see the sectional" }).click();
+  await expect.poll(() => page.evaluate(`${m}.getZoom()`)).toBeCloseTo(7, 1);
+  await expect(page.getByRole("button", { name: "Zoom in to see the sectional" })).toHaveCount(0);
+  // A fractional zoom settles on the nearest whole level.
+  await page.evaluate(`${m}.zoomTo(8.3, { duration: 0 })`);
+  await expect.poll(() => page.evaluate(`${m}.getZoom()`), { timeout: 3000 }).toBeCloseTo(8, 2);
 });

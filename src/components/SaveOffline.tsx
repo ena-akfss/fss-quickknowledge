@@ -1,67 +1,72 @@
-import { useEffect, useRef, useState } from "preact/hooks";
-import { clearSaved, estimate, formatMB, loadPrecache, offlineSupported, saveForFaster, savedState, type SavedState } from "../lib/offline.ts";
+import { useEffect, useState } from "preact/hooks";
+import { estimate, formatMB, loadPrecache, offlineSupported, onSaveJob, removeSaved, saveJob, startSave, stopSave } from "../lib/offline.ts";
 
-/** "Save map data on this device": pre-loads the app, data and Alaska elevation tiles so maps open faster. */
+/** Keeps the job's progress in sync with the shared save (it runs outside any one page). */
+export function useSaveJob() {
+  const [j, setJ] = useState(saveJob);
+  useEffect(() => onSaveJob(setJ), []);
+  return j;
+}
+
+/** "Save the site on this device": pre-loads everything that makes the site slow on a first visit. */
 export function SaveOffline() {
-  const [saved, setSaved] = useState<SavedState | null>(savedState);
+  const j = useSaveJob();
   const [sizes, setSizes] = useState<{ app: number; tiles: number; charts: number; version: string } | null>(null);
-  const [charts, setCharts] = useState(saved?.charts ?? false);
-  const [progress, setProgress] = useState<{ done: number; total: number } | null>(null);
-  const [error, setError] = useState<string | null>(null);
-  const stop = useRef<AbortController | null>(null);
+  const [charts, setCharts] = useState(j.saved?.charts ?? true);
 
   useEffect(() => {
-    if (!offlineSupported()) return;
-    loadPrecache().then((p) => p && setSizes({ ...estimate(p), version: p.version }));
-    return () => stop.current?.abort();
+    if (offlineSupported()) loadPrecache().then((p) => p && setSizes({ ...estimate(p), version: p.version }));
   }, []);
 
-  if (!offlineSupported()) return <p class="muted small">This browser can't save the map data for faster loading.</p>;
+  if (!offlineSupported()) return <p class="muted small">This browser can't save the site for faster loading.</p>;
 
-  const save = async () => {
-    setError(null);
-    stop.current = new AbortController();
-    try {
-      setSaved(await saveForFaster({ charts, signal: stop.current.signal, onProgress: (done, total) => setProgress({ done, total }) }));
-    } catch (e) {
-      if ((e as Error).name !== "AbortError") setError((e as Error).message || "Saving failed. Try again.");
-    } finally {
-      setProgress(null);
-      stop.current = null;
-    }
-  };
-  const remove = async () => { await clearSaved(); setSaved(null); };
+  const saved = j.saved;
   const outdated = !!saved && !!sizes && saved.version !== sizes.version;
+  const total = sizes ? sizes.app + sizes.tiles + (charts ? sizes.charts : 0) : 0;
 
   return (
     <div class="save-offline">
       <p class="muted small">
-        Keeps the app, its data and the elevation shading for all of Alaska on this device{sizes ? ` (about ${formatMB(sizes.app + sizes.tiles)})` : ""},
-        so maps open faster and work on a weak connection. Closer zoom levels are kept as you view them.
+        Downloads the app, its data, the aircraft drawings and the map shading for all of Alaska{charts ? ", plus the Chart Supplement pages," : ""} so
+        pages and maps open quickly and work on a weak connection{sizes ? ` (about ${formatMB(total)})` : ""}. Closer map zoom levels are kept as you view them.
       </p>
       <label class="switch">
-        <input type="checkbox" checked={charts} disabled={!!progress} onChange={(e) => setCharts(e.currentTarget.checked)} />
+        <input type="checkbox" checked={charts} disabled={j.running} onChange={(e) => setCharts(e.currentTarget.checked)} />
         Include Chart Supplement pages{sizes ? ` (${formatMB(sizes.charts)})` : ""}
       </label>
-      {saved && !progress && (
+      {saved && !j.running && (
         <p class="small" role="status">
           Saved {saved.savedOn}{saved.charts ? ", with Chart Supplement pages" : ""}.
           {outdated && <> The site has been updated since: update to save the new version.</>}
         </p>
       )}
-      {progress ? (
-        <div class="row save-progress">
-          <progress value={progress.done} max={progress.total} aria-label="Saving map data" />
-          <span class="small">{Math.round((progress.done / Math.max(1, progress.total)) * 100)}%</span>
-          <button class="btn" onClick={() => stop.current?.abort()}>Stop</button>
-        </div>
+      {j.running ? (
+        <>
+          <div class="row save-progress">
+            <progress value={j.done} max={Math.max(1, j.total)} aria-label="Saving the site" />
+            <span class="small">{Math.round((j.done / Math.max(1, j.total)) * 100)}%</span>
+            <button class="btn" onClick={stopSave}>Stop</button>
+          </div>
+          <p class="muted small">You can keep using the site while this runs. Keep this tab open until it finishes.</p>
+        </>
       ) : (
         <div class="row">
-          <button class={`btn${saved && !outdated ? "" : " primary"}`} onClick={save}>{saved ? "Update saved data" : "Save map data on this device"}</button>
-          {saved && <button class="link-btn" onClick={remove}>Remove</button>}
+          <button class={`btn${saved && !outdated ? "" : " primary"}`} onClick={() => startSave(charts)}>{saved ? "Update saved copy" : "Save the site on this device"}</button>
+          {saved && <button class="link-btn" onClick={removeSaved}>Remove</button>}
         </div>
       )}
-      {error && <p class="small" role="alert" style="color:var(--bad)">{error}</p>}
+      {j.error && <p class="small" role="alert" style="color:var(--bad)">{j.error}</p>}
+    </div>
+  );
+}
+
+/** Small progress note shown on other pages while a save runs. */
+export function SaveProgressPill() {
+  const j = useSaveJob();
+  if (!j.running) return null;
+  return (
+    <div class="save-pill" role="status">
+      Saving for faster loading… {Math.round((j.done / Math.max(1, j.total)) * 100)}%
     </div>
   );
 }

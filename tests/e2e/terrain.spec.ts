@@ -82,3 +82,19 @@ test("3D loads on request with tilt, rotate, exaggeration and reset north", asyn
   const terrain = await page.evaluate(() => !!(window as unknown as { __qk: { map: { getTerrain(): unknown } } }).__qk.map.getTerrain());
   expect(terrain).toBe(true);
 });
+
+test("the whole state shows (no study-area filter), and study locations name themselves on hover", async ({ page }, info) => {
+  await waitTerrain(page);
+  await page.getByRole("button", { name: /Terrain options/ }).click();
+  await expect(page.locator("#terrain-area")).toHaveCount(0);
+  test.skip(!!info.project.use.hasTouch, "hover needs a mouse");
+  await page.getByText("Study locations").click();
+  await page.getByRole("button", { name: "Close terrain options" }).click();
+  type M = { jumpTo(o: unknown): void; project(c: [number, number]): { x: number; y: number }; loaded(): boolean; queryRenderedFeatures(o: unknown): unknown[] };
+  await page.evaluate(() => (window as unknown as { __qk: { map: M } }).__qk.map.jumpTo({ center: [-149.9, 61.2], zoom: 9 }));
+  await page.waitForFunction(() => (window as unknown as { __qk: { map: M } }).__qk.map.queryRenderedFeatures({ layers: ["pins"] }).length > 0);
+  const box = (await page.locator(".map-wrap .map").boundingBox())!;
+  const pt = await page.evaluate(() => (window as unknown as { __qk: { map: M } }).__qk.map.project([-149.84505, 61.21437]));
+  await page.mouse.move(box.x + pt.x, box.y + pt.y);
+  await expect(page.locator(".map-tag")).toContainText("MRI");
+});

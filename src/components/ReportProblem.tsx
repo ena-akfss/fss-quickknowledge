@@ -15,7 +15,8 @@ export function ReportProblem({ subject, dataDate, label = "Report a problem" }:
   );
 }
 
-function ReportDialog({ subject, dataDate, onClose }: { subject: ReportSubject; dataDate?: string; onClose: () => void }) {
+/** The form itself, also opened directly (for example from the map menu). */
+export function ReportDialog({ subject, dataDate, onClose }: { subject: ReportSubject; dataDate?: string; onClose: () => void }) {
   const dlg = useRef<HTMLDialogElement>(null);
   const [closing, setClosing] = useState(false);
   const [state, setState] = useState<"edit" | "sending" | "sent" | "error">("edit");

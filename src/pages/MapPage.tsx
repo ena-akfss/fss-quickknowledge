@@ -12,6 +12,7 @@ import { useLast, usePresence } from "../lib/presence.ts";
 import { Icon } from "../components/Icon.tsx";
 import { LocationPanel } from "../components/LocationPanel.tsx";
 import { AreaName, byAreaName } from "../components/AreaName.tsx";
+import { useMapMenu } from "../components/useMapMenu.tsx";
 import { PIN_GROUP, PIN_STYLE, shapePath, type PinGroup } from "../components/pins.ts";
 
 function selectedFromHash(): string | null {
@@ -86,6 +87,7 @@ export function MapPage() {
   }, [data, query]);
 
   const amRef = useRef<AlaskaMap | null>(null);
+  const menuApi = useRef<ReturnType<typeof useMapMenu>>(null!);
   const [ready, setReady] = useState(0);
   const [zoom, setZoom] = useState(0);
 
@@ -97,7 +99,11 @@ export function MapPage() {
       if (cancelled) { am.destroy(); return; }
       amRef.current = am;
       mapRef.current = am.map;
-      am.onPick((id) => { if (id) openDetails(id); });
+      menuApi.current.attach(am);
+      am.onPick((id) => {
+        if (menuApi.current.skipClick()) return;
+        if (id) openDetails(id);
+      });
       am.enableHoverTags((id) => {
         const l = data.locations.find((x) => x.id === id);
         return l ? { name: l.label, code: l.faa_id ?? l.icao_id } : null;
@@ -147,6 +153,13 @@ export function MapPage() {
   // On narrow screens only one sheet at a time: options and details share the bottom of the screen.
   const narrowNow = () => window.matchMedia("(max-width: 1023px)").matches;
   const openDetails = (id: string | null) => { if (id && narrowNow()) setShowOptions(false); setSelected(id); };
+  // Context menu, measuring, and the sectional, Chart Supplement and report form it opens.
+  const mm = useMapMenu({
+    amRef, ready, locations: data?.locations ?? [], nearbyLocations: visible, outlines: outlineData, meta: data?.meta, sectional,
+    onLocation: (id) => openDetails(id),
+    onTerrain: (id) => { location.hash = `#/terrain?f=${encodeURIComponent(id)}`; },
+  });
+  menuApi.current = mm;
 
   useEffect(() => {
     const map = mapRef.current;
@@ -169,10 +182,10 @@ export function MapPage() {
   if (error) return <div class="page"><h1>Map</h1><p>Could not load location data ({error}). Run <code>npm run data:build</code>.</p></div>;
 
   return (
-    <div class={`map-layout${loc ? " has-panel" : ""}${showOptions ? " has-options" : ""}`} data-theme-hint={effectiveTheme()}>
+    <div class={`map-layout${loc ? " has-panel" : ""}${showOptions ? " has-options" : ""}${mm.measuring ? " measuring" : ""}`} data-theme-hint={effectiveTheme()}>
       <div class="map-wrap">
         <div ref={el} class="map" role="region" aria-label="Map of Alaska study locations" />
-        {shownBase === "sectional" && ready > 0 && zoom < SECTIONAL_MIN_ZOOM - 0.01 && (
+        {shownBase === "sectional" && ready > 0 && !mm.active && zoom < SECTIONAL_MIN_ZOOM - 0.01 && (
           <button class="map-note" onClick={() => mapRef.current?.easeTo({ zoom: SECTIONAL_MIN_ZOOM })}>Zoom in to see the sectional</button>
         )}
         <div class={`basemap-ctl${baseOpen ? " open" : ""}`} ref={baseRef}>
@@ -281,6 +294,7 @@ export function MapPage() {
           </div>
         </aside>
       )}
+      {mm.elements}
       {detP.mounted && shownLoc && data && <LocationPanel loc={shownLoc} meta={data.meta} phase={detP.phase} onClose={() => setSelected(null)} />}
     </div>
   );

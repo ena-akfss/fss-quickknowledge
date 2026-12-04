@@ -20,7 +20,8 @@ test("report a problem from a location sends the page and item with the message"
   await dlg.getByLabel("What's wrong?").fill("Test: typo in the name.");
   await dlg.getByRole("button", { name: "Send report" }).click();
   await expect(dlg.getByText("Thanks, your report was sent.")).toBeVisible();
-  expect(body).toMatchObject({ message: "Test: typo in the name.", about: "location", item_id: "ted-stevens-anchorage-international", _gotcha: "" });
+  expect(body).toMatchObject({ message: "Test: typo in the name.", about: "location", item_id: "ted-stevens-anchorage-international" });
+  expect(body).not.toHaveProperty("_gotcha");
   expect(body!.page).toContain("loc=ted-stevens-anchorage-international");
   expect(body).not.toHaveProperty("email");
   await dlg.getByRole("button", { name: "Done" }).click();

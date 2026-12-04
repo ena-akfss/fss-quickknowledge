@@ -247,3 +247,151 @@ test("sectional: hidden when zoomed far out, and settles on whole zoom levels", 
   await page.evaluate(`${m}.zoomTo(8.3, { duration: 0 })`);
   await expect.poll(() => page.evaluate(`${m}.getZoom()`), { timeout: 3000 }).toBeCloseTo(8, 2);
 });
+
+// A plain tile stands in for the FAA chart server, so these tests never depend on it.
+const TILE = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==", "base64");
+
+test("location panel opens the sectional around that location, and Esc closes only the preview", async ({ page }) => {
+  await page.route("**/VFR_Sectional/**", (r) => r.fulfill({ body: TILE, contentType: "image/png" }));
+  await page.goto("#/map?loc=ted-stevens-anchorage-international");
+  await waitForPins(page);
+  const panel = page.locator(".panel");
+  const btn = panel.getByRole("button", { name: /^Sectional/ });
+  test.skip(await btn.count() === 0, "sectional layer not published in this build");
+  await btn.click();
+  const dlg = page.getByRole("dialog", { name: "Ted Stevens Anchorage Intl" });
+  await expect(dlg).toBeVisible();
+  await expect(dlg.getByText("Not for navigation")).toBeVisible();
+  await page.waitForFunction(() => !!(window as unknown as { __qkSectional?: { loaded(): boolean } }).__qkSectional?.loaded());
+  // Centred on the airport, at a whole zoom level.
+  const view = await page.evaluate(() => { const m = (window as unknown as { __qkSectional: { getCenter(): { lng: number; lat: number }; getZoom(): number } }).__qkSectional; return { ...m.getCenter(), z: m.getZoom() }; });
+  expect(view.lat).toBeCloseTo(61.17, 1);
+  expect(view.lng).toBeCloseTo(-150.0, 1);
+  expect(view.z).toBe(10);
+  await expect(dlg.locator(".sec-ring")).toBeVisible();
+  // Nothing spills sideways on small screens.
+  expect(await dlg.evaluate((d) => d.scrollWidth <= d.clientWidth + 1)).toBe(true);
+  await page.keyboard.press("Escape");
+  await expect(dlg).toBeHidden();
+  await expect(panel.getByRole("heading", { name: "Ted Stevens Anchorage Intl" })).toBeVisible();
+});
+
+test("right-click: a menu on a location or an empty spot, with the sectional and the nearest locations", async ({ page }, info) => {
+  test.skip(info.project.name !== "desktop", "right-click needs a mouse");
+  test.setTimeout(90_000); // several steps, and a zoomed-in view whose tiles load slowly on CI
+  await page.route("**/VFR_Sectional/**", (r) => r.fulfill({ body: TILE, contentType: "image/png" }));
+  await page.goto("#/map");
+  await waitForPins(page);
+  const m = "window.__qk.map";
+  await page.evaluate(`${m}.jumpTo({ center: [-149.9, 61.2], zoom: 9 })`);
+  await waitForPins(page);
+  const box = (await page.locator(".map canvas").boundingBox())!;
+  // On a location.
+  const p = await page.evaluate(() => (window as unknown as QkWindow).__qk!.map.project([-149.998, 61.174])) as { x: number; y: number };
+  await page.mouse.click(box.x + p.x, box.y + p.y, { button: "right" });
+  const menu = page.getByRole("menu");
+  await expect(menu).toBeVisible();
+  await expect(menu).toContainText("Ted Stevens Anchorage Intl");
+  await expect(menu.getByRole("menuitem", { name: "Show details" })).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(menu).toBeHidden();
+  // An empty spot west of Anchorage, over Cook Inlet.
+  const q = await page.evaluate(() => (window as unknown as QkWindow).__qk!.map.project([-150.35, 61.1])) as { x: number; y: number };
+  await page.mouse.click(box.x + q.x, box.y + q.y, { button: "right" });
+  await expect(menu).toBeVisible();
+  await expect(menu).toContainText(/61°0\d\.\d′ N 150°2\d\.\d′ W/);
+  // The nearest study locations, then the nearest terrain features (passes, peaks, AAWU place names).
+  await expect(menu.getByRole("menuitem", { name: /^(?!.*(pass|peak|AAWU) ·).* \d+ nm (N|NE|E|SE|S|SW|W|NW)$/ })).toHaveCount(3);
+  await expect(menu.getByRole("menuitem", { name: /(pass|peak|AAWU) · \d+ nm (N|NE|E|SE|S|SW|W|NW)$/ })).toHaveCount(3);
+  // The approximate study area at that point.
+  await expect(menu.locator(".mm-area")).toContainText("Study area (approximate)");
+  await expect(menu.locator(".mm-area")).toContainText("AB");
+  // Report a problem here: the form names the point.
+  await menu.getByRole("menuitem", { name: "Report a problem here" }).click();
+  const report = page.getByRole("dialog", { name: "Report a problem" });
+  await expect(report).toContainText(/About: 61°0\d\.\d′ N 150°2\d\.\d′ W/);
+  await report.getByRole("button", { name: "Cancel" }).click();
+  await expect(report).toBeHidden();
+  // Measure from here to Anchorage International: snaps to the location, with distance and true bearing.
+  await page.mouse.click(box.x + q.x, box.y + q.y, { button: "right" });
+  await menu.getByRole("menuitem", { name: "Measure from here" }).click();
+  const card = page.locator(".measure-card");
+  await expect(card).toContainText("the end point");
+  await page.mouse.move(box.x + p.x + 4, box.y + p.y + 3);
+  await expect(card).toContainText(/nm · 0\d\d° true/);
+  await page.mouse.click(box.x + p.x + 4, box.y + p.y + 3);
+  await expect(card).toContainText("to Ted Stevens Anchorage Intl");
+  const t = await card.innerText();
+  const nm = Number(/([\d.]+) nm/.exec(t)![1]);
+  expect(nm).toBeGreaterThan(9);
+  expect(nm).toBeLessThan(14);
+  // Measuring didn't open the location's details, and Clear ends it.
+  await expect(page.locator(".panel")).toHaveCount(0);
+  await card.getByRole("button", { name: "Clear" }).click();
+  await expect(card).toHaveCount(0);
+  await page.mouse.click(box.x + q.x, box.y + q.y, { button: "right" });
+  const open = menu.getByRole("menuitem", { name: "Open sectional here" });
+  test.skip(await open.count() === 0, "sectional layer not published in this build");
+  await open.click();
+  await expect(menu).toBeHidden();
+  const dlg = page.getByRole("dialog", { name: "Sectional at this point" });
+  await expect(dlg).toBeVisible();
+  await page.waitForFunction(() => !!(window as unknown as { __qkSectional?: { loaded(): boolean } }).__qkSectional?.loaded());
+  const c = await page.evaluate(() => (window as unknown as { __qkSectional: { getCenter(): { lng: number; lat: number } } }).__qkSectional.getCenter());
+  expect(c.lat).toBeCloseTo(61.1, 1);
+  expect(c.lng).toBeCloseTo(-150.35, 1);
+});
+
+test("long press on a touch screen opens the same menu", async ({ page }, info) => {
+  test.skip(!info.project.use.hasTouch, "touch only");
+  test.setTimeout(60_000);
+  await page.goto("#/map");
+  await waitForPins(page);
+  await expect(page.locator(".page-loading.show")).toHaveCount(0, { timeout: 20_000 });
+  // Moving the map closes the menu, so let the opening view settle first.
+  await page.waitForFunction(() => !(window as unknown as { __qk: { map: { isMoving(): boolean } } }).__qk.map.isMoving());
+  await page.waitForTimeout(500);
+  const box = (await page.locator(".map canvas").boundingBox())!;
+  // Below the search row and the measure card, clear of the zoom buttons.
+  const x = box.x + box.width * 0.4, y = box.y + box.height * 0.55;
+  const cdp = await page.context().newCDPSession(page);
+  await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y }] });
+  await page.waitForTimeout(800);
+  await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+  const menu = page.getByRole("menu");
+  await expect(menu).toBeVisible();
+  await expect(menu.getByRole("menuitem", { name: "Copy coordinates" })).toBeVisible();
+  // The finger lifting doesn't count as a tap that closes it or opens a location.
+  await page.waitForTimeout(300);
+  await expect(menu).toBeVisible();
+  await expect(page.locator(".panel")).toHaveCount(0);
+  // A tap elsewhere closes it.
+  await page.touchscreen.tap(x, y + 40);
+  await expect(menu).toBeHidden();
+  // Measure: long press, Measure from here, then tap the end point.
+  await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y }] });
+  await page.waitForTimeout(800);
+  await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+  await menu.getByRole("menuitem", { name: "Measure from here" }).tap();
+  const card = page.locator(".measure-card");
+  await expect(card).toContainText("Tap the end point");
+  await page.touchscreen.tap(x + 40, y + 30);
+  await expect(card).toContainText(/nm · \d{3}° true/);
+});
+
+test("map menu: a nearest terrain feature opens on the Terrain page", async ({ page }, info) => {
+  test.skip(info.project.name !== "desktop", "right-click needs a mouse");
+  test.setTimeout(60_000);
+  await page.goto("#/map");
+  await waitForPins(page);
+  await page.evaluate(`window.__qk.map.jumpTo({ center: [-150.35, 61.1], zoom: 8 })`);
+  await waitForPins(page);
+  const box = (await page.locator(".map canvas").boundingBox())!;
+  const q = await page.evaluate(() => (window as unknown as QkWindow).__qk!.map.project([-150.35, 61.1])) as { x: number; y: number };
+  await page.mouse.click(box.x + q.x, box.y + q.y, { button: "right" });
+  const menu = page.getByRole("menu");
+  await expect(menu).toContainText("Nearest terrain features, from here");
+  await menu.getByRole("menuitem", { name: /^Mount Susitna peak · \d+ nm NW$/ }).click();
+  await expect(page).toHaveURL(/#\/terrain\?f=mount-susitna$/);
+  await expect(page.locator(".panel").getByRole("heading", { name: "Mount Susitna" })).toBeVisible({ timeout: 20_000 });
+});

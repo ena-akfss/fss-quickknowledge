@@ -92,3 +92,13 @@ test("home page offers to save the site for faster loading", async ({ page }) =>
   await expect(page.getByRole("button", { name: "Save the site on this device" })).toBeVisible();
   await expect(page.getByText(/Include Chart Supplement pages/)).toBeVisible();
 });
+
+test("home page suggests how to install the app on this device", async ({ browser }) => {
+  const ctx = await browser.newContext({ userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1", viewport: { width: 390, height: 844 }, hasTouch: true });
+  const page = await ctx.newPage();
+  await page.goto("/fss-quickknowledge/#/");
+  await expect(page.getByRole("heading", { name: "Install the app" })).toBeVisible();
+  await expect(page.getByText(/On iPhone or iPad:/)).toBeVisible();
+  await expect(page.getByText(/Add to Home Screen/)).toBeVisible();
+  await ctx.close();
+});

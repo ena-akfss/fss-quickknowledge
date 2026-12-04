@@ -211,6 +211,8 @@ button, .btn, select, input { font: inherit; color: inherit; }
 .small { font-size: 13px; margin: 0; }
 .save-offline { display: flex; flex-direction: column; gap: 6px; }
 .home-save { margin: 16px 0; }
+.install-app { display: flex; flex-direction: column; gap: 6px; }
+.install-app p { margin: 0; }
 .home-save h2 { font-size: 1.05rem; margin: 0 0 6px; }
 .save-pill {
   position: fixed; left: 50%; bottom: calc(16px + var(--safe-b)); transform: translateX(-50%); z-index: 20; pointer-events: none; white-space: nowrap;

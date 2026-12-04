@@ -21,3 +21,7 @@ export function tilesInBounds(bounds: [[number, number], [number, number]], maxZ
 
 /** AWS Terrain Tiles (Terrarium PNG, public, CORS-enabled). The service worker matches this address too. */
 export const DEM_TILES = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png";
+
+/** CARTO key for label-free street tiles, set at build time (VITE_CARTO_KEY; the deploy uses the CARTO_API_KEY secret). */
+export const CARTO_KEY: string = import.meta.env.VITE_CARTO_KEY ?? "";
+export const STREETS_NO_LABELS = CARTO_KEY !== "";

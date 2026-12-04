@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { usePageReady, signalPageReady } from "../lib/pageReady.ts";
 import type { Map as MlMap } from "maplibre-gl";
+import { STREETS_NO_LABELS } from "../lib/tiles.ts";
 import { createAlaskaMap, type AlaskaMap, type Basemap } from "../lib/map.ts";
 import type { SiteLocation } from "../data/types.ts";
 import { FACILITY_LABEL, loadData, type SiteMeta } from "../lib/data.ts";
@@ -189,7 +190,7 @@ export function MapPage() {
               <label><input type="radio" name="basemap" checked={shownBase === "streets"} onChange={() => setBasemap("streets")} />Streets</label>
               {sectional && <label><input type="radio" name="basemap" checked={shownBase === "sectional"} onChange={() => setBasemap("sectional")} />Sectional</label>}
             </div>
-            {shownBase === "streets" && <p class="muted small">OpenStreetMap, shaded by the topographic layer when it's on. Zoom in for streets.</p>}
+            {shownBase === "streets" && <p class="muted small">OpenStreetMap{STREETS_NO_LABELS ? " (CARTO, no labels)" : ""}, shaded by the topographic layer when it's on. Zoom in for streets.</p>}
             {shownBase === "sectional" && sectional && (
               <p class="muted small">{sectional.status !== "approved" && <><span class="badge draft">Draft</span>{" "}</>}<a href={sectional.page} target="_blank" rel="noopener">{sectional.title}</a>, unmodified, for reference. Not for navigation.</p>
             )}

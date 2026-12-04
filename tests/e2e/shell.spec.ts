@@ -97,8 +97,14 @@ test("home page suggests how to install the app on this device", async ({ browse
   const ctx = await browser.newContext({ userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1", viewport: { width: 390, height: 844 }, hasTouch: true });
   const page = await ctx.newPage();
   await page.goto("/fss-quickknowledge/#/");
-  await expect(page.getByRole("heading", { name: "Install the app" })).toBeVisible();
-  await expect(page.getByText(/On iPhone or iPad:/)).toBeVisible();
-  await expect(page.getByText(/Add to Home Screen/)).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Install App" })).toBeVisible();
+  await page.getByRole("button", { name: "Show me how" }).click();
+  const sheet = page.getByRole("dialog", { name: "Install on iPhone or iPad" });
+  await expect(sheet).toBeVisible();
+  await expect(sheet.getByText("Add to Home Screen").first()).toBeVisible();
+  const box = await sheet.boundingBox();
+  expect(box!.y + box!.height).toBeGreaterThan(840); // slides up from the bottom on phones
+  await page.keyboard.press("Escape");
+  await expect(sheet).toBeHidden();
   await ctx.close();
 });

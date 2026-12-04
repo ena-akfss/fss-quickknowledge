@@ -54,7 +54,6 @@ export function Home() {
       </dl>
 
       <section class="card home-save">
-        <h2>Install the app</h2>
         <InstallApp />
       </section>
 

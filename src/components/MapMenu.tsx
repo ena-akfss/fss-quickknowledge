@@ -5,16 +5,24 @@
  * reporting a problem there. Everything shown is computed from the site's own data.
  */
 import { useLayoutEffect, useRef, useState } from "preact/hooks";
-import type { SiteLocation } from "../data/types.ts";
+import type { SiteLocation, SiteTerrain } from "../data/types.ts";
+import { KIND_LABEL } from "../lib/terrainLayers.ts";
 import { Icon, type IconName } from "./Icon.tsx";
 import { AreaName } from "./AreaName.tsx";
 import type { SiteMeta } from "../lib/data.ts";
 
+const SHORT_KIND: Partial<Record<SiteTerrain["kind"], string>> = { pass: "pass ·", peak: "peak ·", place: "AAWU ·" };
+
 export interface Nearby { loc: SiteLocation; nm: number; dir: string }
-/** `area`: the study area whose approximate outline holds the point (empty spots only). */
-export interface MenuState { x: number; y: number; lat: number; lon: number; loc: SiteLocation | null; nearby: Nearby[]; area: string | null }
+export interface NearbyTerrain { feature: SiteTerrain; nm: number; dir: string }
+/**
+ * `loc` or `feature`: what was under the pointer. `area`: the study area whose approximate outline holds the point,
+ * `nearby` and `terrain`: the nearest study locations and terrain features (empty spots only; `terrain` is null while loading).
+ */
+export interface MenuState { x: number; y: number; lat: number; lon: number; loc: SiteLocation | null; feature: SiteTerrain | null; nearby: Nearby[]; area: string | null; terrain: NearbyTerrain[] | null }
 export type MenuAction =
   | { kind: "details"; id: string }
+  | { kind: "terrain"; id: string }
   | { kind: "sectional" }
   | { kind: "chart" }
   | { kind: "zoom" }
@@ -76,32 +84,46 @@ export function MapMenu({ menu, meta, sectional, report, onAction, onClose }: { 
     <button role="menuitem" tabIndex={-1} onClick={onClick}><Icon name={icon} size={15} /><span class="mm-label">{label}</span>{hint && <span class="mm-hint">{hint}</span>}</button>
   );
 
-  const loc = menu.loc;
+  const loc = menu.loc, feature = menu.feature;
+  const empty = !loc && !feature;
   return (
-    <div ref={ref} class="map-menu" role="menu" aria-label={loc ? `${loc.label} options` : "Map options at this point"}
+    <div ref={ref} class="map-menu" role="menu" aria-label={loc ? `${loc.label} options` : feature ? `${feature.name} options` : "Map options at this point"}
       style={{ left: `${pos.left}px`, top: `${pos.top}px` }} onKeyDown={onKeyDown} onContextMenu={(e) => e.preventDefault()}>
       <div class="mm-head" aria-hidden="true">
-        {loc ? <><strong>{loc.label}</strong>{loc.faa_id && <span class="mono">{loc.faa_id}</span>}</> : <span class="mono">{coords}</span>}
+        {loc ? <><strong>{loc.label}</strong>{loc.faa_id && <span class="mono">{loc.faa_id}</span>}</>
+          : feature ? <><strong>{feature.name}</strong><span class="muted">{KIND_LABEL[feature.kind]}</span></>
+          : <span class="mono">{coords}</span>}
       </div>
       {loc && <Item icon="info" label="Show details" onClick={() => onAction({ kind: "details", id: loc.id })} />}
-      {sectional && <Item icon="map" label={loc ? "Open sectional" : "Open sectional here"} onClick={() => onAction({ kind: "sectional" })} />}
+      {feature && <Item icon="info" label="Show details" onClick={() => onAction({ kind: "terrain", id: feature.id })} />}
+      {sectional && <Item icon="map" label={empty ? "Open sectional here" : "Open sectional"} onClick={() => onAction({ kind: "sectional" })} />}
       {loc?.chart && <Item icon="fileText" label={`Chart Supplement page${loc.chart.pages > 1 ? "s" : ""}`} onClick={() => onAction({ kind: "chart" })} />}
-      {!loc && <Item icon="plus" label="Zoom in here" onClick={() => onAction({ kind: "zoom" })} />}
+      {empty && <Item icon="plus" label="Zoom in here" onClick={() => onAction({ kind: "zoom" })} />}
       <Item icon="ruler" label="Measure from here" onClick={() => onAction({ kind: "measure" })} />
       <Item icon={copied ? "check" : "copy"} label={copied ? "Copied" : "Copy coordinates"} onClick={copy} />
-      {report && <Item icon="flag" label={loc ? "Report a problem" : "Report a problem here"} onClick={() => onAction({ kind: "report" })} />}
-      {!loc && menu.area && (
+      {report && <Item icon="flag" label={empty ? "Report a problem here" : "Report a problem"} onClick={() => onAction({ kind: "report" })} />}
+      {empty && menu.area && (
         <>
           <div class="mm-sep" role="separator" />
           <div class="mm-area"><span class="mm-sub-inline">Study area (approximate)</span><AreaName code={menu.area} meta={meta} /></div>
         </>
       )}
-      {!loc && menu.nearby.length > 0 && (
+      {empty && menu.nearby.length > 0 && (
         <>
           <div class="mm-sep" role="separator" />
           <div class="mm-sub" aria-hidden="true">Nearest study locations, from here</div>
           {menu.nearby.map((n) => (
             <Item key={n.loc.id} icon="target" label={n.loc.label} hint={`${n.nm} nm ${n.dir}`} onClick={() => onAction({ kind: "details", id: n.loc.id })} />
+          ))}
+        </>
+      )}
+      {empty && menu.terrain === null && <div class="mm-sub" role="status">Loading terrain…</div>}
+      {empty && menu.terrain && menu.terrain.length > 0 && (
+        <>
+          <div class="mm-sep" role="separator" />
+          <div class="mm-sub" aria-hidden="true">Nearest terrain features, from here</div>
+          {menu.terrain.map((n) => (
+            <Item key={n.feature.id} icon="mountain" label={`${n.feature.name}`} hint={`${SHORT_KIND[n.feature.kind] ?? ""} ${n.nm} nm ${n.dir}`.trim()} onClick={() => onAction({ kind: "terrain", id: n.feature.id })} />
           ))}
         </>
       )}

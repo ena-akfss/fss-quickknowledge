@@ -11,6 +11,8 @@ import { Icon } from "../components/Icon.tsx";
 import { ReportProblem } from "../components/ReportProblem.tsx";
 import { StatusBadge } from "../components/StatusBadge.tsx";
 import { AreaName } from "../components/AreaName.tsx";
+import { anchorOf } from "../lib/terrainLayers.ts";
+import { loadTerrain, useMapMenu } from "../components/useMapMenu.tsx";
 
 /** Layer switches, in the order the brief lists them. Water covers bays, sounds and lakes. */
 const LAYERS: { key: TerrainKind | "lake"; label: string }[] = [
@@ -35,6 +37,11 @@ const PRESETS = {
 };
 type PresetKey = keyof typeof PRESETS;
 
+function featureFromHash(): string | null {
+  const q = location.hash.split("?")[1];
+  return q ? new URLSearchParams(q).get("f") : null;
+}
+
 export function TerrainPage() {
   const el = useRef<HTMLDivElement>(null);
   const amRef = useRef<AlaskaMap | null>(null);
@@ -43,7 +50,7 @@ export function TerrainPage() {
   const [data, setData] = useState<{ locations: SiteLocation[]; meta: SiteMeta; terrain: SiteTerrain[] } | null>(null);
   const [error, setError] = useState<string | null>(null);
 
-  const [selected, setSelected] = useState<string | null>(null);
+  const [selected, setSelected] = useState<string | null>(featureFromHash);
   const [showOptions, setShowOptions] = useState(() => storage.get("terrain.options") === "open" && window.matchMedia("(min-width: 1024px)").matches);
   useEffect(() => storage.set("terrain.options", showOptions ? "open" : "closed"), [showOptions]);
   const [layers, setLayers] = useState<Set<string>>(() => {
@@ -64,9 +71,12 @@ export function TerrainPage() {
   const [pitch, setPitch] = useState(0);
   const [bearing, setBearing] = useState(0);
 
+  // Approximate study-area outlines, for the map menu.
+  const [outlines, setOutlines] = useState<GeoJSON.FeatureCollection | null>(null);
+  useEffect(() => { fetch(assetUrl("data/area-outlines.json")).then((r) => (r.ok ? r.json() : null)).then(setOutlines, () => {}); }, []);
+
   useEffect(() => {
-    const get = (f: string) => fetch(assetUrl(`data/${f}`)).then((r) => (r.ok ? r.json() : Promise.reject(new Error(`${f}: HTTP ${r.status}`))));
-    Promise.all([loadData(), get("terrain.json")])
+    Promise.all([loadData(), loadTerrain()])
       .then(([d, terrain]) => setData({ ...d, terrain }), (e) => { setError(String(e)); signalPageReady(); });
   }, []);
 
@@ -82,9 +92,16 @@ export function TerrainPage() {
     createAlaskaMap(el.current, { topo, names: false, orbit: true, attribution: "Natural Earth (public domain) · USGS GNIS · FAA NASR · NWS AAWU" }).then(async (am) => {
       if (cancelled) { am.destroy(); return; }
       amRef.current = am;
+      menuApi.current.attach(am);
       const tl = await addTerrainLayers(am);
       tlRef.current = tl;
-      tl.onPick((id) => setSelected(id));
+      tl.onPick((id) => {
+        // While measuring, a feature marker ends the measurement there.
+        const f = id ? data.terrain.find((x) => x.id === id) : undefined;
+        if (f && menuApi.current.endAtFeature(f)) return;
+        if (menuApi.current.skipClick()) return;
+        setSelected(id);
+      });
       // Study location pins (when shown) name themselves on hover, as on the Map page.
       am.enableHoverTags((id) => {
         const l = data.locations.find((x) => x.id === id);
@@ -105,6 +122,34 @@ export function TerrainPage() {
   // Background names (Natural Earth) skip anything the terrain layers already label.
   useEffect(() => { if (ready) amRef.current?.setNames(names, new Set((data?.terrain ?? []).map((f) => f.name.toLowerCase()))); }, [names, ready]);
   useEffect(() => { if (ready) tlRef.current?.setSelected(selected); }, [selected, ready]);
+  // Keep the selected feature in the URL (#/terrain?f=<id>), so the Map page's menu can link to it.
+  useEffect(() => {
+    if (!data) return;
+    const base = location.hash.split("?")[0] || "#/terrain";
+    const want = selected ? `${base}?f=${encodeURIComponent(selected)}` : base;
+    if (location.hash !== want) history.replaceState(history.state, "", want);
+  }, [selected, data]);
+  // A feature given in the URL: bring it into view once the map is ready.
+  useEffect(() => {
+    if (!ready || !data) return;
+    const f = data.terrain.find((x) => x.id === featureFromHash());
+    if (f) { const [lon, lat] = anchorOf(f); amRef.current?.map.jumpTo({ center: [lon, lat], zoom: Math.max(amRef.current.map.getZoom(), 7) }); }
+  }, [ready]);
+
+  // Context menu, measuring, and the sectional and report form it opens.
+  const menuApi = useRef<ReturnType<typeof useMapMenu>>(null!);
+  const mm = useMapMenu({
+    amRef, ready, locations: data?.locations ?? [], nearbyLocations: primaryLocs, terrain: data?.terrain ?? null,
+    outlines, meta: data?.meta, sectional: data?.meta.map_layers?.sectional ?? null,
+    onLocation: (id) => { location.hash = `#/map?loc=${encodeURIComponent(id)}`; },
+    onTerrain: (id) => {
+      setSelected(id);
+      const f = data?.terrain.find((x) => x.id === id);
+      if (f) { const [lon, lat] = anchorOf(f); amRef.current?.map.easeTo({ center: [lon, lat], zoom: Math.max(amRef.current.map.getZoom(), 7) }); }
+    },
+    featureFromElement: (el) => (el?.closest?.(".tf") as HTMLElement | null)?.dataset.id ?? null,
+  });
+  menuApi.current = mm;
 
   // 3D on and off, and the exaggeration.
   useEffect(() => { if (ready) void tlRef.current?.set3d(is3d, exaggeration); }, [is3d, ready]);
@@ -131,7 +176,7 @@ export function TerrainPage() {
   const empty = data && data.terrain.length === 0;
 
   return (
-    <div class={`map-layout terrain${feature ? " has-panel" : ""}${showOptions ? " has-options" : ""}`}>
+    <div class={`map-layout terrain${feature ? " has-panel" : ""}${showOptions ? " has-options" : ""}${mm.measuring ? " measuring" : ""}`}>
       <div class="map-wrap">
         <div ref={el} class="map" role="region" aria-label="Terrain map of Alaska" />
         <div class="map-tools">
@@ -147,6 +192,7 @@ export function TerrainPage() {
         )}
         <MapHints is3d={is3d} />
       </div>
+      {mm.elements}
       {optsP.mounted && (
         <aside id="terrain-options" class={`map-options ${optsP.phase}`} aria-label="Terrain options">
           <button class="sheet-close" onClick={() => setShowOptions(false)} aria-label="Close terrain options"><Icon name="x" /></button>

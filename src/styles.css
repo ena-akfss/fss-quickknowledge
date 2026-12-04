@@ -620,7 +620,7 @@ kbd { font-family: var(--mono); font-size: 12px; border: 1px solid var(--border)
 
 /* ---- Map context menu (right-click or long press) ------------------------ */
 .map-menu {
-  position: absolute; z-index: 40; min-width: 220px; max-width: min(300px, calc(100% - 16px)); padding: 4px;
+  position: absolute; z-index: 40; min-width: 220px; max-width: min(300px, calc(100% - 16px)); max-height: calc(100% - 16px); overflow-y: auto; overscroll-behavior: contain; padding: 4px;
   background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: var(--radius-control);
   box-shadow: 0 8px 24px rgba(0,0,0,.22); font-size: 14px; animation: menu-in .12s ease-out;
 }

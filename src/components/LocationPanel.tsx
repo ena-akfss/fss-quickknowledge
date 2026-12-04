@@ -6,12 +6,15 @@ import { Icon } from "./Icon.tsx";
 import { StatusBadge } from "./StatusBadge.tsx";
 import { AreaName } from "./AreaName.tsx";
 import { ChartModal } from "./ChartModal.tsx";
+import { SectionalModal } from "./SectionalModal.tsx";
 import { useState } from "preact/hooks";
 
 /** Detail panel: name, codes, area and cue first, then the Chart Supplement link. */
 export function LocationPanel({ loc, meta, onClose, phase = "in" }: { loc: SiteLocation; meta: SiteMeta; onClose: () => void; phase?: "in" | "out" }) {
   const today = new Date().toISOString().slice(0, 10);
   const [chartOpen, setChartOpen] = useState(false);
+  const [secOpen, setSecOpen] = useState(false);
+  const sectional = meta.map_layers?.sectional ?? null;
   const state = loc.chart ? chartState(meta.chart_supplement, today) : null;
   return (
     <aside class={`panel ${phase}`} aria-labelledby="panel-title" onKeyDown={(e) => e.key === "Escape" && onClose()}>
@@ -40,12 +43,22 @@ export function LocationPanel({ loc, meta, onClose, phase = "in" }: { loc: SiteL
         {loc.cue && <><dt>Approximate location</dt><dd>{loc.cue}</dd></>}
       </dl>
       <section>
-        <h3 class="sr-only">Chart Supplement</h3>
-        {loc.chart ? (
-          <>
+        <h3 class="sr-only">Charts</h3>
+        <div class="panel-charts">
+          {loc.chart && (
             <button class="btn" onClick={() => setChartOpen(true)}>
               <Icon name="fileText" /> Chart Supplement page{loc.chart.pages > 1 ? `s (${loc.chart.pages})` : ""}
             </button>
+          )}
+          {sectional && (
+            <button class="btn" onClick={() => setSecOpen(true)}>
+              <Icon name="map" /> Sectional{sectional.status !== "approved" && <span class="badge draft">Draft</span>}
+            </button>
+          )}
+        </div>
+        {secOpen && sectional && <SectionalModal layer={sectional} lat={loc.lat} lon={loc.lon} title={loc.label} onClose={() => setSecOpen(false)} />}
+        {loc.chart ? (
+          <>
             {chartOpen && (
               <ChartModal url={assetUrl(loc.chart.path)} title={loc.label} subtitle={`Chart Supplement Alaska, effective ${meta.chart_supplement.effective}`} onClose={() => setChartOpen(false)} />
             )}

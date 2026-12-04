@@ -13,6 +13,11 @@ import { Icon } from "../components/Icon.tsx";
 import { LocationPanel } from "../components/LocationPanel.tsx";
 import { AreaName, byAreaName } from "../components/AreaName.tsx";
 import { PIN_GROUP, PIN_STYLE, shapePath, type PinGroup } from "../components/pins.ts";
+import { MapMenu, type MenuAction, type MenuState } from "../components/MapMenu.tsx";
+import { SectionalModal } from "../components/SectionalModal.tsx";
+import { ChartModal } from "../components/ChartModal.tsx";
+import { assetUrl } from "../lib/data.ts";
+import { bearingDeg, compass, distanceNm } from "../lib/geo.ts";
 
 function selectedFromHash(): string | null {
   const q = location.hash.split("?")[1];
@@ -86,6 +91,40 @@ export function MapPage() {
   }, [data, query]);
 
   const amRef = useRef<AlaskaMap | null>(null);
+  // Context menu, and the sectional or Chart Supplement it opens.
+  const [menu, setMenu] = useState<MenuState | null>(null);
+  const [secAt, setSecAt] = useState<{ lat: number; lon: number; title: string } | null>(null);
+  const [chartFor, setChartFor] = useState<SiteLocation | null>(null);
+  const suppressClick = useRef(0);
+  const openMenuRef = useRef<(x: number, y: number) => void>(() => {});
+  openMenuRef.current = (x, y) => {
+    const am = amRef.current;
+    if (!am || !data) return;
+    const id = am.pinAt(x, y, 12);
+    const loc = id ? data.locations.find((l) => l.id === id) ?? null : null;
+    const p = am.map.unproject([x, y]);
+    const nearby = loc ? [] : visible
+      .map((l) => ({ l, d: distanceNm(p.lat, p.lng, l.lat, continuousLon(l.lon)) }))
+      .sort((a, b) => a.d - b.d)
+      .slice(0, 3)
+      .map(({ l, d }) => ({ loc: l, nm: Math.round(d), dir: compass(bearingDeg(p.lat, p.lng, l.lat, continuousLon(l.lon))) }));
+    setMenu({ x, y, lat: loc ? loc.lat : p.lat, lon: loc ? continuousLon(loc.lon) : p.lng, loc, nearby });
+  };
+  useEffect(() => {
+    if (!menu) return;
+    const away = (e: Event) => { if (!(e.target as Element).closest?.(".map-menu")) setMenu(null); };
+    document.addEventListener("pointerdown", away, true);
+    return () => document.removeEventListener("pointerdown", away, true);
+  }, [menu]);
+  const onMenu = (a: MenuAction) => {
+    const m = menu;
+    setMenu(null);
+    if (!m) return;
+    if (a.kind === "details") openDetails(a.id);
+    else if (a.kind === "sectional") setSecAt({ lat: m.lat, lon: m.lon, title: m.loc ? m.loc.label : "Sectional at this point" });
+    else if (a.kind === "chart" && m.loc) setChartFor(m.loc);
+    else if (a.kind === "zoom") mapRef.current?.easeTo({ center: [m.lon, m.lat], zoom: Math.min((mapRef.current?.getZoom() ?? 5) + 2, 12) });
+  };
   const [ready, setReady] = useState(0);
   const [zoom, setZoom] = useState(0);
 
@@ -97,7 +136,37 @@ export function MapPage() {
       if (cancelled) { am.destroy(); return; }
       amRef.current = am;
       mapRef.current = am.map;
-      am.onPick((id) => { if (id) openDetails(id); });
+      am.onPick((id) => { if (Date.now() < suppressClick.current) return; if (id) openDetails(id); });
+      // Context menu: right-click, the keyboard's menu key, or a long press on touch screens.
+      const open = (x: number, y: number) => openMenuRef.current(x, y);
+      am.map.on("contextmenu", (e) => {
+        e.originalEvent.preventDefault();
+        if (Date.now() < suppressClick.current) return; // a long press already opened it (Android fires both)
+        open(e.point.x, e.point.y);
+      });
+      // Long press: a touch held still for about half a second.
+      let press: { t: number; x: number; y: number; id: number } | null = null;
+      const cancelPress = () => { if (press) window.clearTimeout(press.t); press = null; };
+      const cc = am.map.getCanvasContainer();
+      cc.addEventListener("pointerdown", (e) => {
+        cancelPress();
+        if (e.pointerType !== "touch" || !e.isPrimary) return;
+        const r = am.map.getContainer().getBoundingClientRect();
+        const x = e.clientX - r.left, y = e.clientY - r.top;
+        press = { x: e.clientX, y: e.clientY, id: e.pointerId, t: window.setTimeout(() => { press = null; suppressClick.current = Date.now() + 800; open(x, y); }, 550) };
+      });
+      cc.addEventListener("pointermove", (e) => { if (press && e.pointerId === press.id && Math.hypot(e.clientX - press.x, e.clientY - press.y) > 10) cancelPress(); });
+      for (const t of ["pointerup", "pointercancel"] as const) cc.addEventListener(t, cancelPress);
+      // A second finger (pinch) cancels it too.
+      cc.addEventListener("touchstart", (e) => { if (e.touches.length > 1) cancelPress(); }, { passive: true });
+      am.map.on("movestart", () => setMenu(null));
+      am.map.getCanvasContainer().addEventListener("keydown", (e) => {
+        if (e.key === "ContextMenu" || (e.shiftKey && e.key === "F10")) {
+          e.preventDefault();
+          const c = am.map.getContainer();
+          open(c.clientWidth / 2, c.clientHeight / 2);
+        }
+      });
       am.enableHoverTags((id) => {
         const l = data.locations.find((x) => x.id === id);
         return l ? { name: l.label, code: l.faa_id ?? l.icao_id } : null;
@@ -281,6 +350,9 @@ export function MapPage() {
           </div>
         </aside>
       )}
+      {menu && <MapMenu menu={menu} sectional={!!sectional} onAction={onMenu} onClose={() => setMenu(null)} />}
+      {secAt && sectional && <SectionalModal layer={sectional} lat={secAt.lat} lon={secAt.lon} title={secAt.title} onClose={() => setSecAt(null)} />}
+      {chartFor?.chart && data && <ChartModal url={assetUrl(chartFor.chart.path)} title={chartFor.label} subtitle={`Chart Supplement Alaska, effective ${data.meta.chart_supplement.effective}`} onClose={() => setChartFor(null)} />}
       {detP.mounted && shownLoc && data && <LocationPanel loc={shownLoc} meta={data.meta} phase={detP.phase} onClose={() => setSelected(null)} />}
     </div>
   );

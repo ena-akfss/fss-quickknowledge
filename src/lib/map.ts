@@ -63,6 +63,8 @@ export interface AlaskaMap {
   setAreaOutlines(data: GeoJSON.FeatureCollection | null, on: boolean): void;
   /** Fit the view to these locations. */
   fit(locs: SiteLocation[], padding?: number | { top: number; bottom: number; left: number; right: number }): void;
+  /** Id of the nearest pin within `tolerance` px of a screen point (map container pixels), or null. */
+  pinAt(x: number, y: number, tolerance?: number): string | null;
   /** Nearest pin within `tolerance` px of a click, or null. */
   onPick(cb: (id: string | null, e: MapMouseEvent) => void, tolerance?: number): void;
   /** Show a small tag next to the cursor over a pin (mouse only; never used in quizzes). */
@@ -257,6 +259,7 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
       const xs = locs.map((l) => continuousLon(l.lon)), ys = locs.map((l) => l.lat);
       map.fitBounds([[Math.min(...xs), Math.min(...ys)], [Math.max(...xs), Math.max(...ys)]], { padding, maxZoom: 9, duration: 0 });
     },
+    pinAt(x, y, tolerance = 14) { return nearest(x, y, tolerance); },
     onPick(cb, tolerance = 14) {
       map.on("click", (e) => cb(nearest(e.point.x, e.point.y, tolerance), e));
     },

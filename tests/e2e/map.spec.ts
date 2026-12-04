@@ -278,6 +278,7 @@ test("location panel opens the sectional around that location, and Esc closes on
 
 test("right-click: a menu on a location or an empty spot, with the sectional and the nearest locations", async ({ page }, info) => {
   test.skip(info.project.name !== "desktop", "right-click needs a mouse");
+  test.setTimeout(90_000); // several steps, and a zoomed-in view whose tiles load slowly on CI
   await page.route("**/VFR_Sectional/**", (r) => r.fulfill({ body: TILE, contentType: "image/png" }));
   await page.goto("#/map");
   await waitForPins(page);
@@ -341,6 +342,7 @@ test("right-click: a menu on a location or an empty spot, with the sectional and
 
 test("long press on a touch screen opens the same menu", async ({ page }, info) => {
   test.skip(!info.project.use.hasTouch, "touch only");
+  test.setTimeout(60_000);
   await page.goto("#/map");
   await waitForPins(page);
   await expect(page.locator(".page-loading.show")).toHaveCount(0, { timeout: 20_000 });

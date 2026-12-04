@@ -19,7 +19,7 @@ const PROMINENT = new Set([
   "yukon-river", "kuskokwim-river", "tanana-river", "iliamna-lake", "denali",
 ]);
 
-const DEM_TILES = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png";
+import { DEM_TILES } from "./tiles.ts";
 
 export type Tone = "accent" | "good" | "bad";
 

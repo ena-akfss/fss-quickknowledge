@@ -9,7 +9,7 @@ import { PIN_GROUP, PIN_STYLE, pinImage, type PinGroup } from "../components/pin
 import { TERRAIN_ATTRIBUTION } from "../print/relief.ts";
 import { geoNames } from "./geoNames.ts";
 
-const DEM_TILES = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png";
+import { DEM_TILES } from "./tiles.ts";
 /** OpenStreetMap standard tiles (ODbL data, CC BY-SA cartography; light use with credit is allowed by the tile policy). */
 const OSM_TILES = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
 export const OSM_ATTRIBUTION = '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
@@ -91,6 +91,18 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
   };
   limitZoom();
   map.on("resize", limitZoom);
+  // Globe view ignores maxBounds, so keep the centre over Alaska ourselves (the min zoom still applies).
+  map.on("move", () => {
+    if (map.getProjection()?.type !== "globe") return;
+    const c = map.getCenter();
+    let lng = c.lng > 0 ? c.lng - 360 : c.lng; // continuous longitudes: the western Aleutians sit at < -180
+    const [[w, s], [e, n]] = ALASKA_BOUNDS;
+    const lat = Math.min(n, Math.max(s, c.lat));
+    lng = Math.min(e, Math.max(w, lng));
+    if (Math.abs(lat - c.lat) > 1e-6 || Math.abs(lng - (c.lng > 0 ? c.lng - 360 : c.lng)) > 1e-6) map.setCenter([lng, lat]);
+    // Globe adjusts zoom with latitude, which can slip below the min zoom: never show more than Alaska.
+    if (map.getZoom() < map.getMinZoom() - 1e-6) map.setZoom(map.getMinZoom());
+  });
   // Credits start collapsed behind the (i) button; the full text is also on the Reference page.
   const collapseCredits = () => container.querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
   collapseCredits();

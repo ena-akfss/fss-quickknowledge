@@ -8,6 +8,7 @@ import { assetUrl, loadData, type SiteMeta } from "../lib/data.ts";
 import { storage } from "../lib/storage.ts";
 import { useLast, usePresence } from "../lib/presence.ts";
 import { Icon } from "../components/Icon.tsx";
+import { SaveOffline } from "../components/SaveOffline.tsx";
 import { StatusBadge } from "../components/StatusBadge.tsx";
 import { AreaName, byAreaName } from "../components/AreaName.tsx";
 
@@ -147,10 +148,12 @@ export function TerrainPage() {
       </div>
       {optsP.mounted && (
         <aside id="terrain-options" class={`map-options ${optsP.phase}`} aria-label="Terrain options">
+          <button class="sheet-close" onClick={() => setShowOptions(false)} aria-label="Close terrain options"><Icon name="x" /></button>
+          <div class="sheet-body">
           <div class="sheet-handle" aria-hidden="true" />
           <div class="panel-head">
             <h2>Terrain options</h2>
-            <button class="icon-btn" onClick={() => setShowOptions(false)} aria-label="Close terrain options"><Icon name="x" /></button>
+            <button class="icon-btn head-close" onClick={() => setShowOptions(false)} aria-label="Close terrain options"><Icon name="x" /></button>
           </div>
           <section>
             <h3>Layers</h3>
@@ -195,17 +198,24 @@ export function TerrainPage() {
               {(Object.keys(PRESETS) as PresetKey[]).map((k) => <button key={k} class="btn" onClick={() => goPreset(k)}>{PRESETS[k].label}</button>)}
             </div>
           </section>
+          <section>
+            <h3>Faster loading</h3>
+            <SaveOffline />
+          </section>
+          </div>
         </aside>
       )}
       {detP.mounted && shown && data && (
         <aside class={`panel ${detP.phase}`} aria-labelledby="tpanel-title" onKeyDown={(e) => e.key === "Escape" && setSelected(null)}>
+          <button class="sheet-close" onClick={() => setSelected(null)} aria-label="Close details"><Icon name="x" /></button>
+          <div class="sheet-body">
           <div class="sheet-handle" aria-hidden="true" />
           <div class="panel-head">
             <div>
               <h2 id="tpanel-title">{shown.name}</h2>
               <div class="muted">{KIND_LABEL[shown.kind]}</div>
             </div>
-            <button class="icon-btn" onClick={() => setSelected(null)} aria-label="Close details"><Icon name="x" /></button>
+            <button class="icon-btn head-close" onClick={() => setSelected(null)} aria-label="Close details"><Icon name="x" /></button>
           </div>
           {shown.status !== "approved" && <p class="row" style="margin-top:8px"><StatusBadge status={shown.status} /></p>}
           <dl class="kv" style="margin-top:12px">
@@ -224,6 +234,7 @@ export function TerrainPage() {
               {shown.sources.map((s) => <li key={s.title}><a href={s.url} target="_blank" rel="noopener">{s.title}</a>, checked {s.checked_on}</li>)}
             </ul>
           </section>
+          </div>
         </aside>
       )}
     </div>

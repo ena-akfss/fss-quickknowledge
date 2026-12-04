@@ -14,13 +14,15 @@ export function LocationPanel({ loc, meta, onClose, phase = "in" }: { loc: SiteL
   const state = loc.chart ? chartState(meta.chart_supplement, today) : null;
   return (
     <aside class={`panel ${phase}`} aria-labelledby="panel-title" onKeyDown={(e) => e.key === "Escape" && onClose()}>
+          <button class="sheet-close" onClick={onClose} aria-label="Close details"><Icon name="x" /></button>
+          <div class="sheet-body">
       <div class="sheet-handle" aria-hidden="true" />
       <div class="panel-head">
         <div>
           <h2 id="panel-title">{loc.label}</h2>
           <div class="muted">{FACILITY_LABEL[loc.facility_type]}</div>
         </div>
-        <button class="icon-btn" onClick={onClose} aria-label="Close details"><Icon name="x" /></button>
+        <button class="icon-btn head-close" onClick={onClose} aria-label="Close details"><Icon name="x" /></button>
       </div>
       {(loc.status !== "approved" || loc.tier === "secondary") && (
         <p class="row" style="margin-top:8px;gap:6px"><StatusBadge status={loc.status} />{loc.tier === "secondary" && <span class="badge neutral">Supplementary</span>}</p>
@@ -63,6 +65,7 @@ export function LocationPanel({ loc, meta, onClose, phase = "in" }: { loc: SiteL
         </ul>
         {loc.name.toUpperCase() !== loc.faa_name && <p class="muted" style="font-size:13px;margin-top:6px">FAA name: {loc.faa_name}</p>}
       </section>
+      </div>
     </aside>
   );
 }

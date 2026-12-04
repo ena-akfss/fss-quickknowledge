@@ -9,6 +9,28 @@ async function waitForPins(page: import("@playwright/test").Page) {
   }, null, { timeout: 20_000 });
 }
 
+// Map options open on a first visit (tested below); the other tests start with them closed.
+test.beforeEach(async ({ page }, info) => {
+  if (info.title.startsWith("first visit")) return;
+  await page.addInitScript(() => { try { localStorage.setItem("qk.map.options", "closed"); } catch { /* storage blocked */ } });
+});
+
+test("first visit: map options start open with every facility type and study area checked", async ({ page }) => {
+  await page.goto("#/map");
+  await waitForPins(page);
+  const opts = page.locator("#map-options");
+  await expect(opts).toBeVisible();
+  const boxes = opts.locator(".chip input[type=checkbox]");
+  expect(await boxes.count()).toBeGreaterThan(5);
+  for (const b of await boxes.all()) await expect(b).toBeChecked();
+  // Facility types come before study areas.
+  const heads = await opts.locator("h3").allTextContents();
+  expect(heads.indexOf("Facility types")).toBeLessThan(heads.indexOf("Study areas"));
+  // Study area boxes are all the same width.
+  const widths = new Set((await opts.locator(".area-chip").evaluateAll((els) => els.map((e) => Math.round(e.getBoundingClientRect().width)))));
+  expect(widths.size).toBe(1);
+});
+
 test("search by code opens the detail panel with labelled codes and a stable chart link", async ({ page, request }) => {
   await page.goto("#/map");
   await waitForPins(page);
@@ -152,4 +174,25 @@ test("map: approximate study-area outlines toggle, and hovering an area names it
   await page.getByRole("button", { name: /Map options/ }).click();
   await page.getByText("Study area outlines (approximate)").click();
   await expect.poll(vis).toBe("none");
+});
+
+test("globe view stays over Alaska", async ({ page }) => {
+  await page.goto("#/map");
+  await waitForPins(page);
+  await page.getByRole("button", { name: /Map options/ }).click();
+  await page.locator("#map-options").getByText("Globe").click();
+  await page.waitForTimeout(500);
+  type M = { jumpTo(o: unknown): void; getCenter(): { lng: number; lat: number }; getZoom(): number; getMinZoom(): number };
+  const r = await page.evaluate(async () => {
+    const m = (window as unknown as { __qk: { map: M } }).__qk.map;
+    m.jumpTo({ center: [20, 10], zoom: 0 });
+    await new Promise((res) => setTimeout(res, 300));
+    const c = m.getCenter();
+    return { lng: c.lng > 0 ? c.lng - 360 : c.lng, lat: c.lat, z: m.getZoom(), min: m.getMinZoom() };
+  });
+  expect(r.lng).toBeGreaterThanOrEqual(-190);
+  expect(r.lng).toBeLessThanOrEqual(-128);
+  expect(r.lat).toBeGreaterThanOrEqual(50);
+  expect(r.lat).toBeLessThanOrEqual(72);
+  expect(r.z).toBeGreaterThanOrEqual(r.min - 0.01);
 });

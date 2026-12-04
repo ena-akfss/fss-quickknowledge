@@ -9,10 +9,14 @@ import { PIN_GROUP, PIN_STYLE, pinImage, type PinGroup } from "../components/pin
 import { TERRAIN_ATTRIBUTION } from "../print/relief.ts";
 import { geoNames } from "./geoNames.ts";
 
-const DEM_TILES = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png";
+import { CARTO_KEY, DEM_TILES, STREETS_NO_LABELS } from "./tiles.ts";
 /** OpenStreetMap standard tiles (ODbL data, CC BY-SA cartography; light use with credit is allowed by the tile policy). */
 const OSM_TILES = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
 export const OSM_ATTRIBUTION = '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
+/** CARTO's label-free street tiles (OpenStreetMap data), used when the build has a CARTO key (VITE_CARTO_KEY). */
+const CARTO_ATTRIBUTION = `${OSM_ATTRIBUTION}, © <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>`;
+const cartoTiles = (dark: boolean) => ["a", "b", "c", "d"].map((s) =>
+  `https://${s}.basemaps.cartocdn.com/${dark ? "dark_nolabels" : "rastertiles/voyager_nolabels"}/{z}/{x}/{y}${devicePixelRatio > 1 ? "@2x" : ""}.png?key=${encodeURIComponent(CARTO_KEY)}`);
 export type Basemap = "plain" | "streets" | "sectional";
 export interface RasterLayerSource { tiles: string; attribution: string; maxzoom: number }
 /** Pale elevation tint for the on-screen topographic layer (light and dark themes). */
@@ -38,7 +42,7 @@ export interface AlaskaMap {
   setRing(id: string | null, tone?: "accent" | "good" | "bad"): void;
   /** Topographic shading (elevation tint + hillshade) on or off. */
   setTopo(on: boolean): void;
-  /** Base map under the pins: plain (Natural Earth), streets (OpenStreetMap, under the topo shading) or a raster chart. */
+  /** Base map under the pins: plain (Natural Earth), streets (OpenStreetMap via CARTO without labels when keyed, else OSM's own tiles, under the topo shading) or a raster chart. */
   setBasemap(kind: Basemap, sectional?: RasterLayerSource | null): void;
   /** Water and mountain names (seas, lakes, ranges, peaks), minus any names already shown another way. */
   setNames(on: boolean, exclude?: Set<string>): void;
@@ -91,6 +95,18 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
   };
   limitZoom();
   map.on("resize", limitZoom);
+  // Globe view ignores maxBounds, so keep the centre over Alaska ourselves (the min zoom still applies).
+  map.on("move", () => {
+    if (map.getProjection()?.type !== "globe") return;
+    const c = map.getCenter();
+    let lng = c.lng > 0 ? c.lng - 360 : c.lng; // continuous longitudes: the western Aleutians sit at < -180
+    const [[w, s], [e, n]] = ALASKA_BOUNDS;
+    const lat = Math.min(n, Math.max(s, c.lat));
+    lng = Math.min(e, Math.max(w, lng));
+    if (Math.abs(lat - c.lat) > 1e-6 || Math.abs(lng - (c.lng > 0 ? c.lng - 360 : c.lng)) > 1e-6) map.setCenter([lng, lat]);
+    // Globe adjusts zoom with latitude, which can slip below the min zoom: never show more than Alaska.
+    if (map.getZoom() < map.getMinZoom() - 1e-6) map.setZoom(map.getMinZoom());
+  });
   // Credits start collapsed behind the (i) button; the full text is also on the Reference page.
   const collapseCredits = () => container.querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
   collapseCredits();
@@ -172,7 +188,9 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
     setBasemap(kind, sectional) {
       // Added on first use, so nothing is fetched until a viewer picks the layer.
       if (kind === "streets" && !map.getSource("osm")) {
-        map.addSource("osm", { type: "raster", tiles: [OSM_TILES], tileSize: 256, maxzoom: 19, attribution: OSM_ATTRIBUTION });
+        map.addSource("osm", STREETS_NO_LABELS
+          ? { type: "raster", tiles: cartoTiles(dark()), tileSize: 256, maxzoom: 19, attribution: CARTO_ATTRIBUTION }
+          : { type: "raster", tiles: [OSM_TILES], tileSize: 256, maxzoom: 19, attribution: OSM_ATTRIBUTION });
         // Between the elevation tint and the hillshade, so the streets are shaded by the terrain.
         map.addLayer({ id: "osm", type: "raster", source: "osm", paint: { "raster-opacity": 0.85 } }, "hillshade");
       }

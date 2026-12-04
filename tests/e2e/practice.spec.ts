@@ -35,8 +35,9 @@ test("flash cards: flip with Space, rate with keys, missed cards come back, sess
   }
   await expect(page.getByRole("heading", { name: "Session complete" })).toBeVisible();
   // Progress persists across a reload.
-  await page.goto("#/");
-  await expect(page.getByRole("link", { name: "Resume practice" })).toBeVisible();
+  await page.reload();
+  await page.goto("#/practice");
+  await expect(page.getByText(/[1-9]\d* practised/)).toBeVisible();
 });
 
 test("reverse cards show labelled codes first and the name after", async ({ page }) => {

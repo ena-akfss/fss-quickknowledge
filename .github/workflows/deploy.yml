@@ -41,6 +41,8 @@ jobs:
           fi
       - run: npm run validate
       - run: npm run build
+        # Optional: CARTO's label-free street tiles. Without the secret the Streets map uses OSM's own (labelled) tiles.
+        env: { VITE_CARTO_KEY: "${{ secrets.CARTO_API_KEY }}" }
       - uses: actions/upload-pages-artifact@v3
         with: { path: dist }
   deploy:

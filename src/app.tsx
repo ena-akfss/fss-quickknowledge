@@ -12,6 +12,7 @@ import { TerrainPage } from "./pages/TerrainPage.tsx";
 import { AircraftPage } from "./pages/AircraftPage.tsx";
 
 import { DISCLAIMER } from "./lib/disclaimer.ts";
+import { SaveProgressPill } from "./components/SaveOffline.tsx";
 
 const NAV: { route: Route; label: string; icon: IconName }[] = [
   { route: "home", label: "Home", icon: "home" },
@@ -118,6 +119,7 @@ export function App() {
           <div class={`page-loading${loading ? " show" : ""}`} role={loading ? "status" : undefined} aria-hidden={!loading}>
             {loading && <><span class="spinner" aria-hidden="true" /><span>Loading…</span></>}
           </div>
+          {route !== "home" && <SaveProgressPill />}
         </main>
         <nav class="bottom-nav" aria-label="Main">
           {NAV.map((n) => (

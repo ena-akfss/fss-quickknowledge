@@ -10,7 +10,6 @@ import { effectiveTheme } from "../lib/theme.ts";
 import { storage } from "../lib/storage.ts";
 import { useLast, usePresence } from "../lib/presence.ts";
 import { Icon } from "../components/Icon.tsx";
-import { SaveOffline } from "../components/SaveOffline.tsx";
 import { LocationPanel } from "../components/LocationPanel.tsx";
 import { AreaName, byAreaName } from "../components/AreaName.tsx";
 import { PIN_GROUP, PIN_STYLE, shapePath, type PinGroup } from "../components/pins.ts";
@@ -46,6 +45,17 @@ export function MapPage() {
   const [areaSel, setAreas] = useState<Set<string> | null>(null);
   const [groupSel, setGroups] = useState<Set<PinGroup> | null>(null);
   const [globe, setGlobe] = useState(false);
+  // Base map picker floats on the map; it closes on Escape or a tap elsewhere.
+  const [baseOpen, setBaseOpen] = useState(false);
+  const baseRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!baseOpen) return;
+    const away = (e: Event) => { if (!baseRef.current?.contains(e.target as Node)) setBaseOpen(false); };
+    const esc = (e: KeyboardEvent) => { if (e.key === "Escape") setBaseOpen(false); };
+    document.addEventListener("pointerdown", away);
+    document.addEventListener("keydown", esc);
+    return () => { document.removeEventListener("pointerdown", away); document.removeEventListener("keydown", esc); };
+  }, [baseOpen]);
   const [showSecondary, setShowSecondary] = useState(() => storage.get("map.secondary") === "1");
   useEffect(() => storage.set("map.secondary", showSecondary ? "1" : "0"), [showSecondary]);
 
@@ -108,12 +118,16 @@ export function MapPage() {
     const loc = data?.locations.find((l) => l.id === selected);
     if (map && loc) {
       const narrow = window.matchMedia("(max-width: 1023px)").matches && !window.matchMedia("(max-height: 500px) and (min-width: 600px)").matches;
-      map.easeTo({ center: [continuousLon(loc.lon), loc.lat], zoom: Math.max(map.getZoom(), 6), padding: narrow ? { bottom: map.getContainer().clientHeight * 0.45, top: 0, left: 0, right: 0 } : { top: 0, bottom: 0, left: 0, right: 0 } });
+      // Panels float over the map: centre the pin in the part of the map they leave visible.
+      // (The panel may not be mounted yet, so use the widths the CSS gives it: 360 px on desktop, max(280 px, 42%) in landscape.)
+      const w = map.getContainer().clientWidth;
+      const desktop = window.matchMedia("(min-width: 1024px)").matches;
+      const left = desktop ? (map.getContainer().closest(".map-layout")?.querySelector<HTMLElement>(".map-options")?.offsetWidth ?? 0) : 0;
+      const right = desktop ? 360 : Math.max(280, w * 0.42);
+      map.easeTo({ center: [continuousLon(loc.lon), loc.lat], zoom: Math.max(map.getZoom(), 6), padding: narrow ? { bottom: map.getContainer().clientHeight * 0.45, top: 0, left: 0, right: 0 } : { top: 0, bottom: 0, left, right } });
     }
   }, [selected, ready, data]);
 
-  // Resize the map when a side panel opens or closes.
-  useEffect(() => { requestAnimationFrame(() => mapRef.current?.resize()); }, [selected, showOptions]);
   useEffect(() => { if (ready) amRef.current?.setTopo(topo); }, [topo, ready]);
   const sectional = data?.meta.map_layers?.sectional ?? null;
   // A stored "sectional" choice falls back to plain where the layer isn't published.
@@ -149,6 +163,25 @@ export function MapPage() {
     <div class={`map-layout${loc ? " has-panel" : ""}${showOptions ? " has-options" : ""}`} data-theme-hint={effectiveTheme()}>
       <div class="map-wrap">
         <div ref={el} class="map" role="region" aria-label="Map of Alaska study locations" />
+        <div class={`basemap-ctl${baseOpen ? " open" : ""}`} ref={baseRef}>
+          <button class="basemap-btn" aria-expanded={baseOpen} aria-controls="basemap-pop" onClick={() => setBaseOpen((o) => !o)} title="Base map">
+            <Icon name="layers" /><span class="sr-only">Base map: </span><span class="basemap-cur">{shownBase === "plain" ? "Plain" : shownBase === "streets" ? "Streets" : "Sectional"}</span>
+          </button>
+          {baseOpen && (
+            <div id="basemap-pop" class="basemap-pop" role="group" aria-label="Base map">
+              <div class="seg" role="radiogroup" aria-label="Base map">
+                <label><input type="radio" name="basemap" checked={shownBase === "plain"} onChange={() => setBasemap("plain")} />Plain</label>
+                <label><input type="radio" name="basemap" checked={shownBase === "streets"} onChange={() => setBasemap("streets")} />Streets</label>
+                {sectional && <label><input type="radio" name="basemap" checked={shownBase === "sectional"} onChange={() => setBasemap("sectional")} />Sectional</label>}
+              </div>
+              {shownBase === "plain" && <p class="muted small">Natural Earth land and water.</p>}
+              {shownBase === "streets" && <p class="muted small">OpenStreetMap{STREETS_NO_LABELS ? " (CARTO, no labels)" : ""}, shaded by the topographic layer when it's on. Zoom in for streets.</p>}
+              {shownBase === "sectional" && sectional && (
+                <p class="muted small">{sectional.status !== "approved" && <><span class="badge draft">Draft</span>{" "}</>}<a href={sectional.page} target="_blank" rel="noopener">{sectional.title}</a>, unmodified, for reference. Not for navigation.</p>
+              )}
+            </div>
+          )}
+        </div>
         <div class="map-tools">
           <div class="map-search">
             <Icon name="search" />
@@ -183,18 +216,6 @@ export function MapPage() {
             <h2>Map options</h2>
             <button class="icon-btn head-close" onClick={() => setShowOptions(false)} aria-label="Close map options"><Icon name="x" /></button>
           </div>
-          <section>
-            <h3>Base map</h3>
-            <div class="seg" role="radiogroup" aria-label="Base map">
-              <label><input type="radio" name="basemap" checked={shownBase === "plain"} onChange={() => setBasemap("plain")} />Plain</label>
-              <label><input type="radio" name="basemap" checked={shownBase === "streets"} onChange={() => setBasemap("streets")} />Streets</label>
-              {sectional && <label><input type="radio" name="basemap" checked={shownBase === "sectional"} onChange={() => setBasemap("sectional")} />Sectional</label>}
-            </div>
-            {shownBase === "streets" && <p class="muted small">OpenStreetMap{STREETS_NO_LABELS ? " (CARTO, no labels)" : ""}, shaded by the topographic layer when it's on. Zoom in for streets.</p>}
-            {shownBase === "sectional" && sectional && (
-              <p class="muted small">{sectional.status !== "approved" && <><span class="badge draft">Draft</span>{" "}</>}<a href={sectional.page} target="_blank" rel="noopener">{sectional.title}</a>, unmodified, for reference. Not for navigation.</p>
-            )}
-          </section>
           <section>
             <h3>Layers</h3>
             <label class="switch"><input type="checkbox" checked={topo} onChange={(e) => setTopo(e.currentTarget.checked)} />Topographic shading</label>
@@ -245,10 +266,6 @@ export function MapPage() {
             </fieldset>
           </section>
           <p class="muted small" role="status">{visible.length} of {data?.locations.length ?? 0} locations shown</p>
-          <section>
-            <h3>Faster loading</h3>
-            <SaveOffline />
-          </section>
           </div>
         </aside>
       )}

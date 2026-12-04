@@ -53,7 +53,7 @@ export interface AlaskaMap {
   /** Nearest pin within `tolerance` px of a click, or null. */
   onPick(cb: (id: string | null, e: MapMouseEvent) => void, tolerance?: number): void;
   /** Show a small tag next to the cursor over a pin (mouse only; never used in quizzes). */
-  enableHoverTags(label: (id: string) => { name: string; code: string | null } | null): void;
+  enableHoverTags(label: (id: string) => { name: string; code: string | null } | null, opts?: { clickable?: boolean }): void;
   destroy(): void;
 }
 
@@ -195,7 +195,10 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
         map.addLayer({ id: "osm", type: "raster", source: "osm", paint: { "raster-opacity": 0.85 } }, "hillshade");
       }
       if (kind === "sectional" && sectional && !map.getSource("sectional")) {
-        map.addSource("sectional", { type: "raster", tiles: [sectional.tiles], tileSize: 256, maxzoom: sectional.maxzoom, attribution: sectional.attribution });
+        // On high-density screens, ask for the next zoom level's tiles and show them at half size, so each chart
+        // pixel lands on one screen pixel instead of being stretched (the blur seen on phones and Retina screens).
+        const sharp = devicePixelRatio >= 1.5;
+        map.addSource("sectional", { type: "raster", tiles: [sectional.tiles], tileSize: sharp ? 128 : 256, maxzoom: sectional.maxzoom, attribution: sectional.attribution });
         // Above the hillshade: the chart carries its own terrain shading.
         map.addLayer({ id: "sectional", type: "raster", source: "sectional", paint: { "raster-opacity": 1 } }, "area-fill");
       }
@@ -224,7 +227,7 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
     onPick(cb, tolerance = 14) {
       map.on("click", (e) => cb(nearest(e.point.x, e.point.y, tolerance), e));
     },
-    enableHoverTags(label) {
+    enableHoverTags(label, tagOpts) {
       const tag = document.createElement("div");
       tag.className = "map-tag";
       tag.setAttribute("aria-hidden", "true"); // the same information is in the detail panel
@@ -234,7 +237,7 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
       map.on("mousemove", (e) => {
         const id = nearest(e.point.x, e.point.y, 12);
         const info = id ? label(id) : null;
-        map.getCanvas().style.cursor = info ? "pointer" : "";
+        if (tagOpts?.clickable !== false) map.getCanvas().style.cursor = info ? "pointer" : "";
         // Not over a location: name the study area under the cursor, if outlines are on.
         const area = !info && map.getLayoutProperty("area-fill", "visibility") === "visible"
           ? map.queryRenderedFeatures(e.point, { layers: ["area-fill"] })[0]?.properties as { code: string; name: string | null } | undefined

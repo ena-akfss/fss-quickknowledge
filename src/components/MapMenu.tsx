@@ -1,19 +1,25 @@
 /**
  * Map context menu: right-click (or long-press on touch) on the map. On a location it offers that location's
- * details, sectional and Chart Supplement; elsewhere, the sectional at that point, the nearest study locations,
- * the point's coordinates and zoom in. Everything shown is computed from the site's own data.
+ * details, sectional and Chart Supplement; elsewhere, the sectional at that point, the approximate study area,
+ * the nearest study locations, the point's coordinates and zoom in. Both offer measuring from the point and
+ * reporting a problem there. Everything shown is computed from the site's own data.
  */
 import { useLayoutEffect, useRef, useState } from "preact/hooks";
 import type { SiteLocation } from "../data/types.ts";
 import { Icon, type IconName } from "./Icon.tsx";
+import { AreaName } from "./AreaName.tsx";
+import type { SiteMeta } from "../lib/data.ts";
 
 export interface Nearby { loc: SiteLocation; nm: number; dir: string }
-export interface MenuState { x: number; y: number; lat: number; lon: number; loc: SiteLocation | null; nearby: Nearby[] }
+/** `area`: the study area whose approximate outline holds the point (empty spots only). */
+export interface MenuState { x: number; y: number; lat: number; lon: number; loc: SiteLocation | null; nearby: Nearby[]; area: string | null }
 export type MenuAction =
   | { kind: "details"; id: string }
   | { kind: "sectional" }
   | { kind: "chart" }
-  | { kind: "zoom" };
+  | { kind: "zoom" }
+  | { kind: "measure" }
+  | { kind: "report" };
 
 /** 61°13.1′ N 149°54.0′ W: degrees and decimal minutes, as on charts. */
 export function formatDM(lat: number, lon: number): string {
@@ -27,7 +33,7 @@ export function formatDM(lat: number, lon: number): string {
   return `${part(lat, "N", "S")} ${part(lonN, "E", "W")}`;
 }
 
-export function MapMenu({ menu, sectional, onAction, onClose }: { menu: MenuState; sectional: boolean; onAction: (a: MenuAction) => void; onClose: () => void }) {
+export function MapMenu({ menu, meta, sectional, report, onAction, onClose }: { menu: MenuState; meta?: SiteMeta; sectional: boolean; report: boolean; onAction: (a: MenuAction) => void; onClose: () => void }) {
   const ref = useRef<HTMLDivElement>(null);
   const [pos, setPos] = useState({ left: menu.x, top: menu.y });
   const [copied, setCopied] = useState(false);
@@ -81,7 +87,15 @@ export function MapMenu({ menu, sectional, onAction, onClose }: { menu: MenuStat
       {sectional && <Item icon="map" label={loc ? "Open sectional" : "Open sectional here"} onClick={() => onAction({ kind: "sectional" })} />}
       {loc?.chart && <Item icon="fileText" label={`Chart Supplement page${loc.chart.pages > 1 ? "s" : ""}`} onClick={() => onAction({ kind: "chart" })} />}
       {!loc && <Item icon="plus" label="Zoom in here" onClick={() => onAction({ kind: "zoom" })} />}
+      <Item icon="ruler" label="Measure from here" onClick={() => onAction({ kind: "measure" })} />
       <Item icon={copied ? "check" : "copy"} label={copied ? "Copied" : "Copy coordinates"} onClick={copy} />
+      {report && <Item icon="flag" label={loc ? "Report a problem" : "Report a problem here"} onClick={() => onAction({ kind: "report" })} />}
+      {!loc && menu.area && (
+        <>
+          <div class="mm-sep" role="separator" />
+          <div class="mm-area"><span class="mm-sub-inline">Study area (approximate)</span><AreaName code={menu.area} meta={meta} /></div>
+        </>
+      )}
       {!loc && menu.nearby.length > 0 && (
         <>
           <div class="mm-sep" role="separator" />

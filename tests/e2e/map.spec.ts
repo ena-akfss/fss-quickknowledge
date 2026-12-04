@@ -300,6 +300,33 @@ test("right-click: a menu on a location or an empty spot, with the sectional and
   await expect(menu).toBeVisible();
   await expect(menu).toContainText(/61°0\d\.\d′ N 150°2\d\.\d′ W/);
   await expect(menu.getByRole("menuitem", { name: /nm (N|NE|E|SE|S|SW|W|NW)$/ })).toHaveCount(3);
+  // The approximate study area at that point.
+  await expect(menu.locator(".mm-area")).toContainText("Study area (approximate)");
+  await expect(menu.locator(".mm-area")).toContainText("AB");
+  // Report a problem here: the form names the point.
+  await menu.getByRole("menuitem", { name: "Report a problem here" }).click();
+  const report = page.getByRole("dialog", { name: "Report a problem" });
+  await expect(report).toContainText(/About: 61°0\d\.\d′ N 150°2\d\.\d′ W/);
+  await report.getByRole("button", { name: "Cancel" }).click();
+  await expect(report).toBeHidden();
+  // Measure from here to Anchorage International: snaps to the location, with distance and true bearing.
+  await page.mouse.click(box.x + q.x, box.y + q.y, { button: "right" });
+  await menu.getByRole("menuitem", { name: "Measure from here" }).click();
+  const card = page.locator(".measure-card");
+  await expect(card).toContainText("the end point");
+  await page.mouse.move(box.x + p.x + 4, box.y + p.y + 3);
+  await expect(card).toContainText(/nm · 0\d\d° true/);
+  await page.mouse.click(box.x + p.x + 4, box.y + p.y + 3);
+  await expect(card).toContainText("to Ted Stevens Anchorage Intl");
+  const t = await card.innerText();
+  const nm = Number(/([\d.]+) nm/.exec(t)![1]);
+  expect(nm).toBeGreaterThan(9);
+  expect(nm).toBeLessThan(14);
+  // Measuring didn't open the location's details, and Clear ends it.
+  await expect(page.locator(".panel")).toHaveCount(0);
+  await card.getByRole("button", { name: "Clear" }).click();
+  await expect(card).toHaveCount(0);
+  await page.mouse.click(box.x + q.x, box.y + q.y, { button: "right" });
   const open = menu.getByRole("menuitem", { name: "Open sectional here" });
   test.skip(await open.count() === 0, "sectional layer not published in this build");
   await open.click();
@@ -321,7 +348,8 @@ test("long press on a touch screen opens the same menu", async ({ page }, info) 
   await page.waitForFunction(() => !(window as unknown as { __qk: { map: { isMoving(): boolean } } }).__qk.map.isMoving());
   await page.waitForTimeout(500);
   const box = (await page.locator(".map canvas").boundingBox())!;
-  const x = box.x + box.width / 2, y = box.y + box.height / 3;
+  // Below the search row and the measure card, clear of the zoom buttons.
+  const x = box.x + box.width * 0.4, y = box.y + box.height * 0.55;
   const cdp = await page.context().newCDPSession(page);
   await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y }] });
   await page.waitForTimeout(800);
@@ -334,6 +362,15 @@ test("long press on a touch screen opens the same menu", async ({ page }, info) 
   await expect(menu).toBeVisible();
   await expect(page.locator(".panel")).toHaveCount(0);
   // A tap elsewhere closes it.
-  await page.touchscreen.tap(x, y + 60);
+  await page.touchscreen.tap(x, y + 40);
   await expect(menu).toBeHidden();
+  // Measure: long press, Measure from here, then tap the end point.
+  await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y }] });
+  await page.waitForTimeout(800);
+  await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+  await menu.getByRole("menuitem", { name: "Measure from here" }).tap();
+  const card = page.locator(".measure-card");
+  await expect(card).toContainText("Tap the end point");
+  await page.touchscreen.tap(x + 40, y + 30);
+  await expect(card).toContainText(/nm · \d{3}° true/);
 });

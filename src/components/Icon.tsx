@@ -6,7 +6,7 @@ import {
   faHouse, faMap as faMapSolid, faLayerGroup, faPlane, faMountain, faBook, faSun, faMoon, faDesktop,
   faAnglesLeft, faAnglesRight, faXmark, faMagnifyingGlass, faFilter, faFilePdf, faTriangleExclamation, faBars,
   faEarthAmericas, faArrowUpRightFromSquare, faCheck, faPrint, faDownload, faUpload, faBullseye, faSliders,
-  faIdCard, faFlag, faArrowUpFromBracket, faSquarePlus, faEllipsisVertical, faCopy, faBookmark, faGlasses, faLock, faChevronLeft, faChevronRight, faRotateRight, faMobileScreen, faArrowRight, faArrowLeft, faPlus, faMinus, faCircleInfo, faCompass,
+  faIdCard, faFlag, faArrowUpFromBracket, faSquarePlus, faEllipsisVertical, faCopy, faBookmark, faGlasses, faLock, faChevronLeft, faChevronRight, faRotateRight, faRulerHorizontal, faMobileScreen, faArrowRight, faArrowLeft, faPlus, faMinus, faCircleInfo, faCompass,
 } from "@fortawesome/free-solid-svg-icons";
 import { faMap } from "@fortawesome/free-regular-svg-icons";
 import type { IconDefinition } from "@fortawesome/free-solid-svg-icons";
@@ -18,6 +18,7 @@ const ICONS = {
   world: faEarthAmericas, map: faMap, external: faArrowUpRightFromSquare, check: faCheck, printer: faPrint,
   download: faDownload, upload: faUpload, target: faBullseye, adjustments: faSliders, cardsPrint: faIdCard,
   arrowRight: faArrowRight, arrowLeft: faArrowLeft, plus: faPlus, minus: faMinus, info: faCircleInfo, compass: faCompass, layers: faLayerGroup, flag: faFlag, share: faArrowUpFromBracket, addHome: faSquarePlus, kebab: faEllipsisVertical, copy: faCopy, bookmark: faBookmark, readingList: faGlasses, lock: faLock, chevronLeft: faChevronLeft, chevronRight: faChevronRight, reload: faRotateRight, phone: faMobileScreen,
+  ruler: faRulerHorizontal,
 } satisfies Record<string, IconDefinition>;
 export type IconName = keyof typeof ICONS;
 

@@ -4,6 +4,7 @@ import { signalPageReady } from "../lib/pageReady.ts";
 import { assetUrl } from "../lib/data.ts";
 import type { AircraftTags, SiteAircraft, TagKey } from "../data/types.ts";
 import { StatusBadge } from "../components/StatusBadge.tsx";
+import { ReportProblem } from "../components/ReportProblem.tsx";
 import { Icon } from "../components/Icon.tsx";
 
 /** Plain-language labels for tag values, in the brief's feature-tag groups. */
@@ -209,6 +210,7 @@ function AircraftDialog({ a, pos, count, onStep, onClose }: { a: SiteAircraft; p
                 <a href={commonsSearch(a.name)} target="_blank" rel="noopener"><Icon name="external" size={14} /> Search Wikimedia Commons</a>
               </p>
               <p class="muted small" style="margin:4px 0 0">Search results, not checked: some may show other models.</p>
+              <div style="margin-top:12px"><ReportProblem subject={{ kind: "aircraft", id: a.id, name: a.name }} /></div>
             </div>
           </div>
         </div>

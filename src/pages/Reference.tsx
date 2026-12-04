@@ -1,4 +1,6 @@
 import { STREETS_NO_LABELS } from "../lib/tiles.ts";
+import { feedbackEnabled } from "../lib/feedback.ts";
+import { ReportProblem } from "../components/ReportProblem.tsx";
 import { useEffect, useState } from "preact/hooks";
 import { usePageReady, signalPageReady } from "../lib/pageReady.ts";
 import { loadData, type SiteMeta } from "../lib/data.ts";
@@ -12,6 +14,13 @@ export function Reference() {
     <div class="page">
       <h1>Reference</h1>
       <p class="muted">Airspace, routes, weather patterns and lookup exercises arrive in phase 6. Sources and data dates are below.</p>
+      {feedbackEnabled() && (
+        <section class="card" style="margin-bottom:16px">
+          <h2>Spotted a mistake?</h2>
+          <p class="muted small" style="margin:0 0 4px">Typos, wrong identifiers or misplaced locations: send a short report, no account needed. You can also report from any location, terrain feature or aircraft. Reports go to the site owner by email through Formspree; your email address is optional and only used to reply.</p>
+          <ReportProblem subject={{ kind: "general", name: "General" }} label="Report a problem" />
+        </section>
+      )}
       <section class="card">
         <h2>Sources and data dates</h2>
         {meta ? (

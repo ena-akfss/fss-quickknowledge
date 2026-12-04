@@ -79,7 +79,7 @@ test("a location with no ICAO code shows only its FAA ID, with no placeholder", 
 });
 
 test("Aleutian locations either side of 180° render together, in order", async ({ page }) => {
-  test.setTimeout(60_000); // two projections with settle waits; slow CI runners need more than the default 30 s
+test.setTimeout(60_000); // two projections with settle waits; slow CI runners need more than the default 30 s
   await page.goto("#/map");
   await waitForPins(page);
   // Attu and Shemya are supplementary locations: show them.

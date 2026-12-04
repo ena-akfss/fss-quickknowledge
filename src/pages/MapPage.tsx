@@ -29,7 +29,13 @@ export function MapPage() {
   const [selected, setSelected] = useState<string | null>(selectedFromHash);
   const [query, setQuery] = useState("");
   // Open on the first visit; after that, as the viewer last left it (desktop only, where it sits beside the map).
-  const [showOptions, setShowOptions] = useState(() => { const v = storage.get("map.options"); return v === null || (v === "open" && window.matchMedia("(min-width: 1024px)").matches); });
+  // Open on a first visit (and when left open on desktop), except where a linked location would share the bottom of a narrow screen.
+  const [showOptions, setShowOptions] = useState(() => {
+    const desktop = window.matchMedia("(min-width: 1024px)").matches;
+    if (selectedFromHash() && !desktop) return false;
+    const v = storage.get("map.options");
+    return v === null || (v === "open" && desktop);
+  });
   const [topo, setTopo] = useState(() => storage.get("map.topo") !== "0");
   const [outlines, setOutlines] = useState(() => storage.get("map.outlines") !== "0");
   const [basemap, setBasemap] = useState<Basemap>(() => (["plain", "streets", "sectional"].includes(storage.get("map.basemap") ?? "") ? storage.get("map.basemap") : "plain") as Basemap);

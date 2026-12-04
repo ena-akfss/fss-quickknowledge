@@ -4,6 +4,7 @@ import { loadData, type SiteMeta } from "../lib/data.ts";
 import { chartState } from "../lib/rules.ts";
 import { storage } from "../lib/storage.ts";
 import { SaveOffline } from "../components/SaveOffline.tsx";
+import { InstallApp } from "../components/InstallApp.tsx";
 import appIcon from "../assets/app-icon.svg?raw";
 import type { SiteLocation } from "../data/types.ts";
 
@@ -51,6 +52,11 @@ export function Home() {
       <dl class="home-sections">
         {SECTIONS.map((s) => <div key={s.name}><dt>{s.name}</dt><dd>{s.text}</dd></div>)}
       </dl>
+
+      <section class="card home-save">
+        <h2>Install the app</h2>
+        <InstallApp />
+      </section>
 
       <section class="card home-save">
         <h2>Faster loading</h2>

@@ -1,6 +1,7 @@
 import type { SiteLocation } from "../data/types.ts";
 import { assetUrl, FACILITY_LABEL, type SiteMeta } from "../lib/data.ts";
 import { chartState } from "../lib/rules.ts";
+import { ReportProblem } from "./ReportProblem.tsx";
 import { Icon } from "./Icon.tsx";
 import { StatusBadge } from "./StatusBadge.tsx";
 import { AreaName } from "./AreaName.tsx";
@@ -65,6 +66,7 @@ export function LocationPanel({ loc, meta, onClose, phase = "in" }: { loc: SiteL
         </ul>
         {loc.name.toUpperCase() !== loc.faa_name && <p class="muted" style="font-size:13px;margin-top:6px">FAA name: {loc.faa_name}</p>}
       </section>
+      <ReportProblem subject={{ kind: "location", id: loc.id, name: loc.label }} dataDate={`NASR ${meta.nasr.cycle}`} />
       </div>
     </aside>
   );

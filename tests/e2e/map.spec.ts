@@ -300,7 +300,9 @@ test("right-click: a menu on a location or an empty spot, with the sectional and
   await page.mouse.click(box.x + q.x, box.y + q.y, { button: "right" });
   await expect(menu).toBeVisible();
   await expect(menu).toContainText(/61°0\d\.\d′ N 150°2\d\.\d′ W/);
-  await expect(menu.getByRole("menuitem", { name: /nm (N|NE|E|SE|S|SW|W|NW)$/ })).toHaveCount(3);
+  // The nearest study locations, then the nearest terrain features (passes, peaks, AAWU place names).
+  await expect(menu.getByRole("menuitem", { name: /^(?!.*(pass|peak|AAWU) ·).* \d+ nm (N|NE|E|SE|S|SW|W|NW)$/ })).toHaveCount(3);
+  await expect(menu.getByRole("menuitem", { name: /(pass|peak|AAWU) · \d+ nm (N|NE|E|SE|S|SW|W|NW)$/ })).toHaveCount(3);
   // The approximate study area at that point.
   await expect(menu.locator(".mm-area")).toContainText("Study area (approximate)");
   await expect(menu.locator(".mm-area")).toContainText("AB");
@@ -375,4 +377,21 @@ test("long press on a touch screen opens the same menu", async ({ page }, info) 
   await expect(card).toContainText("Tap the end point");
   await page.touchscreen.tap(x + 40, y + 30);
   await expect(card).toContainText(/nm · \d{3}° true/);
+});
+
+test("map menu: a nearest terrain feature opens on the Terrain page", async ({ page }, info) => {
+  test.skip(info.project.name !== "desktop", "right-click needs a mouse");
+  test.setTimeout(60_000);
+  await page.goto("#/map");
+  await waitForPins(page);
+  await page.evaluate(`window.__qk.map.jumpTo({ center: [-150.35, 61.1], zoom: 8 })`);
+  await waitForPins(page);
+  const box = (await page.locator(".map canvas").boundingBox())!;
+  const q = await page.evaluate(() => (window as unknown as QkWindow).__qk!.map.project([-150.35, 61.1])) as { x: number; y: number };
+  await page.mouse.click(box.x + q.x, box.y + q.y, { button: "right" });
+  const menu = page.getByRole("menu");
+  await expect(menu).toContainText("Nearest terrain features, from here");
+  await menu.getByRole("menuitem", { name: /^Mount Susitna peak · \d+ nm NW$/ }).click();
+  await expect(page).toHaveURL(/#\/terrain\?f=mount-susitna$/);
+  await expect(page.locator(".panel").getByRole("heading", { name: "Mount Susitna" })).toBeVisible({ timeout: 20_000 });
 });

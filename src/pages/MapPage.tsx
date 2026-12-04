@@ -12,16 +12,8 @@ import { useLast, usePresence } from "../lib/presence.ts";
 import { Icon } from "../components/Icon.tsx";
 import { LocationPanel } from "../components/LocationPanel.tsx";
 import { AreaName, byAreaName } from "../components/AreaName.tsx";
+import { useMapMenu } from "../components/useMapMenu.tsx";
 import { PIN_GROUP, PIN_STYLE, shapePath, type PinGroup } from "../components/pins.ts";
-import { MapMenu, type MenuAction, type MenuState } from "../components/MapMenu.tsx";
-import { SectionalModal } from "../components/SectionalModal.tsx";
-import { ChartModal } from "../components/ChartModal.tsx";
-import { assetUrl } from "../lib/data.ts";
-import { bearingDeg, compass, distanceNm, greatCircle, pointInGeometry } from "../lib/geo.ts";
-import { formatDM } from "../components/MapMenu.tsx";
-import { ReportDialog } from "../components/ReportProblem.tsx";
-import { feedbackEnabled } from "../lib/feedback.ts";
-import type { GeoJSONSource } from "maplibre-gl";
 
 function selectedFromHash(): string | null {
   const q = location.hash.split("?")[1];
@@ -95,94 +87,8 @@ export function MapPage() {
   }, [data, query]);
 
   const amRef = useRef<AlaskaMap | null>(null);
+  const menuApi = useRef<ReturnType<typeof useMapMenu>>(null!);
   const [ready, setReady] = useState(0);
-  // Context menu, and the sectional or Chart Supplement it opens.
-  const [menu, setMenu] = useState<MenuState | null>(null);
-  const [secAt, setSecAt] = useState<{ lat: number; lon: number; title: string } | null>(null);
-  const [chartFor, setChartFor] = useState<SiteLocation | null>(null);
-  const suppressClick = useRef(0);
-  const [reportAt, setReportAt] = useState<{ lat: number; lon: number; loc: SiteLocation | null } | null>(null);
-  // Measuring: from a point (or location) to wherever the pointer is, until the end is clicked or tapped.
-  type End = { lat: number; lon: number; label: string | null };
-  const [measure, setMeasure] = useState<{ from: End; to: End | null; live: End | null } | null>(null);
-  const measureRef = useRef(measure);
-  measureRef.current = measure;
-  const openMenuRef = useRef<(x: number, y: number) => void>(() => {});
-  openMenuRef.current = (x, y) => {
-    const am = amRef.current;
-    if (!am || !data) return;
-    const id = am.pinAt(x, y, 12);
-    const loc = id ? data.locations.find((l) => l.id === id) ?? null : null;
-    const p = am.map.unproject([x, y]);
-    const nearby = loc ? [] : visible
-      .map((l) => ({ l, d: distanceNm(p.lat, p.lng, l.lat, continuousLon(l.lon)) }))
-      .sort((a, b) => a.d - b.d)
-      .slice(0, 3)
-      .map(({ l, d }) => ({ loc: l, nm: Math.round(d), dir: compass(bearingDeg(p.lat, p.lng, l.lat, continuousLon(l.lon))) }));
-    const area = loc ? null : (outlineData?.features.find((f) => pointInGeometry(p.lng, p.lat, f.geometry))?.properties?.code as string | undefined) ?? null;
-    setMenu({ x, y, lat: loc ? loc.lat : p.lat, lon: loc ? continuousLon(loc.lon) : p.lng, loc, nearby, area });
-  };
-  useEffect(() => {
-    if (!menu) return;
-    const away = (e: Event) => { if (!(e.target as Element).closest?.(".map-menu")) setMenu(null); };
-    document.addEventListener("pointerdown", away, true);
-    return () => document.removeEventListener("pointerdown", away, true);
-  }, [menu]);
-  /** The end of a measurement at a screen point: snapped to a location within a few pixels, if there is one. */
-  const endAt = (x: number, y: number): End => {
-    const am = amRef.current!;
-    const id = am.pinAt(x, y, 12);
-    const l = id ? data?.locations.find((v) => v.id === id) : undefined;
-    if (l) return { lat: l.lat, lon: continuousLon(l.lon), label: l.label };
-    const p = am.map.unproject([x, y]);
-    return { lat: p.lat, lon: p.lng, label: null };
-  };
-  // Draw the measurement line (a great circle) and its end points.
-  useEffect(() => {
-    const map = mapRef.current;
-    if (!map || !ready) return;
-    const end = measure ? measure.to ?? measure.live : null;
-    const fc: GeoJSON.FeatureCollection = { type: "FeatureCollection", features: [] };
-    if (measure) {
-      fc.features.push({ type: "Feature", properties: {}, geometry: { type: "Point", coordinates: [measure.from.lon, measure.from.lat] } });
-      if (end) {
-        fc.features.push({ type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: greatCircle([measure.from.lon, measure.from.lat], [end.lon, end.lat]) } });
-        fc.features.push({ type: "Feature", properties: {}, geometry: { type: "Point", coordinates: [end.lon, end.lat] } });
-      }
-    }
-    const src = map.getSource("measure") as GeoJSONSource | undefined;
-    if (src) { src.setData(fc); return; }
-    if (!measure) return;
-    map.addSource("measure", { type: "geojson", data: fc });
-    map.addLayer({ id: "measure-line", type: "line", source: "measure", filter: ["==", ["geometry-type"], "LineString"], paint: { "line-color": "#c2185b", "line-width": 2.5, "line-dasharray": [3, 2] } });
-    map.addLayer({ id: "measure-pts", type: "circle", source: "measure", filter: ["==", ["geometry-type"], "Point"], paint: { "circle-radius": 5, "circle-color": "#c2185b", "circle-stroke-color": "#fff", "circle-stroke-width": 2 } });
-  }, [measure, ready]);
-  // Esc ends measuring.
-  useEffect(() => {
-    if (!measure) return;
-    const esc = (e: KeyboardEvent) => { if (e.key === "Escape" && !document.querySelector("dialog[open], .map-menu")) setMeasure(null); };
-    document.addEventListener("keydown", esc);
-    return () => document.removeEventListener("keydown", esc);
-  }, [!!measure]);
-  const measureEnd = measure ? measure.to ?? measure.live : null;
-  const measureText = measure && measureEnd ? (() => {
-    const nm = distanceNm(measure.from.lat, measure.from.lon, measureEnd.lat, measureEnd.lon);
-    const brg = Math.round(bearingDeg(measure.from.lat, measure.from.lon, measureEnd.lat, measureEnd.lon)) % 360;
-    return { nm: nm < 10 ? nm.toFixed(1) : `${Math.round(nm)}`, brg: `${String(brg).padStart(3, "0")}°`, back: `${String((brg + 180) % 360).padStart(3, "0")}°` };
-  })() : null;
-  const coarse = typeof window !== "undefined" && window.matchMedia("(pointer: coarse)").matches;
-
-  const onMenu = (a: MenuAction) => {
-    const m = menu;
-    setMenu(null);
-    if (!m) return;
-    if (a.kind === "details") openDetails(a.id);
-    else if (a.kind === "sectional") setSecAt({ lat: m.lat, lon: m.lon, title: m.loc ? m.loc.label : "Sectional at this point" });
-    else if (a.kind === "chart" && m.loc) setChartFor(m.loc);
-    else if (a.kind === "zoom") mapRef.current?.easeTo({ center: [m.lon, m.lat], zoom: Math.min((mapRef.current?.getZoom() ?? 5) + 2, 12) });
-    else if (a.kind === "measure") setMeasure({ from: { lat: m.lat, lon: m.lon, label: m.loc?.label ?? null }, to: null, live: null });
-    else if (a.kind === "report") setReportAt({ lat: m.lat, lon: m.lon, loc: m.loc });
-  };
   const [zoom, setZoom] = useState(0);
 
   // Create the map once data has loaded.
@@ -193,48 +99,10 @@ export function MapPage() {
       if (cancelled) { am.destroy(); return; }
       amRef.current = am;
       mapRef.current = am.map;
-      am.onPick((id, e) => {
-        if (Date.now() < suppressClick.current) return;
-        const ms = measureRef.current;
-        if (ms && !ms.to) { setMeasure({ ...ms, to: endAt(e.point.x, e.point.y), live: null }); return; }
+      menuApi.current.attach(am);
+      am.onPick((id) => {
+        if (menuApi.current.skipClick()) return;
         if (id) openDetails(id);
-      });
-      am.map.on("mousemove", (e) => {
-        const ms = measureRef.current;
-        if (ms && !ms.to) setMeasure({ ...ms, live: endAt(e.point.x, e.point.y) });
-      });
-      // Context menu: right-click, the keyboard's menu key, or a long press on touch screens.
-      const open = (x: number, y: number) => openMenuRef.current(x, y);
-      am.map.on("contextmenu", (e) => {
-        e.originalEvent.preventDefault();
-        if (Date.now() < suppressClick.current) return; // a long press already opened it (Android fires both)
-        open(e.point.x, e.point.y);
-      });
-      // Long press: a touch held still for about half a second.
-      let press: { t: number; x: number; y: number; id: number } | null = null;
-      const cancelPress = () => { if (press) window.clearTimeout(press.t); press = null; };
-      const cc = am.map.getCanvasContainer();
-      cc.addEventListener("pointerdown", (e) => {
-        cancelPress();
-        if (e.pointerType !== "touch" || !e.isPrimary) return;
-        const r = am.map.getContainer().getBoundingClientRect();
-        const x = e.clientX - r.left, y = e.clientY - r.top;
-        press = { x: e.clientX, y: e.clientY, id: e.pointerId, t: window.setTimeout(() => { press = null; pressFired = true; suppressClick.current = Date.now() + 800; open(x, y); }, 550) };
-      });
-      // Lifting the finger after a long press: no click, or it would land on the menu that just opened under it.
-      let pressFired = false;
-      cc.addEventListener("touchend", (e) => { if (pressFired) { pressFired = false; e.preventDefault(); } }, { passive: false });
-      cc.addEventListener("pointermove", (e) => { if (press && e.pointerId === press.id && Math.hypot(e.clientX - press.x, e.clientY - press.y) > 10) cancelPress(); });
-      for (const t of ["pointerup", "pointercancel"] as const) cc.addEventListener(t, cancelPress);
-      // A second finger (pinch) cancels it too.
-      cc.addEventListener("touchstart", (e) => { if (e.touches.length > 1) cancelPress(); }, { passive: true });
-      am.map.on("movestart", () => setMenu(null));
-      am.map.getCanvasContainer().addEventListener("keydown", (e) => {
-        if (e.key === "ContextMenu" || (e.shiftKey && e.key === "F10")) {
-          e.preventDefault();
-          const c = am.map.getContainer();
-          open(c.clientWidth / 2, c.clientHeight / 2);
-        }
       });
       am.enableHoverTags((id) => {
         const l = data.locations.find((x) => x.id === id);
@@ -285,6 +153,13 @@ export function MapPage() {
   // On narrow screens only one sheet at a time: options and details share the bottom of the screen.
   const narrowNow = () => window.matchMedia("(max-width: 1023px)").matches;
   const openDetails = (id: string | null) => { if (id && narrowNow()) setShowOptions(false); setSelected(id); };
+  // Context menu, measuring, and the sectional, Chart Supplement and report form it opens.
+  const mm = useMapMenu({
+    amRef, ready, locations: data?.locations ?? [], nearbyLocations: visible, outlines: outlineData, meta: data?.meta, sectional,
+    onLocation: (id) => openDetails(id),
+    onTerrain: (id) => { location.hash = `#/terrain?f=${encodeURIComponent(id)}`; },
+  });
+  menuApi.current = mm;
 
   useEffect(() => {
     const map = mapRef.current;
@@ -307,10 +182,10 @@ export function MapPage() {
   if (error) return <div class="page"><h1>Map</h1><p>Could not load location data ({error}). Run <code>npm run data:build</code>.</p></div>;
 
   return (
-    <div class={`map-layout${loc ? " has-panel" : ""}${showOptions ? " has-options" : ""}${measure && !measure.to ? " measuring" : ""}`} data-theme-hint={effectiveTheme()}>
+    <div class={`map-layout${loc ? " has-panel" : ""}${showOptions ? " has-options" : ""}${mm.measuring ? " measuring" : ""}`} data-theme-hint={effectiveTheme()}>
       <div class="map-wrap">
         <div ref={el} class="map" role="region" aria-label="Map of Alaska study locations" />
-        {shownBase === "sectional" && ready > 0 && !measure && zoom < SECTIONAL_MIN_ZOOM - 0.01 && (
+        {shownBase === "sectional" && ready > 0 && !mm.active && zoom < SECTIONAL_MIN_ZOOM - 0.01 && (
           <button class="map-note" onClick={() => mapRef.current?.easeTo({ zoom: SECTIONAL_MIN_ZOOM })}>Zoom in to see the sectional</button>
         )}
         <div class={`basemap-ctl${baseOpen ? " open" : ""}`} ref={baseRef}>
@@ -419,26 +294,7 @@ export function MapPage() {
           </div>
         </aside>
       )}
-      {menu && <MapMenu menu={menu} meta={data?.meta} sectional={!!sectional} report={feedbackEnabled()} onAction={onMenu} onClose={() => setMenu(null)} />}
-      {measure && (
-        <div class="measure-card" role="status" aria-live="polite">
-          <div class="measure-text">
-            <span class="muted small">From {measure.from.label ?? formatDM(measure.from.lat, measure.from.lon)}{measure.to ? <> to {measure.to.label ?? formatDM(measure.to.lat, measure.to.lon)}</> : null}</span>
-            {measureText
-              ? <strong>{measureText.nm} nm · {measureText.brg} true <span class="muted small">(back {measureText.back})</span></strong>
-              : <strong>{coarse ? "Tap" : "Click"} the end point</strong>}
-          </div>
-          <button class="btn" onClick={() => setMeasure(null)}>{measure.to ? "Clear" : "Cancel"}</button>
-        </div>
-      )}
-      {reportAt && (
-        <ReportDialog
-          subject={reportAt.loc ? { kind: "location", id: reportAt.loc.id, name: reportAt.loc.label } : { kind: "point", id: `${reportAt.lat.toFixed(5)}, ${(((reportAt.lon + 540) % 360) - 180).toFixed(5)}`, name: formatDM(reportAt.lat, reportAt.lon) }}
-          dataDate={data ? `NASR ${data.meta.nasr.cycle}` : undefined}
-          onClose={() => setReportAt(null)} />
-      )}
-      {secAt && sectional && <SectionalModal layer={sectional} lat={secAt.lat} lon={secAt.lon} title={secAt.title} onClose={() => setSecAt(null)} />}
-      {chartFor?.chart && data && <ChartModal url={assetUrl(chartFor.chart.path)} title={chartFor.label} subtitle={`Chart Supplement Alaska, effective ${data.meta.chart_supplement.effective}`} onClose={() => setChartFor(null)} />}
+      {mm.elements}
       {detP.mounted && shownLoc && data && <LocationPanel loc={shownLoc} meta={data.meta} phase={detP.phase} onClose={() => setSelected(null)} />}
     </div>
   );

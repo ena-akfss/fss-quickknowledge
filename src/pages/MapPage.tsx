@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { usePageReady, signalPageReady } from "../lib/pageReady.ts";
 import type { Map as MlMap } from "maplibre-gl";
 import { STREETS_NO_LABELS } from "../lib/tiles.ts";
-import { createAlaskaMap, type AlaskaMap, type Basemap } from "../lib/map.ts";
+import { createAlaskaMap, SECTIONAL_MIN_ZOOM, type AlaskaMap, type Basemap } from "../lib/map.ts";
 import type { SiteLocation } from "../data/types.ts";
 import { FACILITY_LABEL, loadData, type SiteMeta } from "../lib/data.ts";
 import { continuousLon } from "../lib/rules.ts";
@@ -81,6 +81,7 @@ export function MapPage() {
 
   const amRef = useRef<AlaskaMap | null>(null);
   const [ready, setReady] = useState(0);
+  const [zoom, setZoom] = useState(0);
 
   // Create the map once data has loaded.
   useEffect(() => {
@@ -95,6 +96,8 @@ export function MapPage() {
         const l = data.locations.find((x) => x.id === id);
         return l ? { name: l.label, code: l.faa_id ?? l.icao_id } : null;
       });
+      setZoom(am.map.getZoom());
+      am.map.on("zoomend", () => setZoom(am.map.getZoom()));
       setReady((n) => n + 1);
       // The map is ready once its first frame with pins has drawn.
       am.map.once("idle", () => signalPageReady());
@@ -163,6 +166,9 @@ export function MapPage() {
     <div class={`map-layout${loc ? " has-panel" : ""}${showOptions ? " has-options" : ""}`} data-theme-hint={effectiveTheme()}>
       <div class="map-wrap">
         <div ref={el} class="map" role="region" aria-label="Map of Alaska study locations" />
+        {shownBase === "sectional" && ready > 0 && zoom < SECTIONAL_MIN_ZOOM - 0.01 && (
+          <button class="map-note" onClick={() => mapRef.current?.easeTo({ zoom: SECTIONAL_MIN_ZOOM })}>Zoom in to see the sectional</button>
+        )}
         <div class={`basemap-ctl${baseOpen ? " open" : ""}`} ref={baseRef}>
           <button class="basemap-btn" aria-expanded={baseOpen} aria-controls="basemap-pop" onClick={() => setBaseOpen((o) => !o)} title="Base map">
             <Icon name="layers" /><span class="sr-only">Base map: </span><span class="basemap-cur">{shownBase === "plain" ? "Plain" : shownBase === "streets" ? "Streets" : "Sectional"}</span>

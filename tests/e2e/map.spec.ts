@@ -227,3 +227,22 @@ test("opening and closing panels never resizes the map", async ({ page }) => {
   expect(await page.evaluate(() => (window as unknown as { __rs: number }).__rs)).toBe(0);
   expect(await page.locator(".map-wrap").boundingBox()).toEqual(before);
 });
+
+test("sectional: hidden when zoomed far out, and settles on whole zoom levels", async ({ page }) => {
+  await page.goto("#/map");
+  await waitForPins(page);
+  await page.locator(".basemap-btn").click();
+  const opt = page.locator(".basemap-pop").getByText("Sectional");
+  test.skip(await opt.count() === 0, "sectional layer not published in this build");
+  await opt.click();
+  await page.keyboard.press("Escape");
+  const m = "window.__qk.map"; // plain JavaScript: these strings run in the page
+  // Zoomed out: the chart is hidden and a note offers to zoom in.
+  expect(await page.evaluate(`${m}.getLayer("sectional").minzoom`)).toBe(7);
+  await page.getByRole("button", { name: "Zoom in to see the sectional" }).click();
+  await expect.poll(() => page.evaluate(`${m}.getZoom()`)).toBeCloseTo(7, 1);
+  await expect(page.getByRole("button", { name: "Zoom in to see the sectional" })).toHaveCount(0);
+  // A fractional zoom settles on the nearest whole level.
+  await page.evaluate(`${m}.zoomTo(8.3, { duration: 0 })`);
+  await expect.poll(() => page.evaluate(`${m}.getZoom()`), { timeout: 3000 }).toBeCloseTo(8, 2);
+});

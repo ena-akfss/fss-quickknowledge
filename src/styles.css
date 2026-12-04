@@ -224,6 +224,13 @@ button, .btn, select, input { font: inherit; color: inherit; }
 .link-btn:hover { text-decoration: underline; }
 @keyframes slide-right { from { transform: translateX(-16px); opacity: 0; } to { transform: none; opacity: 1; } }
 .map { position: absolute; inset: 0; background: var(--map-water); }
+/* "Zoom in to see the sectional": centred near the top of the map, clear of the search row. */
+.map-note {
+  position: absolute; left: calc(50% + var(--ol) / 2 - var(--or) / 2); top: 112px; transform: translateX(-50%); z-index: 2; min-height: 44px; padding: 0 16px;
+  background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 999px; font-size: 14px; cursor: pointer;
+  box-shadow: 0 1px 4px rgba(0,0,0,.12); white-space: nowrap;
+}
+.map-note:hover { background: var(--hover); }
 /* Base map picker, on the map under the zoom buttons (above them on phones, where zoom sits at the bottom). */
 .basemap-ctl { position: absolute; top: 108px; right: calc(10px + var(--or)); z-index: 3; transition: right var(--panel-ease); display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
 .basemap-btn {

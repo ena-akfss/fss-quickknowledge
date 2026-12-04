@@ -1,6 +1,6 @@
 # Quick Knowledge review report
 
-Generated 2026-12-02. Unofficial study aid. Not for operational use.
+Generated 2026-12-04. Unofficial study aid. Not for operational use.
 
 | Data | Version |
 | --- | --- |
@@ -540,7 +540,7 @@ AB locations without a cue: kasitsna-bay, jonesville-mine, talkeetna-bald-mounta
 | Status | Input hint | FAA name → display | FAA ID | ICAO | Type | Lat, Lon | Chart pages | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Approved | Attu/Casco Cove CGS (ATU) | CASCO COVE CGS → Casco Cove CGS | ATU | PAAT | military airfield | 52.83254, 173.17555 | 82 | name differs |
-| Approved | Eareckson AS, Shemya (SYA) | EARECKSON AS → Eareckson AS | SYA | PASY | military airfield | 52.71226, 174.11359 | 106 | name differs |
+| Approved | Eareckson AS, Shemya (SYA) | EARECKSON AS → Shemya | SYA | PASY | military airfield | 52.71226, 174.11359 | 106 | name differs |
 
 ### AL: Pribilof Islands and Southeastern Bering Sea (2)
 

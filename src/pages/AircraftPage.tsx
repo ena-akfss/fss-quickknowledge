@@ -204,6 +204,11 @@ function AircraftDialog({ a, pos, count, onStep, onClose }: { a: SiteAircraft; p
               ) : <p class="muted small">Features are added once they're checked against the drawing and FAA data.</p>}
               {src && <p class="muted small" style="margin:8px 0 0">{src}</p>}
               {a.notes && <p class="muted small review-note"><Icon name="info" size={14} /> {a.notes}</p>}
+              <h3 class="small-h" style="margin-top:16px">Photos</h3>
+              <p class="small" style="margin:4px 0 0">
+                <a href={commonsSearch(a.name)} target="_blank" rel="noopener"><Icon name="external" size={14} /> Search Wikimedia Commons</a>
+              </p>
+              <p class="muted small" style="margin:4px 0 0">Search results, not checked: some may show other models.</p>
             </div>
           </div>
         </div>
@@ -218,6 +223,9 @@ function AircraftDialog({ a, pos, count, onStep, onClose }: { a: SiteAircraft; p
     </dialog>
   );
 }
+
+/** Wikimedia Commons image search for a type (MediaSearch). */
+const commonsSearch = (name: string) => `https://commons.wikimedia.org/w/index.php?${new URLSearchParams({ search: name, title: "Special:MediaSearch", type: "image" })}`;
 
 const VIEW_LABEL = { side: "Side", top: "Top", front: "Front" } as const;
 /** Side, top and front outlines with a view switch. */

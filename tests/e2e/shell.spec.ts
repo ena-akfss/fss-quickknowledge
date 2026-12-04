@@ -85,3 +85,10 @@ test("keyboard focus never lands in the closed menu drawer", async ({ page }, in
     expect(await page.evaluate(() => !!document.activeElement?.closest(".sidebar"))).toBe(false);
   }
 });
+
+test("home page offers to save the site for faster loading", async ({ page }) => {
+  await page.goto("#/");
+  await expect(page.getByRole("heading", { name: "Faster loading" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Save the site on this device" })).toBeVisible();
+  await expect(page.getByText(/Include Chart Supplement pages/)).toBeVisible();
+});

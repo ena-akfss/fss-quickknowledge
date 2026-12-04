@@ -9,7 +9,18 @@ import { PIN_GROUP, PIN_STYLE, pinImage, type PinGroup } from "../components/pin
 import { TERRAIN_ATTRIBUTION } from "../print/relief.ts";
 import { geoNames } from "./geoNames.ts";
 
-const DEM_TILES = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png";
+import { CARTO_KEY, DEM_TILES, STREETS_NO_LABELS } from "./tiles.ts";
+/** OpenStreetMap standard tiles (ODbL data, CC BY-SA cartography; light use with credit is allowed by the tile policy). */
+const OSM_TILES = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
+export const OSM_ATTRIBUTION = '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
+/** CARTO's label-free street tiles (OpenStreetMap data), used when the build has a CARTO key (VITE_CARTO_KEY). */
+const CARTO_ATTRIBUTION = `${OSM_ATTRIBUTION}, © <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>`;
+const cartoTiles = (dark: boolean) => ["a", "b", "c", "d"].map((s) =>
+  `https://${s}.basemaps.cartocdn.com/${dark ? "dark_nolabels" : "rastertiles/voyager_nolabels"}/{z}/{x}/{y}${devicePixelRatio > 1 ? "@2x" : ""}.png?key=${encodeURIComponent(CARTO_KEY)}`);
+export type Basemap = "plain" | "streets" | "sectional";
+/** Below this zoom the sectional is hidden: the chart server's zoomed-out tiles are blurry downsamples. */
+export const SECTIONAL_MIN_ZOOM = 7;
+export interface RasterLayerSource { tiles: string; attribution: string; maxzoom: number }
 /** Pale elevation tint for the on-screen topographic layer (light and dark themes). */
 function reliefColors(dark: boolean): unknown[] {
   const water = dark ? "#1e2a36" : "#d6e2ee";
@@ -33,6 +44,8 @@ export interface AlaskaMap {
   setRing(id: string | null, tone?: "accent" | "good" | "bad"): void;
   /** Topographic shading (elevation tint + hillshade) on or off. */
   setTopo(on: boolean): void;
+  /** Base map under the pins: plain (Natural Earth), streets (OpenStreetMap via CARTO without labels when keyed, else OSM's own tiles, under the topo shading) or a raster chart. */
+  setBasemap(kind: Basemap, sectional?: RasterLayerSource | null): void;
   /** Water and mountain names (seas, lakes, ranges, peaks), minus any names already shown another way. */
   setNames(on: boolean, exclude?: Set<string>): void;
   /** Approximate study-area outlines with name labels (GeoJSON from the build). */
@@ -42,7 +55,7 @@ export interface AlaskaMap {
   /** Nearest pin within `tolerance` px of a click, or null. */
   onPick(cb: (id: string | null, e: MapMouseEvent) => void, tolerance?: number): void;
   /** Show a small tag next to the cursor over a pin (mouse only; never used in quizzes). */
-  enableHoverTags(label: (id: string) => { name: string; code: string | null } | null): void;
+  enableHoverTags(label: (id: string) => { name: string; code: string | null } | null, opts?: { clickable?: boolean }): void;
   destroy(): void;
 }
 
@@ -84,6 +97,18 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
   };
   limitZoom();
   map.on("resize", limitZoom);
+  // Globe view ignores maxBounds, so keep the centre over Alaska ourselves (the min zoom still applies).
+  map.on("move", () => {
+    if (map.getProjection()?.type !== "globe") return;
+    const c = map.getCenter();
+    let lng = c.lng > 0 ? c.lng - 360 : c.lng; // continuous longitudes: the western Aleutians sit at < -180
+    const [[w, s], [e, n]] = ALASKA_BOUNDS;
+    const lat = Math.min(n, Math.max(s, c.lat));
+    lng = Math.min(e, Math.max(w, lng));
+    if (Math.abs(lat - c.lat) > 1e-6 || Math.abs(lng - (c.lng > 0 ? c.lng - 360 : c.lng)) > 1e-6) map.setCenter([lng, lat]);
+    // Globe adjusts zoom with latitude, which can slip below the min zoom: never show more than Alaska.
+    if (map.getZoom() < map.getMinZoom() - 1e-6) map.setZoom(map.getMinZoom());
+  });
   // Credits start collapsed behind the (i) button; the full text is also on the Reference page.
   const collapseCredits = () => container.querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
   collapseCredits();
@@ -162,6 +187,35 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
         nameMarkers.push(new maplibregl.Marker({ element: el, anchor: g.kind === "peak" ? "left" : "center" }).setLngLat([g.lon, g.lat]).addTo(map));
       }
     },
+    setBasemap(kind, sectional) {
+      // Added on first use, so nothing is fetched until a viewer picks the layer.
+      if (kind === "streets" && !map.getSource("osm")) {
+        map.addSource("osm", STREETS_NO_LABELS
+          ? { type: "raster", tiles: cartoTiles(dark()), tileSize: 256, maxzoom: 19, attribution: CARTO_ATTRIBUTION }
+          : { type: "raster", tiles: [OSM_TILES], tileSize: 256, maxzoom: 19, attribution: OSM_ATTRIBUTION });
+        // Between the elevation tint and the hillshade, so the streets are shaded by the terrain.
+        map.addLayer({ id: "osm", type: "raster", source: "osm", paint: { "raster-opacity": 0.85 } }, "hillshade");
+      }
+      if (kind === "sectional" && sectional && !map.getSource("sectional")) {
+        // On high-density screens, ask for the next zoom level's tiles and show them at half size, so each chart
+        // pixel lands on one screen pixel instead of being stretched (the blur seen on phones and Retina screens).
+        const sharp = devicePixelRatio >= 1.5;
+        map.addSource("sectional", { type: "raster", tiles: [sectional.tiles], tileSize: sharp ? 128 : 256, maxzoom: sectional.maxzoom, attribution: sectional.attribution });
+        // Above the hillshade: the chart carries its own terrain shading.
+        map.addLayer({ id: "sectional", type: "raster", source: "sectional", minzoom: SECTIONAL_MIN_ZOOM, paint: { "raster-opacity": 1, "raster-fade-duration": 0 } }, "area-fill");
+        // Settle on whole zoom levels while the chart shows, so its tiles are drawn at exactly their own size
+        // (between levels they are scaled by up to 1.4x, which softens the chart's small text).
+        map.on("moveend", () => {
+          if (map.getLayoutProperty("sectional", "visibility") !== "visible" || map.getProjection()?.type === "globe") return;
+          const z = map.getZoom();
+          if (z < SECTIONAL_MIN_ZOOM - 0.5) return;
+          const target = Math.min(map.getMaxZoom(), Math.max(Math.ceil(map.getMinZoom()), Math.round(z)));
+          if (Math.abs(target - z) > 0.01) map.easeTo({ zoom: target, duration: 200 });
+        });
+      }
+      if (map.getLayer("osm")) map.setLayoutProperty("osm", "visibility", kind === "streets" ? "visible" : "none");
+      if (map.getLayer("sectional")) map.setLayoutProperty("sectional", "visibility", kind === "sectional" ? "visible" : "none");
+    },
     setTopo(on) {
       map.setLayoutProperty("relief", "visibility", on ? "visible" : "none");
       map.setLayoutProperty("hillshade", "visibility", on ? "visible" : "none");
@@ -184,7 +238,7 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
     onPick(cb, tolerance = 14) {
       map.on("click", (e) => cb(nearest(e.point.x, e.point.y, tolerance), e));
     },
-    enableHoverTags(label) {
+    enableHoverTags(label, tagOpts) {
       const tag = document.createElement("div");
       tag.className = "map-tag";
       tag.setAttribute("aria-hidden", "true"); // the same information is in the detail panel
@@ -194,7 +248,7 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
       map.on("mousemove", (e) => {
         const id = nearest(e.point.x, e.point.y, 12);
         const info = id ? label(id) : null;
-        map.getCanvas().style.cursor = info ? "pointer" : "";
+        if (tagOpts?.clickable !== false) map.getCanvas().style.cursor = info ? "pointer" : "";
         // Not over a location: name the study area under the cursor, if outlines are on.
         const area = !info && map.getLayoutProperty("area-fill", "visibility") === "visible"
           ? map.queryRenderedFeatures(e.point, { layers: ["area-fill"] })[0]?.properties as { code: string; name: string | null } | undefined

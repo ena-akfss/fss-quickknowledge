@@ -9,6 +9,28 @@ async function waitForPins(page: import("@playwright/test").Page) {
   }, null, { timeout: 20_000 });
 }
 
+// Map options open on a first visit (tested below); the other tests start with them closed.
+test.beforeEach(async ({ page }, info) => {
+  if (info.title.startsWith("first visit")) return;
+  await page.addInitScript(() => { try { localStorage.setItem("qk.map.options", "closed"); } catch { /* storage blocked */ } });
+});
+
+test("first visit: map options start open with every facility type and study area checked", async ({ page }) => {
+  await page.goto("#/map");
+  await waitForPins(page);
+  const opts = page.locator("#map-options");
+  await expect(opts).toBeVisible();
+  const boxes = opts.locator(".chip input[type=checkbox]");
+  expect(await boxes.count()).toBeGreaterThan(5);
+  for (const b of await boxes.all()) await expect(b).toBeChecked();
+  // Facility types come before study areas.
+  const heads = await opts.locator("h3").allTextContents();
+  expect(heads.indexOf("Facility types")).toBeLessThan(heads.indexOf("Study areas"));
+  // Study area boxes are all the same width.
+  const widths = new Set((await opts.locator(".area-chip").evaluateAll((els) => els.map((e) => Math.round(e.getBoundingClientRect().width)))));
+  expect(widths.size).toBe(1);
+});
+
 test("search by code opens the detail panel with labelled codes and a stable chart link", async ({ page, request }) => {
   await page.goto("#/map");
   await waitForPins(page);
@@ -32,11 +54,19 @@ test("search by code opens the detail panel with labelled codes and a stable cha
     expect(res.status()).toBe(200);
     expect(res.headers()["content-type"]).toBe("application/pdf");
     await expect(modal.locator("[data-testid=chart-pages] canvas")).toHaveCount(2, { timeout: 20_000 });
+    // Zoom re-renders the pages wider than the modal, which then scrolls sideways.
+    const before = await modal.locator("[data-testid=chart-pages] canvas").first().evaluate((c) => c.getBoundingClientRect().width);
+    await modal.getByRole("button", { name: "Zoom in" }).click();
+    await expect.poll(() => modal.locator("[data-testid=chart-pages] canvas").first().evaluate((c) => c.getBoundingClientRect().width)).toBeGreaterThan(before * 1.4);
   }
   await page.keyboard.press("Escape");
   await expect(modal).toHaveCount(0);
   await expect(page).toHaveURL(/#\/map\?loc=ted-stevens-anchorage-international/);
   await expect(panel).toBeInViewport();
+  // The map stays visible beside (or above) the panel on every layout, phones in landscape included.
+  const box = await page.locator(".map-wrap").boundingBox();
+  expect(box!.width).toBeGreaterThan(200);
+  expect(box!.height).toBeGreaterThan(100);
 });
 
 test("a location with no ICAO code shows only its FAA ID, with no placeholder", async ({ page }) => {
@@ -49,7 +79,7 @@ test("a location with no ICAO code shows only its FAA ID, with no placeholder", 
 });
 
 test("Aleutian locations either side of 180° render together, in order", async ({ page }) => {
-  test.slow(); // map and globe rendering is slow on CI runners; triples the timeout
+test.setTimeout(60_000); // two projections with settle waits; slow CI runners need more than the default 30 s
   await page.goto("#/map");
   await waitForPins(page);
   // Attu and Shemya are supplementary locations: show them.
@@ -145,4 +175,75 @@ test("map: approximate study-area outlines toggle, and hovering an area names it
   await page.getByRole("button", { name: /Map options/ }).click();
   await page.getByText("Study area outlines (approximate)").click();
   await expect.poll(vis).toBe("none");
+});
+
+test("globe view stays over Alaska", async ({ page }) => {
+  await page.goto("#/map");
+  await waitForPins(page);
+  await page.getByRole("button", { name: /Map options/ }).click();
+  await page.locator("#map-options").getByText("Globe").click();
+  await page.waitForTimeout(500);
+  type M = { jumpTo(o: unknown): void; getCenter(): { lng: number; lat: number }; getZoom(): number; getMinZoom(): number };
+  const r = await page.evaluate(async () => {
+    const m = (window as unknown as { __qk: { map: M } }).__qk.map;
+    m.jumpTo({ center: [20, 10], zoom: 0 });
+    await new Promise((res) => setTimeout(res, 300));
+    const c = m.getCenter();
+    return { lng: c.lng > 0 ? c.lng - 360 : c.lng, lat: c.lat, z: m.getZoom(), min: m.getMinZoom() };
+  });
+  expect(r.lng).toBeGreaterThanOrEqual(-190);
+  expect(r.lng).toBeLessThanOrEqual(-128);
+  expect(r.lat).toBeGreaterThanOrEqual(50);
+  expect(r.lat).toBeLessThanOrEqual(72);
+  expect(r.z).toBeGreaterThanOrEqual(r.min - 0.01);
+});
+
+test("base map picker sits on the map, not in the options", async ({ page }) => {
+  await page.goto("#/map");
+  await waitForPins(page);
+  type M = { getLayoutProperty(l: string, p: string): string; getLayer(l: string): unknown };
+  await page.locator(".basemap-btn").click();
+  const pop = page.locator(".basemap-pop");
+  await expect(pop).toBeVisible();
+  await pop.getByText("Streets").click();
+  await expect.poll(() => page.evaluate(() => { const m = (window as unknown as { __qk: { map: M } }).__qk.map; return m.getLayer("osm") ? m.getLayoutProperty("osm", "visibility") : "none"; })).toBe("visible");
+  await page.keyboard.press("Escape");
+  await expect(pop).toHaveCount(0);
+  await page.getByRole("button", { name: /Map options/ }).click();
+  await expect(page.locator("#map-options").getByText("Base map")).toHaveCount(0);
+});
+
+test("opening and closing panels never resizes the map", async ({ page }) => {
+  await page.goto("#/map");
+  await waitForPins(page);
+  await page.evaluate(() => { const w = window as unknown as { __rs: number; __qk: { map: { on(e: string, f: () => void): void } } }; w.__rs = 0; w.__qk.map.on("resize", () => { w.__rs++; }); });
+  const before = await page.locator(".map-wrap").boundingBox();
+  await page.getByRole("button", { name: /Map options/ }).click();
+  await page.waitForTimeout(400);
+  await page.getByRole("button", { name: "Close map options" }).click();
+  await page.getByLabel("Search by name, FAA ID or ICAO ID").fill("PANC");
+  await page.getByRole("option").first().click();
+  await expect(page.locator(".panel")).toBeVisible();
+  await page.waitForTimeout(400);
+  expect(await page.evaluate(() => (window as unknown as { __rs: number }).__rs)).toBe(0);
+  expect(await page.locator(".map-wrap").boundingBox()).toEqual(before);
+});
+
+test("sectional: hidden when zoomed far out, and settles on whole zoom levels", async ({ page }) => {
+  await page.goto("#/map");
+  await waitForPins(page);
+  await page.locator(".basemap-btn").click();
+  const opt = page.locator(".basemap-pop").getByText("Sectional");
+  test.skip(await opt.count() === 0, "sectional layer not published in this build");
+  await opt.click();
+  await page.keyboard.press("Escape");
+  const m = "window.__qk.map"; // plain JavaScript: these strings run in the page
+  // Zoomed out: the chart is hidden and a note offers to zoom in.
+  expect(await page.evaluate(`${m}.getLayer("sectional").minzoom`)).toBe(7);
+  await page.getByRole("button", { name: "Zoom in to see the sectional" }).click();
+  await expect.poll(() => page.evaluate(`${m}.getZoom()`)).toBeCloseTo(7, 1);
+  await expect(page.getByRole("button", { name: "Zoom in to see the sectional" })).toHaveCount(0);
+  // A fractional zoom settles on the nearest whole level.
+  await page.evaluate(`${m}.zoomTo(8.3, { duration: 0 })`);
+  await expect.poll(() => page.evaluate(`${m}.getZoom()`), { timeout: 3000 }).toBeCloseTo(8, 2);
 });

@@ -150,6 +150,15 @@ try {
   for (const old of prevA) if (!acIds.has(old.id)) errors.push(`Aircraft id ${old.id} was removed or renamed; ids are permanent.`);
 } catch { /* not committed yet */ }
 
+// Outside map layers: an approved layer needs a check date and https links.
+const mapLayers = readJson<Record<string, { status?: string; tiles?: string; page?: string; checked_on?: string | null }>>(p("data/manual/map-layers.json"), {});
+for (const [k, l] of Object.entries(mapLayers)) {
+  if (k.startsWith("_") || typeof l !== "object") continue;
+  if (!["needs_review", "draft", "approved", "excluded"].includes(l.status ?? "")) errors.push(`map layer ${k}: bad status ${l.status}`);
+  if (!l.tiles?.startsWith("https://") || !l.page?.startsWith("https://")) errors.push(`map layer ${k}: needs https tile and source page links`);
+  if (l.status === "approved" && !/^\d{4}-\d{2}-\d{2}$/.test(l.checked_on ?? "")) errors.push(`map layer ${k}: approved without a check date`);
+}
+
 // Public build output (if present): only approved records
 try {
   const meta = readJson<{ build: string }>(p("public/data/meta.json"));

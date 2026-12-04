@@ -1,6 +1,6 @@
 /**
  * Terrain study layers on top of the shared Alaska map: features (passes, peaks, ranges,
- * water, rivers, weather place names) as HTML labels, river lines, airways and optional 3D.
+ * water, rivers, weather place names) as HTML labels, river lines and optional 3D.
  */
 import type { GeoJSONSource, Marker } from "maplibre-gl";
 import type { SiteTerrain, TerrainKind } from "../data/types.ts";
@@ -19,7 +19,7 @@ const PROMINENT = new Set([
   "yukon-river", "kuskokwim-river", "tanana-river", "iliamna-lake", "denali",
 ]);
 
-const DEM_TILES = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png";
+import { DEM_TILES } from "./tiles.ts";
 
 export type Tone = "accent" | "good" | "bad";
 
@@ -37,7 +37,6 @@ export interface TerrainLayers {
   /** Hide labels (quizzes). Dots stay so features can be tapped. */
   setLabels(on: boolean): void;
   setSelected(id: string | null, tone?: Tone): void;
-  setAirways(data: { id: string; parts: [number, number][][] }[] | null, on: boolean): void;
   onPick(cb: (id: string | null) => void): void;
   set3d(on: boolean, exaggeration: number): Promise<void>;
   destroy(): void;
@@ -47,9 +46,6 @@ export async function addTerrainLayers(am: AlaskaMap): Promise<TerrainLayers> {
   const maplibregl = await import("maplibre-gl");
   const { map } = am;
   const container = map.getContainer();
-  map.addSource("airways", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
-  map.addLayer({ id: "airways", type: "line", source: "airways", layout: { visibility: "none", "line-join": "round" },
-    paint: { "line-color": cssVar("--airway"), "line-width": ["interpolate", ["linear"], ["zoom"], 4, 0.8, 9, 1.6], "line-opacity": 0.75 } }, "area-fill");
   map.addSource("rivers", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
   map.addLayer({ id: "river-sel", type: "line", source: "rivers", filter: ["==", ["get", "id"], ""], layout: { "line-join": "round", "line-cap": "round" },
     paint: { "line-color": cssVar("--accent"), "line-width": 7, "line-opacity": 0.55 } }, "area-fill");
@@ -64,7 +60,6 @@ export async function addTerrainLayers(am: AlaskaMap): Promise<TerrainLayers> {
   const restyle = () => {
     if (!map.getLayer("rivers")) return;
     map.setPaintProperty("rivers", "line-color", cssVar("--geo-water"));
-    map.setPaintProperty("airways", "line-color", cssVar("--airway"));
     map.setPaintProperty("river-sel", "line-color", cssVar(tone === "accent" ? "--accent" : tone === "good" ? "--good" : "--bad"));
   };
   const obs = new MutationObserver(restyle);
@@ -109,13 +104,6 @@ export async function addTerrainLayers(am: AlaskaMap): Promise<TerrainLayers> {
       if (id) markers.get(id)?.el.classList.add("sel", t);
       map.setFilter("river-sel", ["==", ["get", "id"], id ?? ""]);
       restyle();
-    },
-    setAirways(data, on) {
-      if (data) (map.getSource("airways") as GeoJSONSource).setData({
-        type: "FeatureCollection",
-        features: data.map((a) => ({ type: "Feature", properties: { id: a.id }, geometry: { type: "MultiLineString", coordinates: a.parts } })),
-      });
-      map.setLayoutProperty("airways", "visibility", on ? "visible" : "none");
     },
     onPick(cb) { pick = cb; },
     async set3d(on, exaggeration) {

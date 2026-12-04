@@ -1,3 +1,4 @@
+import { STREETS_NO_LABELS } from "../lib/tiles.ts";
 import { useEffect, useState } from "preact/hooks";
 import { usePageReady, signalPageReady } from "../lib/pageReady.ts";
 import { loadData, type SiteMeta } from "../lib/data.ts";
@@ -20,6 +21,9 @@ export function Reference() {
             {meta.study_areas_source && <li>Study area names: <a href={meta.study_areas_source.url} target="_blank" rel="noopener">{meta.study_areas_source.title}</a> area names, used as study groupings (not official forecast zone boundaries), checked {meta.study_areas_source.checked_on}.</li>}
             <li>Basemap, water body, lake, mountain range and peak names: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> 1:10m (public domain).</li>
             <li>Study area outlines on the map: traced from the Alaska Aviation Weather Unit's AIRMET zone map. They are approximate; use official products for boundaries.</li>
+            <li>Streets base map: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> (data ODbL){STREETS_NO_LABELS ? <>, label-free tiles by <a href="https://carto.com/attributions" target="_blank" rel="noopener">© CARTO</a></> : ", map tiles CC BY-SA 2.0"}.</li>
+            {meta.map_layers?.sectional && <li>Sectional base map: <a href={meta.map_layers.sectional.page} target="_blank" rel="noopener">{meta.map_layers.sectional.title}</a>, FAA Aeronautical Information Services, shown unmodified{meta.map_layers.sectional.checked_on ? `, checked ${meta.map_layers.sectional.checked_on}` : " (not yet checked)"}. Not for navigation.</li>}
+            <li>Aircraft photo links: <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> search results (each photo has its own license on Commons).</li>
             <li>Icons: <a href="https://fontawesome.com/" target="_blank" rel="noopener">Font Awesome Free</a> by Fonticons, Inc. (icons CC BY 4.0).</li>
             <li>Shaded relief on printable maps: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">AWS Terrain Tiles</a>. {TERRAIN_ATTRIBUTION.replace(/^Elevation: AWS Terrain Tiles\. /, "")}</li>
           </ul>

@@ -6,18 +6,10 @@
  *   npm run approve -- --all-clean     every record with no open blocking question
  *   npm run approve -- --cues --area AB   approve the draft cue texts and cue assignments for an area (or --ids)
  *   npm run approve -- --terrain --all-clean   every resolved terrain feature (or --ids rainy-pass,denali)
- *   npm run approve -- --airways              the airways map layer
  */
 import { arg, p, readJson, writeJson } from "./lib/paths.ts";
 import type { CueFile, ManualLocation, MatchResult } from "../src/data/types.ts";
 
-if (process.argv.includes("--airways")) {
-  const f = p("data/manual/terrain-layers.json");
-  const l = readJson<{ airways: { status: string } }>(f);
-  if (!process.argv.includes("--dry-run")) { l.airways.status = "approved"; writeJson(f, l); }
-  console.log("Airways layer approved.");
-  process.exit(0);
-}
 if (process.argv.includes("--terrain")) {
   const f = p("data/manual/terrain.json");
   const list = readJson<{ id: string; status: string }[]>(f);

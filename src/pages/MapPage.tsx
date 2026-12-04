@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { usePageReady, signalPageReady } from "../lib/pageReady.ts";
 import type { Map as MlMap } from "maplibre-gl";
-import { createAlaskaMap, type AlaskaMap } from "../lib/map.ts";
+import { STREETS_NO_LABELS } from "../lib/tiles.ts";
+import { createAlaskaMap, SECTIONAL_MIN_ZOOM, type AlaskaMap, type Basemap } from "../lib/map.ts";
 import type { SiteLocation } from "../data/types.ts";
 import { FACILITY_LABEL, loadData, type SiteMeta } from "../lib/data.ts";
 import { continuousLon } from "../lib/rules.ts";
@@ -18,6 +19,8 @@ function selectedFromHash(): string | null {
   return q ? new URLSearchParams(q).get("loc") : null;
 }
 
+const GROUPS = Object.keys(PIN_STYLE) as PinGroup[];
+
 export function MapPage() {
   const el = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MlMap | null>(null);
@@ -25,9 +28,12 @@ export function MapPage() {
   const [error, setError] = useState<string | null>(null);
   const [selected, setSelected] = useState<string | null>(selectedFromHash);
   const [query, setQuery] = useState("");
-  const [showOptions, setShowOptions] = useState(() => storage.get("map.options") === "open" && window.matchMedia("(min-width: 1024px)").matches);
+  // Open on the first visit; after that, as the viewer last left it (desktop only, where it sits beside the map).
+  const [showOptions, setShowOptions] = useState(() => { const v = storage.get("map.options"); return v === null || (v === "open" && window.matchMedia("(min-width: 1024px)").matches); });
   const [topo, setTopo] = useState(() => storage.get("map.topo") !== "0");
   const [outlines, setOutlines] = useState(() => storage.get("map.outlines") !== "0");
+  const [basemap, setBasemap] = useState<Basemap>(() => (["plain", "streets", "sectional"].includes(storage.get("map.basemap") ?? "") ? storage.get("map.basemap") : "plain") as Basemap);
+  useEffect(() => storage.set("map.basemap", basemap), [basemap]);
   const [names, setNames] = useState(() => storage.get("map.names") !== "0");
   useEffect(() => storage.set("map.names", names ? "1" : "0"), [names]);
   const [outlineData, setOutlineData] = useState<GeoJSON.FeatureCollection | null>(null);
@@ -35,9 +41,21 @@ export function MapPage() {
   useEffect(() => { fetch(`${import.meta.env.BASE_URL}data/area-outlines.json`).then((r) => r.ok ? r.json() : null).then(setOutlineData, () => {}); }, []);
   useEffect(() => storage.set("map.topo", topo ? "1" : "0"), [topo]);
   useEffect(() => storage.set("map.options", showOptions ? "open" : "closed"), [showOptions]);
-  const [areas, setAreas] = useState<Set<string>>(new Set());
-  const [groups, setGroups] = useState<Set<PinGroup>>(new Set());
+  // Every area and facility type starts checked; null means "not narrowed yet" (all shown, all boxes checked).
+  const [areaSel, setAreas] = useState<Set<string> | null>(null);
+  const [groupSel, setGroups] = useState<Set<PinGroup> | null>(null);
   const [globe, setGlobe] = useState(false);
+  // Base map picker floats on the map; it closes on Escape or a tap elsewhere.
+  const [baseOpen, setBaseOpen] = useState(false);
+  const baseRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!baseOpen) return;
+    const away = (e: Event) => { if (!baseRef.current?.contains(e.target as Node)) setBaseOpen(false); };
+    const esc = (e: KeyboardEvent) => { if (e.key === "Escape") setBaseOpen(false); };
+    document.addEventListener("pointerdown", away);
+    document.addEventListener("keydown", esc);
+    return () => { document.removeEventListener("pointerdown", away); document.removeEventListener("keydown", esc); };
+  }, [baseOpen]);
   const [showSecondary, setShowSecondary] = useState(() => storage.get("map.secondary") === "1");
   useEffect(() => storage.set("map.secondary", showSecondary ? "1" : "0"), [showSecondary]);
 
@@ -48,9 +66,9 @@ export function MapPage() {
     return data.locations.filter((l) =>
       l.id === selected || ( // a location picked from search always shows
         (showSecondary || l.tier !== "secondary") &&
-        (areas.size === 0 || (l.study_area && areas.has(l.study_area))) &&
-        (groups.size === 0 || groups.has(PIN_GROUP[l.facility_type]))));
-  }, [data, areas, groups, showSecondary, selected]);
+        (!areaSel || (l.study_area && areaSel.has(l.study_area))) &&
+        (!groupSel || groupSel.has(PIN_GROUP[l.facility_type]))));
+  }, [data, areaSel, groupSel, showSecondary, selected]);
   const secondaryCount = useMemo(() => (data?.locations ?? []).filter((l) => l.tier === "secondary").length, [data]);
 
   const results = useMemo(() => {
@@ -63,6 +81,7 @@ export function MapPage() {
 
   const amRef = useRef<AlaskaMap | null>(null);
   const [ready, setReady] = useState(0);
+  const [zoom, setZoom] = useState(0);
 
   // Create the map once data has loaded.
   useEffect(() => {
@@ -77,6 +96,8 @@ export function MapPage() {
         const l = data.locations.find((x) => x.id === id);
         return l ? { name: l.label, code: l.faa_id ?? l.icao_id } : null;
       });
+      setZoom(am.map.getZoom());
+      am.map.on("zoomend", () => setZoom(am.map.getZoom()));
       setReady((n) => n + 1);
       // The map is ready once its first frame with pins has drawn.
       am.map.once("idle", () => signalPageReady());
@@ -100,13 +121,21 @@ export function MapPage() {
     const loc = data?.locations.find((l) => l.id === selected);
     if (map && loc) {
       const narrow = window.matchMedia("(max-width: 1023px)").matches && !window.matchMedia("(max-height: 500px) and (min-width: 600px)").matches;
-      map.easeTo({ center: [continuousLon(loc.lon), loc.lat], zoom: Math.max(map.getZoom(), 6), padding: narrow ? { bottom: map.getContainer().clientHeight * 0.45, top: 0, left: 0, right: 0 } : { top: 0, bottom: 0, left: 0, right: 0 } });
+      // Panels float over the map: centre the pin in the part of the map they leave visible.
+      // (The panel may not be mounted yet, so use the widths the CSS gives it: 360 px on desktop, max(280 px, 42%) in landscape.)
+      const w = map.getContainer().clientWidth;
+      const desktop = window.matchMedia("(min-width: 1024px)").matches;
+      const left = desktop ? (map.getContainer().closest(".map-layout")?.querySelector<HTMLElement>(".map-options")?.offsetWidth ?? 0) : 0;
+      const right = desktop ? 360 : Math.max(280, w * 0.42);
+      map.easeTo({ center: [continuousLon(loc.lon), loc.lat], zoom: Math.max(map.getZoom(), 6), padding: narrow ? { bottom: map.getContainer().clientHeight * 0.45, top: 0, left: 0, right: 0 } : { top: 0, bottom: 0, left, right } });
     }
   }, [selected, ready, data]);
 
-  // Resize the map when a side panel opens or closes.
-  useEffect(() => { requestAnimationFrame(() => mapRef.current?.resize()); }, [selected, showOptions]);
   useEffect(() => { if (ready) amRef.current?.setTopo(topo); }, [topo, ready]);
+  const sectional = data?.meta.map_layers?.sectional ?? null;
+  // A stored "sectional" choice falls back to plain where the layer isn't published.
+  const shownBase: Basemap = basemap === "sectional" && !sectional ? "plain" : basemap;
+  useEffect(() => { if (ready) amRef.current?.setBasemap(shownBase, sectional); }, [shownBase, sectional, ready]);
   useEffect(() => { if (ready) amRef.current?.setNames(names); }, [names, ready]);
   useEffect(() => { if (ready) amRef.current?.setAreaOutlines(outlineData, outlines); }, [outlines, outlineData, ready]);
   // On narrow screens only one sheet at a time: options and details share the bottom of the screen.
@@ -126,6 +155,10 @@ export function MapPage() {
   const shownLoc = useLast(loc);
   const areaCodes = useMemo(() => [...new Set((data?.locations ?? []).map((l) => l.study_area).filter(Boolean) as string[])].sort(byAreaName(data?.meta)), [data]);
   const toggle = <T,>(set: Set<T>, v: T) => { const n = new Set(set); n.has(v) ? n.delete(v) : n.add(v); return n; };
+  // Checking every box again returns to "all", which also keeps locations with no study area.
+  const norm = <T,>(set: Set<T>, total: number) => (set.size === total ? null : set);
+  const areas = areaSel ?? new Set(areaCodes);
+  const groups = groupSel ?? new Set(GROUPS);
 
   if (error) return <div class="page"><h1>Map</h1><p>Could not load location data ({error}). Run <code>npm run data:build</code>.</p></div>;
 
@@ -133,6 +166,28 @@ export function MapPage() {
     <div class={`map-layout${loc ? " has-panel" : ""}${showOptions ? " has-options" : ""}`} data-theme-hint={effectiveTheme()}>
       <div class="map-wrap">
         <div ref={el} class="map" role="region" aria-label="Map of Alaska study locations" />
+        {shownBase === "sectional" && ready > 0 && zoom < SECTIONAL_MIN_ZOOM - 0.01 && (
+          <button class="map-note" onClick={() => mapRef.current?.easeTo({ zoom: SECTIONAL_MIN_ZOOM })}>Zoom in to see the sectional</button>
+        )}
+        <div class={`basemap-ctl${baseOpen ? " open" : ""}`} ref={baseRef}>
+          <button class="basemap-btn" aria-expanded={baseOpen} aria-controls="basemap-pop" onClick={() => setBaseOpen((o) => !o)} title="Base map">
+            <Icon name="layers" /><span class="sr-only">Base map: </span><span class="basemap-cur">{shownBase === "plain" ? "Plain" : shownBase === "streets" ? "Streets" : "Sectional"}</span>
+          </button>
+          {baseOpen && (
+            <div id="basemap-pop" class="basemap-pop" role="group" aria-label="Base map">
+              <div class="seg" role="radiogroup" aria-label="Base map">
+                <label><input type="radio" name="basemap" checked={shownBase === "plain"} onChange={() => setBasemap("plain")} />Plain</label>
+                <label><input type="radio" name="basemap" checked={shownBase === "streets"} onChange={() => setBasemap("streets")} />Streets</label>
+                {sectional && <label><input type="radio" name="basemap" checked={shownBase === "sectional"} onChange={() => setBasemap("sectional")} />Sectional</label>}
+              </div>
+              {shownBase === "plain" && <p class="muted small">Natural Earth land and water.</p>}
+              {shownBase === "streets" && <p class="muted small">OpenStreetMap{STREETS_NO_LABELS ? " (CARTO, no labels)" : ""}, shaded by the topographic layer when it's on. Zoom in for streets.</p>}
+              {shownBase === "sectional" && sectional && (
+                <p class="muted small">{sectional.status !== "approved" && <><span class="badge draft">Draft</span>{" "}</>}<a href={sectional.page} target="_blank" rel="noopener">{sectional.title}</a>, unmodified, for reference. Not for navigation.</p>
+              )}
+            </div>
+          )}
+        </div>
         <div class="map-tools">
           <div class="map-search">
             <Icon name="search" />
@@ -154,16 +209,18 @@ export function MapPage() {
             )}
           </div>
           <button class="btn map-options-btn" aria-expanded={showOptions} aria-controls="map-options" onClick={() => { if (!showOptions && narrowNow()) setSelected(null); setShowOptions(!showOptions); }}>
-            <Icon name="adjustments" /> Map options{areas.size + groups.size ? ` (${areas.size + groups.size})` : ""}
+            <Icon name="adjustments" /> Map options{areaSel || groupSel ? " (filtered)" : ""}
           </button>
         </div>
       </div>
       {optsP.mounted && (
         <aside id="map-options" class={`map-options ${optsP.phase}`} aria-label="Map options">
+          <button class="sheet-close" onClick={() => setShowOptions(false)} aria-label="Close map options"><Icon name="x" /></button>
+          <div class="sheet-body">
           <div class="sheet-handle" aria-hidden="true" />
           <div class="panel-head">
             <h2>Map options</h2>
-            <button class="icon-btn" onClick={() => setShowOptions(false)} aria-label="Close map options"><Icon name="x" /></button>
+            <button class="icon-btn head-close" onClick={() => setShowOptions(false)} aria-label="Close map options"><Icon name="x" /></button>
           </div>
           <section>
             <h3>Layers</h3>
@@ -184,33 +241,38 @@ export function MapPage() {
           </section>
           <section>
             <div class="row" style="justify-content:space-between">
-              <h3>Study areas</h3>
-              <button class="link-btn" onClick={() => setAreas(areas.size === areaCodes.length ? new Set() : new Set(areaCodes))}>
-                {areas.size === areaCodes.length ? "Clear" : "All areas"}
+              <h3>Facility types</h3>
+              <button class="link-btn" onClick={() => setGroups(groups.size === GROUPS.length ? new Set() : null)}>
+                {groups.size === GROUPS.length ? "Clear" : "All types"}
               </button>
             </div>
-            <fieldset class="chips">
-              <legend class="sr-only">Study areas</legend>
-              {areaCodes.map((a) => (
-                <label class="chip area-chip" key={a}><input type="checkbox" checked={areas.has(a)} onChange={() => setAreas(toggle(areas, a))} /><AreaName code={a} meta={data?.meta} /></label>
-              ))}
-            </fieldset>
-            <p class="muted small">None selected shows every area.</p>
-          </section>
-          <section>
-            <h3>Facility types</h3>
-            <fieldset class="chips">
+            <fieldset class="chips chip-grid">
               <legend class="sr-only">Facility types</legend>
-              {(Object.keys(PIN_STYLE) as PinGroup[]).map((g) => (
+              {GROUPS.map((g) => (
                 <label class="chip" key={g}>
-                  <input type="checkbox" checked={groups.has(g)} onChange={() => setGroups(toggle(groups, g))} />
+                  <input type="checkbox" checked={groups.has(g)} onChange={() => setGroups(norm(toggle(groups, g), GROUPS.length))} />
                   <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d={shapePath(PIN_STYLE[g].shape)} fill={PIN_STYLE[g].shape === "ring" ? "none" : PIN_STYLE[g].color} stroke={PIN_STYLE[g].color} stroke-width={PIN_STYLE[g].shape === "ring" ? 2 : 0} /></svg>
                   {PIN_STYLE[g].label}
                 </label>
               ))}
             </fieldset>
           </section>
+          <section>
+            <div class="row" style="justify-content:space-between">
+              <h3>Study areas</h3>
+              <button class="link-btn" onClick={() => setAreas(areas.size === areaCodes.length ? new Set() : null)}>
+                {areas.size === areaCodes.length ? "Clear" : "All areas"}
+              </button>
+            </div>
+            <fieldset class="chips chip-list">
+              <legend class="sr-only">Study areas</legend>
+              {areaCodes.map((a) => (
+                <label class="chip area-chip" key={a}><input type="checkbox" checked={areas.has(a)} onChange={() => setAreas(norm(toggle(areas, a), areaCodes.length))} /><AreaName code={a} meta={data?.meta} /></label>
+              ))}
+            </fieldset>
+          </section>
           <p class="muted small" role="status">{visible.length} of {data?.locations.length ?? 0} locations shown</p>
+          </div>
         </aside>
       )}
       {detP.mounted && shownLoc && data && <LocationPanel loc={shownLoc} meta={data.meta} phase={detP.phase} onClose={() => setSelected(null)} />}

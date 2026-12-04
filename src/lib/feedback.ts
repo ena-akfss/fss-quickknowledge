@@ -9,7 +9,7 @@ export const FEEDBACK_FORM: string = import.meta.env.VITE_FORMSPREE_FORM || FORM
 export const feedbackEnabled = () => FEEDBACK_FORM !== "";
 
 /** What a report is about, sent along with it so the right record can be found. */
-export interface ReportSubject { kind: "location" | "aircraft" | "terrain" | "general"; id?: string; name?: string }
+export interface ReportSubject { kind: "location" | "aircraft" | "terrain" | "point" | "general"; id?: string; name?: string }
 
 export async function sendReport(subject: ReportSubject, fields: { message: string; email: string; gotcha: string; dataDate?: string }) {
   // Honeypot: people never see or fill it, bots often do. A filled one is dropped here (the bot sees "sent");

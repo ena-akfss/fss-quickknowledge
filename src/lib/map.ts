@@ -38,6 +38,8 @@ function waterMaskColors(dark: boolean): unknown[] {
   const water = (reliefColors(dark)[4]) as string;
   return ["interpolate", ["linear"], ["elevation"], -11000, water, 1, water, 1.5, "rgba(0,0,0,0)"];
 }
+/** From this zoom the hillshade uses the full-detail elevation tiles (zoom 11 and 12). */
+const HILLSHADE_DETAIL_ZOOM = 10.5;
 /** Alaska with a little padding: the map never zooms out or pans beyond this. */
 export const ALASKA_MAX_BOUNDS: [[number, number], [number, number]] = [[-196, 47.5], [-122, 74.5]];
 
@@ -97,11 +99,14 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
   map.addSource("dem", { type: "raster-dem", tiles: [DEM_TILES], tileSize: 256, encoding: "terrarium", maxzoom: 12, attribution: TERRAIN_ATTRIBUTION });
   // The tint uses zoom 10 at most: from zoom 11 the tiles switch to land survey data that puts tidal flats
   // (Knik Arm, Turnagain Arm, the Anchorage coast) at 5 to 10 m, so open water at low tide drew as land.
-  // The hillshade keeps the sharper zoom 12 data.
-  map.addSource("dem-tint", { type: "raster-dem", tiles: [DEM_TILES], tileSize: 256, encoding: "terrarium", maxzoom: 10 });
+  // The hillshade also uses it when zoomed out, and switches to the sharper zoom 12 data ("dem") only from
+  // zoom 10.5, so each elevation tile is fetched once.
+  map.addSource("dem-tint", { type: "raster-dem", tiles: [DEM_TILES], tileSize: 256, encoding: "terrarium", maxzoom: 10, attribution: TERRAIN_ATTRIBUTION });
   const dark = () => document.documentElement.dataset.theme === "dark" || (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
   map.addLayer({ id: "relief", type: "color-relief", source: "dem-tint", layout: { visibility: "none" }, paint: { "color-relief-color": reliefColors(dark()) as never } } as never);
-  map.addLayer({ id: "hillshade", type: "hillshade", source: "dem", layout: { visibility: "none" }, paint: { "hillshade-exaggeration": 0.45, "hillshade-shadow-color": "rgba(50,40,30,0.6)", "hillshade-highlight-color": "rgba(255,255,255,0.3)" } });
+  const shade = { "hillshade-exaggeration": 0.45, "hillshade-shadow-color": "rgba(50,40,30,0.6)", "hillshade-highlight-color": "rgba(255,255,255,0.3)" };
+  map.addLayer({ id: "hillshade-low", type: "hillshade", source: "dem-tint", maxzoom: HILLSHADE_DETAIL_ZOOM, layout: { visibility: "none" }, paint: shade });
+  map.addLayer({ id: "hillshade", type: "hillshade", source: "dem", minzoom: HILLSHADE_DETAIL_ZOOM, layout: { visibility: "none" }, paint: shade });
   map.addLayer({ id: "water-mask", type: "color-relief", source: "dem-tint", layout: { visibility: "none" }, paint: { "color-relief-color": waterMaskColors(dark()) as never } } as never);
   // Never zoom out past Alaska (with a little padding), whatever the screen size.
   map.setMaxBounds(ALASKA_MAX_BOUNDS);
@@ -209,7 +214,7 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
           ? { type: "raster", tiles: cartoTiles(dark()), tileSize: 256, maxzoom: 19, attribution: CARTO_ATTRIBUTION }
           : { type: "raster", tiles: [OSM_TILES], tileSize: 256, maxzoom: 19, attribution: OSM_ATTRIBUTION });
         // Between the elevation tint and the hillshade, so the streets are shaded by the terrain.
-        map.addLayer({ id: "osm", type: "raster", source: "osm", paint: { "raster-opacity": 0.85 } }, "hillshade");
+        map.addLayer({ id: "osm", type: "raster", source: "osm", paint: { "raster-opacity": 0.85 } }, "hillshade-low");
       }
       if (kind === "sectional" && sectional && !map.getSource("sectional")) {
         // On high-density screens, ask for the next zoom level's tiles and show them at half size, so each chart
@@ -234,6 +239,7 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
     setTopo(on) {
       map.setLayoutProperty("relief", "visibility", on ? "visible" : "none");
       map.setLayoutProperty("hillshade", "visibility", on ? "visible" : "none");
+      map.setLayoutProperty("hillshade-low", "visibility", on ? "visible" : "none");
       map.setLayoutProperty("water-mask", "visibility", on ? "visible" : "none");
       map.setPaintProperty("land", "fill-opacity", on ? 0 : 1);
     },

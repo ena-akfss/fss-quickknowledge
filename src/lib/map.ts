@@ -21,14 +21,25 @@ export type Basemap = "plain" | "streets" | "sectional";
 /** Below this zoom the sectional is hidden: the chart server's zoomed-out tiles are blurry downsamples. */
 export const SECTIONAL_MIN_ZOOM = 7;
 export interface RasterLayerSource { tiles: string; attribution: string; maxzoom: number }
-/** Pale elevation tint for the on-screen topographic layer (light and dark themes). */
+/**
+ * Elevation tint for the on-screen topographic layer (light and dark themes). The elevation tiles store open
+ * water in shallow inlets (Knik Arm, Turnagain Arm, the Yukon delta) at about 0 to +0.6 m rather than below sea
+ * level, so everything up to 1 m is drawn as water. Inland lakes sit at their own elevation and are unaffected.
+ */
 function reliefColors(dark: boolean): unknown[] {
-  const water = dark ? "#1e2a36" : "#d6e2ee";
+  const water = dark ? "#1b2836" : "#b4cbe0";
   const stops = dark
-    ? [0, "#2c3329", 300, "#333628", 900, "#3a3529", 1800, "#3f3a33", 3000, "#4a4846", 5000, "#5c5c5c"]
-    : [0, "#eaf1df", 300, "#e3ecd2", 900, "#ece5cc", 1800, "#e7dcc6", 3000, "#efedea", 5000, "#ffffff"];
-  return ["interpolate", ["linear"], ["elevation"], -11000, water, -0.5, water, ...stops];
+    ? [1.5, "#2b3527", 150, "#2f3a29", 400, "#36392a", 900, "#3e3a2b", 1800, "#463d31", 3000, "#55504b", 5000, "#6e6e6e"]
+    : [1.5, "#cddfb3", 150, "#c3d9a3", 400, "#d4d7a0", 900, "#dccb9a", 1800, "#cdb08c", 3000, "#c9bdb2", 5000, "#f4f4f4"];
+  return ["interpolate", ["linear"], ["elevation"], -11000, water, 1, water, ...stops];
 }
+/** Water only (land transparent), drawn over the hillshade so its noise in tidal water (speckles, steps) is hidden. */
+function waterMaskColors(dark: boolean): unknown[] {
+  const water = (reliefColors(dark)[4]) as string;
+  return ["interpolate", ["linear"], ["elevation"], -11000, water, 1, water, 1.5, "rgba(0,0,0,0)"];
+}
+/** From this zoom the hillshade uses the full-detail elevation tiles (zoom 11 and 12). */
+const HILLSHADE_DETAIL_ZOOM = 10.5;
 /** Alaska with a little padding: the map never zooms out or pans beyond this. */
 export const ALASKA_MAX_BOUNDS: [[number, number], [number, number]] = [[-196, 47.5], [-122, 74.5]];
 
@@ -86,9 +97,17 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
   map.addLayer({ id: "land", type: "fill", source: "land", paint: { "fill-color": ["case", ["get", "alaska"], cssVar("--map-land"), cssVar("--map-land-other")], "fill-outline-color": "rgba(0,0,0,0)" } });
   // Topographic layer: AWS Terrain Tiles (CORS-enabled, no key).
   map.addSource("dem", { type: "raster-dem", tiles: [DEM_TILES], tileSize: 256, encoding: "terrarium", maxzoom: 12, attribution: TERRAIN_ATTRIBUTION });
+  // The tint uses zoom 10 at most: from zoom 11 the tiles switch to land survey data that puts tidal flats
+  // (Knik Arm, Turnagain Arm, the Anchorage coast) at 5 to 10 m, so open water at low tide drew as land.
+  // The hillshade also uses it when zoomed out, and switches to the sharper zoom 12 data ("dem") only from
+  // zoom 10.5, so each elevation tile is fetched once.
+  map.addSource("dem-tint", { type: "raster-dem", tiles: [DEM_TILES], tileSize: 256, encoding: "terrarium", maxzoom: 10, attribution: TERRAIN_ATTRIBUTION });
   const dark = () => document.documentElement.dataset.theme === "dark" || (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
-  map.addLayer({ id: "relief", type: "color-relief", source: "dem", layout: { visibility: "none" }, paint: { "color-relief-color": reliefColors(dark()) as never } } as never);
-  map.addLayer({ id: "hillshade", type: "hillshade", source: "dem", layout: { visibility: "none" }, paint: { "hillshade-exaggeration": 0.35, "hillshade-shadow-color": "rgba(60,50,40,0.55)", "hillshade-highlight-color": "rgba(255,255,255,0.35)" } });
+  map.addLayer({ id: "relief", type: "color-relief", source: "dem-tint", layout: { visibility: "none" }, paint: { "color-relief-color": reliefColors(dark()) as never } } as never);
+  const shade = { "hillshade-exaggeration": 0.45, "hillshade-shadow-color": "rgba(50,40,30,0.6)", "hillshade-highlight-color": "rgba(255,255,255,0.3)" };
+  map.addLayer({ id: "hillshade-low", type: "hillshade", source: "dem-tint", maxzoom: HILLSHADE_DETAIL_ZOOM, layout: { visibility: "none" }, paint: shade });
+  map.addLayer({ id: "hillshade", type: "hillshade", source: "dem", minzoom: HILLSHADE_DETAIL_ZOOM, layout: { visibility: "none" }, paint: shade });
+  map.addLayer({ id: "water-mask", type: "color-relief", source: "dem-tint", layout: { visibility: "none" }, paint: { "color-relief-color": waterMaskColors(dark()) as never } } as never);
   // Never zoom out past Alaska (with a little padding), whatever the screen size.
   map.setMaxBounds(ALASKA_MAX_BOUNDS);
   const limitZoom = () => {
@@ -153,6 +172,7 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
     map.setPaintProperty("bg", "background-color", cssVar("--map-water"));
     map.setPaintProperty("land", "fill-color", ["case", ["get", "alaska"], cssVar("--map-land"), cssVar("--map-land-other")]);
     map.setPaintProperty("relief", "color-relief-color", reliefColors(dark()) as never);
+    map.setPaintProperty("water-mask", "color-relief-color", waterMaskColors(dark()) as never);
     map.setPaintProperty("area-line", "line-color", cssVar("--area-line"));
     map.setPaintProperty("area-fill", "fill-color", cssVar("--area-fill"));
     map.setPaintProperty("sel", "circle-stroke-color", cssVar(ringTone === "accent" ? "--accent" : ringTone === "good" ? "--good" : "--bad"));
@@ -194,7 +214,7 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
           ? { type: "raster", tiles: cartoTiles(dark()), tileSize: 256, maxzoom: 19, attribution: CARTO_ATTRIBUTION }
           : { type: "raster", tiles: [OSM_TILES], tileSize: 256, maxzoom: 19, attribution: OSM_ATTRIBUTION });
         // Between the elevation tint and the hillshade, so the streets are shaded by the terrain.
-        map.addLayer({ id: "osm", type: "raster", source: "osm", paint: { "raster-opacity": 0.85 } }, "hillshade");
+        map.addLayer({ id: "osm", type: "raster", source: "osm", paint: { "raster-opacity": 0.85 } }, "hillshade-low");
       }
       if (kind === "sectional" && sectional && !map.getSource("sectional")) {
         // On high-density screens, ask for the next zoom level's tiles and show them at half size, so each chart
@@ -219,6 +239,8 @@ export async function createAlaskaMap(container: HTMLElement, opts: { attributio
     setTopo(on) {
       map.setLayoutProperty("relief", "visibility", on ? "visible" : "none");
       map.setLayoutProperty("hillshade", "visibility", on ? "visible" : "none");
+      map.setLayoutProperty("hillshade-low", "visibility", on ? "visible" : "none");
+      map.setLayoutProperty("water-mask", "visibility", on ? "visible" : "none");
       map.setPaintProperty("land", "fill-opacity", on ? 0 : 1);
     },
     setAreaOutlines(data, on) {

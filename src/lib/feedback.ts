@@ -12,6 +12,9 @@ export const feedbackEnabled = () => FEEDBACK_FORM !== "";
 export interface ReportSubject { kind: "location" | "aircraft" | "terrain" | "general"; id?: string; name?: string }
 
 export async function sendReport(subject: ReportSubject, fields: { message: string; email: string; gotcha: string; dataDate?: string }) {
+  // Honeypot: people never see or fill it, bots often do. A filled one is dropped here (the bot sees "sent");
+  // it is never sent, so Formspree can't mistake an empty one for spam.
+  if (fields.gotcha.trim()) return;
   const res = await fetch(`https://formspree.io/f/${encodeURIComponent(FEEDBACK_FORM)}`, {
     method: "POST",
     headers: { "Content-Type": "application/json", Accept: "application/json" },
@@ -26,8 +29,6 @@ export async function sendReport(subject: ReportSubject, fields: { message: stri
       page: location.href,
       data_date: fields.dataDate ?? "",
       build: __QK_BUILD__,
-      // Honeypot: people never see or fill this, bots often do, and Formspree drops those.
-      _gotcha: fields.gotcha,
     }),
   });
   if (!res.ok) {

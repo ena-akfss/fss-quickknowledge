@@ -1,8 +1,8 @@
 {
   "dataset": "FAA NASR 28-day subscription (CSV)",
-  "cycle": "2026-11-26",
-  "source_url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
-  "checked_on": "2026-12-04",
+  "cycle": "2026-12-24",
+  "source_url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-12-24",
+  "checked_on": "2026-12-24",
   "files": [
     "APT_BASE.csv",
     "LID.csv",
@@ -15,10 +15,10 @@
   ],
   "counts": {
     "airports": 777,
-    "identifiers": 1603,
-    "navaids": 79,
-    "weather": 154,
-    "wxl": 224,
+    "identifiers": 1604,
+    "navaids": 78,
+    "weather": 155,
+    "wxl": 225,
     "comms": 194,
     "airways": 140
   }

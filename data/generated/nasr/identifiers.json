@@ -5208,6 +5208,20 @@
     "city": "CENTRAL"
   },
   {
+    "loc_id": "CEM",
+    "group": "WEATHER SENSOR",
+    "fac_type": "AWOS-3PT",
+    "fac_name": "",
+    "city": "CENTRAL"
+  },
+  {
+    "loc_id": "CEM",
+    "group": "WEATHER REPORTING STATION",
+    "fac_type": "WXL",
+    "fac_name": "",
+    "city": "CENTRAL"
+  },
+  {
     "loc_id": "CFK",
     "group": "LANDING FACILITY",
     "fac_type": "A",
@@ -8419,13 +8433,6 @@
     "fac_type": "WEATHER STATION",
     "fac_name": "SAWRS PT",
     "city": "KOBUK"
-  },
-  {
-    "loc_id": "OCC",
-    "group": "NAVIGATION AID",
-    "fac_type": "NDB",
-    "fac_name": "OCEAN CAPE",
-    "city": "YAKUTAT"
   },
   {
     "loc_id": "ODK",

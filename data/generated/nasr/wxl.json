@@ -92,8 +92,8 @@
     "wx_type": "WXL",
     "city": "AKUTAN",
     "site_no": null,
-    "lat": 54.14670277,
-    "lon": -165.60906111
+    "lat": 54.146675,
+    "lon": -165.60908888
   },
   {
     "wx_id": "ABC",
@@ -430,6 +430,14 @@
     "site_no": null,
     "lat": 60.48605572,
     "lon": -145.44445769
+  },
+  {
+    "wx_id": "CEM",
+    "wx_type": "WXL",
+    "city": "CENTRAL",
+    "site_no": null,
+    "lat": 65.57611111,
+    "lon": -144.78277777
   },
   {
     "wx_id": "CFK",
@@ -1004,8 +1012,8 @@
     "wx_type": "WXL",
     "city": "BREVIG MISSION",
     "site_no": null,
-    "lat": 65.33133333,
-    "lon": -166.46572222
+    "lat": 65.33132222,
+    "lon": -166.46571638
   },
   {
     "wx_id": "KVC",

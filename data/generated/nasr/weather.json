@@ -296,6 +296,14 @@
     "lon": -145.44445769
   },
   {
+    "wx_id": "CEM",
+    "wx_type": "AWOS-3PT",
+    "city": "CENTRAL",
+    "site_no": "50090.",
+    "lat": 65.57611111,
+    "lon": -144.78277777
+  },
+  {
     "wx_id": "CJX",
     "wx_type": "AWOS-3PT",
     "city": "CROOKED CREEK",
@@ -684,8 +692,8 @@
     "wx_type": "AWOS-3P",
     "city": "BREVIG MISSION",
     "site_no": "50072.5",
-    "lat": 65.33133333,
-    "lon": -166.46572222
+    "lat": 65.33132222,
+    "lon": -166.46571638
   },
   {
     "wx_id": "KVC",

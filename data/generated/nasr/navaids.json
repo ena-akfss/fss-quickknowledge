@@ -486,15 +486,6 @@
     "lon": -149.84431977
   },
   {
-    "nav_id": "OCC",
-    "nav_type": "NDB",
-    "name": "OCEAN CAPE",
-    "city": "YAKUTAT",
-    "status": "OPERATIONAL IFR",
-    "lat": 59.54363908,
-    "lon": -139.72817058
-  },
-  {
     "nav_id": "ODK",
     "nav_type": "VOR/DME",
     "name": "KODIAK",
@@ -508,7 +499,7 @@
     "nav_type": "VOR/DME",
     "name": "NOME",
     "city": "NOME",
-    "status": "OPERATIONAL IFR",
+    "status": "OPERATIONAL RESTRICTED",
     "lat": 64.48510891,
     "lon": -165.25317372
   },
